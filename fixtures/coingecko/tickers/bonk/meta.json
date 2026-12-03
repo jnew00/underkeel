@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-12-03T20:19:44.077Z",
+  "endpoint": "/coins/bonk/tickers",
+  "params": {
+    "depth": "true",
+    "order": "volume_desc",
+    "page": "1"
+  },
+  "pages_read": 2,
+  "hit_page_cap": false,
+  "tickers": 148
+}

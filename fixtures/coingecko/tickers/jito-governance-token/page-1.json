@@ -1,0 +1,3484 @@
+{
+ "name": "Jito",
+ "tickers": [
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.2093,
+   "volume": 10094714.4,
+   "cost_to_move_up_usd": 48438.71509964616,
+   "cost_to_move_down_usd": 33568.204246089,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012885,
+    "usd": 0.209065
+   },
+   "converted_volume": {
+    "btc": 40.309177,
+    "eth": 1301,
+    "usd": 2110449
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.095283,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2097,
+   "volume": 9830496.8771,
+   "cost_to_move_up_usd": 70817.25512223372,
+   "cost_to_move_down_usd": 73328.96952226844,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012909,
+    "usd": 0.209464
+   },
+   "converted_volume": {
+    "btc": 39.32915,
+    "eth": 1269,
+    "usd": 2059138
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.094967,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/jto-usdt",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "LBank",
+    "identifier": "lbank",
+    "has_trading_incentive": false
+   },
+   "last": 0.2099,
+   "volume": 8793950.5,
+   "cost_to_move_up_usd": 20891.766844394064,
+   "cost_to_move_down_usd": 28479.93934134599,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012922,
+    "usd": 0.209664
+   },
+   "converted_volume": {
+    "btc": 35.215764,
+    "eth": 1136,
+    "usd": 1843776
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.28585,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.lbank.com/trade/jto_usdt",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "BloFin",
+    "identifier": "blofin_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2093,
+   "volume": 6822262.8,
+   "cost_to_move_up_usd": 91159.1938392319,
+   "cost_to_move_down_usd": 90367.27869616641,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012885,
+    "usd": 0.209065
+   },
+   "converted_volume": {
+    "btc": 27.241959,
+    "eth": 879.036,
+    "usd": 1426295
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.193611,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://blofin.com/spot/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Hotcoin",
+    "identifier": "hotcoin_global",
+    "has_trading_incentive": false
+   },
+   "last": 0.2093,
+   "volume": 6656469.1,
+   "cost_to_move_up_usd": 93291.73920809038,
+   "cost_to_move_down_usd": 138936.1201177759,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012885,
+    "usd": 0.209065
+   },
+   "converted_volume": {
+    "btc": 26.579929,
+    "eth": 857.674,
+    "usd": 1391633
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.333333,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=jto_usdt",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2094,
+   "volume": 5166338.01,
+   "cost_to_move_up_usd": 15037.497452060243,
+   "cost_to_move_down_usd": 37742.574711761874,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012891,
+    "usd": 0.209165
+   },
+   "converted_volume": {
+    "btc": 20.639547,
+    "eth": 665.991,
+    "usd": 1080615
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.381134,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "BTCC",
+    "identifier": "btcc",
+    "has_trading_incentive": false
+   },
+   "last": 0.2092,
+   "volume": 5045594.15,
+   "cost_to_move_up_usd": 1019080.2246875757,
+   "cost_to_move_down_usd": 2145185.5209882776,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012879,
+    "usd": 0.208965
+   },
+   "converted_volume": {
+    "btc": 20.137922,
+    "eth": 649.805,
+    "usd": 1054352
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143335,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btcc.com/en-US/spot/JTOUSDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "KRW",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 285,
+   "volume": 3974346.77723839,
+   "cost_to_move_up_usd": 46469.3579687789,
+   "cost_to_move_down_usd": 53275.25367614163,
+   "converted_last": {
+    "btc": 0.0000041,
+    "eth": 0.00013327,
+    "usd": 0.216241
+   },
+   "converted_volume": {
+    "btc": 16.298151,
+    "eth": 529.665,
+    "usd": 859417
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.348432,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-JTO",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Deepcoin",
+    "identifier": "deepcoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.2091,
+   "volume": 3501826.1759846,
+   "cost_to_move_up_usd": 124557.00191722017,
+   "cost_to_move_down_usd": 55939.70699864405,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012873,
+    "usd": 0.208865
+   },
+   "converted_volume": {
+    "btc": 13.969771,
+    "eth": 450.773,
+    "usd": 731409
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.047755,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.deepcoin.com/en/Spot?currentId=JTO",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "BVOX",
+    "identifier": "bitvenus_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2097,
+   "volume": 3485771.19799962,
+   "cost_to_move_up_usd": 77584.3303792986,
+   "cost_to_move_down_usd": 158363.78855518036,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012909,
+    "usd": 0.209464
+   },
+   "converted_volume": {
+    "btc": 13.945625,
+    "eth": 449.994,
+    "usd": 730145
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.194742,
+   "timestamp": "2026-12-03T20:16:38+00:00",
+   "last_traded_at": "2026-12-03T20:16:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitvenus.me/exchange/JTO/USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2098,
+   "volume": 3295277.6,
+   "cost_to_move_up_usd": 53366.050094301565,
+   "cost_to_move_down_usd": 56303.97121478138,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012916,
+    "usd": 0.209564
+   },
+   "converted_volume": {
+    "btc": 13.189798,
+    "eth": 425.605,
+    "usd": 690572
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.095602,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/JTO/USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "OrangeX",
+    "identifier": "orangex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2093,
+   "volume": 3007146.8,
+   "cost_to_move_up_usd": 9387.55724394353,
+   "cost_to_move_down_usd": 10823.135691941956,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012885,
+    "usd": 0.209065
+   },
+   "converted_volume": {
+    "btc": 12.00783,
+    "eth": 387.465,
+    "usd": 628688
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.047733,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orangex.com/spot/JTO-USDT-SPOT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USD",
+   "market": {
+    "name": "Coinbase Exchange",
+    "identifier": "gdax",
+    "has_trading_incentive": false
+   },
+   "last": 0.209,
+   "volume": 2949335.1,
+   "cost_to_move_up_usd": 88562.69916,
+   "cost_to_move_down_usd": 97582.96065,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012895,
+    "usd": 0.209235
+   },
+   "converted_volume": {
+    "btc": 11.702891,
+    "eth": 380.326,
+    "usd": 617105
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.095785,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinbase.com/advanced-trade/spot/JTO-USD",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Phemex",
+    "identifier": "phemex",
+    "has_trading_incentive": false
+   },
+   "last": 0.21,
+   "volume": 2291038.4,
+   "cost_to_move_up_usd": 8999.728470709544,
+   "cost_to_move_down_usd": 4135.663088130865,
+   "converted_last": {
+    "btc": 0.00000401,
+    "eth": 0.00012928,
+    "usd": 0.209764
+   },
+   "converted_volume": {
+    "btc": 9.178936,
+    "eth": 296.183,
+    "usd": 480577
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.760456,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://phemex.com/trade/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.2092,
+   "volume": 2251064.35,
+   "cost_to_move_up_usd": 12425.905473197146,
+   "cost_to_move_down_usd": 12425.905473197745,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012879,
+    "usd": 0.208965
+   },
+   "converted_volume": {
+    "btc": 8.984424,
+    "eth": 289.907,
+    "usd": 470393
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.095465,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "J1TOSO1UCK3RLMJORHTTRVWY9HJ7X8V9YYAC6Y7KGCPN",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.002346470531,
+   "volume": 2113869.82542933,
+   "cost_to_move_up_usd": 11941.902522557184,
+   "cost_to_move_down_usd": 11906.021151469713,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012909,
+    "usd": 0.209451
+   },
+   "converted_volume": {
+    "btc": 8.436068,
+    "eth": 272.872,
+    "usd": 442753
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.603229,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "jito-staked-sol",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.003080642807,
+   "volume": 1733403.61569611,
+   "cost_to_move_up_usd": 3152.3477314803763,
+   "cost_to_move_down_usd": 3142.8759945828147,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012888,
+    "usd": 0.209115
+   },
+   "converted_volume": {
+    "btc": 6.874092,
+    "eth": 223.399,
+    "usd": 362480
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.604026,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "TRY",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 10.69,
+   "volume": 1717054.93,
+   "cost_to_move_up_usd": 64581.67072660163,
+   "cost_to_move_down_usd": 66537.57145092804,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012963,
+    "usd": 0.210338
+   },
+   "converted_volume": {
+    "btc": 6.849145,
+    "eth": 222.587,
+    "usd": 361162
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.475285,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/jto_tl",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "TRY",
+   "market": {
+    "name": "SAFEbit",
+    "identifier": "bitci",
+    "has_trading_incentive": false
+   },
+   "last": 10.54,
+   "volume": 1715180.37,
+   "cost_to_move_up_usd": 61.78429445721443,
+   "cost_to_move_down_usd": 62.09940641081975,
+   "converted_last": {
+    "btc": 0.00000393,
+    "eth": 0.00012781,
+    "usd": 0.207387
+   },
+   "converted_volume": {
+    "btc": 6.745666,
+    "eth": 219.224,
+    "usd": 355705
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.871508,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.safebit.com.tr/en/exchange/advanced/BTC_TRYJTO_TRY",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Ourbit",
+    "identifier": "ourbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2096,
+   "volume": 1628649.06,
+   "cost_to_move_up_usd": 43818.13451781555,
+   "cost_to_move_down_usd": 68300.54036258582,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012903,
+    "usd": 0.209364
+   },
+   "converted_volume": {
+    "btc": 6.512676,
+    "eth": 210.149,
+    "usd": 340981
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143403,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.ourbit.com/exchange/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Bitget",
+    "identifier": "bitget",
+    "has_trading_incentive": false
+   },
+   "last": 0.2094,
+   "volume": 1619565.13,
+   "cost_to_move_up_usd": 71655.59029094523,
+   "cost_to_move_down_usd": 73660.83699320254,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012891,
+    "usd": 0.209165
+   },
+   "converted_volume": {
+    "btc": 6.470171,
+    "eth": 208.778,
+    "usd": 338756
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.095648,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitget.com/spot/JTOUSDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Toobit",
+    "identifier": "toobit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2092,
+   "volume": 1611194,
+   "cost_to_move_up_usd": 40368.928630063296,
+   "cost_to_move_down_usd": 60842.02935463214,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012879,
+    "usd": 0.208965
+   },
+   "converted_volume": {
+    "btc": 6.430581,
+    "eth": 207.5,
+    "usd": 336683
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143403,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.toobit.com/en-US/spot/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "TRY",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 10.71,
+   "volume": 1519202.1,
+   "cost_to_move_up_usd": 6875.881431849076,
+   "cost_to_move_down_usd": 5344.846463568034,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012988,
+    "usd": 0.210732
+   },
+   "converted_volume": {
+    "btc": 6.071269,
+    "eth": 197.307,
+    "usd": 320144
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.374181,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/JTO_TRY",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "XT.COM",
+    "identifier": "xt",
+    "has_trading_incentive": false
+   },
+   "last": 0.209,
+   "volume": 1513983.8,
+   "cost_to_move_up_usd": 32612.341276126255,
+   "cost_to_move_down_usd": 39153.68058021688,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012866,
+    "usd": 0.208765
+   },
+   "converted_volume": {
+    "btc": 6.036819,
+    "eth": 194.794,
+    "usd": 316067
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.952381,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xt.com/en/trade/jto_usdt",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "EUR",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.1944,
+   "volume": 1435636.58,
+   "cost_to_move_up_usd": 4754.003574012335,
+   "cost_to_move_down_usd": 7457.497293807604,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012971,
+    "usd": 0.21046
+   },
+   "converted_volume": {
+    "btc": 5.729914,
+    "eth": 186.214,
+    "usd": 302144
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.076371,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/JTO_EUR",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "CoinW",
+    "identifier": "coinw",
+    "has_trading_incentive": false
+   },
+   "last": 0.2106,
+   "volume": 1414402.04,
+   "cost_to_move_up_usd": 17221.5839986957,
+   "cost_to_move_down_usd": 22560.000230576767,
+   "converted_last": {
+    "btc": 0.00000402,
+    "eth": 0.00012965,
+    "usd": 0.210363
+   },
+   "converted_volume": {
+    "btc": 5.682925,
+    "eth": 183.375,
+    "usd": 297538
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.381497,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinw.com/spot/jtousdt",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.2104,
+   "volume": 1196762.8,
+   "cost_to_move_up_usd": 34009.72161143106,
+   "cost_to_move_down_usd": 57622.46971459806,
+   "converted_last": {
+    "btc": 0.00000401,
+    "eth": 0.00012953,
+    "usd": 0.210164
+   },
+   "converted_volume": {
+    "btc": 4.803906,
+    "eth": 155.011,
+    "usd": 251516
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143062,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Zoomex",
+    "identifier": "zoomex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2092,
+   "volume": 988845.5,
+   "cost_to_move_up_usd": 53578.52220289374,
+   "cost_to_move_down_usd": 56595.78910965405,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012879,
+    "usd": 0.208965
+   },
+   "converted_volume": {
+    "btc": 3.94667,
+    "eth": 127.35,
+    "usd": 206634
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.142993,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.zoomex.com/trade/spot/JTO/USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Pionex",
+    "identifier": "pionex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2092,
+   "volume": 947366.3,
+   "cost_to_move_up_usd": 37735.194338375855,
+   "cost_to_move_down_usd": 58935.9942027353,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012879,
+    "usd": 0.208965
+   },
+   "converted_volume": {
+    "btc": 3.781118,
+    "eth": 122.008,
+    "usd": 197966
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143266,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.pionex.com/en/trade/JTO_USDT/Bot",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2087,
+   "volume": 941496.52,
+   "cost_to_move_up_usd": 6851.920112813606,
+   "cost_to_move_down_usd": 8582.13253142543,
+   "converted_last": {
+    "btc": 0.00000398,
+    "eth": 0.00012848,
+    "usd": 0.208465
+   },
+   "converted_volume": {
+    "btc": 3.74871,
+    "eth": 120.962,
+    "usd": 196269
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.713267,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/JTO_USDC",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.2099,
+   "volume": 906949.05,
+   "cost_to_move_up_usd": 1718.6939074018273,
+   "cost_to_move_down_usd": 3574.036603769079,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012922,
+    "usd": 0.209664
+   },
+   "converted_volume": {
+    "btc": 3.631918,
+    "eth": 117.194,
+    "usd": 190155
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.951475,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/JTO_USDC",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Coinstore",
+    "identifier": "coinstore",
+    "has_trading_incentive": false
+   },
+   "last": 0.209,
+   "volume": 835234.1,
+   "cost_to_move_up_usd": 43203.90661789304,
+   "cost_to_move_down_usd": 33030.02135609816,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012866,
+    "usd": 0.208765
+   },
+   "converted_volume": {
+    "btc": 3.330391,
+    "eth": 107.464,
+    "usd": 174368
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.381862,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinstore.com/#/spot/JTOUSDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.2095,
+   "volume": 829850,
+   "cost_to_move_up_usd": 5078.372201638457,
+   "cost_to_move_down_usd": 22175.98396000634,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012897,
+    "usd": 0.209265
+   },
+   "converted_volume": {
+    "btc": 3.316838,
+    "eth": 107.027,
+    "usd": 173658
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.33381,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/JTO_USDC",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.2089,
+   "volume": 706365.19,
+   "cost_to_move_up_usd": 848.4542657600226,
+   "cost_to_move_down_usd": 748.325626556072,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.0001286,
+    "usd": 0.208665
+   },
+   "converted_volume": {
+    "btc": 2.815194,
+    "eth": 90.84,
+    "usd": 147394
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143541,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/JTO_USDC",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "BitKan",
+    "identifier": "bitkan",
+    "has_trading_incentive": false
+   },
+   "last": 0.2099,
+   "volume": 658779.2,
+   "cost_to_move_up_usd": 28177.946280351665,
+   "cost_to_move_down_usd": 34422.618231348584,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012922,
+    "usd": 0.209664
+   },
+   "converted_volume": {
+    "btc": 2.63811,
+    "eth": 85.126,
+    "usd": 138122
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143403,
+   "timestamp": "2026-12-03T20:15:30+00:00",
+   "last_traded_at": "2026-12-03T20:15:30+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitkan.com/trade/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "BitDelta",
+    "identifier": "bitdelta",
+    "has_trading_incentive": false
+   },
+   "last": 0.209,
+   "volume": 645493,
+   "cost_to_move_up_usd": 287.2553773833196,
+   "cost_to_move_down_usd": 14242.487091031358,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012866,
+    "usd": 0.208765
+   },
+   "converted_volume": {
+    "btc": 2.573822,
+    "eth": 83.051,
+    "usd": 134756
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.947867,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitdelta.com/en/trade/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 0.2099,
+   "volume": 575111.51,
+   "cost_to_move_up_usd": 16206.791145581605,
+   "cost_to_move_down_usd": 24195.60823383449,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012922,
+    "usd": 0.209664
+   },
+   "converted_volume": {
+    "btc": 2.30306,
+    "eth": 74.315,
+    "usd": 120580
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.823245,
+   "timestamp": "2026-12-03T20:16:02+00:00",
+   "last_traded_at": "2026-12-03T20:16:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/jto_usdt",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Bitunix",
+    "identifier": "bitunix",
+    "has_trading_incentive": false
+   },
+   "last": 0.2096,
+   "volume": 499995.9,
+   "cost_to_move_up_usd": 249105.8451143377,
+   "cost_to_move_down_usd": 255721.630801616,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012903,
+    "usd": 0.209364
+   },
+   "converted_volume": {
+    "btc": 1.999394,
+    "eth": 64.516,
+    "usd": 104681
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143403,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitunix.com/spot-trade/JTOUSDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "CoinUp.io",
+    "identifier": "coinup",
+    "has_trading_incentive": false
+   },
+   "last": 0.209,
+   "volume": 435284.9,
+   "cost_to_move_up_usd": 34811.153366341976,
+   "cost_to_move_down_usd": 48973.737514517525,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012866,
+    "usd": 0.208765
+   },
+   "converted_volume": {
+    "btc": 1.735644,
+    "eth": 56.005,
+    "usd": 90872
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.286123,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinup.io/en_US/trade/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USD",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.20909,
+   "volume": 392580.59088,
+   "cost_to_move_up_usd": 7769.78549967,
+   "cost_to_move_down_usd": 34351.24263708,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012901,
+    "usd": 0.209325
+   },
+   "converted_volume": {
+    "btc": 1.558421,
+    "eth": 50.646,
+    "usd": 82177
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.181237,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/JTO-USD",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "TRY",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 10.449,
+   "volume": 352782.7,
+   "cost_to_move_up_usd": 3071.058679694251,
+   "cost_to_move_down_usd": 9565.19571025543,
+   "converted_last": {
+    "btc": 0.0000039,
+    "eth": 0.00012671,
+    "usd": 0.205596
+   },
+   "converted_volume": {
+    "btc": 1.375487,
+    "eth": 44.701254,
+    "usd": 72531
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.072061,
+   "timestamp": "2026-12-03T20:09:17+00:00",
+   "last_traded_at": "2026-12-03T20:09:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/JTO_TRY",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "EUR",
+   "market": {
+    "name": "Bitvavo",
+    "identifier": "bitvavo",
+    "has_trading_incentive": false
+   },
+   "last": 0.19193,
+   "volume": 342045.8387,
+   "cost_to_move_up_usd": 12389.453596313955,
+   "cost_to_move_down_usd": 18663.95259045928,
+   "converted_last": {
+    "btc": 0.00000394,
+    "eth": 0.00012806,
+    "usd": 0.207786
+   },
+   "converted_volume": {
+    "btc": 1.347828,
+    "eth": 43.802384,
+    "usd": 71072
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.417978,
+   "timestamp": "2026-12-03T20:13:22+00:00",
+   "last_traded_at": "2026-12-03T20:13:22+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://account.bitvavo.com/markets/JTO-EUR",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "GroveX",
+    "identifier": "grovex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2085,
+   "volume": 323928.9,
+   "cost_to_move_up_usd": 6864.791545416922,
+   "cost_to_move_down_usd": 2734.3022824219543,
+   "converted_last": {
+    "btc": 0.00000398,
+    "eth": 0.00012836,
+    "usd": 0.208266
+   },
+   "converted_volume": {
+    "btc": 1.288536,
+    "eth": 41.578127,
+    "usd": 67463
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.333016,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.grovex.io/en_US/trade/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "BingX",
+    "identifier": "bingx",
+    "has_trading_incentive": false
+   },
+   "last": 0.209,
+   "volume": 304105.03,
+   "cost_to_move_up_usd": 24681.902544429613,
+   "cost_to_move_down_usd": 26904.179697541018,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012866,
+    "usd": 0.208765
+   },
+   "converted_volume": {
+    "btc": 1.21258,
+    "eth": 39.127226,
+    "usd": 63487
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.330166,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bingx.com/en/spot/JTOUSDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.2092617974,
+   "volume": 264205.751933546,
+   "cost_to_move_up_usd": 499.6118394260586,
+   "cost_to_move_down_usd": 498.11067512026415,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012882,
+    "usd": 0.209027
+   },
+   "converted_volume": {
+    "btc": 1.054807,
+    "eth": 34.036225,
+    "usd": 55226
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.611401,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.2093,
+   "volume": 262494.33,
+   "cost_to_move_up_usd": 24600.68768696803,
+   "cost_to_move_down_usd": 16295.863643056842,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012885,
+    "usd": 0.209065
+   },
+   "converted_volume": {
+    "btc": 1.048165,
+    "eth": 33.821925,
+    "usd": 54878
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.142789,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2093,
+   "volume": 257296.272523,
+   "cost_to_move_up_usd": 105655.98494184953,
+   "cost_to_move_down_usd": 65554.08998170597,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012885,
+    "usd": 0.209065
+   },
+   "converted_volume": {
+    "btc": 1.027409,
+    "eth": 33.152165,
+    "usd": 53792
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143266,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.2095,
+   "volume": 247975.86,
+   "cost_to_move_up_usd": 17672.288034684676,
+   "cost_to_move_down_usd": 16029.628360272713,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012897,
+    "usd": 0.209265
+   },
+   "converted_volume": {
+    "btc": 0.99113793,
+    "eth": 31.981778,
+    "usd": 51893
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.760095,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/JTO_USDC",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2093,
+   "volume": 239060.96,
+   "cost_to_move_up_usd": 418282.577175217,
+   "cost_to_move_down_usd": 368982.2809562506,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012885,
+    "usd": 0.209065
+   },
+   "converted_volume": {
+    "btc": 0.95459367,
+    "eth": 30.802577,
+    "usd": 49979
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.04771,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "Backpack Exchange ",
+    "identifier": "backpack_exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.21042,
+   "volume": 180307,
+   "cost_to_move_up_usd": 3420.279332623843,
+   "cost_to_move_down_usd": 3881.7491432035845,
+   "converted_last": {
+    "btc": 0.00000401,
+    "eth": 0.00012954,
+    "usd": 0.210183
+   },
+   "converted_volume": {
+    "btc": 0.72383615,
+    "eth": 23.356554,
+    "usd": 37898
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.133601,
+   "timestamp": "2026-12-03T20:17:15+00:00",
+   "last_traded_at": "2026-12-03T20:17:15+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://backpack.exchange/trade/JTO_USDC",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "EUR",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.19331,
+   "volume": 178034.28669,
+   "cost_to_move_up_usd": 14358.55463073045,
+   "cost_to_move_down_usd": 20014.272181023454,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012898,
+    "usd": 0.20928
+   },
+   "converted_volume": {
+    "btc": 0.70658643,
+    "eth": 22.962995,
+    "usd": 37259
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.159819,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/JTO-EUR",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Hibt",
+    "identifier": "hibt",
+    "has_trading_incentive": false
+   },
+   "last": 0.2093,
+   "volume": 151335.57600000038,
+   "cost_to_move_up_usd": 3361.783079336494,
+   "cost_to_move_down_usd": 2368.2840816108314,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012885,
+    "usd": 0.209065
+   },
+   "converted_volume": {
+    "btc": 0.60429768,
+    "eth": 19.499318,
+    "usd": 31639
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.191022,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://hibt.com/trade/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "IDR",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 3866,
+   "volume": 138077.06,
+   "cost_to_move_up_usd": 907.106410482157,
+   "cost_to_move_down_usd": 1526.114508590553,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012955,
+    "usd": 0.210197
+   },
+   "converted_volume": {
+    "btc": 0.55040449,
+    "eth": 17.887318,
+    "usd": 29023
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.284091,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/jto-idr",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "DigiFinex",
+    "identifier": "digifinex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2095,
+   "volume": 132047.6,
+   "cost_to_move_up_usd": 27715.324951717543,
+   "cost_to_move_down_usd": 42573.155987257596,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012897,
+    "usd": 0.209265
+   },
+   "converted_volume": {
+    "btc": 0.52778276,
+    "eth": 17.030355,
+    "usd": 27633
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.334288,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.digifinex.com/en-ww/trade/usdt/jto",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Niza.io",
+    "identifier": "niza-global",
+    "has_trading_incentive": false
+   },
+   "last": 0.2103,
+   "volume": 131191.5,
+   "cost_to_move_up_usd": 15763.455229277304,
+   "cost_to_move_down_usd": 13669.71773480576,
+   "converted_last": {
+    "btc": 0.00000401,
+    "eth": 0.00012946,
+    "usd": 0.210064
+   },
+   "converted_volume": {
+    "btc": 0.52636334,
+    "eth": 16.984554,
+    "usd": 27559
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143266,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://niza.io/en/trade/jto-usdt",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Azbit",
+    "identifier": "azbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2094,
+   "volume": 105910.0668,
+   "cost_to_move_up_usd": 10538.74952470364,
+   "cost_to_move_down_usd": 25121.326139799545,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012891,
+    "usd": 0.209165
+   },
+   "converted_volume": {
+    "btc": 0.42311126,
+    "eth": 13.652843,
+    "usd": 22153
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.142993,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://azbit.com/exchange/JTO_USDT?referralCode=OH5QDS1",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "XBO.com",
+    "identifier": "xbo_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.2093,
+   "volume": 91757.8606,
+   "cost_to_move_up_usd": 97826.03751478792,
+   "cost_to_move_down_usd": 128146.02308030028,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012885,
+    "usd": 0.209065
+   },
+   "converted_volume": {
+    "btc": 0.36639806,
+    "eth": 11.822836,
+    "usd": 19183.33
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143198,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xbo.com/platform/spot/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.21,
+   "volume": 87324.2,
+   "cost_to_move_up_usd": 318.00843013913857,
+   "cost_to_move_down_usd": 15490.913632103162,
+   "converted_last": {
+    "btc": 0.00000401,
+    "eth": 0.00012928,
+    "usd": 0.209764
+   },
+   "converted_volume": {
+    "btc": 0.34986023,
+    "eth": 11.289198,
+    "usd": 18317.47
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.947867,
+   "timestamp": "2026-12-03T20:12:14+00:00",
+   "last_traded_at": "2026-12-03T20:12:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "PointPay",
+    "identifier": "pointpay",
+    "has_trading_incentive": false
+   },
+   "last": 0.2094,
+   "volume": 82354,
+   "cost_to_move_up_usd": 54917.34466577989,
+   "cost_to_move_down_usd": 397.94432322242966,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012891,
+    "usd": 0.209165
+   },
+   "converted_volume": {
+    "btc": 0.32900465,
+    "eth": 10.616235,
+    "usd": 17225.54
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.42898,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://exchange.pointpay.io/trade-classic/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "LeveX",
+    "identifier": "levex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2101,
+   "volume": 74514.2,
+   "cost_to_move_up_usd": 18059.819969770113,
+   "cost_to_move_down_usd": 19728.948201405794,
+   "converted_last": {
+    "btc": 0.00000401,
+    "eth": 0.00012934,
+    "usd": 0.209864
+   },
+   "converted_volume": {
+    "btc": 0.29867974,
+    "eth": 9.637719,
+    "usd": 15637.84
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.570885,
+   "timestamp": "2026-12-03T20:17:14+00:00",
+   "last_traded_at": "2026-12-03T20:17:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://levex.com/en/spot/trade/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2058,
+   "volume": 53499.239,
+   "cost_to_move_up_usd": 56.45486348337869,
+   "cost_to_move_down_usd": 3662.9171187028765,
+   "converted_last": {
+    "btc": 0.00000393,
+    "eth": 0.00012669,
+    "usd": 0.205569
+   },
+   "converted_volume": {
+    "btc": 0.2100553,
+    "eth": 6.778009,
+    "usd": 10997.77
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.945626,
+   "timestamp": "2026-12-03T19:53:43+00:00",
+   "last_traded_at": "2026-12-03T19:53:43+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/jto-usdc",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 0.2051,
+   "volume": 46731.7,
+   "cost_to_move_up_usd": 809.1260756265327,
+   "cost_to_move_down_usd": 7346.637228683275,
+   "converted_last": {
+    "btc": 0.00000391,
+    "eth": 0.00012626,
+    "usd": 0.204869
+   },
+   "converted_volume": {
+    "btc": 0.18285966,
+    "eth": 5.900467,
+    "usd": 9573.9
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.524059,
+   "timestamp": "2026-12-03T20:06:36+00:00",
+   "last_traded_at": "2026-12-03T20:06:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2095,
+   "volume": 40686.296081,
+   "cost_to_move_up_usd": 44143.93899163399,
+   "cost_to_move_down_usd": 27241.945392671325,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012897,
+    "usd": 0.209265
+   },
+   "converted_volume": {
+    "btc": 0.16261958,
+    "eth": 5.247366,
+    "usd": 8514.2
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.191296,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/JTO-USDC",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "INR",
+   "market": {
+    "name": "Koinpark",
+    "identifier": "koinpark",
+    "has_trading_incentive": false
+   },
+   "last": 21.38024,
+   "volume": 36807.315074,
+   "cost_to_move_up_usd": 46.339612971051544,
+   "cost_to_move_down_usd": 328.8294535721972,
+   "converted_last": {
+    "btc": 0.00000437,
+    "eth": 0.00014192,
+    "usd": 0.230268
+   },
+   "converted_volume": {
+    "btc": 0.16073208,
+    "eth": 5.223551,
+    "usd": 8475.56
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.011588,
+   "timestamp": "2026-12-03T20:16:35+00:00",
+   "last_traded_at": "2026-12-03T20:16:35+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.koinpark.com/trade/JTO-INR",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "EUR",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.189,
+   "volume": 37673.9725,
+   "cost_to_move_up_usd": 1.3378314696528808,
+   "cost_to_move_down_usd": 0.00006131168068617178,
+   "converted_last": {
+    "btc": 0.00000388,
+    "eth": 0.00012611,
+    "usd": 0.204614
+   },
+   "converted_volume": {
+    "btc": 0.1461876,
+    "eth": 4.750877,
+    "usd": 7708.61
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.865717,
+   "timestamp": "2026-12-03T20:07:41+00:00",
+   "last_traded_at": "2026-12-03T20:07:41+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/jto-eur",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "TRY",
+   "market": {
+    "name": "Bitlo",
+    "identifier": "bitlo",
+    "has_trading_incentive": false
+   },
+   "last": 10.61,
+   "volume": 31445.097,
+   "cost_to_move_up_usd": 6138.993491743408,
+   "cost_to_move_down_usd": 5224.814789715884,
+   "converted_last": {
+    "btc": 0.00000396,
+    "eth": 0.00012866,
+    "usd": 0.208764
+   },
+   "converted_volume": {
+    "btc": 0.12449238,
+    "eth": 4.045815,
+    "usd": 6564.6
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.588785,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitlo.com/kolay-alis-satis/JTO-TRY",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.003082349048,
+   "volume": 29122.017897187,
+   "cost_to_move_up_usd": 310.84910057599905,
+   "cost_to_move_down_usd": 309.91510434642794,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012888,
+    "usd": 0.209115
+   },
+   "converted_volume": {
+    "btc": 0.11548807,
+    "eth": 3.753216,
+    "usd": 6089.84
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.618449,
+   "timestamp": "2026-12-03T20:15:01+00:00",
+   "last_traded_at": "2026-12-03T20:15:01+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=jtojtomepa8bep8auqc6ext5frijwffmwqx2v2f9mcl&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USD",
+   "market": {
+    "name": "Webot",
+    "identifier": "webot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2096,
+   "volume": 24294.3,
+   "cost_to_move_up_usd": 93444.39688,
+   "cost_to_move_down_usd": 77992.16447,
+   "converted_last": {
+    "btc": 0.00000398,
+    "eth": 0.00012932,
+    "usd": 0.209836
+   },
+   "converted_volume": {
+    "btc": 0.09667594,
+    "eth": 3.141823,
+    "usd": 5097.82
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.381679,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.webot.com/us/en/trade/JTO_USD",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USD",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.2101,
+   "volume": 16901.8,
+   "cost_to_move_up_usd": 5516.39575,
+   "cost_to_move_down_usd": 5914.61201,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012963,
+    "usd": 0.210336
+   },
+   "converted_volume": {
+    "btc": 0.06741891,
+    "eth": 2.191013,
+    "usd": 3555.06
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.382409,
+   "timestamp": "2026-12-03T19:38:33+00:00",
+   "last_traded_at": "2026-12-03T19:38:33+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/JTO_USD",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "J1TOSO1UCK3RLMJORHTTRVWY9HJ7X8V9YYAC6Y7KGCPN",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.002347429971,
+   "volume": 15227.422070149,
+   "cost_to_move_up_usd": 1083.6908400130308,
+   "cost_to_move_down_usd": 1080.4347162001668,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00012914,
+    "usd": 0.209537
+   },
+   "converted_volume": {
+    "btc": 0.0607947,
+    "eth": 1.966457,
+    "usd": 3190.71
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.610405,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "jito-staked-sol",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2258,
+   "volume": 13808.5,
+   "cost_to_move_up_usd": 102.68689401313766,
+   "cost_to_move_down_usd": 2666.1815949134784,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013901,
+    "usd": 0.225546
+   },
+   "converted_volume": {
+    "btc": 0.0594855,
+    "eth": 1.919462,
+    "usd": 3114.45
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.471286,
+   "timestamp": "2026-12-03T15:03:17+00:00",
+   "last_traded_at": "2026-12-03T15:03:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/JTO/USDC",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 0.2094,
+   "volume": 13611.61459,
+   "cost_to_move_up_usd": 142.6447039739934,
+   "cost_to_move_down_usd": 432.8353097439608,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012891,
+    "usd": 0.209165
+   },
+   "converted_volume": {
+    "btc": 0.05437847,
+    "eth": 1.75467,
+    "usd": 2847.07
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.781707,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "TokoCrypto",
+    "identifier": "toko_crypto",
+    "has_trading_incentive": false
+   },
+   "last": 0.2095,
+   "volume": 11840.1,
+   "cost_to_move_up_usd": 35510.580081978704,
+   "cost_to_move_down_usd": 57210.54917673133,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012897,
+    "usd": 0.209265
+   },
+   "converted_volume": {
+    "btc": 0.04732385,
+    "eth": 1.527034,
+    "usd": 2477.71
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143403,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.tokocrypto.com/trade/JTOUSDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDC",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 0.2099,
+   "volume": 11808.269743,
+   "cost_to_move_up_usd": 301.0344564585197,
+   "cost_to_move_down_usd": 497.9652753290242,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012922,
+    "usd": 0.209664
+   },
+   "converted_volume": {
+    "btc": 0.04728674,
+    "eth": 1.525836,
+    "usd": 2475.77
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.953586,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/JTO-USDC",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.2099,
+   "volume": 11168.76,
+   "cost_to_move_up_usd": 22696.861112487844,
+   "cost_to_move_down_usd": 22531.090995819806,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012922,
+    "usd": 0.209664
+   },
+   "converted_volume": {
+    "btc": 0.04472579,
+    "eth": 1.4432,
+    "usd": 2341.69
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.714626,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/jto_usdt",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2104858136,
+   "volume": 8943.933797475,
+   "cost_to_move_up_usd": 308.9220179736215,
+   "cost_to_move_down_usd": 307.9938119743627,
+   "converted_last": {
+    "btc": 0.00000402,
+    "eth": 0.00012958,
+    "usd": 0.210249
+   },
+   "converted_volume": {
+    "btc": 0.03591634,
+    "eth": 1.158939,
+    "usd": 1880.46
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.636863,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "BTSE",
+    "identifier": "btse",
+    "has_trading_incentive": false
+   },
+   "last": 0.2088,
+   "volume": 8956.37,
+   "cost_to_move_up_usd": 6616.833650380221,
+   "cost_to_move_down_usd": 30057.371101292843,
+   "converted_last": {
+    "btc": 0.00000398,
+    "eth": 0.00012854,
+    "usd": 0.208565
+   },
+   "converted_volume": {
+    "btc": 0.03567822,
+    "eth": 1.151255,
+    "usd": 1867.99
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.476644,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btse.com/en/trading/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003091883114,
+   "volume": 7412.375644705,
+   "cost_to_move_up_usd": 69.39115602421364,
+   "cost_to_move_down_usd": 69.18265911052755,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012888,
+    "usd": 0.209115
+   },
+   "converted_volume": {
+    "btc": 0.02939497,
+    "eth": 0.9552995,
+    "usd": 1550.04
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.664429,
+   "timestamp": "2026-12-03T20:13:49+00:00",
+   "last_traded_at": "2026-12-03T20:13:49+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003086496243,
+   "volume": 6901.514078972,
+   "cost_to_move_up_usd": 112.9666067786916,
+   "cost_to_move_down_usd": 112.62718039912922,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012888,
+    "usd": 0.209115
+   },
+   "converted_volume": {
+    "btc": 0.02736907,
+    "eth": 0.88946018,
+    "usd": 1443.21
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.63931,
+   "timestamp": "2026-12-03T20:13:49+00:00",
+   "last_traded_at": "2026-12-03T20:13:49+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2101431743,
+   "volume": 5204.723284821,
+   "cost_to_move_up_usd": 36.404516029119875,
+   "cost_to_move_down_usd": 36.295132792534815,
+   "converted_last": {
+    "btc": 0.00000401,
+    "eth": 0.00012937,
+    "usd": 0.209907
+   },
+   "converted_volume": {
+    "btc": 0.02086669,
+    "eth": 0.67332091,
+    "usd": 1092.51
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.781964,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.003328373077,
+   "volume": 3606.584465447,
+   "cost_to_move_up_usd": 43.411544890249935,
+   "cost_to_move_down_usd": 43.28110790596329,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012888,
+    "usd": 0.209115
+   },
+   "converted_volume": {
+    "btc": 0.01430249,
+    "eth": 0.46481297,
+    "usd": 754.19
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.700553,
+   "timestamp": "2026-12-03T19:57:57+00:00",
+   "last_traded_at": "2026-12-03T19:57:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "IDR",
+   "market": {
+    "name": "Indodax",
+    "identifier": "indodax",
+    "has_trading_incentive": false
+   },
+   "last": 4026,
+   "volume": 2908.43128459,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.00000415,
+    "eth": 0.00013491,
+    "usd": 0.218896
+   },
+   "converted_volume": {
+    "btc": 0.01207344,
+    "eth": 0.39236875,
+    "usd": 636.64
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T19:42:23+00:00",
+   "last_traded_at": "2026-12-03T19:42:23+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://indodax.com/market/jtoidr",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Mudrex",
+    "identifier": "mudrex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2094,
+   "volume": 2448.280802292263,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012891,
+    "usd": 0.209165
+   },
+   "converted_volume": {
+    "btc": 0.00978089,
+    "eth": 0.31560732,
+    "usd": 512.09
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://mudrex.com/trading-volume-mudrex",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "BRL",
+   "market": {
+    "name": "Foxbit",
+    "identifier": "foxbit",
+    "has_trading_incentive": false
+   },
+   "last": 1.1969,
+   "volume": 1518.5116783,
+   "cost_to_move_up_usd": 12593.275587196293,
+   "cost_to_move_down_usd": 448.6271078137167,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00013011,
+    "usd": 0.211108
+   },
+   "converted_volume": {
+    "btc": 0.00607934,
+    "eth": 0.19756936,
+    "usd": 320.57
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.368263,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "KRW",
+   "market": {
+    "name": "Digital X",
+    "identifier": "korbit",
+    "has_trading_incentive": false
+   },
+   "last": 291.9,
+   "volume": 1173.95654085,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.0000042,
+    "eth": 0.0001365,
+    "usd": 0.221476
+   },
+   "converted_volume": {
+    "btc": 0.00493076,
+    "eth": 0.16024227,
+    "usd": 260
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 25.256782,
+   "timestamp": "2026-12-03T17:59:00+00:00",
+   "last_traded_at": "2026-12-03T17:59:00+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://lightning.korbit.co.kr/trade/?market=jto-krw",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "HTX",
+    "identifier": "huobi",
+    "has_trading_incentive": false
+   },
+   "last": 0.2181,
+   "volume": 1070.8942,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000416,
+    "eth": 0.00013427,
+    "usd": 0.217855
+   },
+   "converted_volume": {
+    "btc": 0.00445598,
+    "eth": 0.14378428,
+    "usd": 233.3
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 19.920949,
+   "timestamp": "2026-12-03T14:18:19+00:00",
+   "last_traded_at": "2026-12-03T14:18:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.huobi.com/en-us/exchange/jto_usdt",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "THB",
+   "market": {
+    "name": "Bitkub",
+    "identifier": "bitkub",
+    "has_trading_incentive": false
+   },
+   "last": 7.29,
+   "volume": 878.73641189,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000409,
+    "eth": 0.000133,
+    "usd": 0.215808
+   },
+   "converted_volume": {
+    "btc": 0.00359634,
+    "eth": 0.11687555,
+    "usd": 189.64
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 5.146455,
+   "timestamp": "2026-12-03T18:50:31+00:00",
+   "last_traded_at": "2026-12-03T18:50:31+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.bitkub.com/th/market/JTO_THB",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 4.6709212826,
+   "volume": 552.627853543,
+   "cost_to_move_up_usd": 250.49301607313456,
+   "cost_to_move_down_usd": 249.74036942846783,
+   "converted_last": {
+    "btc": 0.00000396,
+    "eth": 0.00012871,
+    "usd": 0.208835
+   },
+   "converted_volume": {
+    "btc": 0.00218861,
+    "eth": 0.07112701,
+    "usd": 115.41
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.619696,
+   "timestamp": "2026-12-03T18:53:50+00:00",
+   "last_traded_at": "2026-12-03T18:53:50+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USD",
+   "market": {
+    "name": "Gemini",
+    "identifier": "gemini",
+    "has_trading_incentive": false
+   },
+   "last": 0.2183,
+   "volume": 444.487958,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000414,
+    "eth": 0.00013469,
+    "usd": 0.218546
+   },
+   "converted_volume": {
+    "btc": 0.0018422,
+    "eth": 0.05986869,
+    "usd": 97.14
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 53.670771,
+   "timestamp": "2026-12-03T17:13:38+00:00",
+   "last_traded_at": "2026-12-03T17:13:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://exchange.gemini.com/trade/JTOUSD",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "J1TOSO1UCK3RLMJORHTTRVWY9HJ7X8V9YYAC6Y7KGCPN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.002367001793,
+   "volume": 263.407532489,
+   "cost_to_move_up_usd": 314.42772264492856,
+   "cost_to_move_down_usd": 313.4829738685004,
+   "converted_last": {
+    "btc": 0.00000403,
+    "eth": 0.00013022,
+    "usd": 0.211284
+   },
+   "converted_volume": {
+    "btc": 0.00106041,
+    "eth": 0.03429985,
+    "usd": 55.65
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.629536,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "jito-staked-sol",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Binance US",
+    "identifier": "binance_us",
+    "has_trading_incentive": false
+   },
+   "last": 0.215,
+   "volume": 131.33255813953488,
+   "cost_to_move_up_usd": 450.0323085755668,
+   "cost_to_move_down_usd": 101.9033241799396,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00013236,
+    "usd": 0.214755
+   },
+   "converted_volume": {
+    "btc": 0.00052371,
+    "eth": 0.01738258,
+    "usd": 28.2
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.999049,
+   "timestamp": "2026-12-03T07:27:28+00:00",
+   "last_traded_at": "2026-12-03T07:27:28+00:00",
+   "last_fetch_at": "2026-12-03T15:27:20+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://www.binance.us/trade/pro/JTO_USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Manifest",
+    "identifier": "manifest",
+    "has_trading_incentive": false
+   },
+   "last": 0.34996499999999997,
+   "volume": 79.075814662,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000668,
+    "eth": 0.00021544,
+    "usd": 0.349572
+   },
+   "converted_volume": {
+    "btc": 0.00052797,
+    "eth": 0.01703639,
+    "usd": 27.64
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 57.134285,
+   "timestamp": "2026-12-03T16:05:45+00:00",
+   "last_traded_at": "2026-12-03T16:05:45+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://app.manifest.trade/market/5FX9gQ3dUBB95ZXMEDjmCjcqEPjqxtrydbrXUkmcvK19",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 4.672310416,
+   "volume": 121.269328437,
+   "cost_to_move_up_usd": 28.12418027470983,
+   "cost_to_move_down_usd": 28.039676641636152,
+   "converted_last": {
+    "btc": 0.00000396,
+    "eth": 0.00012875,
+    "usd": 0.208898
+   },
+   "converted_volume": {
+    "btc": 0.00048041,
+    "eth": 0.01561284,
+    "usd": 25.33
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.886556,
+   "timestamp": "2026-12-03T19:07:57+00:00",
+   "last_traded_at": "2026-12-03T19:07:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.003199932674,
+   "volume": 77.385802559,
+   "cost_to_move_up_usd": 20.106290915915192,
+   "cost_to_move_down_usd": 20.045878323852595,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012888,
+    "usd": 0.209115
+   },
+   "converted_volume": {
+    "btc": 0.00030689,
+    "eth": 0.0099734,
+    "usd": 16.18
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.055651,
+   "timestamp": "2026-12-03T16:48:06+00:00",
+   "last_traded_at": "2026-12-03T16:48:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2095,
+   "volume": 74.041,
+   "cost_to_move_up_usd": 222146.73347943163,
+   "cost_to_move_down_usd": 163995.60684664932,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012897,
+    "usd": 0.209265
+   },
+   "converted_volume": {
+    "btc": 0.00029594,
+    "eth": 0.00954917,
+    "usd": 15.49
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.238892,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/JTO-USDT",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "SO11111111111111111111111111111111111111112",
+   "target": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "market": {
+    "name": "Omnipair",
+    "identifier": "omnipair",
+    "has_trading_incentive": false
+   },
+   "last": 322.5203244004784,
+   "volume": 0.17110356,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.00000397,
+    "eth": 0.00012888,
+    "usd": 0.209115
+   },
+   "converted_volume": {
+    "btc": 0.00021884,
+    "eth": 0.00711211,
+    "usd": 11.54
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:10:58+00:00",
+   "last_traded_at": "2026-12-03T20:10:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.omnipair.fi/",
+   "token_info_url": null,
+   "coin_id": "wrapped-solana",
+   "target_coin_id": "jito-governance-token",
+   "coin_mcap_usd": 943282146.141222
+  },
+  {
+   "base": "JTO",
+   "target": "BTC",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000383,
+   "volume": 13.05483029,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000383,
+    "eth": 0.00013263,
+    "usd": 0.215206
+   },
+   "converted_volume": {
+    "btc": 0.00005,
+    "eth": 0.0017315,
+    "usd": 2.81
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 10.663507,
+   "timestamp": "2026-12-03T00:06:39+00:00",
+   "last_traded_at": "2026-12-03T00:06:39+00:00",
+   "last_fetch_at": "2026-12-03T08:06:30+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.BTC-JTO",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "bitcoin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "BTC",
+   "market": {
+    "name": "Upbit Indonesia ",
+    "identifier": "upbit_indonesia",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000383,
+   "volume": 13.05483029,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.00000383,
+    "eth": 0.00013263,
+    "usd": 0.215196
+   },
+   "converted_volume": {
+    "btc": 0.00005006,
+    "eth": 0.00173142,
+    "usd": 2.81
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T00:07:11+00:00",
+   "last_traded_at": "2026-12-03T00:07:11+00:00",
+   "last_fetch_at": "2026-12-03T08:07:10+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://id.upbit.com/exchange?code=CRIX.UPBIT.BTC-JTO",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "bitcoin",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2253,
+   "volume": 4.24448218,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000416,
+    "eth": 0.00013874,
+    "usd": 0.225107
+   },
+   "converted_volume": {
+    "btc": 0.00001766,
+    "eth": 0.00058886,
+    "usd": 0.955462
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 63.286334,
+   "timestamp": "2026-12-03T09:05:14+00:00",
+   "last_traded_at": "2026-12-03T09:05:14+00:00",
+   "last_fetch_at": "2026-12-03T17:05:10+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.USDT-JTO",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "JTO",
+   "target": "USDT",
+   "market": {
+    "name": "Upbit Indonesia ",
+    "identifier": "upbit_indonesia",
+    "has_trading_incentive": false
+   },
+   "last": 0.2253,
+   "volume": 4.24448218,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.00000416,
+    "eth": 0.00013874,
+    "usd": 0.225107
+   },
+   "converted_volume": {
+    "btc": 0.00001766,
+    "eth": 0.00058886,
+    "usd": 0.955462
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T09:05:17+00:00",
+   "last_traded_at": "2026-12-03T09:05:17+00:00",
+   "last_fetch_at": "2026-12-03T17:05:10+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://id.upbit.com/exchange?code=CRIX.UPBIT.USDT-JTO",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 115469809.98775335
+  }
+ ]
+}

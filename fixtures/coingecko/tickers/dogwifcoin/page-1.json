@@ -1,0 +1,3478 @@
+{
+ "name": "dogwifhat",
+ "tickers": [
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "CoinUp.io",
+    "identifier": "coinup",
+    "has_trading_incentive": false
+   },
+   "last": 0.1337,
+   "volume": 2313804750.3505,
+   "cost_to_move_up_usd": 58469.837659171804,
+   "cost_to_move_down_usd": 69106.63510965115,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008231,
+    "usd": 0.13355
+   },
+   "converted_volume": {
+    "btc": 5902,
+    "eth": 190444,
+    "usd": 309007987
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223547,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinup.io/en_US/trade/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.1343,
+   "volume": 108702093.49941187,
+   "cost_to_move_up_usd": 37729.61823280468,
+   "cost_to_move_down_usd": 59304.55300448464,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008268,
+    "usd": 0.134149
+   },
+   "converted_volume": {
+    "btc": 278.519,
+    "eth": 8987,
+    "usd": 14582283
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074405,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "BloFin",
+    "identifier": "blofin_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.1336,
+   "volume": 43144375.32,
+   "cost_to_move_up_usd": 28407.271421209323,
+   "cost_to_move_down_usd": 43126.02117910021,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008225,
+    "usd": 0.13345
+   },
+   "converted_volume": {
+    "btc": 109.969,
+    "eth": 3548,
+    "usd": 5757610
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223714,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://blofin.com/spot/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.1338,
+   "volume": 31191990.06,
+   "cost_to_move_up_usd": 35279.8278495846,
+   "cost_to_move_down_usd": 36969.70891577841,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008237,
+    "usd": 0.13365
+   },
+   "converted_volume": {
+    "btc": 79.623,
+    "eth": 2569,
+    "usd": 4168797
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074571,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.1337,
+   "volume": 25884916.9,
+   "cost_to_move_up_usd": 112103.80882947495,
+   "cost_to_move_down_usd": 109332.89650756525,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008231,
+    "usd": 0.13355
+   },
+   "converted_volume": {
+    "btc": 66.027,
+    "eth": 2131,
+    "usd": 3456924
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.075815,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "THB",
+   "market": {
+    "name": "Bitazza",
+    "identifier": "bitazza",
+    "has_trading_incentive": false
+   },
+   "last": 4.5696,
+   "volume": 23861358.5,
+   "cost_to_move_up_usd": 12175.697596419095,
+   "cost_to_move_down_usd": 11596.151181224508,
+   "converted_last": {
+    "btc": 0.00000257,
+    "eth": 0.00008337,
+    "usd": 0.135275
+   },
+   "converted_volume": {
+    "btc": 61.214,
+    "eth": 1989,
+    "usd": 3227850
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.472206,
+   "timestamp": "2026-12-03T20:15:59+00:00",
+   "last_traded_at": "2026-12-03T20:15:59+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.bitazza.com/gl/exchange",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "HTX",
+    "identifier": "huobi",
+    "has_trading_incentive": false
+   },
+   "last": 0.1336,
+   "volume": 21926279.2127,
+   "cost_to_move_up_usd": 98.3791125084519,
+   "cost_to_move_down_usd": 1054.9826059733948,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008225,
+    "usd": 0.13345
+   },
+   "converted_volume": {
+    "btc": 55.887,
+    "eth": 1803,
+    "usd": 2926058
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.372301,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.huobi.com/en-us/exchange/wif_usdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "BitDelta",
+    "identifier": "bitdelta",
+    "has_trading_incentive": false
+   },
+   "last": 0.1338,
+   "volume": 19238703.522,
+   "cost_to_move_up_usd": 42119.19025202104,
+   "cost_to_move_down_usd": 27212.506543677184,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008237,
+    "usd": 0.13365
+   },
+   "converted_volume": {
+    "btc": 49.110299,
+    "eth": 1585,
+    "usd": 2571245
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": -2.982849,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitdelta.com/en/trade/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.134,
+   "volume": 17863732.68,
+   "cost_to_move_up_usd": 12908.019234494857,
+   "cost_to_move_down_usd": 18847.3670663101,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008249,
+    "usd": 0.133849
+   },
+   "converted_volume": {
+    "btc": 45.668597,
+    "eth": 1474,
+    "usd": 2391050
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.149031,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/WIF/USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1343,
+   "volume": 17264328.622,
+   "cost_to_move_up_usd": 56771.38552308299,
+   "cost_to_move_down_usd": 72080.75442570278,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008268,
+    "usd": 0.134149
+   },
+   "converted_volume": {
+    "btc": 44.235034,
+    "eth": 1427,
+    "usd": 2315993
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.151286,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/wif-usdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "BTCC",
+    "identifier": "btcc",
+    "has_trading_incentive": false
+   },
+   "last": 0.1339,
+   "volume": 15579581.97,
+   "cost_to_move_up_usd": 2121485.28765176,
+   "cost_to_move_down_usd": 1374417.7932410208,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008243,
+    "usd": 0.133749
+   },
+   "converted_volume": {
+    "btc": 39.799447,
+    "eth": 1284,
+    "usd": 2083761
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074184,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btcc.com/en-US/spot/WIFUSDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Hotcoin",
+    "identifier": "hotcoin_global",
+    "has_trading_incentive": false
+   },
+   "last": 0.1338,
+   "volume": 8676121.61,
+   "cost_to_move_up_usd": 739645.2196635185,
+   "cost_to_move_down_usd": 942829.61452409,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008237,
+    "usd": 0.13365
+   },
+   "converted_volume": {
+    "btc": 22.147383,
+    "eth": 714.646,
+    "usd": 1159560
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223547,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=wif_usdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "TRY",
+   "market": {
+    "name": "SAFEbit",
+    "identifier": "bitci",
+    "has_trading_incentive": false
+   },
+   "last": 6.89,
+   "volume": 7835786.72,
+   "cost_to_move_up_usd": 77.41548033113666,
+   "cost_to_move_down_usd": 73.55119646980523,
+   "converted_last": {
+    "btc": 0.00000257,
+    "eth": 0.00008355,
+    "usd": 0.135569
+   },
+   "converted_volume": {
+    "btc": 20.145418,
+    "eth": 654.696,
+    "usd": 1062287
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.15942,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.safebit.com.tr/en/exchange/advanced/BTC_TRYWIF_TRY",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "OrangeX",
+    "identifier": "orangex",
+    "has_trading_incentive": false
+   },
+   "last": 0.134,
+   "volume": 7898859.39,
+   "cost_to_move_up_usd": 26989.285403385627,
+   "cost_to_move_down_usd": 24509.3293657398,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008249,
+    "usd": 0.133849
+   },
+   "converted_volume": {
+    "btc": 20.193418,
+    "eth": 651.596,
+    "usd": 1057257
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074627,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orangex.com/spot/WIF-USDT-SPOT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USD",
+   "market": {
+    "name": "Coinbase Exchange",
+    "identifier": "gdax",
+    "has_trading_incentive": false
+   },
+   "last": 0.13365,
+   "volume": 7760400.03,
+   "cost_to_move_up_usd": 47745.3936992,
+   "cost_to_move_down_usd": 50872.2270035,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.1338
+   },
+   "converted_volume": {
+    "btc": 19.691364,
+    "eth": 639.94,
+    "usd": 1038345
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.134348,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinbase.com/advanced-trade/spot/WIF-USD",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Hibt",
+    "identifier": "hibt",
+    "has_trading_incentive": false
+   },
+   "last": 0.1337,
+   "volume": 7009309.361249999,
+   "cost_to_move_up_usd": 70482.05025411201,
+   "cost_to_move_down_usd": 72398.38662885563,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008231,
+    "usd": 0.13355
+   },
+   "converted_volume": {
+    "btc": 17.879168,
+    "eth": 576.92,
+    "usd": 936091
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.149254,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://hibt.com/trade/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "BVOX",
+    "identifier": "bitvenus_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.1341,
+   "volume": 5834650.21199823,
+   "cost_to_move_up_usd": 120843.14345848122,
+   "cost_to_move_down_usd": 125842.31010069614,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008255,
+    "usd": 0.133949
+   },
+   "converted_volume": {
+    "btc": 14.927403,
+    "eth": 481.674,
+    "usd": 781547
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.228137,
+   "timestamp": "2026-12-03T20:16:38+00:00",
+   "last_traded_at": "2026-12-03T20:16:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitvenus.me/exchange/WIF/USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USD",
+   "market": {
+    "name": "Bitstamp by Robinhood",
+    "identifier": "bitstamp",
+    "has_trading_incentive": false
+   },
+   "last": 0.13421,
+   "volume": 5718504.1786,
+   "cost_to_move_up_usd": 55729.696355762004,
+   "cost_to_move_down_usd": 63413.168311224,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008281,
+    "usd": 0.134361
+   },
+   "converted_volume": {
+    "btc": 14.571023,
+    "eth": 473.536,
+    "usd": 768344
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.10454,
+   "timestamp": "2026-12-03T20:16:37+00:00",
+   "last_traded_at": "2026-12-03T20:16:37+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitstamp.net/markets/wif/usd/",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.134,
+   "volume": 5668686.55,
+   "cost_to_move_up_usd": 26638.411548456905,
+   "cost_to_move_down_usd": 30028.54341783697,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008249,
+    "usd": 0.133849
+   },
+   "converted_volume": {
+    "btc": 14.491986,
+    "eth": 467.624,
+    "usd": 758750
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.075643,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Zoomex",
+    "identifier": "zoomex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1338,
+   "volume": 5362479.69,
+   "cost_to_move_up_usd": 14906.87515021455,
+   "cost_to_move_down_usd": 17891.18613864139,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008237,
+    "usd": 0.13365
+   },
+   "converted_volume": {
+    "btc": 13.688707,
+    "eth": 441.704,
+    "usd": 716693
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074571,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.zoomex.com/trade/spot/WIF/USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "LBank",
+    "identifier": "lbank",
+    "has_trading_incentive": false
+   },
+   "last": 0.1342,
+   "volume": 5292102.4,
+   "cost_to_move_up_usd": 38138.52577160626,
+   "cost_to_move_down_usd": 37324.217455898994,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008262,
+    "usd": 0.134049
+   },
+   "converted_volume": {
+    "btc": 13.549442,
+    "eth": 437.21,
+    "usd": 709402
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.075988,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.lbank.com/trade/wif_usdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.1339,
+   "volume": 4182233.74,
+   "cost_to_move_up_usd": 6854.790466996488,
+   "cost_to_move_down_usd": 5866.711922754631,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008243,
+    "usd": 0.133749
+   },
+   "converted_volume": {
+    "btc": 10.683893,
+    "eth": 344.745,
+    "usd": 559372
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.297619,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Toobit",
+    "identifier": "toobit",
+    "has_trading_incentive": false
+   },
+   "last": 0.1336,
+   "volume": 3711372.64,
+   "cost_to_move_up_usd": 31755.183783791334,
+   "cost_to_move_down_usd": 33080.44985269981,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008225,
+    "usd": 0.13345
+   },
+   "converted_volume": {
+    "btc": 9.459794,
+    "eth": 305.246,
+    "usd": 495282
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074516,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.toobit.com/en-US/spot/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Coinstore",
+    "identifier": "coinstore",
+    "has_trading_incentive": false
+   },
+   "last": 0.13396,
+   "volume": 3671878.3,
+   "cost_to_move_up_usd": 122623.40712963993,
+   "cost_to_move_down_usd": 185292.65391087538,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008247,
+    "usd": 0.133809
+   },
+   "converted_volume": {
+    "btc": 9.384347,
+    "eth": 302.812,
+    "usd": 491332
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.01747,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinstore.com/#/spot/WIFUSDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "XT.COM",
+    "identifier": "xt",
+    "has_trading_incentive": false
+   },
+   "last": 0.1339,
+   "volume": 3451782.33,
+   "cost_to_move_up_usd": 103404.22959506998,
+   "cost_to_move_down_usd": 42575.639006699275,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008243,
+    "usd": 0.133749
+   },
+   "converted_volume": {
+    "btc": 8.817889,
+    "eth": 284.533,
+    "usd": 461674
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.14881,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xt.com/en/trade/wif_usdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "BYDFi",
+    "identifier": "bydfi",
+    "has_trading_incentive": false
+   },
+   "last": 0.134,
+   "volume": 3306408.87,
+   "cost_to_move_up_usd": 14360.465196673484,
+   "cost_to_move_down_usd": 12480.910256303086,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008249,
+    "usd": 0.133849
+   },
+   "converted_volume": {
+    "btc": 8.452828,
+    "eth": 272.754,
+    "usd": 442561
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.372301,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bydfi.com/exchange/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.00197093794,
+   "volume": 2815410.766714,
+   "cost_to_move_up_usd": 76224.37681619053,
+   "cost_to_move_down_usd": 75995.34838916337,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 7.144034,
+    "eth": 232.172,
+    "usd": 376715
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.602816,
+   "timestamp": "2026-12-03T20:17:20+00:00",
+   "last_traded_at": "2026-12-03T20:17:20+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.1335,
+   "volume": 2667415.24,
+   "cost_to_move_up_usd": 1336.6299645399897,
+   "cost_to_move_down_usd": 1203.1981167112758,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008218,
+    "usd": 0.13335
+   },
+   "converted_volume": {
+    "btc": 6.793797,
+    "eth": 219.22,
+    "usd": 355700
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.15186,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/WIF_USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USD",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.1342,
+   "volume": 2367621.0662,
+   "cost_to_move_up_usd": 38853.1676092,
+   "cost_to_move_down_usd": 50003.4251545,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.0000828,
+    "usd": 0.134351
+   },
+   "converted_volume": {
+    "btc": 6.032363,
+    "eth": 196.043,
+    "usd": 318092
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.149254,
+   "timestamp": "2026-12-03T20:15:01+00:00",
+   "last_traded_at": "2026-12-03T20:15:01+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/WIF-USD",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "CoinW",
+    "identifier": "coinw",
+    "has_trading_incentive": false
+   },
+   "last": 0.1341,
+   "volume": 2080108.48,
+   "cost_to_move_up_usd": 33650.37778132719,
+   "cost_to_move_down_usd": 38750.95141638749,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008255,
+    "usd": 0.133949
+   },
+   "converted_volume": {
+    "btc": 5.321762,
+    "eth": 171.721,
+    "usd": 278629
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.372578,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinw.com/spot/wifusdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.1343,
+   "volume": 1939871.59,
+   "cost_to_move_up_usd": 57154.57392875521,
+   "cost_to_move_down_usd": 91957.00441075106,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008268,
+    "usd": 0.134149
+   },
+   "converted_volume": {
+    "btc": 4.970381,
+    "eth": 160.383,
+    "usd": 260232
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.149031,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "CoinTR",
+    "identifier": "cointr",
+    "has_trading_incentive": false
+   },
+   "last": 0.13,
+   "volume": 1952543.14,
+   "cost_to_move_up_usd": 1539.8489958056095,
+   "cost_to_move_down_usd": 1399.2148150379574,
+   "converted_last": {
+    "btc": 0.00000245,
+    "eth": 0.00007998,
+    "usd": 0.129771
+   },
+   "converted_volume": {
+    "btc": 4.776081,
+    "eth": 156.162,
+    "usd": 253383
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.272727,
+   "timestamp": "2026-12-03T11:27:10+00:00",
+   "last_traded_at": "2026-12-03T11:27:10+00:00",
+   "last_fetch_at": "2026-12-03T11:31:30+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://www.cointr.com/en/spot/WIFUSDT?type=spot",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "FameEX",
+    "identifier": "fameex",
+    "has_trading_incentive": false
+   },
+   "last": 0.134,
+   "volume": 1851584.08,
+   "cost_to_move_up_usd": 45117.23404477814,
+   "cost_to_move_down_usd": 28686.251169124665,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008249,
+    "usd": 0.133849
+   },
+   "converted_volume": {
+    "btc": 4.733571,
+    "eth": 152.742,
+    "usd": 247833
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074405,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.fameex.com/en-US/trade/wif-usdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Ourbit",
+    "identifier": "ourbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.1342,
+   "volume": 1819234.94,
+   "cost_to_move_up_usd": 38758.36048284758,
+   "cost_to_move_down_usd": 47524.55882516018,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008262,
+    "usd": 0.134049
+   },
+   "converted_volume": {
+    "btc": 4.657812,
+    "eth": 150.297,
+    "usd": 243867
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074516,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.ourbit.com/exchange/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Bitazza",
+    "identifier": "bitazza",
+    "has_trading_incentive": false
+   },
+   "last": 0.1347,
+   "volume": 1795345.31,
+   "cost_to_move_up_usd": 12098.250953140061,
+   "cost_to_move_down_usd": 11568.48906006891,
+   "converted_last": {
+    "btc": 0.00000257,
+    "eth": 0.00008292,
+    "usd": 0.134549
+   },
+   "converted_volume": {
+    "btc": 4.613773,
+    "eth": 148.876,
+    "usd": 241561
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074683,
+   "timestamp": "2026-12-03T20:15:28+00:00",
+   "last_traded_at": "2026-12-03T20:15:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.bitazza.com/gl/exchange",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.1336,
+   "volume": 1740469.09,
+   "cost_to_move_up_usd": 8872.555441804052,
+   "cost_to_move_down_usd": 5383.767724301236,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008225,
+    "usd": 0.13345
+   },
+   "converted_volume": {
+    "btc": 4.436224,
+    "eth": 143.147,
+    "usd": 232265
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.149254,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/WIF_USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Bitget",
+    "identifier": "bitget",
+    "has_trading_incentive": false
+   },
+   "last": 0.1345,
+   "volume": 1710769.08,
+   "cost_to_move_up_usd": 41431.71169425065,
+   "cost_to_move_down_usd": 46819.62852134842,
+   "converted_last": {
+    "btc": 0.00000257,
+    "eth": 0.0000828,
+    "usd": 0.134349
+   },
+   "converted_volume": {
+    "btc": 4.389897,
+    "eth": 141.652,
+    "usd": 229840
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.149031,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitget.com/spot/WIFUSDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Bitunix",
+    "identifier": "bitunix",
+    "has_trading_incentive": false
+   },
+   "last": 0.1342,
+   "volume": 1701921.72,
+   "cost_to_move_up_usd": 29045.167947095975,
+   "cost_to_move_down_usd": 23918.325183782723,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008262,
+    "usd": 0.134049
+   },
+   "converted_volume": {
+    "btc": 4.357453,
+    "eth": 140.605,
+    "usd": 228141
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074516,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitunix.com/spot-trade/WIFUSDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "BTC",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000253,
+   "volume": 1587852.15,
+   "cost_to_move_up_usd": 4381.981911731442,
+   "cost_to_move_down_usd": 2612.54101762785,
+   "converted_last": {
+    "btc": 0.00000251,
+    "eth": 0.00008164,
+    "usd": 0.132462
+   },
+   "converted_volume": {
+    "btc": 3.988741,
+    "eth": 129.628,
+    "usd": 210330
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.784314,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/WIF_BTC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "bitcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "BitKan",
+    "identifier": "bitkan",
+    "has_trading_incentive": false
+   },
+   "last": 0.1344,
+   "volume": 1483768.17,
+   "cost_to_move_up_usd": 35238.09139000151,
+   "cost_to_move_down_usd": 38007.210024742235,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008274,
+    "usd": 0.134249
+   },
+   "converted_volume": {
+    "btc": 3.804574,
+    "eth": 122.765,
+    "usd": 199194
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074516,
+   "timestamp": "2026-12-03T20:15:30+00:00",
+   "last_traded_at": "2026-12-03T20:15:30+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitkan.com/trade/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "TRY",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 6.826,
+   "volume": 1480641.21,
+   "cost_to_move_up_usd": 6441.897554957544,
+   "cost_to_move_down_usd": 7218.019301008591,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008278,
+    "usd": 0.134309
+   },
+   "converted_volume": {
+    "btc": 3.771296,
+    "eth": 122.561,
+    "usd": 198864
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.29274,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/WIF_TRY",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "TRY",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 6.83,
+   "volume": 1194688.9,
+   "cost_to_move_up_usd": 3004.2405937609565,
+   "cost_to_move_down_usd": 8724.886325487436,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008282,
+    "usd": 0.134388
+   },
+   "converted_volume": {
+    "btc": 3.044738,
+    "eth": 98.949,
+    "usd": 160552
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.292826,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/WIF_TRY",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.1335,
+   "volume": 1126977.69,
+   "cost_to_move_up_usd": 2915.197372104113,
+   "cost_to_move_down_usd": 4502.1849693282575,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008218,
+    "usd": 0.13335
+   },
+   "converted_volume": {
+    "btc": 2.870366,
+    "eth": 92.62,
+    "usd": 150282
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.520833,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/WIF_USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.133,
+   "volume": 1008779.685,
+   "cost_to_move_up_usd": 131.6750236478406,
+   "cost_to_move_down_usd": 140.36077554538423,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008188,
+    "usd": 0.132851
+   },
+   "converted_volume": {
+    "btc": 2.559697,
+    "eth": 82.596,
+    "usd": 134017
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.649635,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/wif_usdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "XRP",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.155,
+   "volume": 936124.17,
+   "cost_to_move_up_usd": 1230.3631894282664,
+   "cost_to_move_down_usd": 2082.488848211428,
+   "converted_last": {
+    "btc": 0.00000251,
+    "eth": 0.00008206,
+    "usd": 0.13315
+   },
+   "converted_volume": {
+    "btc": 2.351268,
+    "eth": 76.82,
+    "usd": 124645
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.531646,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/wif_xrp",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "ripple",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 0.1344,
+   "volume": 919262.1,
+   "cost_to_move_up_usd": 15095.399238642398,
+   "cost_to_move_down_usd": 14225.356671432735,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008274,
+    "usd": 0.134249
+   },
+   "converted_volume": {
+    "btc": 2.357107,
+    "eth": 76.059,
+    "usd": 123410
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.282051,
+   "timestamp": "2026-12-03T20:17:15+00:00",
+   "last_traded_at": "2026-12-03T20:17:15+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/wif_usdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.001969401526,
+   "volume": 908933.411852999,
+   "cost_to_move_up_usd": 1935.3851532367464,
+   "cost_to_move_down_usd": 1929.5699765721158,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 2.306396,
+    "eth": 74.955,
+    "usd": 121619
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.605403,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm ",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.1357,
+   "volume": 894212.07,
+   "cost_to_move_up_usd": 11829.792800470532,
+   "cost_to_move_down_usd": 16459.912197158585,
+   "converted_last": {
+    "btc": 0.00000259,
+    "eth": 0.00008354,
+    "usd": 0.135547
+   },
+   "converted_volume": {
+    "btc": 2.315054,
+    "eth": 74.702,
+    "usd": 121208
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.257396,
+   "timestamp": "2026-12-03T20:15:28+00:00",
+   "last_traded_at": "2026-12-03T20:15:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/WIF_USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "BingX",
+    "identifier": "bingx",
+    "has_trading_incentive": false
+   },
+   "last": 0.1339,
+   "volume": 889366.18,
+   "cost_to_move_up_usd": 26664.709012796215,
+   "cost_to_move_down_usd": 35755.88387215975,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008243,
+    "usd": 0.133749
+   },
+   "converted_volume": {
+    "btc": 2.271966,
+    "eth": 73.311,
+    "usd": 118952
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.07446,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bingx.com/en/spot/WIFUSDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Pionex",
+    "identifier": "pionex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1341,
+   "volume": 848583.27,
+   "cost_to_move_up_usd": 48080.08188545781,
+   "cost_to_move_down_usd": 39141.11210659338,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008255,
+    "usd": 0.133949
+   },
+   "converted_volume": {
+    "btc": 2.17102,
+    "eth": 70.054,
+    "usd": 113667
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074683,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.pionex.com/en/trade/WIF_USDT/Bot",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "KRW",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 184,
+   "volume": 730943.83791184,
+   "cost_to_move_up_usd": 26799.285412890928,
+   "cost_to_move_down_usd": 21372.812101364656,
+   "converted_last": {
+    "btc": 0.00000265,
+    "eth": 0.00008604,
+    "usd": 0.139608
+   },
+   "converted_volume": {
+    "btc": 1.935217,
+    "eth": 62.892,
+    "usd": 102046
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.555556,
+   "timestamp": "2026-12-03T20:12:11+00:00",
+   "last_traded_at": "2026-12-03T20:12:11+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-WIF",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "GroveX",
+    "identifier": "grovex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1339,
+   "volume": 724880.15,
+   "cost_to_move_up_usd": 11810.067223579113,
+   "cost_to_move_down_usd": 5635.511313496165,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008243,
+    "usd": 0.133749
+   },
+   "converted_volume": {
+    "btc": 1.851772,
+    "eth": 59.752,
+    "usd": 96952
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.297398,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.grovex.io/en_US/trade/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "EUR",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.124,
+   "volume": 714909.92039,
+   "cost_to_move_up_usd": 15162.753939145547,
+   "cost_to_move_down_usd": 32965.82713459374,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008274,
+    "usd": 0.134244
+   },
+   "converted_volume": {
+    "btc": 1.820037,
+    "eth": 59.148,
+    "usd": 95972
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.241741,
+   "timestamp": "2026-12-03T20:16:01+00:00",
+   "last_traded_at": "2026-12-03T20:16:01+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/WIF-EUR",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "TRY",
+   "market": {
+    "name": "CoinTR",
+    "identifier": "cointr",
+    "has_trading_incentive": false
+   },
+   "last": 6.67,
+   "volume": 721296.52,
+   "cost_to_move_up_usd": 7144.999938294522,
+   "cost_to_move_down_usd": 9371.141758863952,
+   "converted_last": {
+    "btc": 0.00000249,
+    "eth": 0.00008094,
+    "usd": 0.131331
+   },
+   "converted_volume": {
+    "btc": 1.795287,
+    "eth": 58.382,
+    "usd": 94728
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.197605,
+   "timestamp": "2026-12-03T11:27:10+00:00",
+   "last_traded_at": "2026-12-03T11:27:10+00:00",
+   "last_fetch_at": "2026-12-03T11:31:30+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://www.cointr.com/en/spot/WIFTRY?type=spot",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "PointPay",
+    "identifier": "pointpay",
+    "has_trading_incentive": false
+   },
+   "last": 0.1337,
+   "volume": 706076.76,
+   "cost_to_move_up_usd": 2345.5309258690377,
+   "cost_to_move_down_usd": 4481.804720219565,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008231,
+    "usd": 0.13355
+   },
+   "converted_volume": {
+    "btc": 1.801043,
+    "eth": 58.116,
+    "usd": 94296
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.446761,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://exchange.pointpay.io/trade-classic/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "EUR",
+   "market": {
+    "name": "Bit2Me",
+    "identifier": "bit2me",
+    "has_trading_incentive": false
+   },
+   "last": 0.124,
+   "volume": 700611.7219821999,
+   "cost_to_move_up_usd": 15106.184457408695,
+   "cost_to_move_down_usd": 29338.78693197589,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008274,
+    "usd": 0.134244
+   },
+   "converted_volume": {
+    "btc": 1.783637,
+    "eth": 57.966,
+    "usd": 94053
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.161551,
+   "timestamp": "2026-12-03T20:16:02+00:00",
+   "last_traded_at": "2026-12-03T20:16:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.bit2me.com/exchange/WIF-EUR",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false
+   },
+   "last": 0.134,
+   "volume": 676967.38,
+   "cost_to_move_up_usd": 52705.137633870596,
+   "cost_to_move_down_usd": 57893.63218671477,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008249,
+    "usd": 0.133849
+   },
+   "converted_volume": {
+    "btc": 1.730666,
+    "eth": 55.845,
+    "usd": 90612
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.075758,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "KoinBX",
+    "identifier": "koinbazar",
+    "has_trading_incentive": false
+   },
+   "last": 0.1342,
+   "volume": 672842.0939886955,
+   "cost_to_move_up_usd": 80.15158219512615,
+   "cost_to_move_down_usd": 48.716153007707106,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008262,
+    "usd": 0.134049
+   },
+   "converted_volume": {
+    "btc": 1.722687,
+    "eth": 55.587,
+    "usd": 90194
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.148588,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.koinbazar.com/trade/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Tothemoon",
+    "identifier": "cryptology",
+    "has_trading_incentive": false
+   },
+   "last": 0.13395005,
+   "volume": 614797.58529066,
+   "cost_to_move_up_usd": 421.3504870539393,
+   "cost_to_move_down_usd": 547.7802619033085,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008246,
+    "usd": 0.133799
+   },
+   "converted_volume": {
+    "btc": 1.571143,
+    "eth": 50.697,
+    "usd": 82260
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.509091,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://tothemoon.com/trading/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "EUR",
+   "market": {
+    "name": "Bitvavo",
+    "identifier": "bitvavo",
+    "has_trading_incentive": false
+   },
+   "last": 0.12383,
+   "volume": 611274.223191,
+   "cost_to_move_up_usd": 27096.11760841794,
+   "cost_to_move_down_usd": 26461.03800209926,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008262,
+    "usd": 0.13406
+   },
+   "converted_volume": {
+    "btc": 1.554065,
+    "eth": 50.505,
+    "usd": 81947
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.249899,
+   "timestamp": "2026-12-03T20:16:35+00:00",
+   "last_traded_at": "2026-12-03T20:16:35+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://account.bitvavo.com/markets/WIF-EUR",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "EUR",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.1245,
+   "volume": 607648.89,
+   "cost_to_move_up_usd": 3148.553379307063,
+   "cost_to_move_down_usd": 2971.4999659360396,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008307,
+    "usd": 0.134785
+   },
+   "converted_volume": {
+    "btc": 1.553207,
+    "eth": 50.477,
+    "usd": 81902
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.643087,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/WIF_EUR",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "TRY",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 6.78,
+   "volume": 601909.85,
+   "cost_to_move_up_usd": 2461.2387047527523,
+   "cost_to_move_down_usd": 1544.4457797177006,
+   "converted_last": {
+    "btc": 0.00000253,
+    "eth": 0.00008222,
+    "usd": 0.133404
+   },
+   "converted_volume": {
+    "btc": 1.522774,
+    "eth": 49.487879,
+    "usd": 80297
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.787861,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/WIF_TRY",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "TRY",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 6.83,
+   "volume": 514640.48,
+   "cost_to_move_up_usd": 39843.405919830824,
+   "cost_to_move_down_usd": 58313.865758112224,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008282,
+    "usd": 0.134388
+   },
+   "converted_volume": {
+    "btc": 1.311593,
+    "eth": 42.624799,
+    "usd": 69162
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.441826,
+   "timestamp": "2026-12-03T20:12:13+00:00",
+   "last_traded_at": "2026-12-03T20:12:13+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/wif_tl",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "DigiFinex",
+    "identifier": "digifinex",
+    "has_trading_incentive": false
+   },
+   "last": 0.136,
+   "volume": 454755.47,
+   "cost_to_move_up_usd": 760.0664739454858,
+   "cost_to_move_down_usd": 984.8730476020522,
+   "converted_last": {
+    "btc": 0.00000259,
+    "eth": 0.00008372,
+    "usd": 0.135847
+   },
+   "converted_volume": {
+    "btc": 1.179933,
+    "eth": 38.073781,
+    "usd": 61777
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.470588,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.digifinex.com/en-ww/trade/usdt/wif",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "EUR",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.1237,
+   "volume": 425308.18,
+   "cost_to_move_up_usd": 2564.0214457283823,
+   "cost_to_move_down_usd": 2814.3457868086216,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008254,
+    "usd": 0.133919
+   },
+   "converted_volume": {
+    "btc": 1.080142,
+    "eth": 35.102982,
+    "usd": 56957
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.490597,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/WIF_EUR",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.1337,
+   "volume": 405104.8,
+   "cost_to_move_up_usd": 43397.838399515,
+   "cost_to_move_down_usd": 42490.0891885076,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008231,
+    "usd": 0.13355
+   },
+   "converted_volume": {
+    "btc": 1.033331,
+    "eth": 33.343253,
+    "usd": 54102
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.454201,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/WIF_USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "bitcastle",
+    "identifier": "bitcastle",
+    "has_trading_incentive": false
+   },
+   "last": 0.133,
+   "volume": 389853.69,
+   "cost_to_move_up_usd": 32.389414204226114,
+   "cost_to_move_down_usd": 75.078701849503,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008188,
+    "usd": 0.132851
+   },
+   "converted_volume": {
+    "btc": 0.98922243,
+    "eth": 31.919969,
+    "usd": 51792
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.740741,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitcastle.io/en/exchange/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "INR",
+   "market": {
+    "name": "KoinBX",
+    "identifier": "koinbazar",
+    "has_trading_incentive": false
+   },
+   "last": 13.563594,
+   "volume": 324823.5423231209,
+   "cost_to_move_up_usd": 44.76623867637046,
+   "cost_to_move_down_usd": 61.301073481247556,
+   "converted_last": {
+    "btc": 0.00000277,
+    "eth": 0.00009003,
+    "usd": 0.146082
+   },
+   "converted_volume": {
+    "btc": 0.89986661,
+    "eth": 29.24431,
+    "usd": 47451
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.301161,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.koinbazar.com/trade/WIF-INR",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 0.132,
+   "volume": 326664.8,
+   "cost_to_move_up_usd": 7684.444639245469,
+   "cost_to_move_down_usd": 15749.68990208343,
+   "converted_last": {
+    "btc": 0.00000252,
+    "eth": 0.00008126,
+    "usd": 0.131852
+   },
+   "converted_volume": {
+    "btc": 0.82265347,
+    "eth": 26.545166,
+    "usd": 43071
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.481481,
+   "timestamp": "2026-12-03T20:08:48+00:00",
+   "last_traded_at": "2026-12-03T20:08:48+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "PHP",
+   "market": {
+    "name": "Coins.ph",
+    "identifier": "coinspro",
+    "has_trading_incentive": false
+   },
+   "last": 8.56,
+   "volume": 308821.34,
+   "cost_to_move_up_usd": 14001.114464423514,
+   "cost_to_move_down_usd": 17533.15001117072,
+   "converted_last": {
+    "btc": 0.00000253,
+    "eth": 0.00008237,
+    "usd": 0.133644
+   },
+   "converted_volume": {
+    "btc": 0.78269036,
+    "eth": 25.436259,
+    "usd": 41272
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.349243,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.coins.ph/en-ph/trade/WIF/PHP/",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Phemex",
+    "identifier": "phemex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1333,
+   "volume": 282498.122,
+   "cost_to_move_up_usd": 63916.891049815764,
+   "cost_to_move_down_usd": 69699.51404040924,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008206,
+    "usd": 0.13315
+   },
+   "converted_volume": {
+    "btc": 0.71843317,
+    "eth": 23.182212,
+    "usd": 37615
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.447094,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://phemex.com/trade/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "IDR",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 2471,
+   "volume": 228608.8,
+   "cost_to_move_up_usd": 2501.558507388164,
+   "cost_to_move_down_usd": 3233.9628940379166,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.0000828,
+    "usd": 0.13435
+   },
+   "converted_volume": {
+    "btc": 0.58245755,
+    "eth": 18.928994,
+    "usd": 30714
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.402739,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/wif-idr",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 0.134,
+   "volume": 224255.06,
+   "cost_to_move_up_usd": 1924.5559462383696,
+   "cost_to_move_down_usd": 2130.795524299036,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008249,
+    "usd": 0.133849
+   },
+   "converted_volume": {
+    "btc": 0.57330762,
+    "eth": 18.499339,
+    "usd": 30016
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.890869,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/wif-usdt",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "Bybit EU",
+    "identifier": "bybit-eu",
+    "has_trading_incentive": false
+   },
+   "last": 0.1346,
+   "volume": 210344.8,
+   "cost_to_move_up_usd": 44446.17529790847,
+   "cost_to_move_down_usd": 225121.98010198222,
+   "converted_last": {
+    "btc": 0.00000257,
+    "eth": 0.00008286,
+    "usd": 0.134449
+   },
+   "converted_volume": {
+    "btc": 0.54015388,
+    "eth": 17.429543,
+    "usd": 28281
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.298063,
+   "timestamp": "2026-12-03T20:11:29+00:00",
+   "last_traded_at": "2026-12-03T20:11:29+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.eu/en-EU/trade/spot/WIF/USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.133,
+   "volume": 207178.215,
+   "cost_to_move_up_usd": 18.933917216456205,
+   "cost_to_move_down_usd": 36.02411812464562,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008188,
+    "usd": 0.132851
+   },
+   "converted_volume": {
+    "btc": 0.52569808,
+    "eth": 16.963087,
+    "usd": 27524
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.649635,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/wif_usdc",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Azbit",
+    "identifier": "azbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.1339,
+   "volume": 188329.842,
+   "cost_to_move_up_usd": 37896.23178599677,
+   "cost_to_move_down_usd": 40913.73455993681,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008243,
+    "usd": 0.133749
+   },
+   "converted_volume": {
+    "btc": 0.48110557,
+    "eth": 15.524188,
+    "usd": 25189
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074627,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://azbit.com/exchange/WIF_USDT?referralCode=OH5QDS1",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 0.1348,
+   "volume": 167450.42724,
+   "cost_to_move_up_usd": 870.4174021264758,
+   "cost_to_move_down_usd": 1246.4417917347623,
+   "converted_last": {
+    "btc": 0.00000257,
+    "eth": 0.00008298,
+    "usd": 0.134648
+   },
+   "converted_volume": {
+    "btc": 0.43064243,
+    "eth": 13.895856,
+    "usd": 22547
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.204262,
+   "timestamp": "2026-12-03T20:16:02+00:00",
+   "last_traded_at": "2026-12-03T20:16:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 0.1316,
+   "volume": 166805.314695,
+   "cost_to_move_up_usd": 1076.045146567023,
+   "cost_to_move_down_usd": 208.91007685855843,
+   "converted_last": {
+    "btc": 0.00000251,
+    "eth": 0.00008101,
+    "usd": 0.131452
+   },
+   "converted_volume": {
+    "btc": 0.41879977,
+    "eth": 13.513721,
+    "usd": 21927
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.232917,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/WIF-USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1342,
+   "volume": 162232.527921,
+   "cost_to_move_up_usd": 44558.78090098826,
+   "cost_to_move_down_usd": 54421.91102305718,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008262,
+    "usd": 0.134049
+   },
+   "converted_volume": {
+    "btc": 0.41536616,
+    "eth": 13.402926,
+    "usd": 21747
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.149031,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Coins.ph",
+    "identifier": "coinspro",
+    "has_trading_incentive": false
+   },
+   "last": 0.1336,
+   "volume": 154305.586,
+   "cost_to_move_up_usd": 12345.430942062012,
+   "cost_to_move_down_usd": 14986.457354776821,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008225,
+    "usd": 0.13345
+   },
+   "converted_volume": {
+    "btc": 0.39330437,
+    "eth": 12.691042,
+    "usd": 20592
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.372578,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.coins.ph/en-ph/trade/WIF/USDT/",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "LeveX",
+    "identifier": "levex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1342,
+   "volume": 142959,
+   "cost_to_move_up_usd": 29943.647542410257,
+   "cost_to_move_down_usd": 28021.86418996561,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008262,
+    "usd": 0.134049
+   },
+   "converted_volume": {
+    "btc": 0.36601989,
+    "eth": 11.810633,
+    "usd": 19163.53
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.017468,
+   "timestamp": "2026-12-03T20:17:14+00:00",
+   "last_traded_at": "2026-12-03T20:17:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://levex.com/en/spot/trade/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1344,
+   "volume": 137784.043,
+   "cost_to_move_up_usd": 372.7869405440063,
+   "cost_to_move_down_usd": 2441.4320060113014,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008274,
+    "usd": 0.134249
+   },
+   "converted_volume": {
+    "btc": 0.35329611,
+    "eth": 11.400066,
+    "usd": 18497.36
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.227273,
+   "timestamp": "2026-12-03T20:15:28+00:00",
+   "last_traded_at": "2026-12-03T20:15:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/wif-usdc",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USD",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.1341,
+   "volume": 114920.9,
+   "cost_to_move_up_usd": 1087.99784,
+   "cost_to_move_down_usd": 5774.5756200000005,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008274,
+    "usd": 0.134251
+   },
+   "converted_volume": {
+    "btc": 0.29258397,
+    "eth": 9.508539,
+    "usd": 15428.23
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223714,
+   "timestamp": "2026-12-03T20:15:01+00:00",
+   "last_traded_at": "2026-12-03T20:15:01+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/WIF_USD",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1335,
+   "volume": 90598.04582,
+   "cost_to_move_up_usd": 30396.36012113918,
+   "cost_to_move_down_usd": 8853.151765658335,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008218,
+    "usd": 0.13335
+   },
+   "converted_volume": {
+    "btc": 0.23074949,
+    "eth": 7.445764,
+    "usd": 12081.24
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.521221,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/WIF-USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "XBO.com",
+    "identifier": "xbo_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.1339,
+   "volume": 63958.697,
+   "cost_to_move_up_usd": 60974.94730372163,
+   "cost_to_move_down_usd": 71216.23582379377,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008243,
+    "usd": 0.133749
+   },
+   "converted_volume": {
+    "btc": 0.16338826,
+    "eth": 5.272169,
+    "usd": 8554.44
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.298063,
+   "timestamp": "2026-12-03T20:12:12+00:00",
+   "last_traded_at": "2026-12-03T20:12:12+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xbo.com/platform/spot/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Nonkyc.io",
+    "identifier": "nonkyc_io",
+    "has_trading_incentive": false
+   },
+   "last": 0.13331,
+   "volume": 58255.4818,
+   "cost_to_move_up_usd": 0.6147238478035914,
+   "cost_to_move_down_usd": 826.7358009650396,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008207,
+    "usd": 0.13316
+   },
+   "converted_volume": {
+    "btc": 0.14816315,
+    "eth": 4.780889,
+    "usd": 7757.31
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.508183,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://nonkyc.io/market/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "GBP",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.1014,
+   "volume": 54513.22619,
+   "cost_to_move_up_usd": 351.5023433021274,
+   "cost_to_move_down_usd": 6826.903845884469,
+   "converted_last": {
+    "btc": 0.0000025,
+    "eth": 0.00008115,
+    "usd": 0.131664
+   },
+   "converted_volume": {
+    "btc": 0.13611463,
+    "eth": 4.423521,
+    "usd": 7177.46
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.769971,
+   "timestamp": "2026-12-03T13:07:04+00:00",
+   "last_traded_at": "2026-12-03T13:07:04+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/WIF-GBP",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Bitlo",
+    "identifier": "bitlo",
+    "has_trading_incentive": false
+   },
+   "last": 0.1343,
+   "volume": 36123.97,
+   "cost_to_move_up_usd": 13170.398348087894,
+   "cost_to_move_down_usd": 10372.621009220618,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008268,
+    "usd": 0.134149
+   },
+   "converted_volume": {
+    "btc": 0.09255761,
+    "eth": 2.986625,
+    "usd": 4846
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.331361,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitlo.com/kolay-alis-satis/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "EUR",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1213,
+   "volume": 33610.207,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000249,
+    "eth": 0.00008093,
+    "usd": 0.131321
+   },
+   "converted_volume": {
+    "btc": 0.08370267,
+    "eth": 2.720211,
+    "usd": 4413.72
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 6.666667,
+   "timestamp": "2026-12-03T19:34:37+00:00",
+   "last_traded_at": "2026-12-03T19:34:37+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/wif-eur",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "BTSE",
+    "identifier": "btse",
+    "has_trading_incentive": false
+   },
+   "last": 0.1337,
+   "volume": 28461.02,
+   "cost_to_move_up_usd": 6821.71242001365,
+   "cost_to_move_down_usd": 6707.627016079965,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008231,
+    "usd": 0.13355
+   },
+   "converted_volume": {
+    "btc": 0.07259764,
+    "eth": 2.342562,
+    "usd": 3800.96
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.298063,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btse.com/en/trading/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "THB",
+   "market": {
+    "name": "Bitkub",
+    "identifier": "bitkub",
+    "has_trading_incentive": false
+   },
+   "last": 4.51,
+   "volume": 27981.34,
+   "cost_to_move_up_usd": 13382.178208010979,
+   "cost_to_move_down_usd": 20344.643997721687,
+   "converted_last": {
+    "btc": 0.00000253,
+    "eth": 0.00008228,
+    "usd": 0.133511
+   },
+   "converted_volume": {
+    "btc": 0.07084665,
+    "eth": 2.30241,
+    "usd": 3735.81
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.6122,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitkub.com/th/market/WIF_THB",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "TokoCrypto",
+    "identifier": "toko_crypto",
+    "has_trading_incentive": false
+   },
+   "last": 0.1342,
+   "volume": 26922.56,
+   "cost_to_move_up_usd": 33632.15958756772,
+   "cost_to_move_down_usd": 41944.65486805244,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008262,
+    "usd": 0.134049
+   },
+   "converted_volume": {
+    "btc": 0.0689302,
+    "eth": 2.224222,
+    "usd": 3608.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.074516,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.tokocrypto.com/trade/WIFUSDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "TRY",
+   "market": {
+    "name": "Bitlo",
+    "identifier": "bitlo",
+    "has_trading_incentive": false
+   },
+   "last": 6.81,
+   "volume": 26238.95,
+   "cost_to_move_up_usd": 10955.330326436411,
+   "cost_to_move_down_usd": 8611.54042641275,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008258,
+    "usd": 0.133995
+   },
+   "converted_volume": {
+    "btc": 0.06667577,
+    "eth": 2.166862,
+    "usd": 3515.88
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.020408,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitlo.com/kolay-alis-satis/WIF-TRY",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Webot",
+    "identifier": "webot",
+    "has_trading_incentive": false
+   },
+   "last": 0.134,
+   "volume": 26038.8,
+   "cost_to_move_up_usd": 28960.723623652342,
+   "cost_to_move_down_usd": 23901.979814812723,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008249,
+    "usd": 0.133849
+   },
+   "converted_volume": {
+    "btc": 0.06656814,
+    "eth": 2.148003,
+    "usd": 3485.28
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.481481,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.webot.com/us/en/trade/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "6JRR1IQPDINYTNVNPWTR2P7E2WSJ1RWDSRKGYHNZJUVR",
+   "target": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.0004516041869,
+   "volume": 56232106.426856,
+   "cost_to_move_up_usd": 402.8238015443328,
+   "cost_to_move_down_usd": 401.61345249996776,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.06443829,
+    "eth": 2.094163,
+    "usd": 3397.92
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.622422,
+   "timestamp": "2026-12-03T19:58:02+00:00",
+   "last_traded_at": "2026-12-03T19:58:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=6JrR1iqPdinYTNvNPWTR2P7e2wSJ1rwdsrKGyhnzjUVr",
+   "token_info_url": null,
+   "coin_id": "wifout-2",
+   "target_coin_id": "dogwifcoin",
+   "coin_mcap_usd": 60478.5655140675
+  },
+  {
+   "base": "WIF",
+   "target": "USD",
+   "market": {
+    "name": "Gemini",
+    "identifier": "gemini",
+    "has_trading_incentive": false
+   },
+   "last": 0.1349,
+   "volume": 21581.200463,
+   "cost_to_move_up_usd": 653.3901597821999,
+   "cost_to_move_down_usd": 6674.2581544117,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008323,
+    "usd": 0.135052
+   },
+   "converted_volume": {
+    "btc": 0.05527265,
+    "eth": 1.796278,
+    "usd": 2914.58
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.329394,
+   "timestamp": "2026-12-03T20:12:14+00:00",
+   "last_traded_at": "2026-12-03T20:12:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://exchange.gemini.com/trade/WIFUSD",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "IDR",
+   "market": {
+    "name": "Indodax",
+    "identifier": "indodax",
+    "has_trading_incentive": false
+   },
+   "last": 2450,
+   "volume": 20511.73061759,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.00000253,
+    "eth": 0.0000821,
+    "usd": 0.133208
+   },
+   "converted_volume": {
+    "btc": 0.05181637,
+    "eth": 1.683954,
+    "usd": 2732.33
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:10:57+00:00",
+   "last_traded_at": "2026-12-03T20:10:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://indodax.com/market/wifidr",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.1348,
+   "volume": 19286.7,
+   "cost_to_move_up_usd": 723.0636282557878,
+   "cost_to_move_down_usd": 2186.614841168347,
+   "converted_last": {
+    "btc": 0.00000257,
+    "eth": 0.00008298,
+    "usd": 0.134648
+   },
+   "converted_volume": {
+    "btc": 0.04960078,
+    "eth": 1.600505,
+    "usd": 2596.92
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.22338,
+   "timestamp": "2026-12-03T20:13:19+00:00",
+   "last_traded_at": "2026-12-03T20:13:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.1326,
+   "volume": 17289.92,
+   "cost_to_move_up_usd": 752.886197248206,
+   "cost_to_move_down_usd": 417.5348673853015,
+   "converted_last": {
+    "btc": 0.00000253,
+    "eth": 0.00008163,
+    "usd": 0.132451
+   },
+   "converted_volume": {
+    "btc": 0.04373984,
+    "eth": 1.411386,
+    "usd": 2290.07
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.326455,
+   "timestamp": "2026-12-03T19:18:23+00:00",
+   "last_traded_at": "2026-12-03T19:18:23+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/WIF-USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "EUR",
+   "market": {
+    "name": "Bitstamp by Robinhood",
+    "identifier": "bitstamp",
+    "has_trading_incentive": false
+   },
+   "last": 0.12174,
+   "volume": 15718.3008,
+   "cost_to_move_up_usd": 3562.5005813537127,
+   "cost_to_move_down_usd": 38491.80406748179,
+   "converted_last": {
+    "btc": 0.0000025,
+    "eth": 0.00008123,
+    "usd": 0.131797
+   },
+   "converted_volume": {
+    "btc": 0.03928676,
+    "eth": 1.276761,
+    "usd": 2071.63
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.106774,
+   "timestamp": "2026-12-03T19:43:58+00:00",
+   "last_traded_at": "2026-12-03T19:43:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitstamp.net/markets/wif/eur/",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  }
+ ]
+}

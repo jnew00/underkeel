@@ -1,0 +1,1677 @@
+{
+ "name": "Bonk",
+ "tickers": [
+  {
+   "base": "BONK",
+   "target": "USDC",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000204,
+   "volume": 1341075514.705882,
+   "cost_to_move_up_usd": 77443.2299488503,
+   "cost_to_move_down_usd": 14247.695879760306,
+   "converted_last": {
+    "btc": 3.892e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.05219442,
+    "eth": 1.684196,
+    "usd": 2732.72
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.941748,
+   "timestamp": "2026-12-03T20:16:05+00:00",
+   "last_traded_at": "2026-12-03T20:16:05+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/BONK-USDC",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "Webot",
+    "identifier": "webot",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002036,
+   "volume": 1322473890,
+   "cost_to_move_up_usd": 17391.178625844077,
+   "cost_to_move_down_usd": 28289.713122737016,
+   "converted_last": {
+    "btc": 3.8844e-11,
+    "eth": 1.253e-9,
+    "usd": 0.00000203
+   },
+   "converted_volume": {
+    "btc": 0.05136952,
+    "eth": 1.657578,
+    "usd": 2689.53
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.391198,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.webot.com/us/en/trade/BONK_USDT",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USD",
+   "market": {
+    "name": "Binance US",
+    "identifier": "binance_us",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002,
+   "volume": 1179006967.7350001,
+   "cost_to_move_up_usd": 1792.4887433599997,
+   "cost_to_move_down_usd": 24173.3593575,
+   "converted_last": {
+    "btc": 3.7971e-11,
+    "eth": 1.234e-9,
+    "usd": 0.000002
+   },
+   "converted_volume": {
+    "btc": 0.04476815,
+    "eth": 1.454897,
+    "usd": 2360.67
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.490196,
+   "timestamp": "2026-12-03T19:42:51+00:00",
+   "last_traded_at": "2026-12-03T19:42:51+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.us/trade/pro/BONK_USD",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002037666861,
+   "volume": 955379256.14168,
+   "cost_to_move_up_usd": 47.885082786160986,
+   "cost_to_move_down_usd": 47.74120433616033,
+   "converted_last": {
+    "btc": 3.8875e-11,
+    "eth": 1.254e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.03714066,
+    "eth": 1.198445,
+    "usd": 1944.56
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.704722,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=dezxaz8z7pnrnrjjz3wxborgixca6xjnb7yab1ppb263&outputCurrency=epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "SAROSY6VSCAO718M4A778Z4CGTVCWCGEF5M9MEH1LGL",
+   "market": {
+    "name": "Saros AMM",
+    "identifier": "saros",
+    "has_trading_incentive": false
+   },
+   "last": 0.02638185217,
+   "volume": 928513003.53938,
+   "cost_to_move_up_usd": 649.467262754165,
+   "cost_to_move_down_usd": 647.5158336732437,
+   "converted_last": {
+    "btc": 3.7705e-11,
+    "eth": 1.244e-9,
+    "usd": 0.00000202
+   },
+   "converted_volume": {
+    "btc": 0.03500975,
+    "eth": 1.155282,
+    "usd": 1874.52
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.678986,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "saros-finance",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "0X09199D9A5F4448D0848E4395D065E1AD9C4A1F74",
+   "target": "0X82AF49447D8A07E3BD95BD0D56F35241523FBAB1",
+   "market": {
+    "name": "Camelot V3",
+    "identifier": "camelot-v3",
+    "has_trading_incentive": false
+   },
+   "last": 1.286396319e-9,
+   "volume": 830888550.55568,
+   "cost_to_move_up_usd": 300.42183232913214,
+   "cost_to_move_down_usd": 299.5191665078179,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.03210818,
+    "eth": 1.043475,
+    "usd": 1693.11
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.629267,
+   "timestamp": "2026-12-03T18:16:29+00:00",
+   "last_traded_at": "2026-12-03T18:16:29+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://app.camelot.exchange/#/swap?inputCurrency=0x09199d9a5f4448d0848e4395d065e1ad9c4a1f74&outputCurrency=0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "arbitrum-bridged-weth-arbitrum-one",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USD",
+   "market": {
+    "name": "Gemini",
+    "identifier": "gemini",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002047,
+   "volume": 788536537.380684,
+   "cost_to_move_up_usd": 1284.0156022367441,
+   "cost_to_move_down_usd": 1160.0608925006013,
+   "converted_last": {
+    "btc": 3.8863e-11,
+    "eth": 1.263e-9,
+    "usd": 0.00000205
+   },
+   "converted_volume": {
+    "btc": 0.0306452,
+    "eth": 0.99592275,
+    "usd": 1615.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.440098,
+   "timestamp": "2026-12-03T20:12:14+00:00",
+   "last_traded_at": "2026-12-03T20:12:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://exchange.gemini.com/trade/BONKUSD",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002040401614,
+   "volume": 786936275.30726,
+   "cost_to_move_up_usd": 140.6871153462655,
+   "cost_to_move_down_usd": 140.26439823034283,
+   "converted_last": {
+    "btc": 3.8927e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.03063345,
+    "eth": 0.98847204,
+    "usd": 1603.86
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.656055,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "0X1151CB3D861920E07A38E03EEAD12C32178567F6",
+   "target": "0XDAC17F958D2EE523A2206206994597C13D831EC7",
+   "market": {
+    "name": "PancakeSwap V3 (Ethereum)",
+    "identifier": "pancakeswap-v3-ethereum",
+    "has_trading_incentive": false
+   },
+   "last": 0.000001982853756,
+   "volume": 640966813.26231,
+   "cost_to_move_up_usd": 831.8626967413418,
+   "cost_to_move_down_usd": 829.3632311780265,
+   "converted_last": {
+    "btc": 3.783e-11,
+    "eth": 1.221e-9,
+    "usd": 0.00000198
+   },
+   "converted_volume": {
+    "btc": 0.0242475,
+    "eth": 0.78241181,
+    "usd": 1269.51
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.611362,
+   "timestamp": "2026-12-03T19:51:23+00:00",
+   "last_traded_at": "2026-12-03T19:51:23+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://pancakeswap.finance/swap?inputCurrency=0x1151cb3d861920e07a38e03eead12c32178567f6&outputCurrency=0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "Binance US",
+    "identifier": "binance_us",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000199,
+   "volume": 605138539.1407034,
+   "cost_to_move_up_usd": 3066.4411038974217,
+   "cost_to_move_down_usd": 1877.5590479499833,
+   "converted_last": {
+    "btc": 3.7966e-11,
+    "eth": 1.225e-9,
+    "usd": 0.00000199
+   },
+   "converted_volume": {
+    "btc": 0.02297463,
+    "eth": 0.74133936,
+    "usd": 1202.87
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.456311,
+   "timestamp": "2026-12-03T18:22:24+00:00",
+   "last_traded_at": "2026-12-03T18:22:24+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.binance.us/trade/pro/BONK_USDT",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 3.00217561e-8,
+   "volume": 568999761.03705,
+   "cost_to_move_up_usd": 238.65817928342634,
+   "cost_to_move_down_usd": 237.94109231359442,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.02198796,
+    "eth": 0.71458092,
+    "usd": 1159.45
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.636435,
+   "timestamp": "2026-12-03T20:17:20+00:00",
+   "last_traded_at": "2026-12-03T20:17:20+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 2.997133244e-8,
+   "volume": 560232940.53136,
+   "cost_to_move_up_usd": 1752.334557228051,
+   "cost_to_move_down_usd": 1747.069385585716,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.02164918,
+    "eth": 0.70357107,
+    "usd": 1141.59
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.60834,
+   "timestamp": "2026-12-03T19:56:39+00:00",
+   "last_traded_at": "2026-12-03T19:56:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 ",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "EUR",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.000001882,
+   "volume": 512592538,
+   "cost_to_move_up_usd": 494.98033883856823,
+   "cost_to_move_down_usd": 771.5778356974585,
+   "converted_last": {
+    "btc": 3.8639e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.01980611,
+    "eth": 0.64366882,
+    "usd": 1044.4
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.269397,
+   "timestamp": "2026-12-03T20:11:27+00:00",
+   "last_traded_at": "2026-12-03T20:11:27+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/bonk-eur",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 3.001987354e-8,
+   "volume": 461439324.54667,
+   "cost_to_move_up_usd": 274.281045824725,
+   "cost_to_move_down_usd": 273.4569242101911,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.01783148,
+    "eth": 0.57950066,
+    "usd": 940.28
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.630463,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "0XA697E272A73744B343528C3BC4702F2565B2F422",
+   "target": "0XBB4CDB9CBD36B01BD1CBAEBF2DE08D9173BC095C",
+   "market": {
+    "name": "PancakeSwap V3 (BSC)",
+    "identifier": "pancakeswap-v3-bsc",
+    "has_trading_incentive": false
+   },
+   "last": 3.981423014e-9,
+   "volume": 406582942.65036,
+   "cost_to_move_up_usd": 638.3216499429739,
+   "cost_to_move_down_usd": 636.4037096523454,
+   "converted_last": {
+    "btc": 3.8839e-11,
+    "eth": 1.261e-9,
+    "usd": 0.00000205
+   },
+   "converted_volume": {
+    "btc": 0.01579119,
+    "eth": 0.51261297,
+    "usd": 831.75
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.615622,
+   "timestamp": "2026-12-03T20:02:15+00:00",
+   "last_traded_at": "2026-12-03T20:02:15+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pancakeswap.finance/swap?inputCurrency=0xa697e272a73744b343528c3bc4702f2565b2f422&outputCurrency=0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "wbnb",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "Mudrex",
+    "identifier": "mudrex",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002035,
+   "volume": 358565110.56511056,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 3.8824e-11,
+    "eth": 1.253e-9,
+    "usd": 0.00000203
+   },
+   "converted_volume": {
+    "btc": 0.01392109,
+    "eth": 0.44920193,
+    "usd": 728.86
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://mudrex.com/trading-volume-mudrex",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "INR",
+   "market": {
+    "name": "WazirX",
+    "identifier": "wazirx",
+    "has_trading_incentive": false
+   },
+   "last": 0.0002071,
+   "volume": 265387078,
+   "cost_to_move_up_usd": 15.612296070745641,
+   "cost_to_move_down_usd": 45.779866832258705,
+   "converted_last": {
+    "btc": 4.23e-11,
+    "eth": 1.375e-9,
+    "usd": 0.00000223
+   },
+   "converted_volume": {
+    "btc": 0.01122576,
+    "eth": 0.36482028,
+    "usd": 591.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.917431,
+   "timestamp": "2026-12-03T20:16:04+00:00",
+   "last_traded_at": "2026-12-03T20:16:04+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "AUD",
+   "market": {
+    "name": "CoinJar Exchange",
+    "identifier": "coinjar",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000298,
+   "volume": 280000000,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 3.7484e-11,
+    "eth": 1.218e-9,
+    "usd": 0.00000198
+   },
+   "converted_volume": {
+    "btc": 0.01049541,
+    "eth": 0.34108495,
+    "usd": 553.43
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 4.702194,
+   "timestamp": "2026-12-03T19:27:02+00:00",
+   "last_traded_at": "2026-12-03T19:27:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://exchange.coinjar.com/trade",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "WazirX",
+    "identifier": "wazirx",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002,
+   "volume": 245852065,
+   "cost_to_move_up_usd": 3736.389934107478,
+   "cost_to_move_down_usd": 1245.1361601301012,
+   "converted_last": {
+    "btc": 3.8157e-11,
+    "eth": 1.231e-9,
+    "usd": 0.000002
+   },
+   "converted_volume": {
+    "btc": 0.0093809,
+    "eth": 0.30270042,
+    "usd": 491.15
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.381643,
+   "timestamp": "2026-12-03T19:05:41+00:00",
+   "last_traded_at": "2026-12-03T19:05:41+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "0X1151CB3D861920E07A38E03EEAD12C32178567F6",
+   "target": "0XDAC17F958D2EE523A2206206994597C13D831EC7",
+   "market": {
+    "name": "Sushiswap V3 (Ethereum)",
+    "identifier": "sushiswap-v3-ethereum",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002001744472,
+   "volume": 227844692.24351,
+   "cost_to_move_up_usd": 390.49541145157093,
+   "cost_to_move_down_usd": 389.3221050424974,
+   "converted_last": {
+    "btc": 3.819e-11,
+    "eth": 1.232e-9,
+    "usd": 0.000002
+   },
+   "converted_volume": {
+    "btc": 0.00870138,
+    "eth": 0.28077389,
+    "usd": 455.57
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.620697,
+   "timestamp": "2026-12-03T19:10:40+00:00",
+   "last_traded_at": "2026-12-03T19:10:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.sushi.com/swap?inputCurrency=0x1151cb3d861920e07a38e03eead12c32178567f6&outputCurrency=0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "METAEWGXYPBGWSSEH8T16A39CQ5VYVXZI9ZXIDPY18M",
+   "target": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 22747.2910913231,
+   "volume": 5502.091491,
+   "cost_to_move_up_usd": 46.75302527929159,
+   "cost_to_move_down_usd": 46.61254827855077,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00483649,
+    "eth": 0.15717983,
+    "usd": 255.03
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.777011,
+   "timestamp": "2026-12-03T20:16:03+00:00",
+   "last_traded_at": "2026-12-03T20:16:03+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "metaplex",
+   "target_coin_id": "bonk",
+   "coin_mcap_usd": 21823048.431092653
+  },
+  {
+   "base": "BONK",
+   "target": "USDC",
+   "market": {
+    "name": "Backpack Exchange ",
+    "identifier": "backpack_exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002036,
+   "volume": 121280000,
+   "cost_to_move_up_usd": 4329.904523985789,
+   "cost_to_move_down_usd": 4328.790509620861,
+   "converted_last": {
+    "btc": 3.8844e-11,
+    "eth": 1.253e-9,
+    "usd": 0.00000203
+   },
+   "converted_volume": {
+    "btc": 0.00471094,
+    "eth": 0.15201139,
+    "usd": 246.65
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.146843,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://backpack.exchange/trade/BONK_USDC",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.00001523776046,
+   "volume": 96597045.33342,
+   "cost_to_move_up_usd": 35.15141398734959,
+   "cost_to_move_down_usd": 35.04579589784108,
+   "converted_last": {
+    "btc": 3.8665e-11,
+    "eth": 1.257e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00373497,
+    "eth": 0.12138168,
+    "usd": 196.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.807781,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&tokenOut=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 ",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "dogwifcoin",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "EUR",
+   "market": {
+    "name": "Bitstamp by Robinhood",
+    "identifier": "bitstamp",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000193,
+   "volume": 88298664,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 3.9625e-11,
+    "eth": 1.288e-9,
+    "usd": 0.00000209
+   },
+   "converted_volume": {
+    "btc": 0.0034988,
+    "eth": 0.11370564,
+    "usd": 184.49
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 17.54386,
+   "timestamp": "2026-12-03T18:23:43+00:00",
+   "last_traded_at": "2026-12-03T18:23:43+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.bitstamp.net/markets/bonk/eur/",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "Indodax",
+    "identifier": "indodax",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000203,
+   "volume": 80589831.36308195,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 3.8729e-11,
+    "eth": 1.25e-9,
+    "usd": 0.00000203
+   },
+   "converted_volume": {
+    "btc": 0.00312117,
+    "eth": 0.10071298,
+    "usd": 163.41
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T18:13:45+00:00",
+   "last_traded_at": "2026-12-03T18:13:45+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://indodax.com/market/bonkusdt",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "0X1151CB3D861920E07A38E03EEAD12C32178567F6",
+   "target": "0XDAC17F958D2EE523A2206206994597C13D831EC7",
+   "market": {
+    "name": "Uniswap V3 (Ethereum)",
+    "identifier": "uniswap_v3",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002007812793,
+   "volume": 74222930.12127,
+   "cost_to_move_up_usd": 150.03686975600723,
+   "cost_to_move_down_usd": 149.5860597958398,
+   "converted_last": {
+    "btc": 3.8306e-11,
+    "eth": 1.236e-9,
+    "usd": 0.00000201
+   },
+   "converted_volume": {
+    "btc": 0.00284316,
+    "eth": 0.09174248,
+    "usd": 148.86
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.649576,
+   "timestamp": "2026-12-03T19:09:55+00:00",
+   "last_traded_at": "2026-12-03T19:09:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://app.uniswap.org/explore/tokens/ethereum/0x1151cb3d861920e07a38e03eead12c32178567f6",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002050383454,
+   "volume": 66347103.36526,
+   "cost_to_move_up_usd": 39.02508185931996,
+   "cost_to_move_down_usd": 38.907824710279584,
+   "converted_last": {
+    "btc": 3.9118e-11,
+    "eth": 1.262e-9,
+    "usd": 0.00000205
+   },
+   "converted_volume": {
+    "btc": 0.00259536,
+    "eth": 0.08374641,
+    "usd": 135.88
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.821859,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 ",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USD",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000204,
+   "volume": 54838546,
+   "cost_to_move_up_usd": 232387.09845749,
+   "cost_to_move_down_usd": 166568.5735385,
+   "converted_last": {
+    "btc": 3.873e-11,
+    "eth": 1.259e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00212392,
+    "eth": 0.06902431,
+    "usd": 112
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.97561,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/BONK-USD",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "0XE5B49820E5A1063F6F4DDF851327B5E8B2301048",
+   "target": "0X0D500B1D8E8EF31E21C99D1DB9A6444D3ADF1270",
+   "market": {
+    "name": "Uniswap V3 (Polygon)",
+    "identifier": "uniswap_v3_polygon_pos",
+    "has_trading_incentive": false
+   },
+   "last": 0.00002915164797,
+   "volume": 43515178.24097,
+   "cost_to_move_up_usd": 28.256389539890886,
+   "cost_to_move_down_usd": 28.171488662768684,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00168156,
+    "eth": 0.05464873,
+    "usd": 88.67
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.852058,
+   "timestamp": "2026-12-03T19:26:06+00:00",
+   "last_traded_at": "2026-12-03T19:26:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://app.uniswap.org/explore/tokens/polygon/0xe5b49820e5a1063f6f4ddf851327b5e8b2301048",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "wmatic",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "PUMPCMXQMFRSAKQ5R49WCJNRAYYRQMXZ6AE8H7H9DFN",
+   "target": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 1257.4123591413,
+   "volume": 23600.762331,
+   "cost_to_move_up_usd": 49.067954361051214,
+   "cost_to_move_down_usd": 48.92052178273246,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00114677,
+    "eth": 0.0372686,
+    "usd": 60.47
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.770684,
+   "timestamp": "2026-12-03T20:08:47+00:00",
+   "last_traded_at": "2026-12-03T20:08:47+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&tokenOut=pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn ",
+   "token_info_url": null,
+   "coin_id": "pump-fun",
+   "target_coin_id": "bonk",
+   "coin_mcap_usd": 907964168.3408881
+  },
+  {
+   "base": "79F32BVHBE49GPSVYPYTGZCPWGVT66MGVENQOW3MJJXU",
+   "target": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 9.4796956853,
+   "volume": 2919231.34731415,
+   "cost_to_move_up_usd": 37.13842500988861,
+   "cost_to_move_down_usd": 37.026836625469386,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00106939,
+    "eth": 0.0347538,
+    "usd": 56.39
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.840898,
+   "timestamp": "2026-12-03T19:17:46+00:00",
+   "last_traded_at": "2026-12-03T19:17:46+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&tokenOut=79F32BvHBE49gPsvypYTGzcpWGvt66mgvenQow3mJjXu ",
+   "token_info_url": null,
+   "coin_id": "corgiai",
+   "target_coin_id": "bonk",
+   "coin_mcap_usd": 6868766.306292266
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000204,
+   "volume": 26601210,
+   "cost_to_move_up_usd": 242671.99220198762,
+   "cost_to_move_down_usd": 72241.45796232045,
+   "converted_last": {
+    "btc": 3.892e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00103531,
+    "eth": 0.03340725,
+    "usd": 54.21
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.487805,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/BONK-USDT",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.000009049288113,
+   "volume": 25330087.86048,
+   "cost_to_move_up_usd": 31.020929231563656,
+   "cost_to_move_down_usd": 30.927721849311677,
+   "converted_last": {
+    "btc": 3.8689e-11,
+    "eth": 1.257e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00098,
+    "eth": 0.03184871,
+    "usd": 51.68
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.815438,
+   "timestamp": "2026-12-03T20:01:14+00:00",
+   "last_traded_at": "2026-12-03T20:01:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 109258.354114713,
+   "volume": 201.867852,
+   "cost_to_move_up_usd": 105.73896364972182,
+   "cost_to_move_down_usd": 105.42125388899035,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.0008523,
+    "eth": 0.02769881,
+    "usd": 44.94
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.699504,
+   "timestamp": "2026-12-03T19:11:16+00:00",
+   "last_traded_at": "2026-12-03T19:11:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "bonk",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 3.067292221e-8,
+   "volume": 17505189.98988,
+   "cost_to_move_up_usd": 20.075264401309127,
+   "cost_to_move_down_usd": 20.01494503341094,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00067646,
+    "eth": 0.02198397,
+    "usd": 35.67
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.847717,
+   "timestamp": "2026-12-03T16:50:56+00:00",
+   "last_traded_at": "2026-12-03T16:50:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "EH1FXBAIPE4K7CYR9UMB2BBWMBCPU3HCYX3LWURVFBLZ",
+   "target": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 2175.0777310026,
+   "volume": 6670.3286,
+   "cost_to_move_up_usd": 46.40425234652879,
+   "cost_to_move_down_usd": 46.264823290284426,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00056065,
+    "eth": 0.01822054,
+    "usd": 29.56
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.775499,
+   "timestamp": "2026-12-03T18:26:40+00:00",
+   "last_traded_at": "2026-12-03T18:26:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "flowmatic",
+   "target_coin_id": "bonk",
+   "coin_mcap_usd": 0
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "HitBTC",
+    "identifier": "hitbtc",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002,
+   "volume": 13050000,
+   "cost_to_move_up_usd": 67782.61586071538,
+   "cost_to_move_down_usd": 141089.91973848172,
+   "converted_last": {
+    "btc": 3.7693e-11,
+    "eth": 1.232e-9,
+    "usd": 0.000002
+   },
+   "converted_volume": {
+    "btc": 0.00049189,
+    "eth": 0.01607133,
+    "usd": 26.08
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.50639,
+   "timestamp": "2026-12-03T09:52:17+00:00",
+   "last_traded_at": "2026-12-03T09:52:17+00:00",
+   "last_fetch_at": "2026-12-03T17:52:10+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://hitbtc.com/BONK-to-USDT",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "FMFW.io",
+    "identifier": "bitcoin_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002,
+   "volume": 13050000,
+   "cost_to_move_up_usd": 67724.8116792913,
+   "cost_to_move_down_usd": 141314.98549395183,
+   "converted_last": {
+    "btc": 3.7693e-11,
+    "eth": 1.232e-9,
+    "usd": 0.000002
+   },
+   "converted_volume": {
+    "btc": 0.00049189,
+    "eth": 0.01607133,
+    "usd": 26.08
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.253705,
+   "timestamp": "2026-12-03T09:52:16+00:00",
+   "last_traded_at": "2026-12-03T09:52:16+00:00",
+   "last_fetch_at": "2026-12-03T17:52:10+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://fmfw.io/BONK-to-USDT",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "Changelly PRO",
+    "identifier": "changelly",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002,
+   "volume": 13050000,
+   "cost_to_move_up_usd": 69441.83102940333,
+   "cost_to_move_down_usd": 141238.19957567565,
+   "converted_last": {
+    "btc": 3.7693e-11,
+    "eth": 1.232e-9,
+    "usd": 0.000002
+   },
+   "converted_volume": {
+    "btc": 0.00049189,
+    "eth": 0.01607133,
+    "usd": 26.08
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.253705,
+   "timestamp": "2026-12-03T09:52:14+00:00",
+   "last_traded_at": "2026-12-03T09:52:14+00:00",
+   "last_fetch_at": "2026-12-03T17:52:10+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://pro.changelly.com",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 2.997595841e-8,
+   "volume": 12056185.51307,
+   "cost_to_move_up_usd": 60.51235461445162,
+   "cost_to_move_down_usd": 60.33053549080726,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00046589,
+    "eth": 0.01514082,
+    "usd": 24.57
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.72343,
+   "timestamp": "2026-12-03T19:57:21+00:00",
+   "last_traded_at": "2026-12-03T19:57:21+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=dezxaz8z7pnrnrjjz3wxborgixca6xjnb7yab1ppb263&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "E1KVZJNXSHVVWTRUDOKPZUC789VRIDXFXG3DUCUY6OOE",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0002729627513,
+   "volume": 11889497.87389,
+   "cost_to_move_up_usd": 94.7588356143006,
+   "cost_to_move_down_usd": 94.4741174181781,
+   "converted_last": {
+    "btc": 3.7635e-11,
+    "eth": 1.22e-9,
+    "usd": 0.00000198
+   },
+   "converted_volume": {
+    "btc": 0.00044747,
+    "eth": 0.0145028,
+    "usd": 23.53
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.695542,
+   "timestamp": "2026-12-03T12:17:06+00:00",
+   "last_traded_at": "2026-12-03T12:17:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:00+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "dither",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "BRL",
+   "market": {
+    "name": "Brasil Bitcoin",
+    "identifier": "brasil-bitcoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.0000111,
+   "volume": 9998676.49578527,
+   "cost_to_move_up_usd": 5418.439540736674,
+   "cost_to_move_down_usd": 2295.3713035687633,
+   "converted_last": {
+    "btc": 3.7128e-11,
+    "eth": 1.207e-9,
+    "usd": 0.00000196
+   },
+   "converted_volume": {
+    "btc": 0.00037123,
+    "eth": 0.01206449,
+    "usd": 19.58
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.553191,
+   "timestamp": "2026-12-03T17:12:57+00:00",
+   "last_traded_at": "2026-12-03T17:12:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://brasilbitcoin.com.br/negociacao-avancada/bonk/",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "BONK",
+   "target": "USDC",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000204,
+   "volume": 8446100,
+   "cost_to_move_up_usd": 228600.22942941345,
+   "cost_to_move_down_usd": 50787.02074075013,
+   "converted_last": {
+    "btc": 3.892e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00032872,
+    "eth": 0.01060707,
+    "usd": 17.21
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.97561,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/BONK-USDC",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "2ZMMHCVQEXDTDE6VSFS7S7D5OUODFJHE8VD1GNBOUAUV",
+   "target": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 2015.9322709761,
+   "volume": 3681.938124,
+   "cost_to_move_up_usd": 20.207427522950844,
+   "cost_to_move_down_usd": 20.146711049649827,
+   "converted_last": {
+    "btc": 3.8643e-11,
+    "eth": 1.256e-9,
+    "usd": 0.00000204
+   },
+   "converted_volume": {
+    "btc": 0.00028683,
+    "eth": 0.00932163,
+    "usd": 15.12
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.004514,
+   "timestamp": "2026-12-03T16:08:36+00:00",
+   "last_traded_at": "2026-12-03T16:08:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263&tokenOut=2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv ",
+   "token_info_url": null,
+   "coin_id": "pudgy-penguins",
+   "target_coin_id": "bonk",
+   "coin_mcap_usd": 250739972.7672896
+  },
+  {
+   "base": "5NPQLCNAKSHMVMDO23PUKURAHKRQZQQBUXVRST2YJSMZ",
+   "target": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.9613165009,
+   "volume": 3752726.550602,
+   "cost_to_move_up_usd": 65.39575748297476,
+   "cost_to_move_down_usd": 65.19926538823856,
+   "converted_last": {
+    "btc": 3.6221e-11,
+    "eth": 1.327e-9,
+    "usd": 0.00000215
+   },
+   "converted_volume": {
+    "btc": 0.00013067,
+    "eth": 0.00478829,
+    "usd": 7.77
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.712023,
+   "timestamp": "2026-12-02T12:12:44+00:00",
+   "last_traded_at": "2026-12-02T12:12:44+00:00",
+   "last_fetch_at": "2026-12-02T20:12:40+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=5NpqLcNaKSHMvmdo23pukuRAhKrQzqqBuXvrSt2yjsMZ",
+   "token_info_url": null,
+   "coin_id": "stonk-4",
+   "target_coin_id": "bonk",
+   "coin_mcap_usd": 2070.278328544135
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "Nonkyc.io",
+    "identifier": "nonkyc_io",
+    "has_trading_incentive": false
+   },
+   "last": 0.0000023693,
+   "volume": 2340942,
+   "cost_to_move_up_usd": 0.44279139977485066,
+   "cost_to_move_down_usd": 0.44702296050366,
+   "converted_last": {
+    "btc": 4.5202e-11,
+    "eth": 1.459e-9,
+    "usd": 0.00000237
+   },
+   "converted_volume": {
+    "btc": 0.00010582,
+    "eth": 0.00341444,
+    "usd": 5.54
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.508126,
+   "timestamp": "2026-12-03T19:32:14+00:00",
+   "last_traded_at": "2026-12-03T19:32:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://nonkyc.io/market/BONK_USDT",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "EH1FXBAIPE4K7CYR9UMB2BBWMBCPU3HCYX3LWURVFBLZ",
+   "target": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 2235.2529702442,
+   "volume": 483.7608,
+   "cost_to_move_up_usd": 48.13480158988109,
+   "cost_to_move_down_usd": 47.990172819481586,
+   "converted_last": {
+    "btc": 3.5773e-11,
+    "eth": 1.29e-9,
+    "usd": 0.00000209
+   },
+   "converted_volume": {
+    "btc": 0.00003868,
+    "eth": 0.00139497,
+    "usd": 2.26
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.770555,
+   "timestamp": "2026-11-30T10:27:08+00:00",
+   "last_traded_at": "2026-11-30T10:27:08+00:00",
+   "last_fetch_at": "2026-11-30T18:27:00+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "flowmatic",
+   "target_coin_id": "bonk",
+   "coin_mcap_usd": 0
+  },
+  {
+   "base": "BONK",
+   "target": "USDT",
+   "market": {
+    "name": "Poloniex",
+    "identifier": "poloniex",
+    "has_trading_incentive": false
+   },
+   "last": 0.000001976,
+   "volume": 383632,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 3.4376e-11,
+    "eth": 1.216e-9,
+    "usd": 0.00000197
+   },
+   "converted_volume": {
+    "btc": 0.00001319,
+    "eth": 0.00046662,
+    "usd": 0.75712
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 17.552941,
+   "timestamp": "2026-12-02T21:46:46+00:00",
+   "last_traded_at": "2026-12-02T21:46:46+00:00",
+   "last_fetch_at": "2026-12-03T05:46:40+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://poloniex.com/trade/BONK_USDT/?type=spot",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 179453807.95462325
+  }
+ ]
+}

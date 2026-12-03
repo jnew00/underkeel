@@ -1,0 +1,1116 @@
+{
+ "name": "dogwifhat",
+ "tickers": [
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "Backpack Exchange ",
+    "identifier": "backpack_exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.13391,
+   "volume": 15303.7,
+   "cost_to_move_up_usd": 146.36907319510445,
+   "cost_to_move_down_usd": 231.36435703264266,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008244,
+    "usd": 0.133759
+   },
+   "converted_volume": {
+    "btc": 0.0390976,
+    "eth": 1.261591,
+    "usd": 2047.02
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.15646,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://backpack.exchange/trade/WIF_USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Icrypex",
+    "identifier": "icrypex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1317,
+   "volume": 12280.621,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000251,
+    "eth": 0.00008108,
+    "usd": 0.131552
+   },
+   "converted_volume": {
+    "btc": 0.03085651,
+    "eth": 0.99566965,
+    "usd": 1615.54
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 4.287791,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.icrypex.com/en/trade/spot/WIFUSDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.001984547324,
+   "volume": 11582.833388,
+   "cost_to_move_up_usd": 58.13211838083576,
+   "cost_to_move_down_usd": 57.957451060634185,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.02939115,
+    "eth": 0.95517509,
+    "usd": 1549.83
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.757069,
+   "timestamp": "2026-12-03T19:54:46+00:00",
+   "last_traded_at": "2026-12-03T19:54:46+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=ekpqgsjtjmfqkz9kqansqyxrcf8fbopzlhyxdm65zcjm&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.1337826083,
+   "volume": 11024.731357,
+   "cost_to_move_up_usd": 145.85772563486367,
+   "cost_to_move_down_usd": 145.41947258685954,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008236,
+    "usd": 0.133632
+   },
+   "converted_volume": {
+    "btc": 0.02813898,
+    "eth": 0.90798117,
+    "usd": 1473.26
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.654724,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm ",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Mudrex",
+    "identifier": "mudrex",
+    "has_trading_incentive": false
+   },
+   "last": 0.1337,
+   "volume": 9820.792819745699,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008231,
+    "usd": 0.13355
+   },
+   "converted_volume": {
+    "btc": 0.02505063,
+    "eth": 0.80832707,
+    "usd": 1311.56
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://mudrex.com/trading-volume-mudrex",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "AUD",
+   "market": {
+    "name": "CoinJar Exchange",
+    "identifier": "coinjar",
+    "has_trading_incentive": false
+   },
+   "last": 0.2044,
+   "volume": 9300,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000253,
+    "eth": 0.00008351,
+    "usd": 0.135497
+   },
+   "converted_volume": {
+    "btc": 0.02352953,
+    "eth": 0.77662515,
+    "usd": 1260.13
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 4.00978,
+   "timestamp": "2026-12-03T06:35:06+00:00",
+   "last_traded_at": "2026-12-03T06:35:06+00:00",
+   "last_fetch_at": "2026-12-03T14:35:00+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://exchange.coinjar.com/trade",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.1309872923,
+   "volume": 9152.352464,
+   "cost_to_move_up_usd": 271.0790332802272,
+   "cost_to_move_down_usd": 270.26453262852715,
+   "converted_last": {
+    "btc": 0.0000025,
+    "eth": 0.00008064,
+    "usd": 0.13084
+   },
+   "converted_volume": {
+    "btc": 0.02287192,
+    "eth": 0.73802499,
+    "usd": 1197.49
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.61787,
+   "timestamp": "2026-12-03T18:19:57+00:00",
+   "last_traded_at": "2026-12-03T18:19:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.00197238608,
+   "volume": 5173.545923,
+   "cost_to_move_up_usd": 57.37828943475674,
+   "cost_to_move_down_usd": 57.20588711513607,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.01312774,
+    "eth": 0.426635,
+    "usd": 692.24
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.747018,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm ",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.001947562608,
+   "volume": 4053.591873,
+   "cost_to_move_up_usd": 243.26158516145696,
+   "cost_to_move_down_usd": 242.53066651662488,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.01028589,
+    "eth": 0.33427831,
+    "usd": 542.39
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.638916,
+   "timestamp": "2026-12-03T19:56:39+00:00",
+   "last_traded_at": "2026-12-03T19:56:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm ",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "IDR",
+   "market": {
+    "name": "TokoCrypto",
+    "identifier": "toko_crypto",
+    "has_trading_incentive": false
+   },
+   "last": 2512,
+   "volume": 2675.39,
+   "cost_to_move_up_usd": 318.0855344789269,
+   "cost_to_move_down_usd": 347.5652228501936,
+   "converted_last": {
+    "btc": 0.00000259,
+    "eth": 0.00008417,
+    "usd": 0.136579
+   },
+   "converted_volume": {
+    "btc": 0.00692955,
+    "eth": 0.2252001,
+    "usd": 365.4
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.122694,
+   "timestamp": "2026-12-03T14:51:23+00:00",
+   "last_traded_at": "2026-12-03T14:51:23+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.tokocrypto.com/trade/WIFIDR",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "IDR",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 2512,
+   "volume": 2660.14,
+   "cost_to_move_up_usd": 379.54948422139887,
+   "cost_to_move_down_usd": 209.27824165480362,
+   "converted_last": {
+    "btc": 0.00000259,
+    "eth": 0.00008417,
+    "usd": 0.136579
+   },
+   "converted_volume": {
+    "btc": 0.00689006,
+    "eth": 0.22391643,
+    "usd": 363.32
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.122694,
+   "timestamp": "2026-12-03T14:51:21+00:00",
+   "last_traded_at": "2026-12-03T14:51:21+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/WIF_IDR",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "Binance US",
+    "identifier": "binance_us",
+    "has_trading_incentive": false
+   },
+   "last": 0.134,
+   "volume": 2094.5928358208953,
+   "cost_to_move_up_usd": 3787.6118035287723,
+   "cost_to_move_down_usd": 2306.2689164704643,
+   "converted_last": {
+    "btc": 0.00000256,
+    "eth": 0.00008249,
+    "usd": 0.133849
+   },
+   "converted_volume": {
+    "btc": 0.00535482,
+    "eth": 0.172788,
+    "usd": 280.36
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.746269,
+   "timestamp": "2026-12-03T17:57:47+00:00",
+   "last_traded_at": "2026-12-03T17:57:47+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.us/trade/pro/WIF_USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.134462757,
+   "volume": 1935.013425,
+   "cost_to_move_up_usd": 62.415679312790004,
+   "cost_to_move_down_usd": 62.2281413432857,
+   "converted_last": {
+    "btc": 0.00000257,
+    "eth": 0.00008278,
+    "usd": 0.134312
+   },
+   "converted_volume": {
+    "btc": 0.00496394,
+    "eth": 0.16017516,
+    "usd": 259.89
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.720713,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.1338,
+   "volume": 1647.21,
+   "cost_to_move_up_usd": 236.07072321433074,
+   "cost_to_move_down_usd": 593.7200070753212,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008237,
+    "usd": 0.13365
+   },
+   "converted_volume": {
+    "btc": 0.0042048,
+    "eth": 0.13567951,
+    "usd": 220.15
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.255539,
+   "timestamp": "2026-12-03T20:12:11+00:00",
+   "last_traded_at": "2026-12-03T20:12:11+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/WIF/USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.00001523776046,
+   "volume": 96597045.33342,
+   "cost_to_move_up_usd": 35.15141398734959,
+   "cost_to_move_down_usd": 35.04579589784108,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.00373497,
+    "eth": 0.12138168,
+    "usd": 196.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.807781,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&tokenOut=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 ",
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "dogwifcoin",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "WIF",
+   "target": "USD",
+   "market": {
+    "name": "Webot",
+    "identifier": "webot",
+    "has_trading_incentive": false
+   },
+   "last": 0.133,
+   "volume": 1437.9,
+   "cost_to_move_up_usd": 7643.05405,
+   "cost_to_move_down_usd": 5558.6820800000005,
+   "converted_last": {
+    "btc": 0.00000253,
+    "eth": 0.00008206,
+    "usd": 0.13315
+   },
+   "converted_volume": {
+    "btc": 0.00363081,
+    "eth": 0.11799574,
+    "usd": 191.46
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.746269,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.webot.com/us/en/trade/WIF_USD",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.002067072064,
+   "volume": 769.870436,
+   "cost_to_move_up_usd": 243.70193496364809,
+   "cost_to_move_down_usd": 242.96969321685373,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.00195353,
+    "eth": 0.06348715,
+    "usd": 103.01
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.634632,
+   "timestamp": "2026-12-03T13:13:47+00:00",
+   "last_traded_at": "2026-12-03T13:13:47+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.001978498317,
+   "volume": 588.446092,
+   "cost_to_move_up_usd": 88.01126384993287,
+   "cost_to_move_down_usd": 87.74681982084189,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.00149317,
+    "eth": 0.04852604,
+    "usd": 78.74
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.685908,
+   "timestamp": "2026-12-03T19:34:38+00:00",
+   "last_traded_at": "2026-12-03T19:34:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "BRL",
+   "market": {
+    "name": "Foxbit",
+    "identifier": "foxbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.7282,
+   "volume": 528.71182965,
+   "cost_to_move_up_usd": 15629.03904279238,
+   "cost_to_move_down_usd": 550.6623602032695,
+   "converted_last": {
+    "btc": 0.00000244,
+    "eth": 0.00007916,
+    "usd": 0.128439
+   },
+   "converted_volume": {
+    "btc": 0.0012878,
+    "eth": 0.04185172,
+    "usd": 67.91
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.072176,
+   "timestamp": "2026-12-03T15:14:17+00:00",
+   "last_traded_at": "2026-12-03T15:14:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0019453125,
+   "volume": 427.855995,
+   "cost_to_move_up_usd": 28.293440795742477,
+   "cost_to_move_down_usd": 28.20842859214964,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.00108567,
+    "eth": 0.03528302,
+    "usd": 57.25
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.788243,
+   "timestamp": "2026-12-03T18:45:47+00:00",
+   "last_traded_at": "2026-12-03T18:45:47+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "6D7NAB2XSLD7CAUWU1WKK6KBSJOHJMP2QZH9GEFVI5UI",
+   "target": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.00427825781,
+   "volume": 86476.05661,
+   "cost_to_move_up_usd": 46.988216893082026,
+   "cost_to_move_down_usd": 46.84703322122618,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.00093878,
+    "eth": 0.03050921,
+    "usd": 49.5
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.77791,
+   "timestamp": "2026-12-03T18:24:09+00:00",
+   "last_traded_at": "2026-12-03T18:24:09+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&tokenOut=6D7NaB2xsLd7cauWu1wKk6KBsJohJmP2qZH9GEfVi5Ui ",
+   "token_info_url": null,
+   "coin_id": "shark-cat",
+   "target_coin_id": "dogwifcoin",
+   "coin_mcap_usd": 563150.8604161001
+  },
+  {
+   "base": "WIF",
+   "target": "KRW",
+   "market": {
+    "name": "Coinone",
+    "identifier": "coinone",
+    "has_trading_incentive": false
+   },
+   "last": 360,
+   "volume": 110.77668811,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000528,
+    "eth": 0.00016826,
+    "usd": 0.273018
+   },
+   "converted_volume": {
+    "btc": 0.00058477,
+    "eth": 0.0186396,
+    "usd": 30.24
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 50.828571,
+   "timestamp": "2026-12-03T11:25:44+00:00",
+   "last_traded_at": "2026-12-03T11:25:44+00:00",
+   "last_fetch_at": "2026-12-03T19:25:40+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://coinone.co.kr/exchange/trade/wif/krw",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.13381,
+   "volume": 204.84,
+   "cost_to_move_up_usd": 192777.2102603648,
+   "cost_to_move_down_usd": 15223.340263671285,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008238,
+    "usd": 0.13366
+   },
+   "converted_volume": {
+    "btc": 0.00052293,
+    "eth": 0.01687378,
+    "usd": 27.38
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.410111,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/WIF-USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDT",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.13386,
+   "volume": 182.08,
+   "cost_to_move_up_usd": 213707.36117875748,
+   "cost_to_move_down_usd": 148243.13897551456,
+   "converted_last": {
+    "btc": 0.00000255,
+    "eth": 0.00008241,
+    "usd": 0.13371
+   },
+   "converted_volume": {
+    "btc": 0.000465,
+    "eth": 0.01500452,
+    "usd": 24.35
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223447,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/WIF-USDT",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "3NZ9JMVBMGAQOCYBIC2C7LQCJSCMGSAZ6VQQTDZCQMJH",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.000002363394599,
+   "volume": 161.416906,
+   "cost_to_move_up_usd": 20.089438492850793,
+   "cost_to_move_down_usd": 20.029076536609793,
+   "converted_last": {
+    "btc": 0.00000252,
+    "eth": 0.00008151,
+    "usd": 0.132257
+   },
+   "converted_volume": {
+    "btc": 0.00040744,
+    "eth": 0.01315725,
+    "usd": 21.35
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.998327,
+   "timestamp": "2026-12-03T05:19:30+00:00",
+   "last_traded_at": "2026-12-03T05:19:30+00:00",
+   "last_fetch_at": "2026-12-03T13:19:20+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://www.orca.so/?tokenIn=3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh&tokenOut=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm ",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-btc-wormhole",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "TRY",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 6.65,
+   "volume": 150.3759,
+   "cost_to_move_up_usd": 23705.231668040517,
+   "cost_to_move_down_usd": 25788.992422054434,
+   "converted_last": {
+    "btc": 0.00000248,
+    "eth": 0.00008064,
+    "usd": 0.130846
+   },
+   "converted_volume": {
+    "btc": 0.00037314,
+    "eth": 0.01212656,
+    "usd": 19.68
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.593472,
+   "timestamp": "2026-12-03T12:38:04+00:00",
+   "last_traded_at": "2026-12-03T12:38:04+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/wif-try",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.001976826663,
+   "volume": 79.821878,
+   "cost_to_move_up_usd": 22.370859340084035,
+   "cost_to_move_down_usd": 22.303642487157045,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.00020255,
+    "eth": 0.00658249,
+    "usd": 10.68
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.808764,
+   "timestamp": "2026-12-03T19:29:58+00:00",
+   "last_traded_at": "2026-12-03T19:29:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "BRL",
+   "market": {
+    "name": "Brasil Bitcoin",
+    "identifier": "brasil-bitcoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.74042,
+   "volume": 54.02339212,
+   "cost_to_move_up_usd": 4461.0865338345575,
+   "cost_to_move_down_usd": 628.521913778171,
+   "converted_last": {
+    "btc": 0.00000252,
+    "eth": 0.00008082,
+    "usd": 0.131131
+   },
+   "converted_volume": {
+    "btc": 0.00013619,
+    "eth": 0.004366,
+    "usd": 7.08
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.041715,
+   "timestamp": "2026-12-03T10:13:04+00:00",
+   "last_traded_at": "2026-12-03T10:13:04+00:00",
+   "last_fetch_at": "2026-12-03T18:13:00+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://brasilbitcoin.com.br/negociacao-avancada/wif/",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2081326335,
+   "volume": 244.203534911,
+   "cost_to_move_up_usd": 44.212584695799364,
+   "cost_to_move_down_usd": 44.07974085829444,
+   "converted_last": {
+    "btc": 0.00000254,
+    "eth": 0.00008246,
+    "usd": 0.133804
+   },
+   "converted_volume": {
+    "btc": 0.00012897,
+    "eth": 0.00419141,
+    "usd": 6.8
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.701895,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&tokenOut=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr ",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "dogwifcoin",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "target": "EH1FXBAIPE4K7CYR9UMB2BBWMBCPU3HCYX3LWURVFBLZ",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 30.6062748611,
+   "volume": 31.925696,
+   "cost_to_move_up_usd": 24.307798603713373,
+   "cost_to_move_down_usd": 24.234761904546566,
+   "converted_last": {
+    "btc": 0.00000237,
+    "eth": 0.00008751,
+    "usd": 0.141995
+   },
+   "converted_volume": {
+    "btc": 0.00007581,
+    "eth": 0.00279389,
+    "usd": 4.53
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.925526,
+   "timestamp": "2026-11-29T22:26:24+00:00",
+   "last_traded_at": "2026-11-29T22:26:24+00:00",
+   "last_fetch_at": "2026-11-30T06:26:20+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "flowmatic",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "INR",
+   "market": {
+    "name": "WazirX",
+    "identifier": "wazirx",
+    "has_trading_incentive": false
+   },
+   "last": 13.71,
+   "volume": 17.8,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.0000028,
+    "eth": 0.000091,
+    "usd": 0.147659
+   },
+   "converted_volume": {
+    "btc": 0.00004984,
+    "eth": 0.00161986,
+    "usd": 2.63
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 10.201629,
+   "timestamp": "2026-12-03T19:56:07+00:00",
+   "last_traded_at": "2026-12-03T19:56:07+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "coin_mcap_usd": 134078305.61423156
+  },
+  {
+   "base": "WIF",
+   "target": "USDC",
+   "market": {
+    "name": "EXMO",
+    "identifier": "exmo",
+    "has_trading_incentive": false
+   },
+   "last": 0.117,
+   "volume": 6.36094943,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000197,
+    "eth": 0.00007203,
+    "usd": 0.116875
+   },
+   "converted_volume": {
+    "btc": 0.00001252,
+    "eth": 0.00045819,
+    "usd": 0.743438
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 18.181818,
+   "timestamp": "2026-11-30T17:25:12+00:00",
+   "last_traded_at": "2026-11-30T17:25:12+00:00",
+   "last_fetch_at": "2026-12-01T01:25:10+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://exmo.com/en/trade/WIF_USDC",
+   "token_info_url": null,
+   "coin_id": "dogwifcoin",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 134078305.61423156
+  }
+ ]
+}

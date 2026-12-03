@@ -1,0 +1,843 @@
+{
+ "name": "Raydium",
+ "tickers": [
+  {
+   "base": "9NEQAUCB16SQ3TN1PSBKWQYHPDLMFHWJKGYMREJSAGTE",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.000006896151894,
+   "volume": 72826265.650279,
+   "cost_to_move_up_usd": 176.7662792982004,
+   "cost_to_move_down_usd": 176.23515651845324,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.01223072,
+    "eth": 0.3974828,
+    "usd": 644.94
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.647986,
+   "timestamp": "2026-12-03T20:16:40+00:00",
+   "last_traded_at": "2026-12-03T20:16:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=9nEqaUcb16sQ3Tn1psbkWqyhPdLmfHWjKGymREjsAgTE",
+   "token_info_url": null,
+   "coin_id": "woof-token",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 158717.44158342967
+  },
+  {
+   "base": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "target": "7VFCXTUXX5WJV5JADK17DUJ4KSGAU7UTNKJ4B963VOXS",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.0007957952564,
+   "volume": 486.247173,
+   "cost_to_move_up_usd": 117.27371696563749,
+   "cost_to_move_down_usd": 116.92134917923975,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.0118417,
+    "eth": 0.38484032,
+    "usd": 624.43
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.671518,
+   "timestamp": "2026-12-03T20:16:40+00:00",
+   "last_traded_at": "2026-12-03T20:16:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "target_coin_id": "ethereum-wormhole",
+   "coin_mcap_usd": 346911716.95107836
+  },
+  {
+   "base": "CRWNYKQDGVHGGAE9CKFNKA58J6QQKAD5BLHKXVUYQNC1",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.0001249176117,
+   "volume": 2259969.462922,
+   "cost_to_move_up_usd": 61.72845756263217,
+   "cost_to_move_down_usd": 61.542984461651976,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00687517,
+    "eth": 0.22343424,
+    "usd": 362.54
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.732234,
+   "timestamp": "2026-12-03T20:16:40+00:00",
+   "last_traded_at": "2026-12-03T20:16:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=CRWNYkqdgvhGGae9CKfNka58j6QQkaD5bLhKXvUYqnc1",
+   "token_info_url": null,
+   "coin_id": "crowny-token",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 112476.43378588097
+  },
+  {
+   "base": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "target": "3NZ9JMVBMGAQOCYBIC2C7LQCJSCMGSAZ6VQQTDZCQMJH",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.00002461203281,
+   "volume": 239.270023,
+   "cost_to_move_up_usd": 31.78276307859827,
+   "cost_to_move_down_usd": 31.687266643750117,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.005827,
+    "eth": 0.18937026,
+    "usd": 307.27
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.852281,
+   "timestamp": "2026-12-03T19:34:38+00:00",
+   "last_traded_at": "2026-12-03T19:34:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r&outputCurrency=3nz9jmvbmgaqocybic2c7lqcjscmgsaz6vqqtdzcqmjh",
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "target_coin_id": "wrapped-btc-wormhole",
+   "coin_mcap_usd": 346911716.95107836
+  },
+  {
+   "base": "GENETH5AMGSI8KHATQOEZP1XEXWZJ8VCUEPYNXDKRMYZ",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.001313762014,
+   "volume": 147778.730434978,
+   "cost_to_move_up_usd": 105.11007736449776,
+   "cost_to_move_down_usd": 104.79425719398269,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00472809,
+    "eth": 0.15365691,
+    "usd": 249.32
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.679551,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=GENEtH5amGSi8kHAtQoezp1XEXwZJ8vcuePYnXdKrMYz",
+   "token_info_url": null,
+   "coin_id": "genopets",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 168914.10013477734
+  },
+  {
+   "base": "LRXQNH6ZHKBGY3DCRCED43NSOLKM1LTZU2JRFWE8QUC",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.00001276203303,
+   "volume": 15104317.445167,
+   "cost_to_move_up_usd": 46.57387198467198,
+   "cost_to_move_down_usd": 46.4339332788832,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00469438,
+    "eth": 0.15256132,
+    "usd": 247.54
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.775897,
+   "timestamp": "2026-12-03T20:16:40+00:00",
+   "last_traded_at": "2026-12-03T20:16:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=Lrxqnh6ZHKbGy3dcrCED43nsoLkM1LTzU2jRfWe8qUC",
+   "token_info_url": null,
+   "coin_id": "larix",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 0
+  },
+  {
+   "base": "ECHESYFXEPKDLTOIZSL8PBE8MYAGYY8ZRQSACNCFGNVP",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.009751777294,
+   "volume": 19165.79527,
+   "cost_to_move_up_usd": 72.85291857663663,
+   "cost_to_move_down_usd": 72.63402023934775,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00455164,
+    "eth": 0.14792245,
+    "usd": 240.01
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.716277,
+   "timestamp": "2026-12-03T20:03:35+00:00",
+   "last_traded_at": "2026-12-03T20:03:35+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=EchesyfXePKdLtoiZSL8pBe8Myagyy8ZRqsACNCFGnvp",
+   "token_info_url": null,
+   "coin_id": "bonfida",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 12420813.960498733
+  },
+  {
+   "base": "BLWTNYKQF7U4QJGZRRSKENS2EZWKMLQVCU6J8IHYRNA3",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.00002046732529,
+   "volume": 5431488.82314998,
+   "cost_to_move_up_usd": 39.46013518569082,
+   "cost_to_move_down_usd": 39.341570848803535,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.0027073,
+    "eth": 0.08798395,
+    "usd": 142.76
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.807549,
+   "timestamp": "2026-12-03T20:16:40+00:00",
+   "last_traded_at": "2026-12-03T20:16:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=BLwTnYKqf7u4qjgZrrsKeNs2EzWkMLqVCu6j8iHyrNA3",
+   "token_info_url": null,
+   "coin_id": "boring-protocol",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 2564.598718476561
+  },
+  {
+   "base": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.01885479686,
+   "volume": 111.119631,
+   "cost_to_move_up_usd": 59.88050310526456,
+   "cost_to_move_down_usd": 59.70058248132998,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00270612,
+    "eth": 0.08794563,
+    "usd": 142.7
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.740061,
+   "timestamp": "2026-12-03T19:57:57+00:00",
+   "last_traded_at": "2026-12-03T19:57:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 346911716.95107836
+  },
+  {
+   "base": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0188900521,
+   "volume": 94.555007,
+   "cost_to_move_up_usd": 21.47125292201627,
+   "cost_to_move_down_usd": 21.406739081583176,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00230272,
+    "eth": 0.07483556,
+    "usd": 121.43
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.906387,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 346911716.95107836
+  },
+  {
+   "base": "METVSVVRAPDJ9CFLZQ4TR43XK4TAJQFWX76Z3N6MWQL",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.1239838928,
+   "volume": 654.354154,
+   "cost_to_move_up_usd": 23.069153533443334,
+   "cost_to_move_down_usd": 22.999838543051833,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00197576,
+    "eth": 0.06420984,
+    "usd": 104.18
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.955763,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=metvsvvrapdj9cflzq4tr43xk4tajqfwx76z3n6mwql&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
+   "token_info_url": null,
+   "coin_id": "meteora",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 91026985.77696942
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.9365242252,
+   "volume": 81.785484,
+   "cost_to_move_up_usd": 29.616016951595746,
+   "cost_to_move_down_usd": 29.527030854751818,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00186532,
+    "eth": 0.06062039,
+    "usd": 98.36
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.876902,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "target": "3NZ9JMVBMGAQOCYBIC2C7LQCJSCMGSAZ6VQQTDZCQMJH",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.00002498958767,
+   "volume": 75.958014,
+   "cost_to_move_up_usd": 107.09671321999949,
+   "cost_to_move_down_usd": 106.77492388182355,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00184982,
+    "eth": 0.06011697,
+    "usd": 97.54
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.677108,
+   "timestamp": "2026-12-03T14:49:06+00:00",
+   "last_traded_at": "2026-12-03T14:49:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "target_coin_id": "wrapped-btc-wormhole",
+   "coin_mcap_usd": 346911716.95107836
+  },
+  {
+   "base": "RAY",
+   "target": "KRW",
+   "market": {
+    "name": "Digital X",
+    "identifier": "korbit",
+    "has_trading_incentive": false
+   },
+   "last": 1743,
+   "volume": 66.35,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00002508,
+    "eth": 0.00081506,
+    "usd": 1.32
+   },
+   "converted_volume": {
+    "btc": 0.00166405,
+    "eth": 0.05407908,
+    "usd": 87.75
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 27.938011,
+   "timestamp": "2026-12-03T13:49:06+00:00",
+   "last_traded_at": "2026-12-03T13:49:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://lightning.korbit.co.kr/trade/?market=ray-krw",
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "coin_mcap_usd": 346911716.95107836
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.9359394548,
+   "volume": 51.44133,
+   "cost_to_move_up_usd": 124.7389351225168,
+   "cost_to_move_down_usd": 124.36413688482122,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00117251,
+    "eth": 0.03810513,
+    "usd": 61.83
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.640914,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.019,
+   "volume": 46.056525,
+   "cost_to_move_up_usd": 21.06037279153863,
+   "cost_to_move_down_usd": 20.99709350668881,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00112163,
+    "eth": 0.03645144,
+    "usd": 59.14
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.995389,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 346911716.95107836
+  },
+  {
+   "base": "Z3DN17YLAGMKFFVOGEFHQ9ZWVCXGQGF3PQNDSNS2G6M",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.0003025978412,
+   "volume": 138912.749764,
+   "cost_to_move_up_usd": 80.19022684245715,
+   "cost_to_move_down_usd": 79.94928237975637,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00102368,
+    "eth": 0.03326836,
+    "usd": 53.98
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.702779,
+   "timestamp": "2026-12-03T19:57:21+00:00",
+   "last_traded_at": "2026-12-03T19:57:21+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=z3dn17yLaGMKffVogeFHQ9zWVcXgqgf3PQnDsNs2g6M",
+   "token_info_url": null,
+   "coin_id": "oxygen",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 76964.46112810228
+  },
+  {
+   "base": "METVSVVRAPDJ9CFLZQ4TR43XK4TAJQFWX76Z3N6MWQL",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.1227404091,
+   "volume": 284.393724,
+   "cost_to_move_up_usd": 26.440637254262153,
+   "cost_to_move_down_usd": 26.3611920975698,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00085009,
+    "eth": 0.02762683,
+    "usd": 44.83
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.899699,
+   "timestamp": "2026-12-03T19:57:17+00:00",
+   "last_traded_at": "2026-12-03T19:57:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "meteora",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 91026985.77696942
+  },
+  {
+   "base": "PUMPCMXQMFRSAKQ5R49WCJNRAYYRQMXZ6AE8H7H9DFN",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.002005221558,
+   "volume": 10433.964277,
+   "cost_to_move_up_usd": 29.9413730412624,
+   "cost_to_move_down_usd": 29.851409359601742,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00050953,
+    "eth": 0.01655904,
+    "usd": 26.87
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.879822,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=pumpcmxqmfrsakq5r49wcjnrayyrqmxz6ae8h7h9dfn&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
+   "token_info_url": null,
+   "coin_id": "pump-fun",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 907964168.3408881
+  },
+  {
+   "base": "FNKE9N6AGJQONWRBZXY4RW6LZVAO7QWBONUBID7EDUMZ",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.00004701897582,
+   "volume": 425922.082167847,
+   "cost_to_move_up_usd": 21.527656377020143,
+   "cost_to_move_down_usd": 21.462973063314617,
+   "converted_last": {
+    "btc": 0.00002359,
+    "eth": 0.00077199,
+    "usd": 1.25
+   },
+   "converted_volume": {
+    "btc": 0.00047239,
+    "eth": 0.01546016,
+    "usd": 25.09
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.977799,
+   "timestamp": "2026-12-03T03:52:11+00:00",
+   "last_traded_at": "2026-12-03T03:52:11+00:00",
+   "last_fetch_at": "2026-12-03T11:52:10+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=FnKE9n6aGjQoNWRBZXy4RW6LZVao7qwBonUbiD7edUmZ",
+   "token_info_url": null,
+   "coin_id": "sypool",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 0
+  },
+  {
+   "base": "MAPS41MDAHZ9QDKXHVA4DWB9RUYFV4XQHYAZ8XCYEPB",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.001588644692,
+   "volume": 11383.588676,
+   "cost_to_move_up_usd": 71.15182897379357,
+   "cost_to_move_down_usd": 70.93804183442123,
+   "converted_last": {
+    "btc": 0.00002435,
+    "eth": 0.00079145,
+    "usd": 1.28
+   },
+   "converted_volume": {
+    "btc": 0.00044042,
+    "eth": 0.01431296,
+    "usd": 23.22
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.714513,
+   "timestamp": "2026-12-03T19:57:21+00:00",
+   "last_traded_at": "2026-12-03T19:57:21+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=MAPS41MDahZ9QdKXhVa4dWB9RuyfV4XqhyAZ8XcYepb",
+   "token_info_url": null,
+   "coin_id": "maps",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 153033.0872588158
+  },
+  {
+   "base": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.01864349481,
+   "volume": 15.462494,
+   "cost_to_move_up_usd": 20.06986761344684,
+   "cost_to_move_down_usd": 20.009564461067708,
+   "converted_last": {
+    "btc": 0.00002214,
+    "eth": 0.0008122,
+    "usd": 1.32
+   },
+   "converted_volume": {
+    "btc": 0.00034228,
+    "eth": 0.01255857,
+    "usd": 20.38
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.948433,
+   "timestamp": "2026-11-27T09:37:23+00:00",
+   "last_traded_at": "2026-11-27T09:37:23+00:00",
+   "last_fetch_at": "2026-11-27T17:37:20+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 346911716.95107836
+  },
+  {
+   "base": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.01833158898,
+   "volume": 1.125794,
+   "cost_to_move_up_usd": 20.069679026807783,
+   "cost_to_move_down_usd": 20.00937644106761,
+   "converted_last": {
+    "btc": 0.00002172,
+    "eth": 0.00080418,
+    "usd": 1.3
+   },
+   "converted_volume": {
+    "btc": 0.00002445,
+    "eth": 0.00090534,
+    "usd": 1.47
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.985184,
+   "timestamp": "2026-11-27T19:42:04+00:00",
+   "last_traded_at": "2026-11-27T19:42:04+00:00",
+   "last_fetch_at": "2026-11-28T03:42:00+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 346911716.95107836
+  },
+  {
+   "base": "RAY",
+   "target": "BRL",
+   "market": {
+    "name": "Foxbit",
+    "identifier": "foxbit",
+    "has_trading_incentive": false
+   },
+   "last": 7.5023,
+   "volume": 0.41300294,
+   "cost_to_move_up_usd": 34917.658817600226,
+   "cost_to_move_down_usd": 8337.39953156082,
+   "converted_last": {
+    "btc": 0.00002267,
+    "eth": 0.00082809,
+    "usd": 1.34
+   },
+   "converted_volume": {
+    "btc": 0.00000936,
+    "eth": 0.000342,
+    "usd": 0.554922
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.375334,
+   "timestamp": "2026-12-02T18:54:31+00:00",
+   "last_traded_at": "2026-12-02T18:54:31+00:00",
+   "last_fetch_at": "2026-12-03T02:54:30+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
+   "token_info_url": null,
+   "coin_id": "raydium",
+   "coin_mcap_usd": 346911716.95107836
+  }
+ ]
+}

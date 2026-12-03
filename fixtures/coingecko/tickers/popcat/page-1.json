@@ -1,0 +1,1918 @@
+{
+ "name": "Popcat",
+ "tickers": [
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "LBank",
+    "identifier": "lbank",
+    "has_trading_incentive": false
+   },
+   "last": 0.02783,
+   "volume": 86662990.78,
+   "cost_to_move_up_usd": 16303.280619537984,
+   "cost_to_move_down_usd": 19459.911818954657,
+   "converted_last": {
+    "btc": 5.3095e-7,
+    "eth": 0.00001713,
+    "usd": 0.02779872
+   },
+   "converted_volume": {
+    "btc": 46.013741,
+    "eth": 1485,
+    "usd": 2409120
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.249022,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.lbank.com/trade/popcat_usdt",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "CoinUp.io",
+    "identifier": "coinup",
+    "has_trading_incentive": false
+   },
+   "last": 0.02779,
+   "volume": 47660739.22,
+   "cost_to_move_up_usd": 48656.499508453606,
+   "cost_to_move_down_usd": 64715.09663806349,
+   "converted_last": {
+    "btc": 5.30187e-7,
+    "eth": 0.00001711,
+    "usd": 0.02775876
+   },
+   "converted_volume": {
+    "btc": 25.269112,
+    "eth": 815.377,
+    "usd": 1323003
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.208244,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinup.io/en_US/trade/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.02793,
+   "volume": 43503536.97,
+   "cost_to_move_up_usd": 4532.433914978283,
+   "cost_to_move_down_usd": 7547.27777830496,
+   "converted_last": {
+    "btc": 5.32858e-7,
+    "eth": 0.00001719,
+    "usd": 0.02789861
+   },
+   "converted_volume": {
+    "btc": 23.181213,
+    "eth": 748.005,
+    "usd": 1213688
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143318,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/POPCAT/USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "OrangeX",
+    "identifier": "orangex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02781,
+   "volume": 13075622.71,
+   "cost_to_move_up_usd": 10422.120935441799,
+   "cost_to_move_down_usd": 8852.53257021318,
+   "converted_last": {
+    "btc": 5.30569e-7,
+    "eth": 0.00001712,
+    "usd": 0.02777874
+   },
+   "converted_volume": {
+    "btc": 6.937517,
+    "eth": 223.858,
+    "usd": 363224
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.035881,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orangex.com/spot/POPCAT-USDT-SPOT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Hotcoin",
+    "identifier": "hotcoin_global",
+    "has_trading_incentive": false
+   },
+   "last": 0.02782,
+   "volume": 11786365,
+   "cost_to_move_up_usd": 2750.487058497351,
+   "cost_to_move_down_usd": 1874.686197574148,
+   "converted_last": {
+    "btc": 5.3076e-7,
+    "eth": 0.00001713,
+    "usd": 0.02778873
+   },
+   "converted_volume": {
+    "btc": 6.255725,
+    "eth": 201.858,
+    "usd": 327528
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.463789,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=popcat_usdt",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.0004098804688,
+   "volume": 9312402.03164911,
+   "cost_to_move_up_usd": 45080.092391930964,
+   "cost_to_move_down_usd": 44944.64198771631,
+   "converted_last": {
+    "btc": 5.1928e-7,
+    "eth": 0.00001714,
+    "usd": 0.02780371
+   },
+   "converted_volume": {
+    "btc": 4.835743,
+    "eth": 159.574,
+    "usd": 258919
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.602889,
+   "timestamp": "2026-12-03T20:17:20+00:00",
+   "last_traded_at": "2026-12-03T20:17:20+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Ourbit",
+    "identifier": "ourbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.02785,
+   "volume": 8986816.65,
+   "cost_to_move_up_usd": 5434.355717550002,
+   "cost_to_move_down_usd": 9410.725176214717,
+   "converted_last": {
+    "btc": 5.31332e-7,
+    "eth": 0.00001714,
+    "usd": 0.0278187
+   },
+   "converted_volume": {
+    "btc": 4.774982,
+    "eth": 154.078,
+    "usd": 250002
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143266,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.ourbit.com/exchange/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "BloFin",
+    "identifier": "blofin_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.02782,
+   "volume": 7827543.23,
+   "cost_to_move_up_usd": 5752.674809587315,
+   "cost_to_move_down_usd": 9824.99616141005,
+   "converted_last": {
+    "btc": 5.3076e-7,
+    "eth": 0.00001713,
+    "usd": 0.02778873
+   },
+   "converted_volume": {
+    "btc": 4.154543,
+    "eth": 134.058,
+    "usd": 217517
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.357782,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://blofin.com/spot/POPCAT-USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USD",
+   "market": {
+    "name": "Coinbase Exchange",
+    "identifier": "gdax",
+    "has_trading_incentive": false
+   },
+   "last": 0.02774,
+   "volume": 6834853.67,
+   "cost_to_move_up_usd": 12743.5142343,
+   "cost_to_move_down_usd": 32977.4712075,
+   "converted_last": {
+    "btc": 5.26659e-7,
+    "eth": 0.00001712,
+    "usd": 0.02777121
+   },
+   "converted_volume": {
+    "btc": 3.599635,
+    "eth": 116.983,
+    "usd": 189812
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.287047,
+   "timestamp": "2026-12-03T20:12:40+00:00",
+   "last_traded_at": "2026-12-03T20:12:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinbase.com/advanced-trade/spot/POPCAT-USD",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "EUR",
+   "market": {
+    "name": "Bitvavo",
+    "identifier": "bitvavo",
+    "has_trading_incentive": false
+   },
+   "last": 0.025661,
+   "volume": 5942366.74907978,
+   "cost_to_move_up_usd": 3712.5567655827535,
+   "cost_to_move_down_usd": 16391.2495528809,
+   "converted_last": {
+    "btc": 5.26843e-7,
+    "eth": 0.00001712,
+    "usd": 0.02778092
+   },
+   "converted_volume": {
+    "btc": 3.130692,
+    "eth": 101.743,
+    "usd": 165084
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.480807,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://account.bitvavo.com/markets/POPCAT-EUR",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.02798629426,
+   "volume": 5488089.40064727,
+   "cost_to_move_up_usd": 9392.895942702158,
+   "cost_to_move_down_usd": 9364.67347276745,
+   "converted_last": {
+    "btc": 5.33932e-7,
+    "eth": 0.00001723,
+    "usd": 0.02795484
+   },
+   "converted_volume": {
+    "btc": 2.930267,
+    "eth": 94.553,
+    "usd": 153419
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.60357,
+   "timestamp": "2026-12-03T20:17:20+00:00",
+   "last_traded_at": "2026-12-03T20:17:20+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USD",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.02781,
+   "volume": 4664253.98389,
+   "cost_to_move_up_usd": 8668.806078309999,
+   "cost_to_move_down_usd": 21145.40404205,
+   "converted_last": {
+    "btc": 5.27988e-7,
+    "eth": 0.00001716,
+    "usd": 0.02784129
+   },
+   "converted_volume": {
+    "btc": 2.462668,
+    "eth": 80.033,
+    "usd": 129859
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.465449,
+   "timestamp": "2026-12-03T20:17:17+00:00",
+   "last_traded_at": "2026-12-03T20:17:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/POPCAT-USD",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USD",
+   "market": {
+    "name": "Bitstamp by Robinhood",
+    "identifier": "bitstamp",
+    "has_trading_incentive": false
+   },
+   "last": 0.027907,
+   "volume": 4100287.64,
+   "cost_to_move_up_usd": 24700.597877930002,
+   "cost_to_move_down_usd": 31874.88654063,
+   "converted_last": {
+    "btc": 5.29829e-7,
+    "eth": 0.00001722,
+    "usd": 0.0279384
+   },
+   "converted_volume": {
+    "btc": 2.172452,
+    "eth": 70.601,
+    "usd": 114555
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.318494,
+   "timestamp": "2026-12-03T20:17:17+00:00",
+   "last_traded_at": "2026-12-03T20:17:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitstamp.net/markets/popcat/usd/",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "EUR",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.02565,
+   "volume": 3738157.12583,
+   "cost_to_move_up_usd": 8380.389356299293,
+   "cost_to_move_down_usd": 14470.67682938065,
+   "converted_last": {
+    "btc": 5.26617e-7,
+    "eth": 0.00001711,
+    "usd": 0.02776901
+   },
+   "converted_volume": {
+    "btc": 1.968576,
+    "eth": 63.976,
+    "usd": 103805
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.348702,
+   "timestamp": "2026-12-03T20:13:20+00:00",
+   "last_traded_at": "2026-12-03T20:13:20+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/POPCAT-EUR",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "EUR",
+   "market": {
+    "name": "Bit2Me",
+    "identifier": "bit2me",
+    "has_trading_incentive": false
+   },
+   "last": 0.02565,
+   "volume": 3663393.9833134,
+   "cost_to_move_up_usd": 8827.183218657101,
+   "cost_to_move_down_usd": 9815.228158515612,
+   "converted_last": {
+    "btc": 5.26617e-7,
+    "eth": 0.00001711,
+    "usd": 0.02776901
+   },
+   "converted_volume": {
+    "btc": 1.929205,
+    "eth": 62.696,
+    "usd": 101729
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.349108,
+   "timestamp": "2026-12-03T20:13:18+00:00",
+   "last_traded_at": "2026-12-03T20:13:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.bit2me.com/exchange/POPCAT-EUR",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Bitunix",
+    "identifier": "bitunix",
+    "has_trading_incentive": false
+   },
+   "last": 0.02789,
+   "volume": 3262935,
+   "cost_to_move_up_usd": 44807.39355840752,
+   "cost_to_move_down_usd": 37408.48201273302,
+   "converted_last": {
+    "btc": 5.32095e-7,
+    "eth": 0.00001717,
+    "usd": 0.02785865
+   },
+   "converted_volume": {
+    "btc": 1.736191,
+    "eth": 56.023,
+    "usd": 90901
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143472,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitunix.com/spot-trade/POPCATUSDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Toobit",
+    "identifier": "toobit",
+    "has_trading_incentive": false
+   },
+   "last": 0.02786,
+   "volume": 2844566,
+   "cost_to_move_up_usd": 13588.418641456401,
+   "cost_to_move_down_usd": 11833.069535598224,
+   "converted_last": {
+    "btc": 5.31523e-7,
+    "eth": 0.00001715,
+    "usd": 0.02782869
+   },
+   "converted_volume": {
+    "btc": 1.511951,
+    "eth": 48.787245,
+    "usd": 79161
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.643777,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.toobit.com/en-US/spot/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.0278,
+   "volume": 2184060.33,
+   "cost_to_move_up_usd": 756.052351821462,
+   "cost_to_move_down_usd": 1770.7978378389976,
+   "converted_last": {
+    "btc": 5.30378e-7,
+    "eth": 0.00001711,
+    "usd": 0.02776875
+   },
+   "converted_volume": {
+    "btc": 1.158377,
+    "eth": 37.378218,
+    "usd": 60649
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.217786,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDC",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.02792,
+   "volume": 2080185.54,
+   "cost_to_move_up_usd": 428.24767946241195,
+   "cost_to_move_down_usd": 529.3622093410628,
+   "converted_last": {
+    "btc": 5.32667e-7,
+    "eth": 0.00001719,
+    "usd": 0.02788862
+   },
+   "converted_volume": {
+    "btc": 1.108047,
+    "eth": 35.754166,
+    "usd": 58014
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.544267,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/POPCAT_USDC",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "BingX",
+    "identifier": "bingx",
+    "has_trading_incentive": false
+   },
+   "last": 0.0279,
+   "volume": 2045821.904324639,
+   "cost_to_move_up_usd": 109.54535174557793,
+   "cost_to_move_down_usd": 654.9717035303495,
+   "converted_last": {
+    "btc": 5.32286e-7,
+    "eth": 0.00001718,
+    "usd": 0.02786864
+   },
+   "converted_volume": {
+    "btc": 1.088962,
+    "eth": 35.138336,
+    "usd": 57014
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.643777,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bingx.com/en/spot/POPCATUSDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "BYDFi",
+    "identifier": "bydfi",
+    "has_trading_incentive": false
+   },
+   "last": 0.02792,
+   "volume": 1957854.5,
+   "cost_to_move_up_usd": 14.303305997468946,
+   "cost_to_move_down_usd": 328.2521946779779,
+   "converted_last": {
+    "btc": 5.32667e-7,
+    "eth": 0.00001719,
+    "usd": 0.02788862
+   },
+   "converted_volume": {
+    "btc": 1.042885,
+    "eth": 33.651544,
+    "usd": 54602
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.352795,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bydfi.com/exchange/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "IDR",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 513.52,
+   "volume": 1106182.33,
+   "cost_to_move_up_usd": 496.6191155558735,
+   "cost_to_move_down_usd": 523.4372814364866,
+   "converted_last": {
+    "btc": 5.29488e-7,
+    "eth": 0.00001721,
+    "usd": 0.0279204
+   },
+   "converted_volume": {
+    "btc": 0.58571004,
+    "eth": 19.034695,
+    "usd": 30885
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.795463,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/popcat-idr",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Niza.io",
+    "identifier": "niza-global",
+    "has_trading_incentive": false
+   },
+   "last": 0.0279,
+   "volume": 1091566,
+   "cost_to_move_up_usd": 1.402090226632965,
+   "cost_to_move_down_usd": 326.2143813656235,
+   "converted_last": {
+    "btc": 5.32286e-7,
+    "eth": 0.00001718,
+    "usd": 0.02786864
+   },
+   "converted_volume": {
+    "btc": 0.58102506,
+    "eth": 18.748364,
+    "usd": 30420
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.071046,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://niza.io/en/trade/popcat-usdt",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDC",
+   "market": {
+    "name": "Niza.io",
+    "identifier": "niza-global",
+    "has_trading_incentive": false
+   },
+   "last": 0.02808,
+   "volume": 1040281.03,
+   "cost_to_move_up_usd": 1.573559605494365,
+   "cost_to_move_down_usd": 3.070974826691967,
+   "converted_last": {
+    "btc": 5.3572e-7,
+    "eth": 0.00001729,
+    "usd": 0.02804844
+   },
+   "converted_volume": {
+    "btc": 0.55729923,
+    "eth": 17.982785,
+    "usd": 29178
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.391863,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://niza.io/en/trade/popcat-usdc",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.02784,
+   "volume": 925061.8,
+   "cost_to_move_up_usd": 7650.659219416804,
+   "cost_to_move_down_usd": 8585.006968683432,
+   "converted_last": {
+    "btc": 5.31141e-7,
+    "eth": 0.00001714,
+    "usd": 0.02780871
+   },
+   "converted_volume": {
+    "btc": 0.49133833,
+    "eth": 15.854376,
+    "usd": 25725
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.215131,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/POPCAT-USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02792,
+   "volume": 904479.62,
+   "cost_to_move_up_usd": 27124.611629818653,
+   "cost_to_move_down_usd": 25099.183537670015,
+   "converted_last": {
+    "btc": 5.32667e-7,
+    "eth": 0.00001719,
+    "usd": 0.02788862
+   },
+   "converted_volume": {
+    "btc": 0.48178676,
+    "eth": 15.546168,
+    "usd": 25225
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.13879,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.0278,
+   "volume": 818064.396,
+   "cost_to_move_up_usd": 11.704349412019356,
+   "cost_to_move_down_usd": 13.169144880671558,
+   "converted_last": {
+    "btc": 5.30378e-7,
+    "eth": 0.00001711,
+    "usd": 0.02776875
+   },
+   "converted_volume": {
+    "btc": 0.43388332,
+    "eth": 14.000433,
+    "usd": 22717
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.859649,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/popcat_usdt",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "CoinW",
+    "identifier": "coinw",
+    "has_trading_incentive": false
+   },
+   "last": 0.02781,
+   "volume": 584495.37,
+   "cost_to_move_up_usd": 10054.074674910455,
+   "cost_to_move_down_usd": 13603.595987805522,
+   "converted_last": {
+    "btc": 5.30569e-7,
+    "eth": 0.00001712,
+    "usd": 0.02777874
+   },
+   "converted_volume": {
+    "btc": 0.31011497,
+    "eth": 10.006708,
+    "usd": 16236.55
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.564166,
+   "timestamp": "2026-12-03T20:16:37+00:00",
+   "last_traded_at": "2026-12-03T20:16:37+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinw.com/spot/popcatusdt",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.02776,
+   "volume": 583363.26,
+   "cost_to_move_up_usd": 684.8342120572644,
+   "cost_to_move_down_usd": 663.0196518823733,
+   "converted_last": {
+    "btc": 5.29615e-7,
+    "eth": 0.00001709,
+    "usd": 0.0277288
+   },
+   "converted_volume": {
+    "btc": 0.30895782,
+    "eth": 9.96937,
+    "usd": 16175.96
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.217707,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.02772,
+   "volume": 582427,
+   "cost_to_move_up_usd": 3970.609563978125,
+   "cost_to_move_down_usd": 4334.409778469019,
+   "converted_last": {
+    "btc": 5.28852e-7,
+    "eth": 0.00001706,
+    "usd": 0.02768884
+   },
+   "converted_volume": {
+    "btc": 0.3080175,
+    "eth": 9.939028,
+    "usd": 16126.73
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.250627,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "LeveX",
+    "identifier": "levex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02799,
+   "volume": 520443,
+   "cost_to_move_up_usd": 33196.5031405313,
+   "cost_to_move_down_usd": 40745.243936411345,
+   "converted_last": {
+    "btc": 5.34003e-7,
+    "eth": 0.00001723,
+    "usd": 0.02795854
+   },
+   "converted_volume": {
+    "btc": 0.27791804,
+    "eth": 8.967786,
+    "usd": 14550.83
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143113,
+   "timestamp": "2026-12-03T20:17:14+00:00",
+   "last_traded_at": "2026-12-03T20:17:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://levex.com/en/spot/trade/POPCAT-USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02779,
+   "volume": 425167.110471,
+   "cost_to_move_up_usd": 5168.810768680716,
+   "cost_to_move_down_usd": 2848.7534188941586,
+   "converted_last": {
+    "btc": 5.30187e-7,
+    "eth": 0.00001711,
+    "usd": 0.02775876
+   },
+   "converted_volume": {
+    "btc": 0.22541814,
+    "eth": 7.273733,
+    "usd": 11802.11
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143266,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/POPCAT-USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDC",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 0.02791,
+   "volume": 292386.583691,
+   "cost_to_move_up_usd": 215.37716422538165,
+   "cost_to_move_down_usd": 194.66312206672472,
+   "converted_last": {
+    "btc": 5.32477e-7,
+    "eth": 0.00001718,
+    "usd": 0.02787863
+   },
+   "converted_volume": {
+    "btc": 0.155689,
+    "eth": 5.023732,
+    "usd": 8151.34
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.297089,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/POPCAT-USDC",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "XT.COM",
+    "identifier": "xt",
+    "has_trading_incentive": false
+   },
+   "last": 0.02787,
+   "volume": 262046,
+   "cost_to_move_up_usd": 16040.874109531034,
+   "cost_to_move_down_usd": 14208.291458854375,
+   "converted_last": {
+    "btc": 5.31713e-7,
+    "eth": 0.00001716,
+    "usd": 0.02783867
+   },
+   "converted_volume": {
+    "btc": 0.13933338,
+    "eth": 4.495973,
+    "usd": 7295.01
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.714796,
+   "timestamp": "2026-12-03T20:16:01+00:00",
+   "last_traded_at": "2026-12-03T20:16:01+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xt.com/en/trade/popcat_usdt",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Hibt",
+    "identifier": "hibt",
+    "has_trading_incentive": false
+   },
+   "last": 0.028,
+   "volume": 109205.0625,
+   "cost_to_move_up_usd": 7072.435053806985,
+   "cost_to_move_down_usd": 11188.986933044624,
+   "converted_last": {
+    "btc": 5.34194e-7,
+    "eth": 0.00001724,
+    "usd": 0.02796853
+   },
+   "converted_volume": {
+    "btc": 0.05833665,
+    "eth": 1.882392,
+    "usd": 3054.3
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.213904,
+   "timestamp": "2026-12-03T20:16:01+00:00",
+   "last_traded_at": "2026-12-03T20:16:01+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://hibt.com/trade/POPCAT-USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "BTSE",
+    "identifier": "btse",
+    "has_trading_incentive": false
+   },
+   "last": 0.0271,
+   "volume": 104177.18,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 5.17023e-7,
+    "eth": 0.00001668,
+    "usd": 0.02706954
+   },
+   "converted_volume": {
+    "btc": 0.05386201,
+    "eth": 1.738005,
+    "usd": 2820.03
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 6.968641,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btse.com/en/trading/POPCAT-USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "EUR",
+   "market": {
+    "name": "Bitstamp by Robinhood",
+    "identifier": "bitstamp",
+    "has_trading_incentive": false
+   },
+   "last": 0.025714,
+   "volume": 90870.43,
+   "cost_to_move_up_usd": 11041.74128292444,
+   "cost_to_move_down_usd": 13743.362004604582,
+   "converted_last": {
+    "btc": 5.27931e-7,
+    "eth": 0.00001716,
+    "usd": 0.0278383
+   },
+   "converted_volume": {
+    "btc": 0.04797329,
+    "eth": 1.55906,
+    "usd": 2529.68
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.71823,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitstamp.net/markets/popcat/eur/",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USD",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.02663,
+   "volume": 85244,
+   "cost_to_move_up_usd": 3.616,
+   "cost_to_move_down_usd": 534.66495,
+   "converted_last": {
+    "btc": 5.16999e-7,
+    "eth": 0.00001643,
+    "usd": 0.02665933
+   },
+   "converted_volume": {
+    "btc": 0.04407103,
+    "eth": 1.400589,
+    "usd": 2272.55
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.893805,
+   "timestamp": "2026-12-03T11:42:26+00:00",
+   "last_traded_at": "2026-12-03T11:42:26+00:00",
+   "last_fetch_at": "2026-12-03T19:42:20+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://crypto.com/exchange/trade/spot/POPCAT_USD",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "IDR",
+   "market": {
+    "name": "Indodax",
+    "identifier": "indodax",
+    "has_trading_incentive": false
+   },
+   "last": 510,
+   "volume": 44668.96893358,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 5.25858e-7,
+    "eth": 0.00001709,
+    "usd": 0.02772901
+   },
+   "converted_volume": {
+    "btc": 0.02348955,
+    "eth": 0.76337501,
+    "usd": 1238.63
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T18:13:17+00:00",
+   "last_traded_at": "2026-12-03T18:13:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://indodax.com/market/popcatidr",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDC",
+   "market": {
+    "name": "Bybit EU",
+    "identifier": "bybit-eu",
+    "has_trading_incentive": false
+   },
+   "last": 0.0275,
+   "volume": 33783.5,
+   "cost_to_move_up_usd": 59752.90196215482,
+   "cost_to_move_down_usd": 213999.46354279696,
+   "converted_last": {
+    "btc": 5.24654e-7,
+    "eth": 0.00001693,
+    "usd": 0.02746909
+   },
+   "converted_volume": {
+    "btc": 0.01772466,
+    "eth": 0.57193477,
+    "usd": 928
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.143266,
+   "timestamp": "2026-12-03T18:52:49+00:00",
+   "last_traded_at": "2026-12-03T18:52:49+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.eu/en-EU/trade/spot/POPCAT/USDC",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "THB",
+   "market": {
+    "name": "Bitkub",
+    "identifier": "bitkub",
+    "has_trading_incentive": false
+   },
+   "last": 0.9512,
+   "volume": 31626.27,
+   "cost_to_move_up_usd": 4916.10265771744,
+   "cost_to_move_down_usd": 5028.516533571044,
+   "converted_last": {
+    "btc": 5.34006e-7,
+    "eth": 0.00001735,
+    "usd": 0.02815865
+   },
+   "converted_volume": {
+    "btc": 0.01688862,
+    "eth": 0.54885465,
+    "usd": 890.55
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.572492,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitkub.com/th/market/POPCAT_THB",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "A8C3XUQSCFMYLRTE3VMTQRAQ8KGMASIUS9AFNANWPUMP",
+   "target": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.1001480004,
+   "volume": 225163.34241,
+   "cost_to_move_up_usd": 53.77904922870424,
+   "cost_to_move_down_usd": 53.617461406457195,
+   "converted_last": {
+    "btc": 5.1928e-7,
+    "eth": 0.00001714,
+    "usd": 0.02780371
+   },
+   "converted_volume": {
+    "btc": 0.01170958,
+    "eth": 0.38640289,
+    "usd": 626.96
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.688402,
+   "timestamp": "2026-12-03T19:56:03+00:00",
+   "last_traded_at": "2026-12-03T19:56:03+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "fwog",
+   "target_coin_id": "popcat",
+   "coin_mcap_usd": 2715923.244519822
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0004113671925,
+   "volume": 21055.836488423,
+   "cost_to_move_up_usd": 191.4954013810097,
+   "cost_to_move_down_usd": 190.92002257972433,
+   "converted_last": {
+    "btc": 5.1928e-7,
+    "eth": 0.00001714,
+    "usd": 0.02780371
+   },
+   "converted_volume": {
+    "btc": 0.01093387,
+    "eth": 0.36080529,
+    "usd": 585.43
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.626532,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr ",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "HTX",
+    "identifier": "huobi",
+    "has_trading_incentive": false
+   },
+   "last": 0.0278,
+   "volume": 12189.3145,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 5.30378e-7,
+    "eth": 0.00001711,
+    "usd": 0.02776875
+   },
+   "converted_volume": {
+    "btc": 0.00646494,
+    "eth": 0.2086091,
+    "usd": 338.48
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 4.59364,
+   "timestamp": "2026-12-03T20:11:30+00:00",
+   "last_traded_at": "2026-12-03T20:11:30+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.huobi.com/en-us/exchange/popcat_usdt",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Binance US",
+    "identifier": "binance_us",
+    "has_trading_incentive": false
+   },
+   "last": 0.0259,
+   "volume": 9051.400000000001,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 4.45582e-7,
+    "eth": 0.00001594,
+    "usd": 0.02586885
+   },
+   "converted_volume": {
+    "btc": 0.00403314,
+    "eth": 0.144308,
+    "usd": 234.15
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 14.42953,
+   "timestamp": "2026-12-02T21:28:52+00:00",
+   "last_traded_at": "2026-12-02T21:28:52+00:00",
+   "last_fetch_at": "2026-12-03T05:28:50+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://www.binance.us/trade/pro/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "J3NKXXXZCNNIMJKW9HYB2K4LUXGWB6T1FTPTQVSV3KFR",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.1072209659,
+   "volume": 5665.434223176,
+   "cost_to_move_up_usd": 62.01536404658107,
+   "cost_to_move_down_usd": 61.82902888882235,
+   "converted_last": {
+    "btc": 5.20472e-7,
+    "eth": 0.00001717,
+    "usd": 0.02786754
+   },
+   "converted_volume": {
+    "btc": 0.0029487,
+    "eth": 0.0973037,
+    "usd": 157.88
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.73629,
+   "timestamp": "2026-12-03T20:16:40+00:00",
+   "last_traded_at": "2026-12-03T20:16:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "spx6900",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "Mudrex",
+    "identifier": "mudrex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02778,
+   "volume": 4395.968322534198,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 5.29996e-7,
+    "eth": 0.0000171,
+    "usd": 0.02774878
+   },
+   "converted_volume": {
+    "btc": 0.00232985,
+    "eth": 0.0751789,
+    "usd": 121.98
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://mudrex.com/trading-volume-mudrex",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0004105857502,
+   "volume": 3338.455166046,
+   "cost_to_move_up_usd": 49.41818783714627,
+   "cost_to_move_down_usd": 49.269702925893185,
+   "converted_last": {
+    "btc": 5.1928e-7,
+    "eth": 0.00001714,
+    "usd": 0.02780371
+   },
+   "converted_volume": {
+    "btc": 0.00173359,
+    "eth": 0.05720657,
+    "usd": 92.82
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.723,
+   "timestamp": "2026-12-03T18:35:38+00:00",
+   "last_traded_at": "2026-12-03T18:35:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0004107580213,
+   "volume": 2938.305037294,
+   "cost_to_move_up_usd": 93.60575470965836,
+   "cost_to_move_down_usd": 93.32450113098312,
+   "converted_last": {
+    "btc": 5.1928e-7,
+    "eth": 0.00001714,
+    "usd": 0.02780371
+   },
+   "converted_volume": {
+    "btc": 0.0015258,
+    "eth": 0.05034974,
+    "usd": 81.7
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.682769,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr ",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0004125591121,
+   "volume": 1307.171513463,
+   "cost_to_move_up_usd": 20.087436264491473,
+   "cost_to_move_down_usd": 20.027080324268326,
+   "converted_last": {
+    "btc": 5.1928e-7,
+    "eth": 0.00001714,
+    "usd": 0.02780371
+   },
+   "converted_volume": {
+    "btc": 0.00067879,
+    "eth": 0.02239922,
+    "usd": 36.34
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.979662,
+   "timestamp": "2026-12-03T16:43:47+00:00",
+   "last_traded_at": "2026-12-03T16:43:47+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.027804,
+   "volume": 1015.56,
+   "cost_to_move_up_usd": 31457.827119178295,
+   "cost_to_move_down_usd": 11180.752294508424,
+   "converted_last": {
+    "btc": 5.30454e-7,
+    "eth": 0.00001712,
+    "usd": 0.02777275
+   },
+   "converted_volume": {
+    "btc": 0.00053871,
+    "eth": 0.01738289,
+    "usd": 28.2
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.716486,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/POPCAT-USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USD",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.027777,
+   "volume": 677.04,
+   "cost_to_move_up_usd": 26142.309551873514,
+   "cost_to_move_down_usd": 86692.34742381495,
+   "converted_last": {
+    "btc": 5.27361e-7,
+    "eth": 0.00001714,
+    "usd": 0.02780826
+   },
+   "converted_volume": {
+    "btc": 0.00035704,
+    "eth": 0.01160341,
+    "usd": 18.83
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.365618,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/POPCAT-USD",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "POPCAT",
+   "target": "USDT",
+   "market": {
+    "name": "WOO X",
+    "identifier": "wootrade",
+    "has_trading_incentive": false
+   },
+   "last": 0.0278,
+   "volume": 558.14,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 5.30378e-7,
+    "eth": 0.00001711,
+    "usd": 0.02776875
+   },
+   "converted_volume": {
+    "btc": 0.00029603,
+    "eth": 0.00955206,
+    "usd": 15.5
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 94.148936,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://woox.io/en/trade/POPCAT_USDT",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "EKPQGSJTJMFQKZ9KQANSQYXRCF8FBOPZLHYXDM65ZCJM",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2081326335,
+   "volume": 244.203534911,
+   "cost_to_move_up_usd": 44.212584695799364,
+   "cost_to_move_down_usd": 44.07974085829444,
+   "converted_last": {
+    "btc": 5.28131e-7,
+    "eth": 0.00001716,
+    "usd": 0.02784908
+   },
+   "converted_volume": {
+    "btc": 0.00012897,
+    "eth": 0.00419141,
+    "usd": 6.8
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.701895,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&tokenOut=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr ",
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "dogwifcoin",
+   "coin_mcap_usd": 27294718.835417137
+  },
+  {
+   "base": "7GCIHGDB8FE6KNJN2MYTKZZCRJQY3T9GHDC8UHYMW2HR",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0003815018044,
+   "volume": 54.342271093,
+   "cost_to_move_up_usd": 133.2608784489268,
+   "cost_to_move_down_usd": 132.86047465882416,
+   "converted_last": {
+    "btc": 4.58618e-7,
+    "eth": 0.00001678,
+    "usd": 0.02722772
+   },
+   "converted_volume": {
+    "btc": 0.00002492,
+    "eth": 0.0009119,
+    "usd": 1.48
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.890146,
+   "timestamp": "2026-11-30T01:31:17+00:00",
+   "last_traded_at": "2026-11-30T01:31:17+00:00",
+   "last_fetch_at": "2026-11-30T09:31:10+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "popcat",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 27294718.835417137
+  }
+ ]
+}

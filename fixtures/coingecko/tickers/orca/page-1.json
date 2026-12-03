@@ -1,0 +1,2160 @@
+{
+ "name": "Orca",
+ "tickers": [
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "LBank",
+    "identifier": "lbank",
+    "has_trading_incentive": false
+   },
+   "last": 1.2035,
+   "volume": 2742826.294,
+   "cost_to_move_up_usd": 32042.132578540615,
+   "cost_to_move_down_usd": 37382.65661931879,
+   "converted_last": {
+    "btc": 0.00002296,
+    "eth": 0.00074089,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 62.977,
+    "eth": 2032,
+    "usd": 3297281
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.215786,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.lbank.com/trade/orca_usdt",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 1.202,
+   "volume": 690770.23,
+   "cost_to_move_up_usd": 27916.29762574473,
+   "cost_to_move_down_usd": 27174.123854659432,
+   "converted_last": {
+    "btc": 0.00002293,
+    "eth": 0.00073997,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 15.84086,
+    "eth": 511.149,
+    "usd": 829373
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.1657,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/ORCA_USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "HTX",
+    "identifier": "huobi",
+    "has_trading_incentive": false
+   },
+   "last": 1.2086,
+   "volume": 677103.2299,
+   "cost_to_move_up_usd": 183.95006622345744,
+   "cost_to_move_down_usd": 274.41885349944897,
+   "converted_last": {
+    "btc": 0.00002306,
+    "eth": 0.00074403,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 15.612704,
+    "eth": 503.787,
+    "usd": 817427
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.298915,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.huobi.com/en-us/exchange/orca_usdt",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "KRW",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 1651,
+   "volume": 646103.99638154,
+   "cost_to_move_up_usd": 16138.209052497128,
+   "cost_to_move_down_usd": 12945.165849962663,
+   "converted_last": {
+    "btc": 0.00002376,
+    "eth": 0.00077204,
+    "usd": 1.25
+   },
+   "converted_volume": {
+    "btc": 15.348899,
+    "eth": 498.816,
+    "usd": 809362
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.246914,
+   "timestamp": "2026-12-03T20:15:27+00:00",
+   "last_traded_at": "2026-12-03T20:15:27+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-ORCA",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.01768940575,
+   "volume": 448226.806617,
+   "cost_to_move_up_usd": 9530.736605549453,
+   "cost_to_move_down_usd": 9502.099971124186,
+   "converted_last": {
+    "btc": 0.00002244,
+    "eth": 0.00074058,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 10.059438,
+    "eth": 331.95,
+    "usd": 538611
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.603517,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "BloFin",
+    "identifier": "blofin_spot",
+    "has_trading_incentive": false
+   },
+   "last": 1.202,
+   "volume": 400100.4,
+   "cost_to_move_up_usd": 30909.4925652706,
+   "cost_to_move_down_usd": 35215.70230719975,
+   "converted_last": {
+    "btc": 0.00002293,
+    "eth": 0.00073997,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 9.17517,
+    "eth": 296.062,
+    "usd": 480380
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.252738,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://blofin.com/spot/ORCA-USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 1.205,
+   "volume": 187765.67,
+   "cost_to_move_up_usd": 2354.392114249103,
+   "cost_to_move_down_usd": 2149.2423994310443,
+   "converted_last": {
+    "btc": 0.00002299,
+    "eth": 0.00074182,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 4.316621,
+    "eth": 139.288,
+    "usd": 226003
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.495458,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/ORCA_USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "OrangeX",
+    "identifier": "orangex",
+    "has_trading_incentive": false
+   },
+   "last": 1.201,
+   "volume": 161869.7389,
+   "cost_to_move_up_usd": 3354.7421810277397,
+   "cost_to_move_down_usd": 2687.442592387607,
+   "converted_last": {
+    "btc": 0.00002291,
+    "eth": 0.00073935,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 3.708936,
+    "eth": 119.679,
+    "usd": 194187
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.082988,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orangex.com/spot/ORCA-USDT-SPOT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USD",
+   "market": {
+    "name": "Coinbase Exchange",
+    "identifier": "gdax",
+    "has_trading_incentive": false
+   },
+   "last": 1.2025,
+   "volume": 151184.02,
+   "cost_to_move_up_usd": 66363.56092599999,
+   "cost_to_move_down_usd": 73392.613748,
+   "converted_last": {
+    "btc": 0.00002283,
+    "eth": 0.00074194,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 3.451546,
+    "eth": 112.17,
+    "usd": 182003
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.357618,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinbase.com/advanced-trade/spot/ORCA-USD",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Toobit",
+    "identifier": "toobit",
+    "has_trading_incentive": false
+   },
+   "last": 1.201,
+   "volume": 133605.23,
+   "cost_to_move_up_usd": 25520.585007071877,
+   "cost_to_move_down_usd": 22570.502645009772,
+   "converted_last": {
+    "btc": 0.00002291,
+    "eth": 0.00073935,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 3.061309,
+    "eth": 98.782,
+    "usd": 160280
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.083056,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.toobit.com/en-US/spot/ORCA_USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "TRY",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 61.107,
+   "volume": 118286,
+   "cost_to_move_up_usd": 5860.00439743712,
+   "cost_to_move_down_usd": 7084.515482775861,
+   "converted_last": {
+    "btc": 0.0000228,
+    "eth": 0.00074102,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 2.697111,
+    "eth": 87.652,
+    "usd": 142221
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.647594,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/orca_tl",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 1.21,
+   "volume": 101654.3,
+   "cost_to_move_up_usd": 2275.314684608698,
+   "cost_to_move_down_usd": 2076.7386966459408,
+   "converted_last": {
+    "btc": 0.00002308,
+    "eth": 0.00074489,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 2.346669,
+    "eth": 75.722,
+    "usd": 122863
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.064701,
+   "timestamp": "2026-12-03T20:16:02+00:00",
+   "last_traded_at": "2026-12-03T20:16:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/orca_usdt",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 1.2088717901,
+   "volume": 82508.321089,
+   "cost_to_move_up_usd": 12434.432536451077,
+   "cost_to_move_down_usd": 12397.071279544169,
+   "converted_last": {
+    "btc": 0.00002306,
+    "eth": 0.0007442,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 1.902912,
+    "eth": 61.403,
+    "usd": 99630
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.603359,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Bitunix",
+    "identifier": "bitunix",
+    "has_trading_incentive": false
+   },
+   "last": 1.202,
+   "volume": 80130.95,
+   "cost_to_move_up_usd": 16828.388132954584,
+   "cost_to_move_down_usd": 14846.887418760065,
+   "converted_last": {
+    "btc": 0.00002293,
+    "eth": 0.00073997,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 1.837576,
+    "eth": 59.294,
+    "usd": 96209
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.083126,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitunix.com/spot-trade/ORCAUSDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Hibt",
+    "identifier": "hibt",
+    "has_trading_incentive": false
+   },
+   "last": 1.202,
+   "volume": 77494.00387499998,
+   "cost_to_move_up_usd": 7980.385628999873,
+   "cost_to_move_down_usd": 6775.310639023312,
+   "converted_last": {
+    "btc": 0.00002293,
+    "eth": 0.00073997,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 1.777106,
+    "eth": 57.343,
+    "usd": 93043
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.33195,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://hibt.com/trade/ORCA-USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USD",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 1.196,
+   "volume": 71168.11788255,
+   "cost_to_move_up_usd": 9138.447823,
+   "cost_to_move_down_usd": 63861.240341000004,
+   "converted_last": {
+    "btc": 0.00002271,
+    "eth": 0.00073793,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 1.615993,
+    "eth": 52.517,
+    "usd": 85213
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.332226,
+   "timestamp": "2026-12-03T20:12:41+00:00",
+   "last_traded_at": "2026-12-03T20:12:41+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/ORCA-USD",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "TRY",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 61,
+   "volume": 55833.62,
+   "cost_to_move_up_usd": 8978.693198931709,
+   "cost_to_move_down_usd": 2773.1314963585296,
+   "converted_last": {
+    "btc": 0.00002276,
+    "eth": 0.00073972,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 1.270867,
+    "eth": 41.301262,
+    "usd": 67014
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.813008,
+   "timestamp": "2026-12-03T20:15:28+00:00",
+   "last_traded_at": "2026-12-03T20:15:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/ORCA_TRY",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "EUR",
+   "market": {
+    "name": "Bitvavo",
+    "identifier": "bitvavo",
+    "has_trading_incentive": false
+   },
+   "last": 1.11376,
+   "volume": 46402.09161272,
+   "cost_to_move_up_usd": 17493.43768452944,
+   "cost_to_move_down_usd": 23561.556275646948,
+   "converted_last": {
+    "btc": 0.00002287,
+    "eth": 0.00074313,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 1.061052,
+    "eth": 34.482579,
+    "usd": 55950
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.263449,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://account.bitvavo.com/markets/ORCA-EUR",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 1.2034,
+   "volume": 44872.11,
+   "cost_to_move_up_usd": 29751.441812934027,
+   "cost_to_move_down_usd": 44575.9417958405,
+   "converted_last": {
+    "btc": 0.00002296,
+    "eth": 0.00074083,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 1.030213,
+    "eth": 33.242652,
+    "usd": 53938
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.125913,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/ORCA_USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDC",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 1.2034,
+   "volume": 43968.38,
+   "cost_to_move_up_usd": 29707.9847731864,
+   "cost_to_move_down_usd": 40333.612906032664,
+   "converted_last": {
+    "btc": 0.00002296,
+    "eth": 0.00074083,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 1.009465,
+    "eth": 32.573141,
+    "usd": 52852
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.436351,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/ORCA_USDC",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 1.201,
+   "volume": 35298.075,
+   "cost_to_move_up_usd": 1103.2147387226955,
+   "cost_to_move_down_usd": 1557.735371825442,
+   "converted_last": {
+    "btc": 0.00002291,
+    "eth": 0.00073935,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.80878799,
+    "eth": 26.097758,
+    "usd": 42345
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.4971,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/orca_usdt",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Bitget",
+    "identifier": "bitget",
+    "has_trading_incentive": false
+   },
+   "last": 1.209,
+   "volume": 33147.36,
+   "cost_to_move_up_usd": 21886.47964118727,
+   "cost_to_move_down_usd": 16334.11560809162,
+   "converted_last": {
+    "btc": 0.00002307,
+    "eth": 0.00074428,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 0.76456763,
+    "eth": 24.670867,
+    "usd": 40030
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.249377,
+   "timestamp": "2026-12-03T20:15:31+00:00",
+   "last_traded_at": "2026-12-03T20:15:31+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitget.com/spot/ORCAUSDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "BingX",
+    "identifier": "bingx",
+    "has_trading_incentive": false
+   },
+   "last": 1.203,
+   "volume": 33042.52,
+   "cost_to_move_up_usd": 19086.778350726694,
+   "cost_to_move_down_usd": 19906.43587055608,
+   "converted_last": {
+    "btc": 0.00002295,
+    "eth": 0.00074058,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.75836704,
+    "eth": 24.470788,
+    "usd": 39705
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.41425,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bingx.com/en/spot/ORCAUSDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false
+   },
+   "last": 1.205,
+   "volume": 32612.94,
+   "cost_to_move_up_usd": 58082.51185568421,
+   "cost_to_move_down_usd": 57136.85235626837,
+   "converted_last": {
+    "btc": 0.00002299,
+    "eth": 0.00074182,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.74975205,
+    "eth": 24.192802,
+    "usd": 39254
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.3314,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/ORCA_USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.01767887934,
+   "volume": 31714.547384,
+   "cost_to_move_up_usd": 11862.574999338765,
+   "cost_to_move_down_usd": 11826.931980581894,
+   "converted_last": {
+    "btc": 0.00002244,
+    "eth": 0.00074058,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.71176139,
+    "eth": 23.487312,
+    "usd": 38110
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.603383,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "GroveX",
+    "identifier": "grovex",
+    "has_trading_incentive": false
+   },
+   "last": 1.1996,
+   "volume": 30328.34,
+   "cost_to_move_up_usd": 4257.557610053879,
+   "cost_to_move_down_usd": 4184.761354875687,
+   "converted_last": {
+    "btc": 0.00002289,
+    "eth": 0.00073849,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.69410594,
+    "eth": 22.397228,
+    "usd": 36341
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.215624,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.grovex.io/en_US/trade/ORCA_USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "TRY",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 60.387,
+   "volume": 29950.7,
+   "cost_to_move_up_usd": 11160.66079929538,
+   "cost_to_move_down_usd": 4211.392492461548,
+   "converted_last": {
+    "btc": 0.00002253,
+    "eth": 0.00073229,
+    "usd": 1.19
+   },
+   "converted_volume": {
+    "btc": 0.67487739,
+    "eth": 21.9325,
+    "usd": 35587
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.186842,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/ORCA_TRY",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "EUR",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 1.107,
+   "volume": 26214.83663445,
+   "cost_to_move_up_usd": 6305.966768714361,
+   "cost_to_move_down_usd": 17164.108599149375,
+   "converted_last": {
+    "btc": 0.00002273,
+    "eth": 0.00073862,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.59580219,
+    "eth": 19.362675,
+    "usd": 31417
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.2693,
+   "timestamp": "2026-12-03T20:12:14+00:00",
+   "last_traded_at": "2026-12-03T20:12:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/ORCA-EUR",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "EUR",
+   "market": {
+    "name": "Bit2Me",
+    "identifier": "bit2me",
+    "has_trading_incentive": false
+   },
+   "last": 1.107,
+   "volume": 25690.539901761,
+   "cost_to_move_up_usd": 6345.802604849616,
+   "cost_to_move_down_usd": 14800.889799726787,
+   "converted_last": {
+    "btc": 0.00002273,
+    "eth": 0.00073862,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.58388615,
+    "eth": 18.975421,
+    "usd": 30789
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.269542,
+   "timestamp": "2026-12-03T20:12:13+00:00",
+   "last_traded_at": "2026-12-03T20:12:13+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.bit2me.com/exchange/ORCA-EUR",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "IDR",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 22212,
+   "volume": 24635.89,
+   "cost_to_move_up_usd": 1836.3621712689433,
+   "cost_to_move_down_usd": 3806.178802020998,
+   "converted_last": {
+    "btc": 0.0000229,
+    "eth": 0.0007443,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 0.56422784,
+    "eth": 18.336555,
+    "usd": 29752
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.211378,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/orca-idr",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDC",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 1.2,
+   "volume": 24090.84,
+   "cost_to_move_up_usd": 9773.226408565535,
+   "cost_to_move_down_usd": 8399.985750541844,
+   "converted_last": {
+    "btc": 0.00002289,
+    "eth": 0.00073874,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.55153598,
+    "eth": 17.796818,
+    "usd": 28877
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.33195,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/ORCA_USDC",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 1.2009440532,
+   "volume": 23033.725913,
+   "cost_to_move_up_usd": 2197.820699101693,
+   "cost_to_move_down_usd": 2191.216992536577,
+   "converted_last": {
+    "btc": 0.00002291,
+    "eth": 0.00073932,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.52774926,
+    "eth": 17.029274,
+    "usd": 27631
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.606138,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 1.1964,
+   "volume": 22080.5758,
+   "cost_to_move_up_usd": 12418.151327183392,
+   "cost_to_move_down_usd": 12280.20145013532,
+   "converted_last": {
+    "btc": 0.00002283,
+    "eth": 0.00073652,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.50399643,
+    "eth": 16.262824,
+    "usd": 26388
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.257155,
+   "timestamp": "2026-12-03T20:11:28+00:00",
+   "last_traded_at": "2026-12-03T20:11:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/ORCA-USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 1.2082,
+   "volume": 20781.14,
+   "cost_to_move_up_usd": 11698.165515544038,
+   "cost_to_move_down_usd": 11250.740417196255,
+   "converted_last": {
+    "btc": 0.00002305,
+    "eth": 0.00074379,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 0.47901472,
+    "eth": 15.456721,
+    "usd": 25080
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.348606,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/ORCA_USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDC",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 1.1977,
+   "volume": 16369.048151,
+   "cost_to_move_up_usd": 289.4847862729243,
+   "cost_to_move_down_usd": 527.8127617666978,
+   "converted_last": {
+    "btc": 0.00002285,
+    "eth": 0.00073732,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.37403491,
+    "eth": 12.06926,
+    "usd": 19583.17
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.307599,
+   "timestamp": "2026-12-03T20:15:00+00:00",
+   "last_traded_at": "2026-12-03T20:15:00+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/ORCA-USDC",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Ourbit",
+    "identifier": "ourbit",
+    "has_trading_incentive": false
+   },
+   "last": 1.208,
+   "volume": 12352.07,
+   "cost_to_move_up_usd": 35258.51324961552,
+   "cost_to_move_down_usd": 34563.230409736294,
+   "converted_last": {
+    "btc": 0.00002305,
+    "eth": 0.00074366,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 0.2846737,
+    "eth": 9.185776,
+    "usd": 14904.53
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.082988,
+   "timestamp": "2026-12-03T20:17:19+00:00",
+   "last_traded_at": "2026-12-03T20:17:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.ourbit.com/exchange/ORCA_USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 1.202,
+   "volume": 10364.49376,
+   "cost_to_move_up_usd": 28453.210802198584,
+   "cost_to_move_down_usd": 19632.297331315734,
+   "converted_last": {
+    "btc": 0.00002293,
+    "eth": 0.00073997,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.23768032,
+    "eth": 7.669406,
+    "usd": 12444.12
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.166251,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/ORCA-USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.9355196123,
+   "volume": 9536.593702,
+   "cost_to_move_up_usd": 598.7709610706837,
+   "cost_to_move_down_usd": 596.9718572000905,
+   "converted_last": {
+    "btc": 0.00002278,
+    "eth": 0.00074042,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.21727172,
+    "eth": 7.061056,
+    "usd": 11457.03
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.617137,
+   "timestamp": "2026-12-03T20:17:19+00:00",
+   "last_traded_at": "2026-12-03T20:17:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=orcaektdk7lkz57vaayr9qensvepfiu6qemu1kektze&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USD",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 1.20063,
+   "volume": 8778.8,
+   "cost_to_move_up_usd": 5337.48963,
+   "cost_to_move_down_usd": 1870.913658,
+   "converted_last": {
+    "btc": 0.00002279,
+    "eth": 0.00074079,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.20010921,
+    "eth": 6.503248,
+    "usd": 10551.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.636474,
+   "timestamp": "2026-12-03T20:12:13+00:00",
+   "last_traded_at": "2026-12-03T20:12:13+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/ORCA_USD",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 1.2695,
+   "volume": 5173.5,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00002422,
+    "eth": 0.00078152,
+    "usd": 1.27
+   },
+   "converted_volume": {
+    "btc": 0.12530195,
+    "eth": 4.04321,
+    "usd": 6560.38
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 5.291398,
+   "timestamp": "2026-12-03T20:16:05+00:00",
+   "last_traded_at": "2026-12-03T20:16:05+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/ORCA_USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Bitlo",
+    "identifier": "bitlo",
+    "has_trading_incentive": false
+   },
+   "last": 1.204,
+   "volume": 3860.461,
+   "cost_to_move_up_usd": 13085.561647181043,
+   "cost_to_move_down_usd": 6186.510930998095,
+   "converted_last": {
+    "btc": 0.00002297,
+    "eth": 0.0007412,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.08867605,
+    "eth": 2.861375,
+    "usd": 4642.77
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.566364,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitlo.com/kolay-alis-satis/ORCA-USDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "MSOLZYCXHDYGDZU16G5QSH3I5K3Z3KZK7YTFQCJM7SO",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.01246100306,
+   "volume": 2308.162248,
+   "cost_to_move_up_usd": 1050.4562747935288,
+   "cost_to_move_down_usd": 1047.3000095890666,
+   "converted_last": {
+    "btc": 0.00002251,
+    "eth": 0.00074287,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 0.05196155,
+    "eth": 1.714672,
+    "usd": 2782.17
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.610289,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "msol",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.935736626,
+   "volume": 2274.272152,
+   "cost_to_move_up_usd": 240.18623863869652,
+   "cost_to_move_down_usd": 239.4645603682183,
+   "converted_last": {
+    "btc": 0.00002279,
+    "eth": 0.00074059,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.05182664,
+    "eth": 1.6843,
+    "usd": 2732.89
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.633238,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "ES9VMFRZACERMJFRF4H2FYD4KCONKY11MCCE8BENWNYB",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 1.2088452194,
+   "volume": 2113.437877,
+   "cost_to_move_up_usd": 363.71413055243374,
+   "cost_to_move_down_usd": 362.6212928187931,
+   "converted_last": {
+    "btc": 0.00002306,
+    "eth": 0.00074418,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 0.04874172,
+    "eth": 1.572785,
+    "usd": 2551.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.624792,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "THB",
+   "market": {
+    "name": "Bitkub",
+    "identifier": "bitkub",
+    "has_trading_incentive": false
+   },
+   "last": 40.53,
+   "volume": 2048.62015077,
+   "cost_to_move_up_usd": 1170.5475193704947,
+   "cost_to_move_down_usd": 2298.3784809244485,
+   "converted_last": {
+    "btc": 0.00002275,
+    "eth": 0.00073946,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.04661357,
+    "eth": 1.514871,
+    "usd": 2457.98
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.144666,
+   "timestamp": "2026-12-03T19:12:53+00:00",
+   "last_traded_at": "2026-12-03T19:12:53+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitkub.com/th/market/ORCA_THB",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Hadron",
+    "identifier": "hadron",
+    "has_trading_incentive": false
+   },
+   "last": 1.2065336068,
+   "volume": 1871.001065,
+   "cost_to_move_up_usd": 39.132600318470836,
+   "cost_to_move_down_usd": 39.01502011288865,
+   "converted_last": {
+    "btc": 0.00002302,
+    "eth": 0.00074276,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 0.04306794,
+    "eth": 1.389705,
+    "usd": 2254.89
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.745378,
+   "timestamp": "2026-12-03T20:17:19+00:00",
+   "last_traded_at": "2026-12-03T20:17:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.01770899299,
+   "volume": 1324.53415,
+   "cost_to_move_up_usd": 92.44043172340436,
+   "cost_to_move_down_usd": 92.16267954548395,
+   "converted_last": {
+    "btc": 0.00002244,
+    "eth": 0.00074058,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.02972618,
+    "eth": 0.98092986,
+    "usd": 1591.62
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.699842,
+   "timestamp": "2026-12-03T20:13:52+00:00",
+   "last_traded_at": "2026-12-03T20:13:52+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=orcaektdk7lkz57vaayr9qensvepfiu6qemu1kektze&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.01769561937,
+   "volume": 1025.7172,
+   "cost_to_move_up_usd": 572.2990184343386,
+   "cost_to_move_down_usd": 570.5794537825045,
+   "converted_last": {
+    "btc": 0.00002244,
+    "eth": 0.00074058,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.02301991,
+    "eth": 0.75963057,
+    "usd": 1232.55
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.615002,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "TokoCrypto",
+    "identifier": "toko_crypto",
+    "has_trading_incentive": false
+   },
+   "last": 1.202,
+   "volume": 937.85,
+   "cost_to_move_up_usd": 26606.346585780815,
+   "cost_to_move_down_usd": 27769.516031797328,
+   "converted_last": {
+    "btc": 0.00002293,
+    "eth": 0.00073997,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.02150693,
+    "eth": 0.6939801,
+    "usd": 1126.03
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.082988,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.tokocrypto.com/trade/ORCAUSDT",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "TRY",
+   "market": {
+    "name": "Bitlo",
+    "identifier": "bitlo",
+    "has_trading_incentive": false
+   },
+   "last": 61.36,
+   "volume": 785.435,
+   "cost_to_move_up_usd": 10490.538363309108,
+   "cost_to_move_down_usd": 5401.57605976666,
+   "converted_last": {
+    "btc": 0.0000229,
+    "eth": 0.00074409,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 0.01798333,
+    "eth": 0.58443107,
+    "usd": 948.28
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.696833,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitlo.com/kolay-alis-satis/ORCA-TRY",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.1882559701,
+   "volume": 1022.742629,
+   "cost_to_move_up_usd": 95.3657676060016,
+   "cost_to_move_down_usd": 95.07922578487646,
+   "converted_last": {
+    "btc": 0.00002244,
+    "eth": 0.00074058,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00432107,
+    "eth": 0.14259028,
+    "usd": 231.36
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.656794,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "orca",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "ORCA",
+   "target": "USDT",
+   "market": {
+    "name": "Mudrex",
+    "identifier": "mudrex",
+    "has_trading_incentive": false
+   },
+   "last": 1.202,
+   "volume": 168.06156405990018,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.00002293,
+    "eth": 0.00073997,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00385402,
+    "eth": 0.12436038,
+    "usd": 201.78
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://mudrex.com/trading-volume-mudrex",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 1.2060297739,
+   "volume": 157.130363,
+   "cost_to_move_up_usd": 39.60657672339792,
+   "cost_to_move_down_usd": 39.48757237930516,
+   "converted_last": {
+    "btc": 0.00002301,
+    "eth": 0.00074245,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00361542,
+    "eth": 0.11666143,
+    "usd": 189.29
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.791774,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.9365242252,
+   "volume": 81.785484,
+   "cost_to_move_up_usd": 29.616016951595746,
+   "cost_to_move_down_usd": 29.527030854751818,
+   "converted_last": {
+    "btc": 0.00002281,
+    "eth": 0.00074121,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00186532,
+    "eth": 0.06062039,
+    "usd": 98.36
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.876902,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "J3FNBOPV9VLTPI2LJ1S4NFRAWOEDQ47SY3E4ZFRVBAGS",
+   "target": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "market": {
+    "name": "Meteora DAMM V2",
+    "identifier": "meteora-damm-v2",
+    "has_trading_incentive": false
+   },
+   "last": 0.00001558150038,
+   "volume": 4979546.54074917,
+   "cost_to_move_up_usd": 38.2914356961014,
+   "cost_to_move_down_usd": 38.17638290521749,
+   "converted_last": {
+    "btc": 0.00002244,
+    "eth": 0.00074058,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00174131,
+    "eth": 0.05746109,
+    "usd": 93.23
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.81573,
+   "timestamp": "2026-12-03T20:15:30+00:00",
+   "last_traded_at": "2026-12-03T20:15:30+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://jup.ag/swap/j3fnbopv9vltpi2lj1s4nfrawoedq47sy3e4zfrvbags-orcaektdk7lkz57vaayr9qensvepfiu6qemu1kektze",
+   "token_info_url": null,
+   "coin_id": "chinchilla-haton",
+   "target_coin_id": "orca",
+   "coin_mcap_usd": 18555.717838190805
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 1.2060898626,
+   "volume": 70.135267,
+   "cost_to_move_up_usd": 41.90273340960831,
+   "cost_to_move_down_usd": 41.77682989262603,
+   "converted_last": {
+    "btc": 0.00002301,
+    "eth": 0.00074249,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00161383,
+    "eth": 0.05207452,
+    "usd": 84.49
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.816335,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.9359394548,
+   "volume": 51.44133,
+   "cost_to_move_up_usd": 124.7389351225168,
+   "cost_to_move_down_usd": 124.36413688482122,
+   "converted_last": {
+    "btc": 0.00002279,
+    "eth": 0.00074075,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00117251,
+    "eth": 0.03810513,
+    "usd": 61.83
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.640914,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.01770173269,
+   "volume": 44.929561,
+   "cost_to_move_up_usd": 43.820440848535824,
+   "cost_to_move_down_usd": 43.688775270431094,
+   "converted_last": {
+    "btc": 0.00002244,
+    "eth": 0.00074058,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00100834,
+    "eth": 0.03327415,
+    "usd": 53.99
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.786687,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "target": "BQVHWPWUDGMIK5GBTCIFFOZADPE2OZTH5BXCDRGBDT52",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 10.596552096,
+   "volume": 25.894414,
+   "cost_to_move_up_usd": 38.462048423460885,
+   "cost_to_move_down_usd": 38.34648299913594,
+   "converted_last": {
+    "btc": 0.00002294,
+    "eth": 0.00074412,
+    "usd": 1.21
+   },
+   "converted_volume": {
+    "btc": 0.00059405,
+    "eth": 0.01926851,
+    "usd": 31.26
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.813687,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=BqVHWpwUDgMik5gbTciFfozadpE2oZth5bxCDrgbDt52&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "only-possible-on-solana",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USD",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 1.20224,
+   "volume": 19.17,
+   "cost_to_move_up_usd": 101174.18509860226,
+   "cost_to_move_down_usd": 133942.77439939187,
+   "converted_last": {
+    "btc": 0.00002283,
+    "eth": 0.00074178,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00043756,
+    "eth": 0.01421999,
+    "usd": 23.07
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.363715,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/ORCA-USD",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "USDC",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 1.20291,
+   "volume": 14.058,
+   "cost_to_move_up_usd": 96599.05490002608,
+   "cost_to_move_down_usd": 8522.00092488361,
+   "converted_last": {
+    "btc": 0.00002295,
+    "eth": 0.00074053,
+    "usd": 1.2
+   },
+   "converted_volume": {
+    "btc": 0.00032262,
+    "eth": 0.01041036,
+    "usd": 16.89
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.751443,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/ORCA-USDC",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 73196422.53372726
+  },
+  {
+   "base": "ORCA",
+   "target": "KRW",
+   "market": {
+    "name": "Coinone",
+    "identifier": "coinone",
+    "has_trading_incentive": false
+   },
+   "last": 1607,
+   "volume": 8.3798146,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00002312,
+    "eth": 0.00075146,
+    "usd": 1.22
+   },
+   "converted_volume": {
+    "btc": 0.00019377,
+    "eth": 0.00629711,
+    "usd": 10.22
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 40.17607,
+   "timestamp": "2026-12-03T13:54:18+00:00",
+   "last_traded_at": "2026-12-03T13:54:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://coinone.co.kr/exchange/trade/orca/krw",
+   "token_info_url": null,
+   "coin_id": "orca",
+   "coin_mcap_usd": 73196422.53372726
+  }
+ ]
+}

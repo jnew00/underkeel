@@ -1,0 +1,913 @@
+{
+ "name": "Pyth Network",
+ "tickers": [
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.0006568564474,
+   "volume": 20534.147968,
+   "cost_to_move_up_usd": 82.68079428488296,
+   "cost_to_move_down_usd": 82.43236651083784,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.01741043,
+    "eth": 0.56581692,
+    "usd": 918.08
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.779966,
+   "timestamp": "2026-12-03T20:09:21+00:00",
+   "last_traded_at": "2026-12-03T20:09:21+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=hz1jovnivvgrgniiyveozevgz58xau3rkwx8eacqbct3&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.0006568868619,
+   "volume": 19391.66741,
+   "cost_to_move_up_usd": 40.00835654542079,
+   "cost_to_move_down_usd": 39.88814498908842,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.01644175,
+    "eth": 0.53433596,
+    "usd": 867
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.890317,
+   "timestamp": "2026-12-03T20:09:21+00:00",
+   "last_traded_at": "2026-12-03T20:09:21+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=hz1jovnivvgrgniiyveozevgz58xau3rkwx8eacqbct3&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.04475373774,
+   "volume": 18771.39992,
+   "cost_to_move_up_usd": 57.123161805729296,
+   "cost_to_move_down_usd": 56.951526058194986,
+   "converted_last": {
+    "btc": 8.53827e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470344
+   },
+   "converted_volume": {
+    "btc": 0.01602753,
+    "eth": 0.51717216,
+    "usd": 839.15
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.733194,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "6GMAFSYS4GK3FDAO5FZZYSQPPZAWSA4RUJHACPMPUNGX",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 1.299337825,
+   "volume": 11898.601556525,
+   "cost_to_move_up_usd": 20.345597329670515,
+   "cost_to_move_down_usd": 20.28446570291312,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.01310843,
+    "eth": 0.4260075,
+    "usd": 691.23
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.000181,
+   "timestamp": "2026-12-03T16:01:53+00:00",
+   "last_traded_at": "2026-12-03T16:01:53+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx ",
+   "token_info_url": null,
+   "coin_id": "stonk-3",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 45128464.30263953
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0006595992197,
+   "volume": 13850.799625,
+   "cost_to_move_up_usd": 36.02936905426129,
+   "cost_to_move_down_usd": 35.92111300723349,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.01174377,
+    "eth": 0.38165776,
+    "usd": 619.26
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.76519,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 ",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "BSO13R4TKIE4KUML71LSHTPPL2EUBYLFX6H9HP3PIY1",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0004949525427,
+   "volume": 11891.194877,
+   "cost_to_move_up_usd": 116.49482605897269,
+   "cost_to_move_down_usd": 116.14479857585629,
+   "converted_last": {
+    "btc": 8.50785e-7,
+    "eth": 0.0000276,
+    "usd": 0.04477632
+   },
+   "converted_volume": {
+    "btc": 0.01011685,
+    "eth": 0.3281493,
+    "usd": 532.44
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.673581,
+   "timestamp": "2026-12-03T20:09:17+00:00",
+   "last_traded_at": "2026-12-03T20:09:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "blazestake-staked-sol",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Mudrex",
+    "identifier": "mudrex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04501,
+   "volume": 11344.590091090868,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 8.58716e-7,
+    "eth": 0.00002771,
+    "usd": 0.04495941
+   },
+   "converted_volume": {
+    "btc": 0.00974178,
+    "eth": 0.31434531,
+    "usd": 510.05
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:17:14+00:00",
+   "last_traded_at": "2026-12-03T20:17:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://mudrex.com/trading-volume-mudrex",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "IDR",
+   "market": {
+    "name": "Indodax",
+    "identifier": "indodax",
+    "has_trading_incentive": false
+   },
+   "last": 830,
+   "volume": 10865.02385954,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 8.55809e-7,
+    "eth": 0.00002781,
+    "usd": 0.04512761
+   },
+   "converted_volume": {
+    "btc": 0.00929838,
+    "eth": 0.30218341,
+    "usd": 490.31
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:11:27+00:00",
+   "last_traded_at": "2026-12-03T20:11:27+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://indodax.com/market/pythidr",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 22.26453294,
+   "volume": 373.464304,
+   "cost_to_move_up_usd": 26.060637182809185,
+   "cost_to_move_down_usd": 25.982333797585095,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.0070501,
+    "eth": 0.22911944,
+    "usd": 371.76
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.901664,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v ",
+   "token_info_url": null,
+   "coin_id": "usd-coin",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 68433628587.48962
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.000658219284,
+   "volume": 7762.038922,
+   "cost_to_move_up_usd": 82.78409763202689,
+   "cost_to_move_down_usd": 82.53535946642343,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00658125,
+    "eth": 0.21388241,
+    "usd": 347.04
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.694971,
+   "timestamp": "2026-12-03T19:58:28+00:00",
+   "last_traded_at": "2026-12-03T19:58:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "POLISWXNNRWC6OBU1VHIUKQZFJGL4XDSU4G9QJZ9QVK",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.1566779064,
+   "volume": 48348.53103992,
+   "cost_to_move_up_usd": 43.28295688978688,
+   "cost_to_move_down_usd": 43.15290626887519,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00642279,
+    "eth": 0.2087326,
+    "usd": 338.68
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.787801,
+   "timestamp": "2026-12-03T20:15:31+00:00",
+   "last_traded_at": "2026-12-03T20:15:31+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=poliswxnnrwc6obu1vhiukqzfjgl4xdsu4g9qjz9qvk&outputCurrency=hz1jovnivvgrgniiyveozevgz58xau3rkwx8eacqbct3",
+   "token_info_url": null,
+   "coin_id": "star-atlas-dao",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 1960773.2991540632
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.0006571416972,
+   "volume": 5262.316375,
+   "cost_to_move_up_usd": 47.27611245376552,
+   "cost_to_move_down_usd": 47.134063753290675,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.0044618,
+    "eth": 0.14500274,
+    "usd": 235.28
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.778248,
+   "timestamp": "2026-12-03T20:14:29+00:00",
+   "last_traded_at": "2026-12-03T20:14:29+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.000657481994,
+   "volume": 3909.914899,
+   "cost_to_move_up_usd": 57.128793323769976,
+   "cost_to_move_down_usd": 56.95714065543195,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00331513,
+    "eth": 0.10773741,
+    "usd": 174.81
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.727406,
+   "timestamp": "2026-12-03T20:07:42+00:00",
+   "last_traded_at": "2026-12-03T20:07:42+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 ",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 4.6709212826,
+   "volume": 552.627853543,
+   "cost_to_move_up_usd": 250.49301607313456,
+   "cost_to_move_down_usd": 249.74036942846783,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00218861,
+    "eth": 0.07112701,
+    "usd": 115.41
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.619696,
+   "timestamp": "2026-12-03T18:53:50+00:00",
+   "last_traded_at": "2026-12-03T18:53:50+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "BSO13R4TKIE4KUML71LSHTPPL2EUBYLFX6H9HP3PIY1",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 2017.9327804872,
+   "volume": 0.863111737,
+   "cost_to_move_up_usd": 61.60861075351336,
+   "cost_to_move_down_usd": 61.42349775158969,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00147675,
+    "eth": 0.04799245,
+    "usd": 77.87
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.874426,
+   "timestamp": "2026-12-03T20:06:16+00:00",
+   "last_traded_at": "2026-12-03T20:06:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1 ",
+   "token_info_url": null,
+   "coin_id": "blazestake-staked-sol",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 59632106.4455463
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.0006569949274,
+   "volume": 1552.631434,
+   "cost_to_move_up_usd": 87.41086819089183,
+   "cost_to_move_down_usd": 87.1482281473384,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00131644,
+    "eth": 0.04278264,
+    "usd": 69.42
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.698304,
+   "timestamp": "2026-12-03T20:09:21+00:00",
+   "last_traded_at": "2026-12-03T20:09:21+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "KRW",
+   "market": {
+    "name": "Digital X",
+    "identifier": "korbit",
+    "has_trading_incentive": false
+   },
+   "last": 62.17,
+   "volume": 1109.65341457,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 8.94558e-7,
+    "eth": 0.00002907,
+    "usd": 0.04717091
+   },
+   "converted_volume": {
+    "btc": 0.00099265,
+    "eth": 0.03225962,
+    "usd": 52.34
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 5.83621,
+   "timestamp": "2026-12-03T18:12:47+00:00",
+   "last_traded_at": "2026-12-03T18:12:47+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://lightning.korbit.co.kr/trade/?market=pyth-krw",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.000657473308,
+   "volume": 970.456449,
+   "cost_to_move_up_usd": 37.59061765176412,
+   "cost_to_move_down_usd": 37.47767058166181,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00082283,
+    "eth": 0.02674086,
+    "usd": 43.39
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.8139,
+   "timestamp": "2026-12-03T20:07:42+00:00",
+   "last_traded_at": "2026-12-03T20:07:42+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 ",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "BQVHWPWUDGMIK5GBTCIFFOZADPE2OZTH5BXCDRGBDT52",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 2.5532916684,
+   "volume": 335.998518426,
+   "cost_to_move_up_usd": 21.930972979527215,
+   "cost_to_move_down_usd": 21.865077836077393,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.0007274,
+    "eth": 0.02363943,
+    "usd": 38.36
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.975685,
+   "timestamp": "2026-12-03T20:08:47+00:00",
+   "last_traded_at": "2026-12-03T20:08:47+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=BqVHWpwUDgMik5gbTciFfozadpE2oZth5bxCDrgbDt52 ",
+   "token_info_url": null,
+   "coin_id": "only-possible-on-solana",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 88301.5611054341
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 5.0686487171,
+   "volume": 152.788171,
+   "cost_to_move_up_usd": 25.06447641178661,
+   "cost_to_move_down_usd": 24.98916615217382,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00065662,
+    "eth": 0.02133935,
+    "usd": 34.62
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.957385,
+   "timestamp": "2026-12-03T20:07:42+00:00",
+   "last_traded_at": "2026-12-03T20:07:42+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0006575984936,
+   "volume": 646.777599,
+   "cost_to_move_up_usd": 36.38483079398798,
+   "cost_to_move_down_usd": 36.27550670486501,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00054839,
+    "eth": 0.01782191,
+    "usd": 28.92
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.720369,
+   "timestamp": "2026-12-03T19:56:03+00:00",
+   "last_traded_at": "2026-12-03T19:56:03+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "JTOJTOMEPA8BEP8AUQC6EXT5FRIJWFFMWQX2V2F9MCL",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 4.672310416,
+   "volume": 121.269328437,
+   "cost_to_move_up_usd": 28.12418027470983,
+   "cost_to_move_down_usd": 28.039676641636152,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.00048041,
+    "eth": 0.01561284,
+    "usd": 25.33
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.886556,
+   "timestamp": "2026-12-03T19:07:57+00:00",
+   "last_traded_at": "2026-12-03T19:07:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
+   "token_info_url": null,
+   "coin_id": "jito-governance-token",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 115469809.98775335
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "WOO X",
+    "identifier": "wootrade",
+    "has_trading_incentive": false
+   },
+   "last": 0.04472,
+   "volume": 493.4,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 8.53184e-7,
+    "eth": 0.00002753,
+    "usd": 0.04466974
+   },
+   "converted_volume": {
+    "btc": 0.00042096,
+    "eth": 0.01358345,
+    "usd": 22.04
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 70.892857,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://woox.io/en/trade/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.044771,
+   "volume": 412.72,
+   "cost_to_move_up_usd": 92791.1570261419,
+   "cost_to_move_down_usd": 40333.588723951296,
+   "converted_last": {
+    "btc": 8.54157e-7,
+    "eth": 0.00002756,
+    "usd": 0.04472068
+   },
+   "converted_volume": {
+    "btc": 0.00035253,
+    "eth": 0.01137526,
+    "usd": 18.46
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.227521,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.044734,
+   "volume": 412.72,
+   "cost_to_move_up_usd": 76589.10863353308,
+   "cost_to_move_down_usd": 12290.3662932641,
+   "converted_last": {
+    "btc": 8.53451e-7,
+    "eth": 0.00002754,
+    "usd": 0.04468372
+   },
+   "converted_volume": {
+    "btc": 0.00035224,
+    "eth": 0.01136586,
+    "usd": 18.44
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.285753,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/PYTH-USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "WazirX",
+    "identifier": "wazirx",
+    "has_trading_incentive": false
+   },
+   "last": 0.0457,
+   "volume": 146,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 8.7188e-7,
+    "eth": 0.00002813,
+    "usd": 0.04564863
+   },
+   "converted_volume": {
+    "btc": 0.00012729,
+    "eth": 0.00410751,
+    "usd": 6.66
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.947368,
+   "timestamp": "2026-12-03T18:55:45+00:00",
+   "last_traded_at": "2026-12-03T18:55:45+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  }
+ ]
+}

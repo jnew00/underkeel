@@ -1,0 +1,1954 @@
+{
+ "name": "Kamino",
+ "tickers": [
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.02177023196,
+   "volume": 196285984.734777,
+   "cost_to_move_up_usd": 27149.657360867433,
+   "cost_to_move_down_usd": 27068.081838975268,
+   "converted_last": {
+    "btc": 4.15332e-7,
+    "eth": 0.0000134,
+    "usd": 0.02174557
+   },
+   "converted_volume": {
+    "btc": 81.524,
+    "eth": 2630,
+    "usd": 4268350
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.602887,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.02179,
+   "volume": 38162310,
+   "cost_to_move_up_usd": 15842.164505682991,
+   "cost_to_move_down_usd": 17807.76496671844,
+   "converted_last": {
+    "btc": 4.1571e-7,
+    "eth": 0.00001341,
+    "usd": 0.02176531
+   },
+   "converted_volume": {
+    "btc": 15.864438,
+    "eth": 511.708,
+    "usd": 830615
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.229463,
+   "timestamp": "2026-12-03T20:17:01+00:00",
+   "last_traded_at": "2026-12-03T20:17:01+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.02176,
+   "volume": 25687602,
+   "cost_to_move_up_usd": 101136.7369379027,
+   "cost_to_move_down_usd": 103890.00935965579,
+   "converted_last": {
+    "btc": 4.15137e-7,
+    "eth": 0.00001339,
+    "usd": 0.02173535
+   },
+   "converted_volume": {
+    "btc": 10.66388,
+    "eth": 343.964,
+    "usd": 558329
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.183908,
+   "timestamp": "2026-12-03T20:16:59+00:00",
+   "last_traded_at": "2026-12-03T20:16:59+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "BTCC",
+    "identifier": "btcc",
+    "has_trading_incentive": false
+   },
+   "last": 0.02173,
+   "volume": 12843294,
+   "cost_to_move_up_usd": 1564597.8893627292,
+   "cost_to_move_down_usd": 1616763.9918599194,
+   "converted_last": {
+    "btc": 4.14565e-7,
+    "eth": 0.00001337,
+    "usd": 0.02170538
+   },
+   "converted_volume": {
+    "btc": 5.324379,
+    "eth": 171.738,
+    "usd": 278769
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.091827,
+   "timestamp": "2026-12-03T20:16:30+00:00",
+   "last_traded_at": "2026-12-03T20:16:30+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btcc.com/en-US/spot/KMNOUSDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.02267320041,
+   "volume": 8422604.407053,
+   "cost_to_move_up_usd": 16014.631566856393,
+   "cost_to_move_down_usd": 15966.513024857406,
+   "converted_last": {
+    "btc": 3.74423e-7,
+    "eth": 0.00001395,
+    "usd": 0.02265083
+   },
+   "converted_volume": {
+    "btc": 3.153616,
+    "eth": 117.531,
+    "usd": 190779
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 56.776666,
+   "timestamp": "2026-11-30T23:27:02+00:00",
+   "last_traded_at": "2026-11-30T23:27:02+00:00",
+   "last_fetch_at": "2026-12-01T07:27:00+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://raydium.io/swap?inputCurrency=kmno3njsbxfcpjtvhzcxlw7rmtwtt4gvfe7suubo9ss&outputCurrency=epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Poloniex",
+    "identifier": "poloniex",
+    "has_trading_incentive": false
+   },
+   "last": 0.0218,
+   "volume": 8653219.406,
+   "cost_to_move_up_usd": 8.199901931150398,
+   "cost_to_move_down_usd": 10.327789277620692,
+   "converted_last": {
+    "btc": 4.159e-7,
+    "eth": 0.00001341,
+    "usd": 0.0217753
+   },
+   "converted_volume": {
+    "btc": 3.598877,
+    "eth": 116.082,
+    "usd": 188426
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.369004,
+   "timestamp": "2026-12-03T20:16:25+00:00",
+   "last_traded_at": "2026-12-03T20:16:25+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://poloniex.com/trade/KMNO_USDT/?type=spot",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "EUR",
+   "market": {
+    "name": "Bitvavo",
+    "identifier": "bitvavo",
+    "has_trading_incentive": false
+   },
+   "last": 0.019981,
+   "volume": 7619007.32431096,
+   "cost_to_move_up_usd": 21849.46102893944,
+   "cost_to_move_down_usd": 31076.756640255295,
+   "converted_last": {
+    "btc": 4.08982e-7,
+    "eth": 0.00001333,
+    "usd": 0.02163187
+   },
+   "converted_volume": {
+    "btc": 3.116036,
+    "eth": 101.535,
+    "usd": 164813
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.169373,
+   "timestamp": "2026-12-03T20:13:22+00:00",
+   "last_traded_at": "2026-12-03T20:13:22+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://account.bitvavo.com/markets/KMNO-EUR",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "BloFin",
+    "identifier": "blofin_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.02175,
+   "volume": 6268424.76,
+   "cost_to_move_up_usd": 69783.17469424578,
+   "cost_to_move_down_usd": 33771.90512291985,
+   "converted_last": {
+    "btc": 4.14946e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 2.601061,
+    "eth": 83.897,
+    "usd": 136184
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.137741,
+   "timestamp": "2026-12-03T20:16:58+00:00",
+   "last_traded_at": "2026-12-03T20:16:58+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://blofin.com/spot/KMNO-USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Toobit",
+    "identifier": "toobit",
+    "has_trading_incentive": false
+   },
+   "last": 0.02175,
+   "volume": 6263642,
+   "cost_to_move_up_usd": 60494.508071141965,
+   "cost_to_move_down_usd": 69849.37374389838,
+   "converted_last": {
+    "btc": 4.14946e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 2.599076,
+    "eth": 83.833,
+    "usd": 136080
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.092081,
+   "timestamp": "2026-12-03T20:17:01+00:00",
+   "last_traded_at": "2026-12-03T20:17:01+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.toobit.com/en-US/spot/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.02176,
+   "volume": 6055387.4,
+   "cost_to_move_up_usd": 56960.17287507136,
+   "cost_to_move_down_usd": 60379.10246638961,
+   "converted_last": {
+    "btc": 4.15137e-7,
+    "eth": 0.00001339,
+    "usd": 0.02173535
+   },
+   "converted_volume": {
+    "btc": 2.513817,
+    "eth": 81.083,
+    "usd": 131616
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.275862,
+   "timestamp": "2026-12-03T20:14:27+00:00",
+   "last_traded_at": "2026-12-03T20:14:27+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/KMNO/USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.021528,
+   "volume": 5812376,
+   "cost_to_move_up_usd": 52308.703082312095,
+   "cost_to_move_down_usd": 50298.6733628003,
+   "converted_last": {
+    "btc": 4.10711e-7,
+    "eth": 0.00001325,
+    "usd": 0.02150361
+   },
+   "converted_volume": {
+    "btc": 2.387208,
+    "eth": 76.999,
+    "usd": 124987
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.707916,
+   "timestamp": "2026-12-03T20:11:28+00:00",
+   "last_traded_at": "2026-12-03T20:11:28+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/KMNO-USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDC",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.02166,
+   "volume": 5553864,
+   "cost_to_move_up_usd": 76899.49021252716,
+   "cost_to_move_down_usd": 76386.75795354538,
+   "converted_last": {
+    "btc": 4.13229e-7,
+    "eth": 0.00001333,
+    "usd": 0.02163546
+   },
+   "converted_volume": {
+    "btc": 2.29502,
+    "eth": 74.026,
+    "usd": 120160
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.413793,
+   "timestamp": "2026-12-03T20:15:59+00:00",
+   "last_traded_at": "2026-12-03T20:15:59+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/KMNO_USDC",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.02174,
+   "volume": 5360189.08,
+   "cost_to_move_up_usd": 474.9594982652551,
+   "cost_to_move_down_usd": 635.5717998254825,
+   "converted_last": {
+    "btc": 4.14756e-7,
+    "eth": 0.00001338,
+    "usd": 0.02171537
+   },
+   "converted_volume": {
+    "btc": 2.223169,
+    "eth": 71.708,
+    "usd": 116398
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.140252,
+   "timestamp": "2026-12-03T20:16:59+00:00",
+   "last_traded_at": "2026-12-03T20:16:59+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "J1TOSO1UCK3RLMJORHTTRVWY9HJ7X8V9YYAC6Y7KGCPN",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0002433808803,
+   "volume": 4958241.037067,
+   "cost_to_move_up_usd": 2459.165558152153,
+   "cost_to_move_down_usd": 2451.776598830897,
+   "converted_last": {
+    "btc": 4.14172e-7,
+    "eth": 0.00001339,
+    "usd": 0.02173112
+   },
+   "converted_volume": {
+    "btc": 2.053565,
+    "eth": 66.379,
+    "usd": 107748
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.605086,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "jito-staked-sol",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0003187066975,
+   "volume": 4902958.542307,
+   "cost_to_move_up_usd": 490.23058101639066,
+   "cost_to_move_down_usd": 488.757604213687,
+   "converted_last": {
+    "btc": 4.0576e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 1.989426,
+    "eth": 65.622,
+    "usd": 106519
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.741556,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02179,
+   "volume": 4524102.2,
+   "cost_to_move_up_usd": 85159.84290749842,
+   "cost_to_move_down_usd": 86867.15386972637,
+   "converted_last": {
+    "btc": 4.1571e-7,
+    "eth": 0.00001341,
+    "usd": 0.02176531
+   },
+   "converted_volume": {
+    "btc": 1.880713,
+    "eth": 60.662,
+    "usd": 98468
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.183908,
+   "timestamp": "2026-12-03T20:11:27+00:00",
+   "last_traded_at": "2026-12-03T20:11:27+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/kmno-usdt",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USD",
+   "market": {
+    "name": "Coinbase Exchange",
+    "identifier": "gdax",
+    "has_trading_incentive": false
+   },
+   "last": 0.02167,
+   "volume": 3873103.2,
+   "cost_to_move_up_usd": 87478.21347700001,
+   "cost_to_move_down_usd": 92950.744554,
+   "converted_last": {
+    "btc": 4.10167e-7,
+    "eth": 0.00001337,
+    "usd": 0.02169458
+   },
+   "converted_volume": {
+    "btc": 1.588621,
+    "eth": 51.765,
+    "usd": 84025
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.414365,
+   "timestamp": "2026-12-03T20:15:59+00:00",
+   "last_traded_at": "2026-12-03T20:15:59+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinbase.com/advanced-trade/spot/KMNO-USD",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Bitunix",
+    "identifier": "bitunix",
+    "has_trading_incentive": false
+   },
+   "last": 0.02174,
+   "volume": 3373009.28,
+   "cost_to_move_up_usd": 103242.85632538461,
+   "cost_to_move_down_usd": 107025.23304982414,
+   "converted_last": {
+    "btc": 4.14756e-7,
+    "eth": 0.00001338,
+    "usd": 0.02171537
+   },
+   "converted_volume": {
+    "btc": 1.398975,
+    "eth": 45.123945,
+    "usd": 73246
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.045956,
+   "timestamp": "2026-12-03T20:17:00+00:00",
+   "last_traded_at": "2026-12-03T20:17:00+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitunix.com/spot-trade/KMNOUSDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDC",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.02171,
+   "volume": 3152585.86,
+   "cost_to_move_up_usd": 870.0109700698764,
+   "cost_to_move_down_usd": 1167.3597894754714,
+   "converted_last": {
+    "btc": 4.14183e-7,
+    "eth": 0.00001336,
+    "usd": 0.0216854
+   },
+   "converted_volume": {
+    "btc": 1.305749,
+    "eth": 42.116932,
+    "usd": 68365
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.046838,
+   "timestamp": "2026-12-03T20:16:59+00:00",
+   "last_traded_at": "2026-12-03T20:16:59+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/KMNO_USDC",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "PointPay",
+    "identifier": "pointpay",
+    "has_trading_incentive": false
+   },
+   "last": 0.02176,
+   "volume": 3023707.94,
+   "cost_to_move_up_usd": 46007.707854504166,
+   "cost_to_move_down_usd": 17116.817198339766,
+   "converted_last": {
+    "btc": 4.15137e-7,
+    "eth": 0.00001339,
+    "usd": 0.02173535
+   },
+   "converted_volume": {
+    "btc": 1.255254,
+    "eth": 40.488223,
+    "usd": 65721
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.504819,
+   "timestamp": "2026-12-03T20:11:30+00:00",
+   "last_traded_at": "2026-12-03T20:11:30+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://exchange.pointpay.io/trade-classic/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.02169,
+   "volume": 2638621.94,
+   "cost_to_move_up_usd": 1163.7811440520766,
+   "cost_to_move_down_usd": 429.5725655525516,
+   "converted_last": {
+    "btc": 4.13802e-7,
+    "eth": 0.00001335,
+    "usd": 0.02166543
+   },
+   "converted_volume": {
+    "btc": 1.091866,
+    "eth": 35.218163,
+    "usd": 57167
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.975836,
+   "timestamp": "2026-12-03T20:16:58+00:00",
+   "last_traded_at": "2026-12-03T20:16:58+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Ourbit",
+    "identifier": "ourbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.02176,
+   "volume": 2563441.51,
+   "cost_to_move_up_usd": 60017.642930753726,
+   "cost_to_move_down_usd": 62451.419575175874,
+   "converted_last": {
+    "btc": 4.15137e-7,
+    "eth": 0.00001339,
+    "usd": 0.02173535
+   },
+   "converted_volume": {
+    "btc": 1.06418,
+    "eth": 34.325137,
+    "usd": 55717
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.046019,
+   "timestamp": "2026-12-03T20:16:04+00:00",
+   "last_traded_at": "2026-12-03T20:16:04+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.ourbit.com/exchange/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDC",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.0216,
+   "volume": 2512461.74,
+   "cost_to_move_up_usd": 1191.6723680644654,
+   "cost_to_move_down_usd": 25.192294606759702,
+   "converted_last": {
+    "btc": 4.12085e-7,
+    "eth": 0.00001329,
+    "usd": 0.02157553
+   },
+   "converted_volume": {
+    "btc": 1.035347,
+    "eth": 33.395134,
+    "usd": 54208
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.057471,
+   "timestamp": "2026-12-03T20:16:27+00:00",
+   "last_traded_at": "2026-12-03T20:16:27+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/KMNO_USDC",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "KRW",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 29.7,
+   "volume": 2207529.37445245,
+   "cost_to_move_up_usd": 35101.42760161689,
+   "cost_to_move_down_usd": 30275.085792790178,
+   "converted_last": {
+    "btc": 4.26053e-7,
+    "eth": 0.00001388,
+    "usd": 0.0225348
+   },
+   "converted_volume": {
+    "btc": 0.94052462,
+    "eth": 30.64662,
+    "usd": 49746
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.3367,
+   "timestamp": "2026-12-03T20:11:30+00:00",
+   "last_traded_at": "2026-12-03T20:11:30+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-KMNO",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USD",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.02171,
+   "volume": 2222085.29792,
+   "cost_to_move_up_usd": 56351.105126790004,
+   "cost_to_move_down_usd": 67409.54483926999,
+   "converted_last": {
+    "btc": 4.10925e-7,
+    "eth": 0.00001339,
+    "usd": 0.02173463
+   },
+   "converted_volume": {
+    "btc": 0.91310934,
+    "eth": 29.753304,
+    "usd": 48296
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.367985,
+   "timestamp": "2026-12-03T20:14:28+00:00",
+   "last_traded_at": "2026-12-03T20:14:28+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/KMNO-USD",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "BitKan",
+    "identifier": "bitkan",
+    "has_trading_incentive": false
+   },
+   "last": 0.02177,
+   "volume": 2170740,
+   "cost_to_move_up_usd": 9081.92585040283,
+   "cost_to_move_down_usd": 11678.190518162955,
+   "converted_last": {
+    "btc": 4.15328e-7,
+    "eth": 0.0000134,
+    "usd": 0.02174533
+   },
+   "converted_volume": {
+    "btc": 0.90156916,
+    "eth": 29.080122,
+    "usd": 47203
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.091996,
+   "timestamp": "2026-12-03T20:15:30+00:00",
+   "last_traded_at": "2026-12-03T20:15:30+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitkan.com/trade/KMNO-USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0003210009866,
+   "volume": 1778130.690031,
+   "cost_to_move_up_usd": 1077.1952922231096,
+   "cost_to_move_down_usd": 1073.9586853306212,
+   "converted_last": {
+    "btc": 4.0576e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 0.72149483,
+    "eth": 23.798683,
+    "usd": 38631
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.607538,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "BingX",
+    "identifier": "bingx",
+    "has_trading_incentive": false
+   },
+   "last": 0.02177,
+   "volume": 1566236.96,
+   "cost_to_move_up_usd": 85276.01613325873,
+   "cost_to_move_down_usd": 94037.63128246366,
+   "converted_last": {
+    "btc": 4.15328e-7,
+    "eth": 0.0000134,
+    "usd": 0.02174533
+   },
+   "converted_volume": {
+    "btc": 0.6505021,
+    "eth": 20.981951,
+    "usd": 34058
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.229885,
+   "timestamp": "2026-12-03T20:17:00+00:00",
+   "last_traded_at": "2026-12-03T20:17:00+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bingx.com/en/spot/KMNOUSDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02175,
+   "volume": 1481898.2,
+   "cost_to_move_up_usd": 85335.22984158996,
+   "cost_to_move_down_usd": 88579.62835300062,
+   "converted_last": {
+    "btc": 4.14946e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 0.61490842,
+    "eth": 19.833877,
+    "usd": 32195
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.275735,
+   "timestamp": "2026-12-03T20:16:57+00:00",
+   "last_traded_at": "2026-12-03T20:16:57+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.02139,
+   "volume": 1415061.29,
+   "cost_to_move_up_usd": 97109.76827977668,
+   "cost_to_move_down_usd": 85005.87588631934,
+   "converted_last": {
+    "btc": 4.08078e-7,
+    "eth": 0.00001316,
+    "usd": 0.02136576
+   },
+   "converted_volume": {
+    "btc": 0.57745593,
+    "eth": 18.625846,
+    "usd": 30234
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.183739,
+   "timestamp": "2026-12-03T20:01:10+00:00",
+   "last_traded_at": "2026-12-03T20:01:10+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "JUPSOLAHXQIZZTSFEWMTRRGPNYFM8F6SZDOSWBJX93V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0002645883605,
+   "volume": 1275733.0861,
+   "cost_to_move_up_usd": 1549.7380675388347,
+   "cost_to_move_down_usd": 1545.0816297070317,
+   "converted_last": {
+    "btc": 4.10778e-7,
+    "eth": 0.00001355,
+    "usd": 0.02199402
+   },
+   "converted_volume": {
+    "btc": 0.52404327,
+    "eth": 17.285695,
+    "usd": 28059
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.607178,
+   "timestamp": "2026-12-03T16:20:19+00:00",
+   "last_traded_at": "2026-12-03T16:20:19+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "jupiter-staked-sol",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "IDR",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 401.32,
+   "volume": 1231145.05,
+   "cost_to_move_up_usd": 213.1298836949796,
+   "cost_to_move_down_usd": 2306.8625557571063,
+   "converted_last": {
+    "btc": 4.12543e-7,
+    "eth": 0.00001344,
+    "usd": 0.02182021
+   },
+   "converted_volume": {
+    "btc": 0.50789988,
+    "eth": 16.549715,
+    "usd": 26864
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.032028,
+   "timestamp": "2026-12-03T20:17:02+00:00",
+   "last_traded_at": "2026-12-03T20:17:02+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/kmno-idr",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02176,
+   "volume": 797140.395221,
+   "cost_to_move_up_usd": 6916.675109477068,
+   "cost_to_move_down_usd": 4233.217919437264,
+   "converted_last": {
+    "btc": 4.15137e-7,
+    "eth": 0.00001339,
+    "usd": 0.02173535
+   },
+   "converted_volume": {
+    "btc": 0.33092267,
+    "eth": 10.673914,
+    "usd": 17326.12
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.275735,
+   "timestamp": "2026-12-03T20:17:03+00:00",
+   "last_traded_at": "2026-12-03T20:17:03+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/KMNO-USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Bitget",
+    "identifier": "bitget",
+    "has_trading_incentive": false
+   },
+   "last": 0.02145,
+   "volume": 742993.16,
+   "cost_to_move_up_usd": 3170.4720541384627,
+   "cost_to_move_down_usd": 4730.026539185025,
+   "converted_last": {
+    "btc": 4.09223e-7,
+    "eth": 0.0000132,
+    "usd": 0.0214257
+   },
+   "converted_volume": {
+    "btc": 0.30404994,
+    "eth": 9.807134,
+    "usd": 15919.15
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.275862,
+   "timestamp": "2026-12-03T19:57:20+00:00",
+   "last_traded_at": "2026-12-03T19:57:20+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitget.com/spot/KMNOUSDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "LeveX",
+    "identifier": "levex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02173,
+   "volume": 524904,
+   "cost_to_move_up_usd": 15432.961926975686,
+   "cost_to_move_down_usd": 15268.083077993359,
+   "converted_last": {
+    "btc": 4.14565e-7,
+    "eth": 0.00001337,
+    "usd": 0.02170538
+   },
+   "converted_volume": {
+    "btc": 0.21760678,
+    "eth": 7.018909,
+    "usd": 11393.24
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.183824,
+   "timestamp": "2026-12-03T20:16:27+00:00",
+   "last_traded_at": "2026-12-03T20:16:27+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://levex.com/en/spot/trade/KMNO-USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.02171,
+   "volume": 516987.45,
+   "cost_to_move_up_usd": 5291.652481759203,
+   "cost_to_move_down_usd": 5384.220990509778,
+   "converted_last": {
+    "btc": 4.14183e-7,
+    "eth": 0.00001336,
+    "usd": 0.0216854
+   },
+   "converted_volume": {
+    "btc": 0.21412759,
+    "eth": 6.906687,
+    "usd": 11211.08
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.367647,
+   "timestamp": "2026-12-03T20:17:01+00:00",
+   "last_traded_at": "2026-12-03T20:17:01+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/kmno_usdt",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "XBO.com",
+    "identifier": "xbo_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.02162,
+   "volume": 506118.43,
+   "cost_to_move_up_usd": 85310.53096971534,
+   "cost_to_move_down_usd": 84627.03630051053,
+   "converted_last": {
+    "btc": 4.12466e-7,
+    "eth": 0.0000133,
+    "usd": 0.0215955
+   },
+   "converted_volume": {
+    "btc": 0.20875681,
+    "eth": 6.733453,
+    "usd": 10929.88
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.275735,
+   "timestamp": "2026-12-03T20:11:02+00:00",
+   "last_traded_at": "2026-12-03T20:11:02+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xbo.com/platform/spot/KMNO-USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Hibt",
+    "identifier": "hibt",
+    "has_trading_incentive": false
+   },
+   "last": 0.02139,
+   "volume": 424518.38700000016,
+   "cost_to_move_up_usd": 4453.813852702411,
+   "cost_to_move_down_usd": 3126.842164560323,
+   "converted_last": {
+    "btc": 4.08078e-7,
+    "eth": 0.00001316,
+    "usd": 0.02136576
+   },
+   "converted_volume": {
+    "btc": 0.17323678,
+    "eth": 5.587754,
+    "usd": 9070.16
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.229779,
+   "timestamp": "2026-12-03T20:11:03+00:00",
+   "last_traded_at": "2026-12-03T20:11:03+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://hibt.com/trade/KMNO-USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "EUR",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.01998,
+   "volume": 352733.93953,
+   "cost_to_move_up_usd": 4897.550534317548,
+   "cost_to_move_down_usd": 9307.92011944014,
+   "converted_last": {
+    "btc": 4.08961e-7,
+    "eth": 0.00001333,
+    "usd": 0.02163079
+   },
+   "converted_volume": {
+    "btc": 0.14425456,
+    "eth": 4.700477,
+    "usd": 7629.91
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.987167,
+   "timestamp": "2026-12-03T20:12:41+00:00",
+   "last_traded_at": "2026-12-03T20:12:41+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/KMNO-EUR",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDC",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02136,
+   "volume": 300982.7,
+   "cost_to_move_up_usd": 1805.3571189408551,
+   "cost_to_move_down_usd": 1940.3835294909945,
+   "converted_last": {
+    "btc": 4.07506e-7,
+    "eth": 0.00001314,
+    "usd": 0.0213358
+   },
+   "converted_volume": {
+    "btc": 0.12265227,
+    "eth": 3.95615,
+    "usd": 6421.71
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.413983,
+   "timestamp": "2026-12-03T20:06:17+00:00",
+   "last_traded_at": "2026-12-03T20:06:17+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/kmno-usdc",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "CoinUp.io",
+    "identifier": "coinup",
+    "has_trading_incentive": false
+   },
+   "last": 0.02176,
+   "volume": 285552.8,
+   "cost_to_move_up_usd": 208.28277690686477,
+   "cost_to_move_down_usd": 167.7747913231741,
+   "converted_last": {
+    "btc": 4.15137e-7,
+    "eth": 0.00001339,
+    "usd": 0.02173535
+   },
+   "converted_volume": {
+    "btc": 0.1185436,
+    "eth": 3.823625,
+    "usd": 6206.59
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.009174,
+   "timestamp": "2026-12-03T20:17:01+00:00",
+   "last_traded_at": "2026-12-03T20:17:01+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinup.io/en_US/trade/KMNO_USDT",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0003190619836,
+   "volume": 190750.25824,
+   "cost_to_move_up_usd": 565.740763580691,
+   "cost_to_move_down_usd": 564.0409042627135,
+   "converted_last": {
+    "btc": 4.0576e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 0.07739888,
+    "eth": 2.553021,
+    "usd": 4144.12
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.616261,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0003190816496,
+   "volume": 43459.392958,
+   "cost_to_move_up_usd": 51.793871910293895,
+   "cost_to_move_down_usd": 51.63824887329793,
+   "converted_last": {
+    "btc": 4.0576e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 0.0176341,
+    "eth": 0.58166495,
+    "usd": 944.17
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.71302,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "EUR",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.01965,
+   "volume": 42623.6,
+   "cost_to_move_up_usd": 4387.879255697062,
+   "cost_to_move_down_usd": 4332.679716587851,
+   "converted_last": {
+    "btc": 4.11964e-7,
+    "eth": 0.00001311,
+    "usd": 0.02128535
+   },
+   "converted_volume": {
+    "btc": 0.01755939,
+    "eth": 0.55892454,
+    "usd": 907.26
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.942928,
+   "timestamp": "2026-12-03T11:26:56+00:00",
+   "last_traded_at": "2026-12-03T11:26:56+00:00",
+   "last_fetch_at": "2026-12-03T19:26:50+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://www.okx.com/trade-spot/kmno-eur",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.0003192233324,
+   "volume": 36445.675193,
+   "cost_to_move_up_usd": 320.8633500396517,
+   "cost_to_move_down_usd": 319.899264383334,
+   "converted_last": {
+    "btc": 4.0576e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 0.01478821,
+    "eth": 0.48779264,
+    "usd": 791.8
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.615496,
+   "timestamp": "2026-12-03T20:17:02+00:00",
+   "last_traded_at": "2026-12-03T20:17:02+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=kmno3njsbxfcpjtvhzcxlw7rmtwtt4gvfe7suubo9ss&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.000319541006,
+   "volume": 20613.743008,
+   "cost_to_move_up_usd": 43.83162162874272,
+   "cost_to_move_down_usd": 43.69992245618158,
+   "converted_last": {
+    "btc": 4.0576e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 0.00836424,
+    "eth": 0.27589644,
+    "usd": 447.84
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.703822,
+   "timestamp": "2026-12-03T20:16:03+00:00",
+   "last_traded_at": "2026-12-03T20:16:03+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "IDR",
+   "market": {
+    "name": "Indodax",
+    "identifier": "indodax",
+    "has_trading_incentive": false
+   },
+   "last": 401,
+   "volume": 13005.40976706,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 4.12214e-7,
+    "eth": 0.00001343,
+    "usd": 0.02180281
+   },
+   "converted_volume": {
+    "btc": 0.00536101,
+    "eth": 0.17468633,
+    "usd": 283.55
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:11:27+00:00",
+   "last_traded_at": "2026-12-03T20:11:27+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://indodax.com/market/kmnoidr",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USDT",
+   "market": {
+    "name": "Mudrex",
+    "identifier": "mudrex",
+    "has_trading_incentive": false
+   },
+   "last": 0.02176,
+   "volume": 8093.75,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 4.15137e-7,
+    "eth": 0.00001339,
+    "usd": 0.02173535
+   },
+   "converted_volume": {
+    "btc": 0.00336002,
+    "eth": 0.10837738,
+    "usd": 175.92
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:11:30+00:00",
+   "last_traded_at": "2026-12-03T20:11:30+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://mudrex.com/trading-volume-mudrex",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USD",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.021193,
+   "volume": 6308,
+   "cost_to_move_up_usd": 6314.336045,
+   "cost_to_move_down_usd": 8198.614041,
+   "converted_last": {
+    "btc": 4.01139e-7,
+    "eth": 0.00001307,
+    "usd": 0.02121704
+   },
+   "converted_volume": {
+    "btc": 0.00253038,
+    "eth": 0.08245154,
+    "usd": 133.84
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.492135,
+   "timestamp": "2026-12-03T16:51:36+00:00",
+   "last_traded_at": "2026-12-03T16:51:36+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/KMNO_USD",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.02167493733,
+   "volume": 3282.695386,
+   "cost_to_move_up_usd": 62.94201459118551,
+   "cost_to_move_down_usd": 62.75289516249538,
+   "converted_last": {
+    "btc": 4.13514e-7,
+    "eth": 0.00001334,
+    "usd": 0.02165038
+   },
+   "converted_volume": {
+    "btc": 0.00135744,
+    "eth": 0.0437843,
+    "usd": 71.07
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.668456,
+   "timestamp": "2026-12-03T20:16:03+00:00",
+   "last_traded_at": "2026-12-03T20:16:03+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0003191189409,
+   "volume": 3097.967597,
+   "cost_to_move_up_usd": 27.755475339191687,
+   "cost_to_move_down_usd": 27.672079539529655,
+   "converted_last": {
+    "btc": 4.0576e-7,
+    "eth": 0.00001338,
+    "usd": 0.02172536
+   },
+   "converted_volume": {
+    "btc": 0.00125703,
+    "eth": 0.04146351,
+    "usd": 67.3
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.869709,
+   "timestamp": "2026-12-03T19:56:39+00:00",
+   "last_traded_at": "2026-12-03T19:56:39+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "USD",
+   "market": {
+    "name": "Gemini",
+    "identifier": "gemini",
+    "has_trading_incentive": false
+   },
+   "last": 0.02136,
+   "volume": 2165.823418,
+   "cost_to_move_up_usd": 668.365215263216,
+   "cost_to_move_down_usd": 876.806537688094,
+   "converted_last": {
+    "btc": 4.043e-7,
+    "eth": 0.00001317,
+    "usd": 0.02138423
+   },
+   "converted_volume": {
+    "btc": 0.00087564,
+    "eth": 0.02853244,
+    "usd": 46.31
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.45179,
+   "timestamp": "2026-12-03T20:01:10+00:00",
+   "last_traded_at": "2026-12-03T20:01:10+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://exchange.gemini.com/trade/KMNOUSD",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.02135625268,
+   "volume": 1531.834594,
+   "cost_to_move_up_usd": 37.85929342519084,
+   "cost_to_move_down_usd": 37.745539075418456,
+   "converted_last": {
+    "btc": 4.07435e-7,
+    "eth": 0.00001314,
+    "usd": 0.02133206
+   },
+   "converted_volume": {
+    "btc": 0.00062412,
+    "eth": 0.02013107,
+    "usd": 32.68
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.72524,
+   "timestamp": "2026-12-03T20:07:42+00:00",
+   "last_traded_at": "2026-12-03T20:07:42+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO3NJSBXFCPJTVHZCXLW7RMTWTT4GVFE7SUUBO9SS",
+   "target": "2B1KV6DKPANXD5IXFNXCPJXMKWQJJAYMCZFHSFU24GXO",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.02150414665,
+   "volume": 349.148279,
+   "cost_to_move_up_usd": 106.31561745465045,
+   "cost_to_move_down_usd": 105.99617504460916,
+   "converted_last": {
+    "btc": 4.05552e-7,
+    "eth": 0.00001325,
+    "usd": 0.02150957
+   },
+   "converted_volume": {
+    "btc": 0.0001416,
+    "eth": 0.00462662,
+    "usd": 7.51
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.640799,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:16:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "paypal-usd",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "BTC",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 4e-7,
+   "volume": 200,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 4.02775e-7,
+    "eth": 0.00001273,
+    "usd": 0.02067124
+   },
+   "converted_volume": {
+    "btc": 0.00008055,
+    "eth": 0.00254694,
+    "usd": 4.13
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 81.938326,
+   "timestamp": "2026-12-03T11:30:21+00:00",
+   "last_traded_at": "2026-12-03T11:30:21+00:00",
+   "last_fetch_at": "2026-12-03T19:30:20+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.BTC-KMNO",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "target_coin_id": "bitcoin",
+   "coin_mcap_usd": 133338444.77796784
+  },
+  {
+   "base": "KMNO",
+   "target": "THB",
+   "market": {
+    "name": "Bitkub",
+    "identifier": "bitkub",
+    "has_trading_incentive": false
+   },
+   "last": 0.764,
+   "volume": 15.49738219,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 4.38275e-7,
+    "eth": 0.00001394,
+    "usd": 0.02262841
+   },
+   "converted_volume": {
+    "btc": 0.00000679,
+    "eth": 0.00021604,
+    "usd": 0.350681
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 6.92727,
+   "timestamp": "2026-12-03T11:16:31+00:00",
+   "last_traded_at": "2026-12-03T11:16:31+00:00",
+   "last_fetch_at": "2026-12-03T19:16:30+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": "https://www.bitkub.com/th/market/KMNO_THB",
+   "token_info_url": null,
+   "coin_id": "kamino",
+   "coin_mcap_usd": 133338444.77796784
+  }
+ ]
+}

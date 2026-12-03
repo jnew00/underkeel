@@ -1,0 +1,3485 @@
+{
+ "name": "Jupiter",
+ "tickers": [
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "BitDelta",
+    "identifier": "bitdelta",
+    "has_trading_incentive": false
+   },
+   "last": 0.2258,
+   "volume": 87418998.8,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013901,
+    "usd": 0.225546
+   },
+   "converted_volume": {
+    "btc": 376.591,
+    "eth": 12152,
+    "usd": 19717024
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 6.592939,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitdelta.com/en/trade/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "BloFin",
+    "identifier": "blofin_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2263,
+   "volume": 20628281,
+   "cost_to_move_up_usd": 95318.81706310874,
+   "cost_to_move_down_usd": 180597.03392227984,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013931,
+    "usd": 0.226046
+   },
+   "converted_volume": {
+    "btc": 89.061,
+    "eth": 2874,
+    "usd": 4662933
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.448632,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://blofin.com/spot/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 16112632.1,
+   "cost_to_move_up_usd": 63478.81170221662,
+   "cost_to_move_down_usd": 96688.17188563163,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 69.381,
+    "eth": 2239,
+    "usd": 3632534
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.132275,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003325740947,
+   "volume": 9003317.83102,
+   "cost_to_move_up_usd": 31305.990136444332,
+   "cost_to_move_down_usd": 31211.926242753638,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 38.492565,
+    "eth": 1251,
+    "usd": 2029765
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.60296,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "HTX",
+    "identifier": "huobi",
+    "has_trading_incentive": false
+   },
+   "last": 0.2254,
+   "volume": 8548285.792863064,
+   "cost_to_move_up_usd": 1105.8726163294368,
+   "cost_to_move_down_usd": 323.4940091965013,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013876,
+    "usd": 0.225147
+   },
+   "converted_volume": {
+    "btc": 36.75984,
+    "eth": 1186,
+    "usd": 1924618
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.485009,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.huobi.com/en-us/exchange/jup_usdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2264,
+   "volume": 8253436.066,
+   "cost_to_move_up_usd": 42619.05441547668,
+   "cost_to_move_down_usd": 82792.71156762101,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013938,
+    "usd": 0.226146
+   },
+   "converted_volume": {
+    "btc": 35.649371,
+    "eth": 1150,
+    "usd": 1866478
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.134831,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/jup-usdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.003329329518,
+   "volume": 8072114.658697,
+   "cost_to_move_up_usd": 9182.494377657596,
+   "cost_to_move_down_usd": 9154.904093140454,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 34.511321,
+    "eth": 1122,
+    "usd": 1819829
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.603743,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "BTCC",
+    "identifier": "btcc",
+    "has_trading_incentive": false
+   },
+   "last": 0.2262,
+   "volume": 8047776.65,
+   "cost_to_move_up_usd": 1152457.197607552,
+   "cost_to_move_down_usd": 3046545.7171318266,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013925,
+    "usd": 0.225946
+   },
+   "converted_volume": {
+    "btc": 34.730351,
+    "eth": 1121,
+    "usd": 1818361
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.133571,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btcc.com/en-US/spot/JUPUSDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Hotcoin",
+    "identifier": "hotcoin_global",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 6180272,
+   "cost_to_move_up_usd": 426117.3268187954,
+   "cost_to_move_down_usd": 51140.21103458833,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 26.612141,
+    "eth": 858.714,
+    "usd": 1393320
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.26455,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=jup_usdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Toobit",
+    "identifier": "toobit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 6113417.9,
+   "cost_to_move_up_usd": 71224.32582149128,
+   "cost_to_move_down_usd": 71327.99378121621,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 26.324268,
+    "eth": 849.425,
+    "usd": 1378248
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088496,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.toobit.com/en-US/spot/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2262,
+   "volume": 5049284.38,
+   "cost_to_move_up_usd": 36753.615624144244,
+   "cost_to_move_down_usd": 22214.475037498116,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013925,
+    "usd": 0.225946
+   },
+   "converted_volume": {
+    "btc": 21.790294,
+    "eth": 703.123,
+    "usd": 1140864
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.044228,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/JUP/USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "XT.COM",
+    "identifier": "xt",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 4827867.6,
+   "cost_to_move_up_usd": 54636.02289090937,
+   "cost_to_move_down_usd": 74810.67370519433,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 20.788712,
+    "eth": 670.805,
+    "usd": 1088425
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088417,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xt.com/en/trade/jup_usdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2256,
+   "volume": 4640861.264,
+   "cost_to_move_up_usd": 7466.839015095258,
+   "cost_to_move_down_usd": 8143.226391569137,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013888,
+    "usd": 0.225346
+   },
+   "converted_volume": {
+    "btc": 19.974612,
+    "eth": 644.536,
+    "usd": 1045802
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.395952,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "KRW",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 310,
+   "volume": 4125809.10837858,
+   "cost_to_move_up_usd": 53765.25176936692,
+   "cost_to_move_down_usd": 41860.61287950827,
+   "converted_last": {
+    "btc": 0.00000446,
+    "eth": 0.00014496,
+    "usd": 0.23521
+   },
+   "converted_volume": {
+    "btc": 18.403421,
+    "eth": 598.083,
+    "usd": 970430
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.645161,
+   "timestamp": "2026-12-03T20:14:27+00:00",
+   "last_traded_at": "2026-12-03T20:14:27+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-JUP",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.2256,
+   "volume": 4018593.39,
+   "cost_to_move_up_usd": 24916.39552583061,
+   "cost_to_move_down_usd": 25285.82766054077,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013888,
+    "usd": 0.225346
+   },
+   "converted_volume": {
+    "btc": 17.296324,
+    "eth": 558.113,
+    "usd": 905576
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.132685,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "OrangeX",
+    "identifier": "orangex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2255,
+   "volume": 3723911,
+   "cost_to_move_up_usd": 29909.532827119965,
+   "cost_to_move_down_usd": 27029.630992704173,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013882,
+    "usd": 0.225247
+   },
+   "converted_volume": {
+    "btc": 16.020885,
+    "eth": 516.958,
+    "usd": 838798
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.04415,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orangex.com/spot/JUP-USDT-SPOT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "ZeroFi",
+    "identifier": "zerofi",
+    "has_trading_incentive": false
+   },
+   "last": 0.2262443285,
+   "volume": 3461574.512849,
+   "cost_to_move_up_usd": 1344.6803175733976,
+   "cost_to_move_down_usd": 1340.6400088053658,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013928,
+    "usd": 0.22599
+   },
+   "converted_volume": {
+    "btc": 14.941426,
+    "eth": 482.126,
+    "usd": 782281
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.608408,
+   "timestamp": "2026-12-03T20:15:30+00:00",
+   "last_traded_at": "2026-12-03T20:15:30+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Deepcoin",
+    "identifier": "deepcoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 3279521.00998231,
+   "cost_to_move_up_usd": 82531.21844736894,
+   "cost_to_move_down_usd": 60963.19587974432,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 14.121559,
+    "eth": 455.671,
+    "usd": 739356
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.04417,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.deepcoin.com/en/Spot?currentId=JUP",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "BVOX",
+    "identifier": "bitvenus_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2264,
+   "volume": 3261920.42599974,
+   "cost_to_move_up_usd": 57369.70491109405,
+   "cost_to_move_down_usd": 141972.4484725644,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013938,
+    "usd": 0.226146
+   },
+   "converted_volume": {
+    "btc": 14.089333,
+    "eth": 454.631,
+    "usd": 737669
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.180832,
+   "timestamp": "2026-12-03T20:16:38+00:00",
+   "last_traded_at": "2026-12-03T20:16:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitvenus.me/exchange/JUP/USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USD",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.22596,
+   "volume": 2954195.70166,
+   "cost_to_move_up_usd": 108343.51034089,
+   "cost_to_move_down_usd": 147192.60582992,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013942,
+    "usd": 0.226214
+   },
+   "converted_volume": {
+    "btc": 12.673412,
+    "eth": 411.867,
+    "usd": 668281
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.220926,
+   "timestamp": "2026-12-03T20:17:17+00:00",
+   "last_traded_at": "2026-12-03T20:17:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/JUP-USD",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Hibt",
+    "identifier": "hibt",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 2873601.1531500034,
+   "cost_to_move_up_usd": 29810.983492880598,
+   "cost_to_move_down_usd": 28352.664149854707,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 12.373675,
+    "eth": 399.27,
+    "usd": 647843
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.220751,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://hibt.com/trade/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Ourbit",
+    "identifier": "ourbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 2499327.2,
+   "cost_to_move_up_usd": 86020.0935839543,
+   "cost_to_move_down_usd": 85675.18694997007,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 10.762058,
+    "eth": 347.267,
+    "usd": 563464
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088456,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.ourbit.com/exchange/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.2263,
+   "volume": 2183034.83611044,
+   "cost_to_move_up_usd": 31228.49675905057,
+   "cost_to_move_down_usd": 15652.703539431202,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013931,
+    "usd": 0.226046
+   },
+   "converted_volume": {
+    "btc": 9.425098,
+    "eth": 304.127,
+    "usd": 493466
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088339,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "CoinW",
+    "identifier": "coinw",
+    "has_trading_incentive": false
+   },
+   "last": 0.22679,
+   "volume": 2073427,
+   "cost_to_move_up_usd": 33973.078218953626,
+   "cost_to_move_down_usd": 37008.567249922,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.00013962,
+    "usd": 0.226535
+   },
+   "converted_volume": {
+    "btc": 8.971257,
+    "eth": 289.482,
+    "usd": 469704
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.159067,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinw.com/spot/jupusdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.2254,
+   "volume": 1990852.9,
+   "cost_to_move_up_usd": 126809.39315745619,
+   "cost_to_move_down_usd": 37375.998704672886,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013876,
+    "usd": 0.225147
+   },
+   "converted_volume": {
+    "btc": 8.561182,
+    "eth": 276.25,
+    "usd": 448234
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.176678,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/JUP_USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "FameEX",
+    "identifier": "fameex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2263,
+   "volume": 1930038.8,
+   "cost_to_move_up_usd": 53556.15032723723,
+   "cost_to_move_down_usd": 60369.57939176383,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013931,
+    "usd": 0.226046
+   },
+   "converted_volume": {
+    "btc": 8.332806,
+    "eth": 268.881,
+    "usd": 436277
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.132275,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.fameex.com/en-US/trade/jup-usdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.2264383089,
+   "volume": 1846800.24008,
+   "cost_to_move_up_usd": 3855.2750652132127,
+   "cost_to_move_down_usd": 3843.691269834052,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.0001394,
+    "usd": 0.226184
+   },
+   "converted_volume": {
+    "btc": 7.978302,
+    "eth": 257.442,
+    "usd": 417716
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.604341,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Bitget",
+    "identifier": "bitget",
+    "has_trading_incentive": false
+   },
+   "last": 0.2256,
+   "volume": 1824230.75,
+   "cost_to_move_up_usd": 3551.111251089695,
+   "cost_to_move_down_usd": 2367.658832965909,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013888,
+    "usd": 0.225346
+   },
+   "converted_volume": {
+    "btc": 7.851625,
+    "eth": 253.354,
+    "usd": 411084
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088496,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitget.com/spot/JUPUSDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.2254,
+   "volume": 1819575.22,
+   "cost_to_move_up_usd": 1239.4278733894673,
+   "cost_to_move_down_usd": 1184.404977465493,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013876,
+    "usd": 0.225147
+   },
+   "converted_volume": {
+    "btc": 7.824644,
+    "eth": 252.484,
+    "usd": 409671
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.221239,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/JUP_USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Pionex",
+    "identifier": "pionex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 1639603.6,
+   "cost_to_move_up_usd": 74805.18999401596,
+   "cost_to_move_down_usd": 56708.677408244854,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 7.060104,
+    "eth": 227.814,
+    "usd": 369643
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088417,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.pionex.com/en/trade/JUP_USDT/Bot",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "BYDFi",
+    "identifier": "bydfi",
+    "has_trading_incentive": false
+   },
+   "last": 0.2266,
+   "volume": 1629711.9,
+   "cost_to_move_up_usd": 16.746326680442863,
+   "cost_to_move_down_usd": 5211.811865587456,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.0001395,
+    "usd": 0.226345
+   },
+   "converted_volume": {
+    "btc": 7.045493,
+    "eth": 227.342,
+    "usd": 368878
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.051248,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bydfi.com/exchange/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPITER",
+   "target": "USD",
+   "market": {
+    "name": "Coinbase Exchange",
+    "identifier": "gdax",
+    "has_trading_incentive": false
+   },
+   "last": 0.2256,
+   "volume": 1594810.8,
+   "cost_to_move_up_usd": 83861.66137,
+   "cost_to_move_down_usd": 57536.90598,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.0001392,
+    "usd": 0.225854
+   },
+   "converted_volume": {
+    "btc": 6.830791,
+    "eth": 221.99,
+    "usd": 360194
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.221435,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinbase.com/advanced-trade/spot/JUPITER-USD",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Phemex",
+    "identifier": "phemex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2263,
+   "volume": 1514393.091,
+   "cost_to_move_up_usd": 10634.712369616085,
+   "cost_to_move_down_usd": 9919.042490360645,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013931,
+    "usd": 0.226046
+   },
+   "converted_volume": {
+    "btc": 6.538285,
+    "eth": 210.976,
+    "usd": 342322
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.616197,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://phemex.com/trade/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Zoomex",
+    "identifier": "zoomex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 1515993.92,
+   "cost_to_move_up_usd": 33693.61139314264,
+   "cost_to_move_down_usd": 23172.891969801327,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 6.527843,
+    "eth": 210.639,
+    "usd": 341775
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088145,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.zoomex.com/trade/spot/JUP/USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.2259483895,
+   "volume": 1484287.49018,
+   "cost_to_move_up_usd": 308.0798442121091,
+   "cost_to_move_down_usd": 307.1541686596697,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.0001391,
+    "usd": 0.225694
+   },
+   "converted_volume": {
+    "btc": 6.398349,
+    "eth": 206.46,
+    "usd": 334995
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.617381,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "EUR",
+   "market": {
+    "name": "Bitvavo",
+    "identifier": "bitvavo",
+    "has_trading_incentive": false
+   },
+   "last": 0.20863,
+   "volume": 1443664.931,
+   "cost_to_move_up_usd": 36311.930000410925,
+   "cost_to_move_down_usd": 37655.5216140045,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.0001392,
+    "usd": 0.225865
+   },
+   "converted_volume": {
+    "btc": 6.18373,
+    "eth": 200.962,
+    "usd": 326074
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.191323,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://account.bitvavo.com/markets/JUP-EUR",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.2268,
+   "volume": 1223300.46,
+   "cost_to_move_up_usd": 3672.4243470758147,
+   "cost_to_move_down_usd": 4948.820904028302,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.00013962,
+    "usd": 0.226545
+   },
+   "converted_volume": {
+    "btc": 5.293182,
+    "eth": 170.799,
+    "usd": 277133
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.792952,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/JUP_USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.22679,
+   "volume": 1177493,
+   "cost_to_move_up_usd": 53831.44319347328,
+   "cost_to_move_down_usd": 72180.08832223403,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.00013962,
+    "usd": 0.226535
+   },
+   "converted_volume": {
+    "btc": 5.09475,
+    "eth": 164.396,
+    "usd": 266743
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.189737,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2264926942,
+   "volume": 972763.903822001,
+   "cost_to_move_up_usd": 1016.7706805518391,
+   "cost_to_move_down_usd": 1013.7156291451787,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013943,
+    "usd": 0.226238
+   },
+   "converted_volume": {
+    "btc": 4.203415,
+    "eth": 135.635,
+    "usd": 220076
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.607787,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2272,
+   "volume": 890536.98,
+   "cost_to_move_up_usd": 1449.7905459353128,
+   "cost_to_move_down_usd": 1133.9384000171274,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.00013987,
+    "usd": 0.226945
+   },
+   "converted_volume": {
+    "btc": 3.860121,
+    "eth": 124.557,
+    "usd": 202103
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.449236,
+   "timestamp": "2026-12-03T20:15:28+00:00",
+   "last_traded_at": "2026-12-03T20:15:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/jup-usdc",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "EUR",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.20921,
+   "volume": 887919.95024,
+   "cost_to_move_up_usd": 67743.86000031361,
+   "cost_to_move_down_usd": 70979.4872062362,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013959,
+    "usd": 0.226493
+   },
+   "converted_volume": {
+    "btc": 3.81385,
+    "eth": 123.944,
+    "usd": 201108
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.267023,
+   "timestamp": "2026-12-03T20:16:01+00:00",
+   "last_traded_at": "2026-12-03T20:16:01+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/JUP-EUR",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "EUR",
+   "market": {
+    "name": "Bit2Me",
+    "identifier": "bit2me",
+    "has_trading_incentive": false
+   },
+   "last": 0.20921,
+   "volume": 870161.5512352,
+   "cost_to_move_up_usd": 64838.7561073443,
+   "cost_to_move_down_usd": 75601.32566092184,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013959,
+    "usd": 0.226493
+   },
+   "converted_volume": {
+    "btc": 3.737573,
+    "eth": 121.465,
+    "usd": 197086
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.262693,
+   "timestamp": "2026-12-03T20:16:02+00:00",
+   "last_traded_at": "2026-12-03T20:16:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.bit2me.com/exchange/JUP-EUR",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "TRY",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 11.501,
+   "volume": 858069.6,
+   "cost_to_move_up_usd": 3637.9359557174166,
+   "cost_to_move_down_usd": 2960.3103265893196,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013947,
+    "usd": 0.226295
+   },
+   "converted_volume": {
+    "btc": 3.682414,
+    "eth": 119.673,
+    "usd": 194177
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.640859,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/JUP_TRY",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.2286,
+   "volume": 823122.01,
+   "cost_to_move_up_usd": 2341.335046072552,
+   "cost_to_move_down_usd": 7686.671103510506,
+   "converted_last": {
+    "btc": 0.00000436,
+    "eth": 0.00014073,
+    "usd": 0.228343
+   },
+   "converted_volume": {
+    "btc": 3.58989,
+    "eth": 115.838,
+    "usd": 187954
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.752848,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/JUP_USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "GroveX",
+    "identifier": "grovex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2244,
+   "volume": 819017.1,
+   "cost_to_move_up_usd": 18220.840867644732,
+   "cost_to_move_down_usd": 1456.2343541372413,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013814,
+    "usd": 0.224148
+   },
+   "converted_volume": {
+    "btc": 3.50636,
+    "eth": 113.142,
+    "usd": 183581
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.176289,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.grovex.io/en_US/trade/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "BitKan",
+    "identifier": "bitkan",
+    "has_trading_incentive": false
+   },
+   "last": 0.2276,
+   "volume": 794471.772,
+   "cost_to_move_up_usd": 48463.16181066336,
+   "cost_to_move_down_usd": 42518.39072178906,
+   "converted_last": {
+    "btc": 0.00000434,
+    "eth": 0.00014011,
+    "usd": 0.227344
+   },
+   "converted_volume": {
+    "btc": 3.44978,
+    "eth": 111.317,
+    "usd": 180619
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088417,
+   "timestamp": "2026-12-03T20:15:30+00:00",
+   "last_traded_at": "2026-12-03T20:15:30+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitkan.com/trade/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "EUR",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.209,
+   "volume": 797430.402,
+   "cost_to_move_up_usd": 3350.4091639622766,
+   "cost_to_move_down_usd": 4458.610420868339,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013945,
+    "usd": 0.226266
+   },
+   "converted_volume": {
+    "btc": 3.421735,
+    "eth": 111.201,
+    "usd": 180431
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.667302,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/JUP_EUR",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Bitunix",
+    "identifier": "bitunix",
+    "has_trading_incentive": false
+   },
+   "last": 0.2258,
+   "volume": 708947.5,
+   "cost_to_move_up_usd": 98960.63468797198,
+   "cost_to_move_down_usd": 96657.56473104798,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013901,
+    "usd": 0.225546
+   },
+   "converted_volume": {
+    "btc": 3.054068,
+    "eth": 98.548,
+    "usd": 159900
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.220751,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitunix.com/spot-trade/JUPUSDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "CoinUp.io",
+    "identifier": "coinup",
+    "has_trading_incentive": false
+   },
+   "last": 0.2258,
+   "volume": 704701.638,
+   "cost_to_move_up_usd": 55221.77640641959,
+   "cost_to_move_down_usd": 14057.679895556052,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013901,
+    "usd": 0.225546
+   },
+   "converted_volume": {
+    "btc": 3.035777,
+    "eth": 97.958,
+    "usd": 158943
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.096972,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinup.io/en_US/trade/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "TRY",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 11.52,
+   "volume": 669480.4,
+   "cost_to_move_up_usd": 4642.138949345244,
+   "cost_to_move_down_usd": 2108.4018264965825,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.0001397,
+    "usd": 0.226669
+   },
+   "converted_volume": {
+    "btc": 2.877828,
+    "eth": 93.525,
+    "usd": 151751
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.519481,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/JUP_TRY",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Bitbaby",
+    "identifier": "bitbaby-exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.2259,
+   "volume": 603852.6,
+   "cost_to_move_up_usd": 201357.04972048695,
+   "cost_to_move_down_usd": 300112.8720588111,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013907,
+    "usd": 0.225646
+   },
+   "converted_volume": {
+    "btc": 2.602483,
+    "eth": 83.976,
+    "usd": 136257
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.440529,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitbaby.com/en-us/spot/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "BingX",
+    "identifier": "bingx",
+    "has_trading_incentive": false
+   },
+   "last": 0.226,
+   "volume": 597635.562,
+   "cost_to_move_up_usd": 60091.85268005445,
+   "cost_to_move_down_usd": 49831.39459454473,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013913,
+    "usd": 0.225746
+   },
+   "converted_volume": {
+    "btc": 2.576829,
+    "eth": 83.148,
+    "usd": 134914
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.176913,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bingx.com/en/spot/JUPUSDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "LBank",
+    "identifier": "lbank",
+    "has_trading_incentive": false
+   },
+   "last": 0.2256,
+   "volume": 582450.625,
+   "cost_to_move_up_usd": 87564.05358046497,
+   "cost_to_move_down_usd": 85361.76635384528,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013888,
+    "usd": 0.225346
+   },
+   "converted_volume": {
+    "btc": 2.506911,
+    "eth": 80.892,
+    "usd": 131253
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.132392,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.lbank.com/trade/jup_usdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003327215195,
+   "volume": 573528.730429,
+   "cost_to_move_up_usd": 350.05221424130843,
+   "cost_to_move_down_usd": 349.0004259374383,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 2.452051,
+    "eth": 79.689,
+    "usd": 129300
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.64964,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 0.2265,
+   "volume": 549236.57,
+   "cost_to_move_up_usd": 28655.75792792615,
+   "cost_to_move_down_usd": 27960.846962029642,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013944,
+    "usd": 0.226245
+   },
+   "converted_volume": {
+    "btc": 2.373386,
+    "eth": 76.584,
+    "usd": 124262
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.11657,
+   "timestamp": "2026-12-03T20:16:02+00:00",
+   "last_traded_at": "2026-12-03T20:16:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/jup_usdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "J1TOSO1UCK3RLMJORHTTRVWY9HJ7X8V9YYAC6Y7KGCPN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.002528729289,
+   "volume": 534063.934772,
+   "cost_to_move_up_usd": 6818.13926767162,
+   "cost_to_move_down_usd": 6797.6530692013785,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013911,
+    "usd": 0.22572
+   },
+   "converted_volume": {
+    "btc": 2.296901,
+    "eth": 74.295,
+    "usd": 120549
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.603905,
+   "timestamp": "2026-12-03T19:25:32+00:00",
+   "last_traded_at": "2026-12-03T19:25:32+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "jito-staked-sol",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.2258,
+   "volume": 497204.175,
+   "cost_to_move_up_usd": 24797.519680350753,
+   "cost_to_move_down_usd": 28932.019679402987,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013901,
+    "usd": 0.225546
+   },
+   "converted_volume": {
+    "btc": 2.141901,
+    "eth": 69.114,
+    "usd": 112143
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.353045,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/jup_usdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "CoinTR",
+    "identifier": "cointr",
+    "has_trading_incentive": false
+   },
+   "last": 0.2152,
+   "volume": 484314.5,
+   "cost_to_move_up_usd": 67051.74876776834,
+   "cost_to_move_down_usd": 93459.38943051349,
+   "converted_last": {
+    "btc": 0.00000405,
+    "eth": 0.0001324,
+    "usd": 0.21482
+   },
+   "converted_volume": {
+    "btc": 1.96109,
+    "eth": 64.121,
+    "usd": 104041
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.155802,
+   "timestamp": "2026-12-03T11:12:22+00:00",
+   "last_traded_at": "2026-12-03T11:12:22+00:00",
+   "last_fetch_at": "2026-12-03T11:31:30+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://www.cointr.com/en/spot/JUPUSDT?type=spot",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "TRY",
+   "market": {
+    "name": "CoinTR",
+    "identifier": "cointr",
+    "has_trading_incentive": false
+   },
+   "last": 11.01,
+   "volume": 477191.7,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000411,
+    "eth": 0.00013361,
+    "usd": 0.216784
+   },
+   "converted_volume": {
+    "btc": 1.960534,
+    "eth": 63.756,
+    "usd": 103448
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 97.647059,
+   "timestamp": "2026-12-03T11:12:04+00:00",
+   "last_traded_at": "2026-12-03T11:12:04+00:00",
+   "last_fetch_at": "2026-12-03T11:31:30+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://www.cointr.com/en/spot/JUPTRY?type=spot",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.2252,
+   "volume": 451806.17,
+   "cost_to_move_up_usd": 84230.71991634666,
+   "cost_to_move_down_usd": 111164.49511855825,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013864,
+    "usd": 0.224947
+   },
+   "converted_volume": {
+    "btc": 1.941159,
+    "eth": 62.637,
+    "usd": 101632
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088222,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 383903.6,
+   "cost_to_move_up_usd": 487517.0269531762,
+   "cost_to_move_down_usd": 458262.9046695442,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 1.653082,
+    "eth": 53.341,
+    "usd": 86550
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.134953,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003327084516,
+   "volume": 365611.445987,
+   "cost_to_move_up_usd": 3577.797985441696,
+   "cost_to_move_down_usd": 3567.0479146762423,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 1.563126,
+    "eth": 50.8,
+    "usd": 82426
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.605589,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.003329121368,
+   "volume": 355777.007369,
+   "cost_to_move_up_usd": 775.726394774096,
+   "cost_to_move_down_usd": 773.3955997788548,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 1.52108,
+    "eth": 49.433186,
+    "usd": 80209
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.612526,
+   "timestamp": "2026-12-03T20:17:19+00:00",
+   "last_traded_at": "2026-12-03T20:17:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Icrypex",
+    "identifier": "icrypex",
+    "has_trading_incentive": false
+   },
+   "last": 0.225,
+   "volume": 327391.8141,
+   "cost_to_move_up_usd": 25.098425453775196,
+   "cost_to_move_down_usd": 7.021655509332926,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013851,
+    "usd": 0.224747
+   },
+   "converted_volume": {
+    "btc": 1.405371,
+    "eth": 45.348142,
+    "usd": 73580
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.183406,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.icrypex.com/en/trade/spot/JUPUSDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "TRY",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 11.58,
+   "volume": 275234.99,
+   "cost_to_move_up_usd": 81245.30138413789,
+   "cost_to_move_down_usd": 74081.000643525,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00014043,
+    "usd": 0.22785
+   },
+   "converted_volume": {
+    "btc": 1.189287,
+    "eth": 38.650036,
+    "usd": 62712
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.34632,
+   "timestamp": "2026-12-03T20:17:15+00:00",
+   "last_traded_at": "2026-12-03T20:17:15+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/jup_tl",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.2256,
+   "volume": 241008,
+   "cost_to_move_up_usd": 55148.62000808773,
+   "cost_to_move_down_usd": 71771.9927744479,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013888,
+    "usd": 0.225346
+   },
+   "converted_volume": {
+    "btc": 1.037316,
+    "eth": 33.47185,
+    "usd": 54310
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.61674,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/JUP_USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "bitcastle",
+    "identifier": "bitcastle",
+    "has_trading_incentive": false
+   },
+   "last": 0.2256,
+   "volume": 220951.51,
+   "cost_to_move_up_usd": 1380.8481381453753,
+   "cost_to_move_down_usd": 1492.2118253148612,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013888,
+    "usd": 0.225346
+   },
+   "converted_volume": {
+    "btc": 0.95099171,
+    "eth": 30.68635,
+    "usd": 49791
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.352113,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitcastle.io/en/exchange/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "Bybit EU",
+    "identifier": "bybit-eu",
+    "has_trading_incentive": false
+   },
+   "last": 0.2264,
+   "volume": 180614.4,
+   "cost_to_move_up_usd": 82493.81734935164,
+   "cost_to_move_down_usd": 194641.77102786998,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013938,
+    "usd": 0.226146
+   },
+   "converted_volume": {
+    "btc": 0.78013445,
+    "eth": 25.173173,
+    "usd": 40845
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.1766,
+   "timestamp": "2026-12-03T20:14:29+00:00",
+   "last_traded_at": "2026-12-03T20:14:29+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.eu/en-EU/trade/spot/JUP/USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 158537.935879,
+   "cost_to_move_up_usd": 99710.99657559849,
+   "cost_to_move_down_usd": 91477.90067097284,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.68266152,
+    "eth": 22.027942,
+    "usd": 35742
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088378,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "BSO13R4TKIE4KUML71LSHTPPL2EUBYLFX6H9HP3PIY1",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.002494093826,
+   "volume": 148216.343099,
+   "cost_to_move_up_usd": 3511.4039084725537,
+   "cost_to_move_down_usd": 3500.8533294136555,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013906,
+    "usd": 0.22563
+   },
+   "converted_volume": {
+    "btc": 0.63542635,
+    "eth": 20.610632,
+    "usd": 33442
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.604954,
+   "timestamp": "2026-12-03T19:26:28+00:00",
+   "last_traded_at": "2026-12-03T19:26:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "blazestake-staked-sol",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.2253,
+   "volume": 148398.69,
+   "cost_to_move_up_usd": 7451.447762304496,
+   "cost_to_move_down_usd": 8053.195474071906,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.0001387,
+    "usd": 0.225047
+   },
+   "converted_volume": {
+    "btc": 0.63786963,
+    "eth": 20.582609,
+    "usd": 33397
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.485651,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/jup_usdc",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "IDR",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 4175,
+   "volume": 135955.9,
+   "cost_to_move_up_usd": 2089.685346394508,
+   "cost_to_move_down_usd": 3170.6541351164183,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.0001399,
+    "usd": 0.226997
+   },
+   "converted_volume": {
+    "btc": 0.58526577,
+    "eth": 19.020257,
+    "usd": 30862
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.310485,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/jup-idr",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 0.2264,
+   "volume": 134672.2,
+   "cost_to_move_up_usd": 1429.8876399878427,
+   "cost_to_move_down_usd": 2962.8972230597005,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013938,
+    "usd": 0.226146
+   },
+   "converted_volume": {
+    "btc": 0.58169461,
+    "eth": 18.769969,
+    "usd": 30456
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.309051,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/jup-usdt",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "KoinBX",
+    "identifier": "koinbazar",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257,
+   "volume": 131808.17060787865,
+   "cost_to_move_up_usd": 115.96456235183764,
+   "cost_to_move_down_usd": 92.76211828534402,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.56756363,
+    "eth": 18.313994,
+    "usd": 29716
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.544051,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.koinbazar.com/trade/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "METVSVVRAPDJ9CFLZQ4TR43XK4TAJQFWX76Z3N6MWQL",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.7019916765,
+   "volume": 180567.451071,
+   "cost_to_move_up_usd": 522.3294413831743,
+   "cost_to_move_down_usd": 520.7600183803673,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.54193312,
+    "eth": 17.612141,
+    "usd": 28577
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.615366,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "meteora",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 91026985.77696942
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "PointPay",
+    "identifier": "pointpay",
+    "has_trading_incentive": false
+   },
+   "last": 0.2256,
+   "volume": 124671.6,
+   "cost_to_move_up_usd": 5601.25468743085,
+   "cost_to_move_down_usd": 2976.6585788419848,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013888,
+    "usd": 0.225346
+   },
+   "converted_volume": {
+    "btc": 0.53659583,
+    "eth": 17.314733,
+    "usd": 28094
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.352889,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://exchange.pointpay.io/trade-classic/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "LeveX",
+    "identifier": "levex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2271,
+   "volume": 95188,
+   "cost_to_move_up_usd": 45930.436421220205,
+   "cost_to_move_down_usd": 44483.628219983395,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.00013981,
+    "usd": 0.226845
+   },
+   "converted_volume": {
+    "btc": 0.41242027,
+    "eth": 13.307869,
+    "usd": 21593
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.097165,
+   "timestamp": "2026-12-03T20:17:14+00:00",
+   "last_traded_at": "2026-12-03T20:17:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://levex.com/en/spot/trade/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "METVSVVRAPDJ9CFLZQ4TR43XK4TAJQFWX76Z3N6MWQL",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.7017719889,
+   "volume": 136367.812471,
+   "cost_to_move_up_usd": 2131.768870770099,
+   "cost_to_move_down_usd": 2125.363627570338,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.40914964,
+    "eth": 13.296846,
+    "usd": 21575
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.605116,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "meteora",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 91026985.77696942
+  },
+  {
+   "base": "JUP",
+   "target": "USD",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.22539,
+   "volume": 88748,
+   "cost_to_move_up_usd": 37811.87982,
+   "cost_to_move_down_usd": 28869.436884000002,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013907,
+    "usd": 0.225644
+   },
+   "converted_volume": {
+    "btc": 0.37976589,
+    "eth": 12.34182,
+    "usd": 20025
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088605,
+   "timestamp": "2026-12-03T20:14:27+00:00",
+   "last_traded_at": "2026-12-03T20:14:27+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/JUP_USD",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003327705327,
+   "volume": 84487.957845,
+   "cost_to_move_up_usd": 261.33929173212596,
+   "cost_to_move_down_usd": 260.5540557038914,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.36121775,
+    "eth": 11.73912,
+    "usd": 19047.5
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.621047,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "INR",
+   "market": {
+    "name": "KoinBX",
+    "identifier": "koinbazar",
+    "has_trading_incentive": false
+   },
+   "last": 22.811499,
+   "volume": 70422.78086280134,
+   "cost_to_move_up_usd": 118.23320897083187,
+   "cost_to_move_down_usd": 110.06280251232057,
+   "converted_last": {
+    "btc": 0.00000466,
+    "eth": 0.00015142,
+    "usd": 0.245683
+   },
+   "converted_volume": {
+    "btc": 0.32811256,
+    "eth": 10.663164,
+    "usd": 17301.69
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.040039,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.koinbazar.com/trade/JUP-INR",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 4.438191456,
+   "volume": 17100.019361,
+   "cost_to_move_up_usd": 168.53710870395838,
+   "cost_to_move_down_usd": 168.0307117937514,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.32447176,
+    "eth": 10.544922,
+    "usd": 17109.83
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.665019,
+   "timestamp": "2026-12-03T20:16:03+00:00",
+   "last_traded_at": "2026-12-03T20:16:03+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "usd-coin",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 68433628587.48962
+  },
+  {
+   "base": "JUP",
+   "target": "TRY",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 11.3,
+   "volume": 61480.1,
+   "cost_to_move_up_usd": 5750.4466723253245,
+   "cost_to_move_down_usd": 548.8892827120618,
+   "converted_last": {
+    "btc": 0.00000422,
+    "eth": 0.00013703,
+    "usd": 0.22234
+   },
+   "converted_volume": {
+    "btc": 0.25923131,
+    "eth": 8.424627,
+    "usd": 13669.52
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.295918,
+   "timestamp": "2026-12-03T19:25:32+00:00",
+   "last_traded_at": "2026-12-03T19:25:32+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/JUP_TRY",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "4K3DYJZVZP8EMZWUXBBCJEVWSKKK59S5ICNLY3QRKX6R",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.1759826346,
+   "volume": 59507.018859,
+   "cost_to_move_up_usd": 301.9735111578234,
+   "cost_to_move_down_usd": 301.0661830673476,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013928,
+    "usd": 0.225993
+   },
+   "converted_volume": {
+    "btc": 0.25503221,
+    "eth": 8.288224,
+    "usd": 13448.19
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.641702,
+   "timestamp": "2026-12-03T20:08:15+00:00",
+   "last_traded_at": "2026-12-03T20:08:15+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "raydium",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 0.22366,
+   "volume": 58160.663476,
+   "cost_to_move_up_usd": 2087.9795899321853,
+   "cost_to_move_down_usd": 1183.278160548274,
+   "converted_last": {
+    "btc": 0.00000427,
+    "eth": 0.00013769,
+    "usd": 0.223409
+   },
+   "converted_volume": {
+    "btc": 0.24817517,
+    "eth": 8.008051,
+    "usd": 12993.59
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.948093,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/JUP-USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "EUR",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2089,
+   "volume": 55182.663,
+   "cost_to_move_up_usd": 1000.5228818003791,
+   "cost_to_move_down_usd": 542.5595924665571,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013938,
+    "usd": 0.226158
+   },
+   "converted_volume": {
+    "btc": 0.23667284,
+    "eth": 7.691511,
+    "usd": 12479.99
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.664289,
+   "timestamp": "2026-12-03T20:11:27+00:00",
+   "last_traded_at": "2026-12-03T20:11:27+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/jup-eur",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "BRL",
+   "market": {
+    "name": "Foxbit",
+    "identifier": "foxbit",
+    "has_trading_incentive": false
+   },
+   "last": 1.2542,
+   "volume": 52740.21649245,
+   "cost_to_move_up_usd": 13855.708309330772,
+   "cost_to_move_down_usd": 3386.9464341862636,
+   "converted_last": {
+    "btc": 0.0000042,
+    "eth": 0.00013634,
+    "usd": 0.221214
+   },
+   "converted_volume": {
+    "btc": 0.22125294,
+    "eth": 7.190388,
+    "usd": 11666.88
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.743552,
+   "timestamp": "2026-12-03T20:00:23+00:00",
+   "last_traded_at": "2026-12-03T20:00:23+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 0.225,
+   "volume": 47908,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013851,
+    "usd": 0.224747
+   },
+   "converted_volume": {
+    "btc": 0.20565119,
+    "eth": 6.635898,
+    "usd": 10767.18
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 15.58296,
+   "timestamp": "2026-12-03T20:10:57+00:00",
+   "last_traded_at": "2026-12-03T20:10:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 0.2262,
+   "volume": 43041.71539,
+   "cost_to_move_up_usd": 1711.076429657776,
+   "cost_to_move_down_usd": 1509.056832597122,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013925,
+    "usd": 0.225946
+   },
+   "converted_volume": {
+    "btc": 0.18574744,
+    "eth": 5.993649,
+    "usd": 9725.09
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.007857,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "BTSE",
+    "identifier": "btse",
+    "has_trading_incentive": false
+   },
+   "last": 0.2276,
+   "volume": 38409.7,
+   "cost_to_move_up_usd": 8366.219284595907,
+   "cost_to_move_down_usd": 12055.96165907638,
+   "converted_last": {
+    "btc": 0.00000434,
+    "eth": 0.00014011,
+    "usd": 0.227344
+   },
+   "converted_volume": {
+    "btc": 0.16678379,
+    "eth": 5.381735,
+    "usd": 8732.22
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.220653,
+   "timestamp": "2026-12-03T20:15:30+00:00",
+   "last_traded_at": "2026-12-03T20:15:30+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btse.com/en/trading/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "AAEHFTX4NAHSWSXZ9TVE5QGLBTSLT8ZQYJGZZDDCOROH",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.0003971955506,
+   "volume": 97461035.991105,
+   "cost_to_move_up_usd": 602.915838598263,
+   "cost_to_move_down_usd": 601.1042807750105,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.16550445,
+    "eth": 5.378685,
+    "usd": 8727.27
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.616308,
+   "timestamp": "2026-12-03T20:05:53+00:00",
+   "last_traded_at": "2026-12-03T20:05:53+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=AaEhFTX4naHSWSXz9TVe5QgLbtSLT8ZqYJGZzDDcoroh",
+   "token_info_url": null,
+   "coin_id": "jupiter-cat",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 89784.18550118494
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2253,
+   "volume": 35036.187483,
+   "cost_to_move_up_usd": 797.1450159435813,
+   "cost_to_move_down_usd": 211.277597485319,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.0001387,
+    "usd": 0.225047
+   },
+   "converted_volume": {
+    "btc": 0.15059782,
+    "eth": 4.859451,
+    "usd": 7884.78
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.618375,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/JUP-USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USD",
+   "market": {
+    "name": "Bitstamp by Robinhood",
+    "identifier": "bitstamp",
+    "has_trading_incentive": false
+   },
+   "last": 0.225056,
+   "volume": 33793.17,
+   "cost_to_move_up_usd": 13459.28555264,
+   "cost_to_move_down_usd": 7475.20085559,
+   "converted_last": {
+    "btc": 0.00000427,
+    "eth": 0.00013886,
+    "usd": 0.225309
+   },
+   "converted_volume": {
+    "btc": 0.14439171,
+    "eth": 4.692513,
+    "usd": 7613.91
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.323552,
+   "timestamp": "2026-12-03T20:10:57+00:00",
+   "last_traded_at": "2026-12-03T20:10:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitstamp.net/markets/jup/usd/",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "Backpack Exchange ",
+    "identifier": "backpack_exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.22607,
+   "volume": 30276,
+   "cost_to_move_up_usd": 27417.571610511968,
+   "cost_to_move_down_usd": 24883.558259153997,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013917,
+    "usd": 0.225816
+   },
+   "converted_volume": {
+    "btc": 0.13058163,
+    "eth": 4.213574,
+    "usd": 6836.8
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.101469,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://backpack.exchange/trade/JUP_USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.2242704493,
+   "volume": 27800.519515,
+   "cost_to_move_up_usd": 1689.389747943374,
+   "cost_to_move_down_usd": 1684.3137041268362,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013806,
+    "usd": 0.224018
+   },
+   "converted_volume": {
+    "btc": 0.11895032,
+    "eth": 3.838258,
+    "usd": 6227.83
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.605713,
+   "timestamp": "2026-12-03T19:01:55+00:00",
+   "last_traded_at": "2026-12-03T19:01:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "XBO.com",
+    "identifier": "xbo_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.2268,
+   "volume": 26877.655,
+   "cost_to_move_up_usd": 44244.73568704345,
+   "cost_to_move_down_usd": 63148.407680444645,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.00013962,
+    "usd": 0.226545
+   },
+   "converted_volume": {
+    "btc": 0.11629876,
+    "eth": 3.752698,
+    "usd": 6089
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.1766,
+   "timestamp": "2026-12-03T20:14:25+00:00",
+   "last_traded_at": "2026-12-03T20:14:25+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xbo.com/platform/spot/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "IDR",
+   "market": {
+    "name": "Indodax",
+    "identifier": "indodax",
+    "has_trading_incentive": false
+   },
+   "last": 4174,
+   "volume": 22349.85887381,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013987,
+    "usd": 0.226943
+   },
+   "converted_volume": {
+    "btc": 0.09618909,
+    "eth": 3.126001,
+    "usd": 5072.14
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://indodax.com/market/jupidr",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "TRY",
+   "market": {
+    "name": "Bitlo",
+    "identifier": "bitlo",
+    "has_trading_incentive": false
+   },
+   "last": 11.52,
+   "volume": 21087.1211,
+   "cost_to_move_up_usd": 12416.677299171688,
+   "cost_to_move_down_usd": 5523.515747470737,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.0001397,
+    "usd": 0.226669
+   },
+   "converted_volume": {
+    "btc": 0.09064508,
+    "eth": 2.945829,
+    "usd": 4779.8
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.036269,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitlo.com/kolay-alis-satis/JUP-TRY",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.22691,
+   "volume": 21068.7,
+   "cost_to_move_up_usd": 34354.3346437022,
+   "cost_to_move_down_usd": 21674.930042051983,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.00013969,
+    "usd": 0.226655
+   },
+   "converted_volume": {
+    "btc": 0.09120781,
+    "eth": 2.94307,
+    "usd": 4775.33
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088496,
+   "timestamp": "2026-12-03T20:15:29+00:00",
+   "last_traded_at": "2026-12-03T20:15:29+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2263,
+   "volume": 19571.9,
+   "cost_to_move_up_usd": 1285.5458257529776,
+   "cost_to_move_down_usd": 1527.4691860552332,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013931,
+    "usd": 0.226046
+   },
+   "converted_volume": {
+    "btc": 0.08450029,
+    "eth": 2.726633,
+    "usd": 4424.14
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.616426,
+   "timestamp": "2026-12-03T20:12:11+00:00",
+   "last_traded_at": "2026-12-03T20:12:11+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/JUP/USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  }
+ ]
+}

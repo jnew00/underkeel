@@ -1,0 +1,1046 @@
+{
+ "name": "Drift Protocol",
+ "tickers": [
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "LBank",
+    "identifier": "lbank",
+    "has_trading_incentive": false
+   },
+   "last": 0.00968,
+   "volume": 102362054.59,
+   "cost_to_move_up_usd": 12790.779220742043,
+   "cost_to_move_down_usd": 10211.584054554287,
+   "converted_last": {
+    "btc": 1.84678e-7,
+    "eth": 0.00000596,
+    "usd": 0.00966912
+   },
+   "converted_volume": {
+    "btc": 18.904057,
+    "eth": 609.991,
+    "usd": 989751
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.206398,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.lbank.com/trade/drift_usdt",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.00969,
+   "volume": 30315956.72,
+   "cost_to_move_up_usd": 11360.603996104335,
+   "cost_to_move_down_usd": 8866.627141315259,
+   "converted_last": {
+    "btc": 1.84869e-7,
+    "eth": 0.00000597,
+    "usd": 0.00967911
+   },
+   "converted_volume": {
+    "btc": 5.604485,
+    "eth": 180.844,
+    "usd": 293431
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.206398,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/DRIFT/USDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "TRY",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 0.493,
+   "volume": 28908560.744,
+   "cost_to_move_up_usd": 2315.3982604882426,
+   "cost_to_move_down_usd": 7601.810771802333,
+   "converted_last": {
+    "btc": 1.83959e-7,
+    "eth": 0.00000598,
+    "usd": 0.00970034
+   },
+   "converted_volume": {
+    "btc": 5.317994,
+    "eth": 172.827,
+    "usd": 280423
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.008065,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/drift_tl",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 0.00968,
+   "volume": 12606510.088,
+   "cost_to_move_up_usd": 900.6171706056497,
+   "cost_to_move_down_usd": 2668.8446161745687,
+   "converted_last": {
+    "btc": 1.84678e-7,
+    "eth": 0.00000596,
+    "usd": 0.00966912
+   },
+   "converted_volume": {
+    "btc": 2.32815,
+    "eth": 75.124,
+    "usd": 121894
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.334702,
+   "timestamp": "2026-12-03T20:16:02+00:00",
+   "last_traded_at": "2026-12-03T20:16:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/drift_usdt",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USD",
+   "market": {
+    "name": "Coinbase Exchange",
+    "identifier": "gdax",
+    "has_trading_incentive": false
+   },
+   "last": 0.00965,
+   "volume": 10821898.32,
+   "cost_to_move_up_usd": 13678.8723016,
+   "cost_to_move_down_usd": 9022.1486994,
+   "converted_last": {
+    "btc": 1.8321e-7,
+    "eth": 0.00000595,
+    "usd": 0.00966086
+   },
+   "converted_volume": {
+    "btc": 1.982684,
+    "eth": 64.434,
+    "usd": 104549
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.310238,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinbase.com/advanced-trade/spot/DRIFT-USD",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "Toobit",
+    "identifier": "toobit",
+    "has_trading_incentive": false
+   },
+   "last": 0.00966,
+   "volume": 10560395.45,
+   "cost_to_move_up_usd": 12090.699695058702,
+   "cost_to_move_down_usd": 8167.869535597232,
+   "converted_last": {
+    "btc": 1.84297e-7,
+    "eth": 0.00000595,
+    "usd": 0.00964914
+   },
+   "converted_volume": {
+    "btc": 1.946247,
+    "eth": 62.801,
+    "usd": 101899
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.514933,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.toobit.com/en-US/spot/DRIFT_USDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "HTX",
+    "identifier": "huobi",
+    "has_trading_incentive": false
+   },
+   "last": 0.0095,
+   "volume": 10170289.2455,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 1.81244e-7,
+    "eth": 0.00000585,
+    "usd": 0.00948932
+   },
+   "converted_volume": {
+    "btc": 1.843307,
+    "eth": 59.479,
+    "usd": 96509
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 5.102041,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.huobi.com/en-us/exchange/drift_usdt",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "Bitunix",
+    "identifier": "bitunix",
+    "has_trading_incentive": false
+   },
+   "last": 0.009668,
+   "volume": 6958078.22,
+   "cost_to_move_up_usd": 4487.229652884613,
+   "cost_to_move_down_usd": 4286.189742249771,
+   "converted_last": {
+    "btc": 1.84449e-7,
+    "eth": 0.00000595,
+    "usd": 0.00965713
+   },
+   "converted_volume": {
+    "btc": 1.283414,
+    "eth": 41.41285,
+    "usd": 67195
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.134214,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitunix.com/spot-trade/DRIFTUSDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "Ourbit",
+    "identifier": "ourbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.009689,
+   "volume": 6489681.56,
+   "cost_to_move_up_usd": 10354.89347613954,
+   "cost_to_move_down_usd": 10269.966245781525,
+   "converted_last": {
+    "btc": 1.8485e-7,
+    "eth": 0.00000596,
+    "usd": 0.00967811
+   },
+   "converted_volume": {
+    "btc": 1.199618,
+    "eth": 38.708961,
+    "usd": 62808
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.402394,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.ourbit.com/exchange/DRIFT_USDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "EUR",
+   "market": {
+    "name": "Bitvavo",
+    "identifier": "bitvavo",
+    "has_trading_incentive": false
+   },
+   "last": 0.008916,
+   "volume": 5931936.27710133,
+   "cost_to_move_up_usd": 10099.644800542346,
+   "cost_to_move_down_usd": 13508.089767310556,
+   "converted_last": {
+    "btc": 1.83053e-7,
+    "eth": 0.00000595,
+    "usd": 0.00965257
+   },
+   "converted_volume": {
+    "btc": 1.08586,
+    "eth": 35.288818,
+    "usd": 57258
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.257184,
+   "timestamp": "2026-12-03T20:12:12+00:00",
+   "last_traded_at": "2026-12-03T20:12:12+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://account.bitvavo.com/markets/DRIFT-EUR",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.00965,
+   "volume": 5327886.98,
+   "cost_to_move_up_usd": 184.5706967637646,
+   "cost_to_move_down_usd": 296.49769572641503,
+   "converted_last": {
+    "btc": 1.84106e-7,
+    "eth": 0.00000594,
+    "usd": 0.00963915
+   },
+   "converted_volume": {
+    "btc": 0.98089604,
+    "eth": 31.651295,
+    "usd": 51356
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.137539,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/DRIFT_USDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "bitcastle",
+    "identifier": "bitcastle",
+    "has_trading_incentive": false
+   },
+   "last": 0.00975,
+   "volume": 3378159.69,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 1.86014e-7,
+    "eth": 0.000006,
+    "usd": 0.00973904
+   },
+   "converted_volume": {
+    "btc": 0.62838449,
+    "eth": 20.276545,
+    "usd": 32900
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 11.688312,
+   "timestamp": "2026-12-03T20:15:04+00:00",
+   "last_traded_at": "2026-12-03T20:15:04+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitcastle.io/en/exchange/DRIFT_USDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.00956,
+   "volume": 3282986,
+   "cost_to_move_up_usd": 8291.44866437601,
+   "cost_to_move_down_usd": 5302.825054663477,
+   "converted_last": {
+    "btc": 1.82389e-7,
+    "eth": 0.00000589,
+    "usd": 0.00954925
+   },
+   "converted_volume": {
+    "btc": 0.59878041,
+    "eth": 19.321289,
+    "usd": 31350
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.206612,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/DRIFT-USDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.009684,
+   "volume": 3182724,
+   "cost_to_move_up_usd": 6437.814157325533,
+   "cost_to_move_down_usd": 5492.876235920295,
+   "converted_last": {
+    "btc": 1.84755e-7,
+    "eth": 0.00000596,
+    "usd": 0.00967312
+   },
+   "converted_volume": {
+    "btc": 0.58802315,
+    "eth": 18.974176,
+    "usd": 30787
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.113613,
+   "timestamp": "2026-12-03T20:14:29+00:00",
+   "last_traded_at": "2026-12-03T20:14:29+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/DRIFT_USDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "IDR",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 178.9,
+   "volume": 3016903.09,
+   "cost_to_move_up_usd": 223.94774943693463,
+   "cost_to_move_down_usd": 259.56163818039295,
+   "converted_last": {
+    "btc": 1.84463e-7,
+    "eth": 0.00000599,
+    "usd": 0.0097269
+   },
+   "converted_volume": {
+    "btc": 0.55650656,
+    "eth": 18.085626,
+    "usd": 29345
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.668896,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/drift-idr",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "CoinW",
+    "identifier": "coinw",
+    "has_trading_incentive": false
+   },
+   "last": 0.0097,
+   "volume": 2670877.78,
+   "cost_to_move_up_usd": 16.367870638379078,
+   "cost_to_move_down_usd": 22.58174003135118,
+   "converted_last": {
+    "btc": 1.8506e-7,
+    "eth": 0.00000597,
+    "usd": 0.0096891
+   },
+   "converted_volume": {
+    "btc": 0.49427246,
+    "eth": 15.949054,
+    "usd": 25878
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.040816,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinw.com/spot/driftusdt",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.00966,
+   "volume": 2379677.475,
+   "cost_to_move_up_usd": 322.45649304512915,
+   "cost_to_move_down_usd": 303.9925783094338,
+   "converted_last": {
+    "btc": 1.84297e-7,
+    "eth": 0.00000595,
+    "usd": 0.00964914
+   },
+   "converted_volume": {
+    "btc": 0.43856694,
+    "eth": 14.151562,
+    "usd": 22962
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.92688,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/drift_usdt",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "EUR",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.008959,
+   "volume": 1956650.27839,
+   "cost_to_move_up_usd": 7633.704361733305,
+   "cost_to_move_down_usd": 8774.824129685281,
+   "converted_last": {
+    "btc": 1.83936e-7,
+    "eth": 0.00000598,
+    "usd": 0.00969912
+   },
+   "converted_volume": {
+    "btc": 0.35989853,
+    "eth": 11.69616,
+    "usd": 18977.79
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.523735,
+   "timestamp": "2026-12-03T20:15:30+00:00",
+   "last_traded_at": "2026-12-03T20:15:30+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/DRIFT-EUR",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "EUR",
+   "market": {
+    "name": "Bit2Me",
+    "identifier": "bit2me",
+    "has_trading_incentive": false
+   },
+   "last": 0.008959,
+   "volume": 1917517.2728222,
+   "cost_to_move_up_usd": 7440.768308662476,
+   "cost_to_move_down_usd": 4745.8391332397205,
+   "converted_last": {
+    "btc": 1.83936e-7,
+    "eth": 0.00000598,
+    "usd": 0.00969912
+   },
+   "converted_volume": {
+    "btc": 0.35270056,
+    "eth": 11.462237,
+    "usd": 18598.24
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.512992,
+   "timestamp": "2026-12-03T20:15:31+00:00",
+   "last_traded_at": "2026-12-03T20:15:31+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.bit2me.com/exchange/DRIFT-EUR",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USD",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.009675,
+   "volume": 1901160.54933,
+   "cost_to_move_up_usd": 5408.805715797999,
+   "cost_to_move_down_usd": 12888.037446876999,
+   "converted_last": {
+    "btc": 1.83685e-7,
+    "eth": 0.00000597,
+    "usd": 0.00968589
+   },
+   "converted_volume": {
+    "btc": 0.34921469,
+    "eth": 11.348952,
+    "usd": 18414.43
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.175366,
+   "timestamp": "2026-12-03T20:16:01+00:00",
+   "last_traded_at": "2026-12-03T20:16:01+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/DRIFT-USD",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFTUPJYLTOSBWON8KOMBEYSX54AFAVLDDWSBKSJWG7",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0001428568151,
+   "volume": 1455136.941854,
+   "cost_to_move_up_usd": 51.37081189167055,
+   "cost_to_move_down_usd": 51.21646000669511,
+   "converted_last": {
+    "btc": 1.80661e-7,
+    "eth": 0.00000596,
+    "usd": 0.00967312
+   },
+   "converted_volume": {
+    "btc": 0.26288689,
+    "eth": 8.674967,
+    "usd": 14075.71
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.756111,
+   "timestamp": "2026-12-03T20:14:28+00:00",
+   "last_traded_at": "2026-12-03T20:14:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7 ",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "XT.COM",
+    "identifier": "xt",
+    "has_trading_incentive": false
+   },
+   "last": 0.009684,
+   "volume": 954842,
+   "cost_to_move_up_usd": 2051.399001861726,
+   "cost_to_move_down_usd": 2295.075794133845,
+   "converted_last": {
+    "btc": 1.84755e-7,
+    "eth": 0.00000596,
+    "usd": 0.00967312
+   },
+   "converted_volume": {
+    "btc": 0.17641153,
+    "eth": 5.692401,
+    "usd": 9236.3
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.688734,
+   "timestamp": "2026-12-03T20:12:15+00:00",
+   "last_traded_at": "2026-12-03T20:12:15+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xt.com/en/trade/drift_usdt",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "XBO.com",
+    "identifier": "xbo_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.00969,
+   "volume": 311522.11,
+   "cost_to_move_up_usd": 4962.828793859934,
+   "cost_to_move_down_usd": 5269.7740302641005,
+   "converted_last": {
+    "btc": 1.84869e-7,
+    "eth": 0.00000597,
+    "usd": 0.00967911
+   },
+   "converted_volume": {
+    "btc": 0.05759083,
+    "eth": 1.858326,
+    "usd": 3015.26
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.103093,
+   "timestamp": "2026-12-03T19:08:35+00:00",
+   "last_traded_at": "2026-12-03T19:08:35+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xbo.com/platform/spot/DRIFT-USDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFTUPJYLTOSBWON8KOMBEYSX54AFAVLDDWSBKSJWG7",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.0001414443027,
+   "volume": 284665.011419,
+   "cost_to_move_up_usd": 160.25404446200457,
+   "cost_to_move_down_usd": 159.77253535348962,
+   "converted_last": {
+    "btc": 1.80661e-7,
+    "eth": 0.00000596,
+    "usd": 0.00967312
+   },
+   "converted_volume": {
+    "btc": 0.05142794,
+    "eth": 1.697063,
+    "usd": 2753.6
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.724296,
+   "timestamp": "2026-12-03T20:05:52+00:00",
+   "last_traded_at": "2026-12-03T20:05:52+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFTUPJYLTOSBWON8KOMBEYSX54AFAVLDDWSBKSJWG7",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora DAMM V2",
+    "identifier": "meteora-damm-v2",
+    "has_trading_incentive": false
+   },
+   "last": 0.0001421697591,
+   "volume": 67635.948511,
+   "cost_to_move_up_usd": 23.22561022542872,
+   "cost_to_move_down_usd": 23.15582513568633,
+   "converted_last": {
+    "btc": 1.80661e-7,
+    "eth": 0.00000596,
+    "usd": 0.00967312
+   },
+   "converted_volume": {
+    "btc": 0.0122192,
+    "eth": 0.40321951,
+    "usd": 654.25
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.95781,
+   "timestamp": "2026-12-03T20:14:25+00:00",
+   "last_traded_at": "2026-12-03T20:14:25+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://jup.ag/swap/driftupjyltosbwon8kombeysx54afavlddwsbksjwg7-so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USD",
+   "market": {
+    "name": "Gemini",
+    "identifier": "gemini",
+    "has_trading_incentive": false
+   },
+   "last": 0.0097,
+   "volume": 26233.713689,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 1.8416e-7,
+    "eth": 0.00000598,
+    "usd": 0.00971091
+   },
+   "converted_volume": {
+    "btc": 0.00483119,
+    "eth": 0.15700645,
+    "usd": 254.75
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 5.940594,
+   "timestamp": "2026-12-03T15:58:27+00:00",
+   "last_traded_at": "2026-12-03T15:58:27+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://exchange.gemini.com/trade/DRIFTUSD",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USD",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.01025,
+   "volume": 10000.9,
+   "cost_to_move_up_usd": 449.50390699999997,
+   "cost_to_move_down_usd": 708.077494,
+   "converted_last": {
+    "btc": 1.94602e-7,
+    "eth": 0.00000632,
+    "usd": 0.01026153
+   },
+   "converted_volume": {
+    "btc": 0.00194619,
+    "eth": 0.06324831,
+    "usd": 102.62
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.546099,
+   "timestamp": "2026-12-03T19:03:26+00:00",
+   "last_traded_at": "2026-12-03T19:03:26+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/DRIFT_USD",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "74SBV4ZDXXTRGV1PEMOECSKKBKZHC2YGPNC7GYVEPUMP",
+   "target": "DRIFTUPJYLTOSBWON8KOMBEYSX54AFAVLDDWSBKSJWG7",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.763230264,
+   "volume": 7247.373136,
+   "cost_to_move_up_usd": 292.3427305560378,
+   "cost_to_move_down_usd": 291.4643396983004,
+   "converted_last": {
+    "btc": 1.80661e-7,
+    "eth": 0.00000596,
+    "usd": 0.00967312
+   },
+   "converted_volume": {
+    "btc": 0.00099931,
+    "eth": 0.03297617,
+    "usd": 53.51
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 2.435193,
+   "timestamp": "2026-12-03T19:07:57+00:00",
+   "last_traded_at": "2026-12-03T19:07:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7&tokenOut=74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump ",
+   "token_info_url": null,
+   "coin_id": "swarms",
+   "target_coin_id": "drift-protocol",
+   "coin_mcap_usd": 7491937.801517618
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "Mudrex",
+    "identifier": "mudrex",
+    "has_trading_incentive": false
+   },
+   "last": 0.00966,
+   "volume": 4600.414078674948,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 1.84297e-7,
+    "eth": 0.00000595,
+    "usd": 0.00964914
+   },
+   "converted_volume": {
+    "btc": 0.00084784,
+    "eth": 0.02735793,
+    "usd": 44.39
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://mudrex.com/trading-volume-mudrex",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  },
+  {
+   "base": "DRIFT",
+   "target": "USDT",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.0096782,
+   "volume": 1601,
+   "cost_to_move_up_usd": 33306.41928622372,
+   "cost_to_move_down_usd": 19970.344177826653,
+   "converted_last": {
+    "btc": 1.84644e-7,
+    "eth": 0.00000596,
+    "usd": 0.00966732
+   },
+   "converted_volume": {
+    "btc": 0.00029562,
+    "eth": 0.00953883,
+    "usd": 15.48
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.383048,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/DRIFT-USDT",
+   "token_info_url": null,
+   "coin_id": "drift-protocol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 7105823.201062056
+  }
+ ]
+}

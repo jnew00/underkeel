@@ -1,0 +1,3483 @@
+{
+ "name": "Pyth Network",
+ "tickers": [
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.04472,
+   "volume": 71546939.3,
+   "cost_to_move_up_usd": 26574.938826591882,
+   "cost_to_move_down_usd": 48142.1352704693,
+   "converted_last": {
+    "btc": 8.53184e-7,
+    "eth": 0.00002753,
+    "usd": 0.04466974
+   },
+   "converted_volume": {
+    "btc": 61.043,
+    "eth": 1970,
+    "usd": 3195983
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.111408,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Hotcoin",
+    "identifier": "hotcoin_global",
+    "has_trading_incentive": false
+   },
+   "last": 0.04473,
+   "volume": 68436109.4,
+   "cost_to_move_up_usd": 1408547.5729687852,
+   "cost_to_move_down_usd": 1854181.5488071444,
+   "converted_last": {
+    "btc": 8.53374e-7,
+    "eth": 0.00002754,
+    "usd": 0.04467972
+   },
+   "converted_volume": {
+    "btc": 58.402,
+    "eth": 1884,
+    "usd": 3057707
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.646024,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=pyth_usdt",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "BTCC",
+    "identifier": "btcc",
+    "has_trading_incentive": false
+   },
+   "last": 0.04474,
+   "volume": 35760142.15,
+   "cost_to_move_up_usd": 1352214.7036751478,
+   "cost_to_move_down_usd": 1810409.3137427485,
+   "converted_last": {
+    "btc": 8.53565e-7,
+    "eth": 0.00002754,
+    "usd": 0.04468971
+   },
+   "converted_volume": {
+    "btc": 30.523609,
+    "eth": 984.928,
+    "usd": 1598111
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.111557,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btcc.com/en-US/spot/PYTHUSDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Aivora Exchange",
+    "identifier": "aivora-exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.04471,
+   "volume": 32850386.35,
+   "cost_to_move_up_usd": 291046.6414877735,
+   "cost_to_move_down_usd": 285220.9508581981,
+   "converted_last": {
+    "btc": 8.52993e-7,
+    "eth": 0.00002752,
+    "usd": 0.04465975
+   },
+   "converted_volume": {
+    "btc": 28.021141,
+    "eth": 904.179,
+    "usd": 1467090
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.089206,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.aivora.com/en-us/spot/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "KRW",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 61.4,
+   "volume": 30367603.5691657,
+   "cost_to_move_up_usd": 30769.95270802738,
+   "cost_to_move_down_usd": 53223.941586202964,
+   "converted_last": {
+    "btc": 8.83479e-7,
+    "eth": 0.00002871,
+    "usd": 0.04658668
+   },
+   "converted_volume": {
+    "btc": 26.829132,
+    "eth": 871.906,
+    "usd": 1414726
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.325733,
+   "timestamp": "2026-12-03T20:14:27+00:00",
+   "last_traded_at": "2026-12-03T20:14:27+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-PYTH",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.04501,
+   "volume": 30975540.9,
+   "cost_to_move_up_usd": 11236.41050214168,
+   "cost_to_move_down_usd": 16864.870752699902,
+   "converted_last": {
+    "btc": 8.58716e-7,
+    "eth": 0.00002771,
+    "usd": 0.04495941
+   },
+   "converted_volume": {
+    "btc": 26.5992,
+    "eth": 858.296,
+    "usd": 1392642
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.089266,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/PYTH/USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.04473,
+   "volume": 28022112.92,
+   "cost_to_move_up_usd": 14148.745691289016,
+   "cost_to_move_down_usd": 27322.94270282847,
+   "converted_last": {
+    "btc": 8.53374e-7,
+    "eth": 0.00002754,
+    "usd": 0.04467972
+   },
+   "converted_volume": {
+    "btc": 23.913351,
+    "eth": 771.63,
+    "usd": 1252020
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.090847,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.04468,
+   "volume": 22829327.4,
+   "cost_to_move_up_usd": 1411.7354344774155,
+   "cost_to_move_down_usd": 1411.735434478228,
+   "converted_last": {
+    "btc": 8.5242e-7,
+    "eth": 0.00002751,
+    "usd": 0.04462978
+   },
+   "converted_volume": {
+    "btc": 19.460184,
+    "eth": 627.936,
+    "usd": 1018868
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.068353,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.04479,
+   "volume": 20953590.8,
+   "cost_to_move_up_usd": 32446.47609025899,
+   "cost_to_move_down_usd": 24705.4893746012,
+   "converted_last": {
+    "btc": 8.54519e-7,
+    "eth": 0.00002757,
+    "usd": 0.04473966
+   },
+   "converted_volume": {
+    "btc": 17.905242,
+    "eth": 577.762,
+    "usd": 937456
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.356665,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "CoinTR",
+    "identifier": "cointr",
+    "has_trading_incentive": false
+   },
+   "last": 0.0446,
+   "volume": 20626769.8,
+   "cost_to_move_up_usd": 5067.528641211956,
+   "cost_to_move_down_usd": 5130.391091184296,
+   "converted_last": {
+    "btc": 8.50894e-7,
+    "eth": 0.00002746,
+    "usd": 0.04454987
+   },
+   "converted_volume": {
+    "btc": 17.551197,
+    "eth": 566.337,
+    "usd": 918920
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.333333,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.cointr.com/en/spot/PYTHUSDT?type=spot",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "TRY",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 2.274,
+   "volume": 16819362.5,
+   "cost_to_move_up_usd": 14088.210629691874,
+   "cost_to_move_down_usd": 29297.15692207523,
+   "converted_last": {
+    "btc": 8.48526e-7,
+    "eth": 0.00002758,
+    "usd": 0.04474356
+   },
+   "converted_volume": {
+    "btc": 14.271658,
+    "eth": 463.807,
+    "usd": 752558
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.131464,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/PYTH_TRY",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "OrangeX",
+    "identifier": "orangex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04476,
+   "volume": 16657044.89,
+   "cost_to_move_up_usd": 19757.38855372641,
+   "cost_to_move_down_usd": 20070.950540596117,
+   "converted_last": {
+    "btc": 8.53947e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 14.224228,
+    "eth": 458.984,
+    "usd": 744731
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.022346,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orangex.com/spot/PYTH-USDT-SPOT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Phemex",
+    "identifier": "phemex",
+    "has_trading_incentive": false
+   },
+   "last": 0.0447,
+   "volume": 16505492.078,
+   "cost_to_move_up_usd": 25735.942885196644,
+   "cost_to_move_down_usd": 30749.371884908523,
+   "converted_last": {
+    "btc": 8.52802e-7,
+    "eth": 0.00002752,
+    "usd": 0.04464976
+   },
+   "converted_volume": {
+    "btc": 14.075916,
+    "eth": 454.198,
+    "usd": 736966
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223214,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://phemex.com/trade/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USD",
+   "market": {
+    "name": "Coinbase Exchange",
+    "identifier": "gdax",
+    "has_trading_incentive": false
+   },
+   "last": 0.04472,
+   "volume": 16358575.9,
+   "cost_to_move_up_usd": 33642.73772,
+   "cost_to_move_down_usd": 69039.856716,
+   "converted_last": {
+    "btc": 8.49033e-7,
+    "eth": 0.00002759,
+    "usd": 0.04477032
+   },
+   "converted_volume": {
+    "btc": 13.88897,
+    "eth": 451.371,
+    "usd": 732379
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223364,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinbase.com/advanced-trade/spot/PYTH-USD",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04478,
+   "volume": 16222482.131,
+   "cost_to_move_up_usd": 15236.786346354313,
+   "cost_to_move_down_usd": 13696.500300706724,
+   "converted_last": {
+    "btc": 8.54328e-7,
+    "eth": 0.00002757,
+    "usd": 0.04472967
+   },
+   "converted_volume": {
+    "btc": 13.859324,
+    "eth": 447.209,
+    "usd": 725626
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.089186,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/pyth-usdt",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "LBank",
+    "identifier": "lbank",
+    "has_trading_incentive": false
+   },
+   "last": 0.04471,
+   "volume": 16055435.37,
+   "cost_to_move_up_usd": 13945.35263552063,
+   "cost_to_move_down_usd": 51465.84074875385,
+   "converted_last": {
+    "btc": 8.52993e-7,
+    "eth": 0.00002752,
+    "usd": 0.04465975
+   },
+   "converted_volume": {
+    "btc": 13.69517,
+    "eth": 441.912,
+    "usd": 717032
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.234568,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.lbank.com/trade/pyth_usdt",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "BYDFi",
+    "identifier": "bydfi",
+    "has_trading_incentive": false
+   },
+   "last": 0.04492,
+   "volume": 15937604.55,
+   "cost_to_move_up_usd": 6675.813701135196,
+   "cost_to_move_down_usd": 6330.77337704807,
+   "converted_last": {
+    "btc": 8.56999e-7,
+    "eth": 0.00002765,
+    "usd": 0.04486951
+   },
+   "converted_volume": {
+    "btc": 13.658514,
+    "eth": 440.729,
+    "usd": 715113
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.490305,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bydfi.com/exchange/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "FameEX",
+    "identifier": "fameex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04476,
+   "volume": 14114376.8,
+   "cost_to_move_up_usd": 42129.934078074046,
+   "cost_to_move_down_usd": 69025.27079678157,
+   "converted_last": {
+    "btc": 8.53947e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 12.052925,
+    "eth": 388.921,
+    "usd": 631049
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.089286,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.fameex.com/en-US/trade/pyth-usdt",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "BTC",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 8.45e-7,
+   "volume": 13287269.9,
+   "cost_to_move_up_usd": 19030.677464879867,
+   "cost_to_move_down_usd": 14778.597546892952,
+   "converted_last": {
+    "btc": 8.39e-7,
+    "eth": 0.00002727,
+    "usd": 0.04424128
+   },
+   "converted_volume": {
+    "btc": 11.14802,
+    "eth": 362.294,
+    "usd": 587846
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.705882,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/PYTH_BTC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "bitcoin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Deepcoin",
+    "identifier": "deepcoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.0447,
+   "volume": 13015753.2921528,
+   "cost_to_move_up_usd": 8456.942338726409,
+   "cost_to_move_down_usd": 11487.886731490418,
+   "converted_last": {
+    "btc": 8.52802e-7,
+    "eth": 0.00002752,
+    "usd": 0.04464976
+   },
+   "converted_volume": {
+    "btc": 11.09986,
+    "eth": 358.167,
+    "usd": 581150
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.022346,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.deepcoin.com/en/Spot?currentId=PYTH",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "BVOX",
+    "identifier": "bitvenus_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.04478,
+   "volume": 12947287.72201415,
+   "cost_to_move_up_usd": 5788.212765853255,
+   "cost_to_move_down_usd": 4802.70900104237,
+   "converted_last": {
+    "btc": 8.54328e-7,
+    "eth": 0.00002757,
+    "usd": 0.04472967
+   },
+   "converted_volume": {
+    "btc": 11.061233,
+    "eth": 356.921,
+    "usd": 579128
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.201387,
+   "timestamp": "2026-12-03T20:16:38+00:00",
+   "last_traded_at": "2026-12-03T20:16:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitvenus.me/exchange/PYTH/USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Hibt",
+    "identifier": "hibt",
+    "has_trading_incentive": false
+   },
+   "last": 0.04474,
+   "volume": 10717823.625000017,
+   "cost_to_move_up_usd": 54021.52139387661,
+   "cost_to_move_down_usd": 44505.935247315545,
+   "converted_last": {
+    "btc": 8.53565e-7,
+    "eth": 0.00002754,
+    "usd": 0.04468971
+   },
+   "converted_volume": {
+    "btc": 9.14836,
+    "eth": 295.197,
+    "usd": 478976
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.089445,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://hibt.com/trade/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USD",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.04462,
+   "volume": 9679695.4685,
+   "cost_to_move_up_usd": 8619.21995017,
+   "cost_to_move_down_usd": 27743.29628833,
+   "converted_last": {
+    "btc": 8.47134e-7,
+    "eth": 0.00002753,
+    "usd": 0.04467021
+   },
+   "converted_volume": {
+    "btc": 8.200003,
+    "eth": 266.488,
+    "usd": 432394
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.245153,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/PYTH-USD",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Toobit",
+    "identifier": "toobit",
+    "has_trading_incentive": false
+   },
+   "last": 0.04471,
+   "volume": 8831415.1,
+   "cost_to_move_up_usd": 24898.3583984667,
+   "cost_to_move_down_usd": 49530.385204644044,
+   "converted_last": {
+    "btc": 8.52993e-7,
+    "eth": 0.00002752,
+    "usd": 0.04465975
+   },
+   "converted_volume": {
+    "btc": 7.533133,
+    "eth": 243.077,
+    "usd": 394409
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.245317,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.toobit.com/en-US/spot/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "EUR",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.04131,
+   "volume": 8579012.22,
+   "cost_to_move_up_usd": 5238.552257251027,
+   "cost_to_move_down_usd": 9172.57094830821,
+   "converted_last": {
+    "btc": 8.4813e-7,
+    "eth": 0.00002756,
+    "usd": 0.04472272
+   },
+   "converted_volume": {
+    "btc": 7.276119,
+    "eth": 236.463,
+    "usd": 383677
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.746269,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/PYTH_EUR",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Coinstore",
+    "identifier": "coinstore",
+    "has_trading_incentive": false
+   },
+   "last": 0.04466,
+   "volume": 8411714.56,
+   "cost_to_move_up_usd": 76295.65114064496,
+   "cost_to_move_down_usd": 53782.63905370493,
+   "converted_last": {
+    "btc": 8.52039e-7,
+    "eth": 0.00002749,
+    "usd": 0.0446098
+   },
+   "converted_volume": {
+    "btc": 7.167107,
+    "eth": 231.266,
+    "usd": 375245
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223614,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.coinstore.com/#/spot/PYTHUSDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.0006606392749,
+   "volume": 8352314.242599,
+   "cost_to_move_up_usd": 5280.214419677432,
+   "cost_to_move_down_usd": 5264.349164316656,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 7.081734,
+    "eth": 230.147,
+    "usd": 373429
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.604079,
+   "timestamp": "2026-12-03T20:17:19+00:00",
+   "last_traded_at": "2026-12-03T20:17:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=hz1jovnivvgrgniiyveozevgz58xau3rkwx8eacqbct3&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "WhiteBIT",
+    "identifier": "whitebit",
+    "has_trading_incentive": false
+   },
+   "last": 0.04467,
+   "volume": 7994376.59,
+   "cost_to_move_up_usd": 7661.5943555541235,
+   "cost_to_move_down_usd": 9083.720727186934,
+   "converted_last": {
+    "btc": 8.5223e-7,
+    "eth": 0.0000275,
+    "usd": 0.04461979
+   },
+   "converted_volume": {
+    "btc": 6.813044,
+    "eth": 219.842,
+    "usd": 356707
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.624025,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://whitebit.com/trade/PYTH_USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "BloFin",
+    "identifier": "blofin_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.04471,
+   "volume": 7675119.2,
+   "cost_to_move_up_usd": 44602.31891406239,
+   "cost_to_move_down_usd": 76422.89053900262,
+   "converted_last": {
+    "btc": 8.52993e-7,
+    "eth": 0.00002752,
+    "usd": 0.04465975
+   },
+   "converted_volume": {
+    "btc": 6.546821,
+    "eth": 211.251,
+    "usd": 342769
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.045589,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://blofin.com/spot/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Bitget",
+    "identifier": "bitget",
+    "has_trading_incentive": false
+   },
+   "last": 0.04482,
+   "volume": 7526228.84,
+   "cost_to_move_up_usd": 18634.388925748437,
+   "cost_to_move_down_usd": 33712.85942148424,
+   "converted_last": {
+    "btc": 8.55091e-7,
+    "eth": 0.00002759,
+    "usd": 0.04476962
+   },
+   "converted_volume": {
+    "btc": 6.435613,
+    "eth": 207.663,
+    "usd": 336946
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.15618,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitget.com/spot/PYTHUSDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.0006589828574,
+   "volume": 6249144.337309,
+   "cost_to_move_up_usd": 1093.6407914639703,
+   "cost_to_move_down_usd": 1090.3547714181034,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 5.298505,
+    "eth": 172.195,
+    "usd": 279397
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.610092,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 ",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "XT.COM",
+    "identifier": "xt",
+    "has_trading_incentive": false
+   },
+   "last": 0.04481,
+   "volume": 5987842.88,
+   "cost_to_move_up_usd": 68787.69308821824,
+   "cost_to_move_down_usd": 57335.391200008504,
+   "converted_last": {
+    "btc": 8.54901e-7,
+    "eth": 0.00002759,
+    "usd": 0.04475963
+   },
+   "converted_volume": {
+    "btc": 5.11901,
+    "eth": 165.179,
+    "usd": 268014
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.133899,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xt.com/en/trade/pyth_usdt",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "BitDelta",
+    "identifier": "bitdelta",
+    "has_trading_incentive": false
+   },
+   "last": 0.0447,
+   "volume": 5912670.2,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 8.52802e-7,
+    "eth": 0.00002752,
+    "usd": 0.04464976
+   },
+   "converted_volume": {
+    "btc": 5.042337,
+    "eth": 162.705,
+    "usd": 263999
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 6.073753,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitdelta.com/en/trade/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Poloniex",
+    "identifier": "poloniex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04467,
+   "volume": 5565678.222,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 8.5223e-7,
+    "eth": 0.0000275,
+    "usd": 0.04461979
+   },
+   "converted_volume": {
+    "btc": 4.743236,
+    "eth": 153.053,
+    "usd": 248339
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 42.628205,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://poloniex.com/trade/PYTH_USDT/?type=spot",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "TRY",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 2.29,
+   "volume": 5163257.8,
+   "cost_to_move_up_usd": 7505.049878106661,
+   "cost_to_move_down_usd": 31129.016117664298,
+   "converted_last": {
+    "btc": 8.54496e-7,
+    "eth": 0.00002777,
+    "usd": 0.04505838
+   },
+   "converted_volume": {
+    "btc": 4.411982,
+    "eth": 143.383,
+    "usd": 232648
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.438596,
+   "timestamp": "2026-12-03T20:11:26+00:00",
+   "last_traded_at": "2026-12-03T20:11:26+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/PYTH_TRY",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Ourbit",
+    "identifier": "ourbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.04479,
+   "volume": 4452535.59,
+   "cost_to_move_up_usd": 28752.43928375773,
+   "cost_to_move_down_usd": 43032.05761436714,
+   "converted_last": {
+    "btc": 8.54519e-7,
+    "eth": 0.00002757,
+    "usd": 0.04473966
+   },
+   "converted_volume": {
+    "btc": 3.804776,
+    "eth": 122.772,
+    "usd": 199205
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.111582,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.ourbit.com/exchange/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 0.04466,
+   "volume": 4390346.2,
+   "cost_to_move_up_usd": 10776.964560561515,
+   "cost_to_move_down_usd": 10196.591203850086,
+   "converted_last": {
+    "btc": 8.52039e-7,
+    "eth": 0.00002749,
+    "usd": 0.0446098
+   },
+   "converted_volume": {
+    "btc": 3.740745,
+    "eth": 120.705,
+    "usd": 195852
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.200758,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/PYTH_USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "bitcastle",
+    "identifier": "bitcastle",
+    "has_trading_incentive": false
+   },
+   "last": 0.0447,
+   "volume": 4309852.44,
+   "cost_to_move_up_usd": 5113.220040267902,
+   "cost_to_move_down_usd": 4834.069410754424,
+   "converted_last": {
+    "btc": 8.52802e-7,
+    "eth": 0.00002752,
+    "usd": 0.04464976
+   },
+   "converted_volume": {
+    "btc": 3.675451,
+    "eth": 118.598,
+    "usd": 192434
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223214,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bitcastle.io/en/exchange/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "EUR",
+   "market": {
+    "name": "Bitvavo",
+    "identifier": "bitvavo",
+    "has_trading_incentive": false
+   },
+   "last": 0.041128,
+   "volume": 3804731.264715,
+   "cost_to_move_up_usd": 19697.03216746029,
+   "cost_to_move_down_usd": 22176.775818598846,
+   "converted_last": {
+    "btc": 8.44394e-7,
+    "eth": 0.00002744,
+    "usd": 0.04452568
+   },
+   "converted_volume": {
+    "btc": 3.212691,
+    "eth": 104.408,
+    "usd": 169408
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.133149,
+   "timestamp": "2026-12-03T20:13:22+00:00",
+   "last_traded_at": "2026-12-03T20:13:22+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://account.bitvavo.com/markets/PYTH-EUR",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.045,
+   "volume": 3547304.114,
+   "cost_to_move_up_usd": 16391.486654184675,
+   "cost_to_move_down_usd": 17147.975460958954,
+   "converted_last": {
+    "btc": 8.58525e-7,
+    "eth": 0.0000277,
+    "usd": 0.04494942
+   },
+   "converted_volume": {
+    "btc": 3.045451,
+    "eth": 98.27,
+    "usd": 159449
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.28992,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Bitunix",
+    "identifier": "bitunix",
+    "has_trading_incentive": false
+   },
+   "last": 0.04476,
+   "volume": 3389844.5,
+   "cost_to_move_up_usd": 31925.50654586874,
+   "cost_to_move_down_usd": 39698.70081944892,
+   "converted_last": {
+    "btc": 8.53947e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 2.894746,
+    "eth": 93.407,
+    "usd": 151559
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.022386,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitunix.com/spot-trade/PYTHUSDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "PointPay",
+    "identifier": "pointpay",
+    "has_trading_incentive": false
+   },
+   "last": 0.04501,
+   "volume": 3066252.3,
+   "cost_to_move_up_usd": 3825.8084825178394,
+   "cost_to_move_down_usd": 3130.7517912996027,
+   "converted_last": {
+    "btc": 8.58716e-7,
+    "eth": 0.00002771,
+    "usd": 0.04495941
+   },
+   "converted_volume": {
+    "btc": 2.633041,
+    "eth": 84.962,
+    "usd": 137857
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.37938,
+   "timestamp": "2026-12-03T20:17:17+00:00",
+   "last_traded_at": "2026-12-03T20:17:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://exchange.pointpay.io/trade-classic/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Pionex",
+    "identifier": "pionex",
+    "has_trading_incentive": false
+   },
+   "last": 0.0448,
+   "volume": 2912322,
+   "cost_to_move_up_usd": 44566.687600806494,
+   "cost_to_move_down_usd": 47224.525982989515,
+   "converted_last": {
+    "btc": 8.5471e-7,
+    "eth": 0.00002758,
+    "usd": 0.04474965
+   },
+   "converted_volume": {
+    "btc": 2.48919,
+    "eth": 80.321,
+    "usd": 130325
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223714,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.pionex.com/en/trade/PYTH_USDT/Bot",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 0.04482,
+   "volume": 2676266.62,
+   "cost_to_move_up_usd": 9012.82101310653,
+   "cost_to_move_down_usd": 5746.096669136472,
+   "converted_last": {
+    "btc": 8.55091e-7,
+    "eth": 0.00002759,
+    "usd": 0.04476962
+   },
+   "converted_volume": {
+    "btc": 2.288452,
+    "eth": 73.843,
+    "usd": 119815
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.366049,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/pyth_usdt",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Gate",
+    "identifier": "gate",
+    "has_trading_incentive": false
+   },
+   "last": 0.04504,
+   "volume": 2527830.79,
+   "cost_to_move_up_usd": 23893.71613085126,
+   "cost_to_move_down_usd": 31159.40667106604,
+   "converted_last": {
+    "btc": 8.59289e-7,
+    "eth": 0.00002773,
+    "usd": 0.04498938
+   },
+   "converted_volume": {
+    "btc": 2.172136,
+    "eth": 70.09,
+    "usd": 113726
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.200758,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.gate.com/trade/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "TRY",
+   "market": {
+    "name": "CoinTR",
+    "identifier": "cointr",
+    "has_trading_incentive": false
+   },
+   "last": 2.27,
+   "volume": 2417123.5,
+   "cost_to_move_up_usd": 13721.624817102012,
+   "cost_to_move_down_usd": 14190.886054772767,
+   "converted_last": {
+    "btc": 8.47033e-7,
+    "eth": 0.00002753,
+    "usd": 0.04466486
+   },
+   "converted_volume": {
+    "btc": 2.047383,
+    "eth": 66.537,
+    "usd": 107960
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.310044,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.cointr.com/en/spot/PYTHTRY?type=spot",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "TRY",
+   "market": {
+    "name": "Paribu",
+    "identifier": "paribu",
+    "has_trading_incentive": false
+   },
+   "last": 2.29,
+   "volume": 2353742.03,
+   "cost_to_move_up_usd": 18731.04860426957,
+   "cost_to_move_down_usd": 20194.253567876378,
+   "converted_last": {
+    "btc": 8.54496e-7,
+    "eth": 0.00002777,
+    "usd": 0.04505838
+   },
+   "converted_volume": {
+    "btc": 2.011263,
+    "eth": 65.363,
+    "usd": 106056
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.446429,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.paribu.com/en/markets/pyth_tl",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.0447,
+   "volume": 2351642.481,
+   "cost_to_move_up_usd": 290.1538244609859,
+   "cost_to_move_down_usd": 272.6129477046187,
+   "converted_last": {
+    "btc": 8.52802e-7,
+    "eth": 0.00002752,
+    "usd": 0.04464976
+   },
+   "converted_volume": {
+    "btc": 2.005485,
+    "eth": 64.712,
+    "usd": 105000
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.330377,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/pyth_usdt",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Bitbaby",
+    "identifier": "bitbaby-exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.04472,
+   "volume": 2067890.58,
+   "cost_to_move_up_usd": 104206.29189424598,
+   "cost_to_move_down_usd": 163288.7416135593,
+   "converted_last": {
+    "btc": 8.53184e-7,
+    "eth": 0.00002753,
+    "usd": 0.04466974
+   },
+   "converted_volume": {
+    "btc": 1.76429,
+    "eth": 56.93,
+    "usd": 92372
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223214,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitbaby.com/en-us/spot/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "BingX",
+    "identifier": "bingx",
+    "has_trading_incentive": false
+   },
+   "last": 0.04475,
+   "volume": 2057376.68,
+   "cost_to_move_up_usd": 21123.680040886844,
+   "cost_to_move_down_usd": 43547.10619820356,
+   "converted_last": {
+    "btc": 8.53756e-7,
+    "eth": 0.00002755,
+    "usd": 0.0446997
+   },
+   "converted_volume": {
+    "btc": 1.756497,
+    "eth": 56.678,
+    "usd": 91964
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.178412,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bingx.com/en/spot/PYTHUSDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "KCEX",
+    "identifier": "kcex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04471,
+   "volume": 1741830.8,
+   "cost_to_move_up_usd": 24341.7626422283,
+   "cost_to_move_down_usd": 21527.9963538998,
+   "converted_last": {
+    "btc": 8.52993e-7,
+    "eth": 0.00002752,
+    "usd": 0.04465975
+   },
+   "converted_volume": {
+    "btc": 1.485769,
+    "eth": 47.942403,
+    "usd": 77790
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.73776,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.kcex.com/exchange/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Tothemoon",
+    "identifier": "cryptology",
+    "has_trading_incentive": false
+   },
+   "last": 0.04491503,
+   "volume": 1430298.03540314,
+   "cost_to_move_up_usd": 426.04614658127156,
+   "cost_to_move_down_usd": 409.4834782663537,
+   "converted_last": {
+    "btc": 8.56904e-7,
+    "eth": 0.00002765,
+    "usd": 0.04486455
+   },
+   "converted_volume": {
+    "btc": 1.225629,
+    "eth": 39.548262,
+    "usd": 64170
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.633628,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://tothemoon.com/trading/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "MEXC",
+    "identifier": "mxc",
+    "has_trading_incentive": false
+   },
+   "last": 0.0447,
+   "volume": 1228797.72,
+   "cost_to_move_up_usd": 15445.11711941261,
+   "cost_to_move_down_usd": 26553.013611296046,
+   "converted_last": {
+    "btc": 8.52802e-7,
+    "eth": 0.00002752,
+    "usd": 0.04464976
+   },
+   "converted_volume": {
+    "btc": 1.047921,
+    "eth": 33.814042,
+    "usd": 54866
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.408627,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.mexc.com/exchange/PYTH_USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04484,
+   "volume": 1201684.366,
+   "cost_to_move_up_usd": 2662.5512304131375,
+   "cost_to_move_down_usd": 3972.393747698581,
+   "converted_last": {
+    "btc": 8.55473e-7,
+    "eth": 0.0000276,
+    "usd": 0.0447896
+   },
+   "converted_volume": {
+    "btc": 1.028008,
+    "eth": 33.171505,
+    "usd": 53823
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.378957,
+   "timestamp": "2026-12-03T20:15:28+00:00",
+   "last_traded_at": "2026-12-03T20:15:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/pyth-usdc",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USD",
+   "market": {
+    "name": "Bitstamp by Robinhood",
+    "identifier": "bitstamp",
+    "has_trading_incentive": false
+   },
+   "last": 0.044726,
+   "volume": 1145735.2,
+   "cost_to_move_up_usd": 8094.7858992,
+   "cost_to_move_down_usd": 31889.3448376,
+   "converted_last": {
+    "btc": 8.49147e-7,
+    "eth": 0.0000276,
+    "usd": 0.04477633
+   },
+   "converted_volume": {
+    "btc": 0.97289743,
+    "eth": 31.617702,
+    "usd": 51302
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.482046,
+   "timestamp": "2026-12-03T20:16:05+00:00",
+   "last_traded_at": "2026-12-03T20:16:05+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitstamp.net/markets/pyth/usd/",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "WEEX",
+    "identifier": "weex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04477,
+   "volume": 1088980.431309,
+   "cost_to_move_up_usd": 90625.83744665848,
+   "cost_to_move_down_usd": 105156.0605055306,
+   "converted_last": {
+    "btc": 8.54137e-7,
+    "eth": 0.00002756,
+    "usd": 0.04471968
+   },
+   "converted_volume": {
+    "btc": 0.93013895,
+    "eth": 30.013479,
+    "usd": 48699
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.089366,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.weex.com/spot/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Byte Exchange",
+    "identifier": "byte-exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.04484,
+   "volume": 1030468.6,
+   "cost_to_move_up_usd": 8650.736123834164,
+   "cost_to_move_down_usd": 7960.99371408103,
+   "converted_last": {
+    "btc": 8.55473e-7,
+    "eth": 0.0000276,
+    "usd": 0.0447896
+   },
+   "converted_volume": {
+    "btc": 0.88153798,
+    "eth": 28.445235,
+    "usd": 46154
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.089546,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bexc.io/exchange/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "EUR",
+   "market": {
+    "name": "Kraken",
+    "identifier": "kraken",
+    "has_trading_incentive": false
+   },
+   "last": 0.04101,
+   "volume": 1033688.3117,
+   "cost_to_move_up_usd": 10595.025603597154,
+   "cost_to_move_down_usd": 16165.613965964156,
+   "converted_last": {
+    "btc": 8.41971e-7,
+    "eth": 0.00002736,
+    "usd": 0.04439793
+   },
+   "converted_volume": {
+    "btc": 0.8703355,
+    "eth": 28.284594,
+    "usd": 45894
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.337187,
+   "timestamp": "2026-12-03T20:12:41+00:00",
+   "last_traded_at": "2026-12-03T20:12:41+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.kraken.com/app/trade/PYTH-EUR",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "EUR",
+   "market": {
+    "name": "Bit2Me",
+    "identifier": "bit2me",
+    "has_trading_incentive": false
+   },
+   "last": 0.04101,
+   "volume": 1013014.545466,
+   "cost_to_move_up_usd": 9204.500777094312,
+   "cost_to_move_down_usd": 13997.357945971424,
+   "converted_last": {
+    "btc": 8.41971e-7,
+    "eth": 0.00002736,
+    "usd": 0.04439793
+   },
+   "converted_volume": {
+    "btc": 0.85292879,
+    "eth": 27.718902,
+    "usd": 44976
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.3861,
+   "timestamp": "2026-12-03T20:12:42+00:00",
+   "last_traded_at": "2026-12-03T20:12:42+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.bit2me.com/exchange/PYTH-EUR",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "Biconomy.com",
+    "identifier": "biconomy",
+    "has_trading_incentive": false
+   },
+   "last": 0.04468,
+   "volume": 971786.82,
+   "cost_to_move_up_usd": 964.0273646617226,
+   "cost_to_move_down_usd": 969.8374038629132,
+   "converted_last": {
+    "btc": 8.5242e-7,
+    "eth": 0.00002751,
+    "usd": 0.04462978
+   },
+   "converted_volume": {
+    "btc": 0.8283709,
+    "eth": 26.729654,
+    "usd": 43371
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.18244,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.biconomy.com/exchange/PYTH_USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "BtcTurk | Kripto",
+    "identifier": "btcturk",
+    "has_trading_incentive": false
+   },
+   "last": 0.0436,
+   "volume": 796062.9,
+   "cost_to_move_up_usd": 2366.440068193634,
+   "cost_to_move_down_usd": 15620.72011409147,
+   "converted_last": {
+    "btc": 8.31816e-7,
+    "eth": 0.00002684,
+    "usd": 0.04355099
+   },
+   "converted_volume": {
+    "btc": 0.66217768,
+    "eth": 21.366975,
+    "usd": 34669
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223714,
+   "timestamp": "2026-12-03T20:07:40+00:00",
+   "last_traded_at": "2026-12-03T20:07:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://pro.btcturk.com/pro/al-sat/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "GroveX",
+    "identifier": "grovex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04447,
+   "volume": 745936.5651,
+   "cost_to_move_up_usd": 3563.812056144741,
+   "cost_to_move_down_usd": 3060.960383913592,
+   "converted_last": {
+    "btc": 8.48414e-7,
+    "eth": 0.00002738,
+    "usd": 0.04442002
+   },
+   "converted_volume": {
+    "btc": 0.63286298,
+    "eth": 20.421056,
+    "usd": 33135
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.089166,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.grovex.io/en_US/trade/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 0.0449,
+   "volume": 650845.2,
+   "cost_to_move_up_usd": 472.52028932410377,
+   "cost_to_move_down_usd": 378.05828146455866,
+   "converted_last": {
+    "btc": 8.56618e-7,
+    "eth": 0.00002764,
+    "usd": 0.04484953
+   },
+   "converted_volume": {
+    "btc": 0.55752547,
+    "eth": 17.990085,
+    "usd": 29190
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.111111,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/pyth-usdt",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USD",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.04482,
+   "volume": 640348,
+   "cost_to_move_up_usd": 9978.46188,
+   "cost_to_move_down_usd": 13995.859419999999,
+   "converted_last": {
+    "btc": 8.50931e-7,
+    "eth": 0.00002765,
+    "usd": 0.04487043
+   },
+   "converted_volume": {
+    "btc": 0.54489227,
+    "eth": 17.708179,
+    "usd": 28733
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.312709,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/PYTH_USD",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "DigiFinex",
+    "identifier": "digifinex",
+    "has_trading_incentive": false
+   },
+   "last": 0.0448,
+   "volume": 631768.484,
+   "cost_to_move_up_usd": 11329.341616306321,
+   "cost_to_move_down_usd": 6988.263246563066,
+   "converted_last": {
+    "btc": 8.5471e-7,
+    "eth": 0.00002758,
+    "usd": 0.04474965
+   },
+   "converted_volume": {
+    "btc": 0.53997871,
+    "eth": 17.423891,
+    "usd": 28271
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.223714,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.digifinex.com/en-ww/trade/usdt/pyth",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "LeveX",
+    "identifier": "levex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04482,
+   "volume": 611023,
+   "cost_to_move_up_usd": 32194.958196996122,
+   "cost_to_move_down_usd": 36442.58388014699,
+   "converted_last": {
+    "btc": 8.55091e-7,
+    "eth": 0.00002759,
+    "usd": 0.04476962
+   },
+   "converted_volume": {
+    "btc": 0.52248048,
+    "eth": 16.859263,
+    "usd": 27355
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.134018,
+   "timestamp": "2026-12-03T20:17:14+00:00",
+   "last_traded_at": "2026-12-03T20:17:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://levex.com/en/spot/trade/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "IDR",
+   "market": {
+    "name": "Bittime",
+    "identifier": "bittime",
+    "has_trading_incentive": false
+   },
+   "last": 826,
+   "volume": 600108.8,
+   "cost_to_move_up_usd": 637.0340437416877,
+   "cost_to_move_down_usd": 882.6557665704878,
+   "converted_last": {
+    "btc": 8.51684e-7,
+    "eth": 0.00002768,
+    "usd": 0.04491013
+   },
+   "converted_volume": {
+    "btc": 0.51110323,
+    "eth": 16.610086,
+    "usd": 26951
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.723764,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bittime.com/en/trade/pyth-idr",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "Bitrue",
+    "identifier": "bitrue",
+    "has_trading_incentive": false
+   },
+   "last": 0.0448,
+   "volume": 577853.9535,
+   "cost_to_move_up_usd": 185.8397936149505,
+   "cost_to_move_down_usd": 180.86347039147554,
+   "converted_last": {
+    "btc": 8.5471e-7,
+    "eth": 0.00002758,
+    "usd": 0.04474965
+   },
+   "converted_volume": {
+    "btc": 0.49389743,
+    "eth": 15.936952,
+    "usd": 25859
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.113586,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitrue.com/trade/pyth_usdc",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "KoinBX",
+    "identifier": "koinbazar",
+    "has_trading_incentive": false
+   },
+   "last": 0.04477,
+   "volume": 510333.9653306429,
+   "cost_to_move_up_usd": 15.954687474371473,
+   "cost_to_move_down_usd": 16.79678236068245,
+   "converted_last": {
+    "btc": 8.54137e-7,
+    "eth": 0.00002756,
+    "usd": 0.04471968
+   },
+   "converted_volume": {
+    "btc": 0.43589535,
+    "eth": 14.065356,
+    "usd": 22822
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.577393,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.koinbazar.com/trade/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Nonkyc.io",
+    "identifier": "nonkyc_io",
+    "has_trading_incentive": false
+   },
+   "last": 0.047334,
+   "volume": 427054.8474,
+   "cost_to_move_up_usd": 103.98679509518676,
+   "cost_to_move_down_usd": 0.4930737195561016,
+   "converted_last": {
+    "btc": 9.03054e-7,
+    "eth": 0.00002914,
+    "usd": 0.0472808
+   },
+   "converted_volume": {
+    "btc": 0.38565372,
+    "eth": 12.444173,
+    "usd": 20191
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.200304,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://nonkyc.io/market/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "Byte Exchange",
+    "identifier": "byte-exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.044786480156213324,
+   "volume": 394210.6,
+   "cost_to_move_up_usd": 5900.04491480626,
+   "cost_to_move_down_usd": 6642.6833695987925,
+   "converted_last": {
+    "btc": 8.54452e-7,
+    "eth": 0.00002757,
+    "usd": 0.04473614
+   },
+   "converted_volume": {
+    "btc": 0.33683398,
+    "eth": 10.86887,
+    "usd": 17635.46
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.163552,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://bexc.io/exchange/PYTH-USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "INR",
+   "market": {
+    "name": "KoinBX",
+    "identifier": "koinbazar",
+    "has_trading_incentive": false
+   },
+   "last": 4.524903899999999,
+   "volume": 327297.3934965373,
+   "cost_to_move_up_usd": 22.874770758827864,
+   "cost_to_move_down_usd": 25.20582489615292,
+   "converted_last": {
+    "btc": 9.24198e-7,
+    "eth": 0.00003004,
+    "usd": 0.04873387
+   },
+   "converted_volume": {
+    "btc": 0.30248773,
+    "eth": 9.830396,
+    "usd": 15950.47
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.351958,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.koinbazar.com/trade/PYTH-INR",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.04489293009,
+   "volume": 355598.186081,
+   "cost_to_move_up_usd": 104.37012157383424,
+   "cost_to_move_down_usd": 104.05652471976838,
+   "converted_last": {
+    "btc": 8.56483e-7,
+    "eth": 0.00002764,
+    "usd": 0.04484247
+   },
+   "converted_volume": {
+    "btc": 0.30456371,
+    "eth": 9.827582,
+    "usd": 15945.9
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.642646,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "Bybit",
+    "identifier": "bybit_spot",
+    "has_trading_incentive": false
+   },
+   "last": 0.04474,
+   "volume": 324948.4,
+   "cost_to_move_up_usd": 607.7180439098807,
+   "cost_to_move_down_usd": 1184.436817133494,
+   "converted_last": {
+    "btc": 8.53565e-7,
+    "eth": 0.00002754,
+    "usd": 0.04468971
+   },
+   "converted_volume": {
+    "btc": 0.27736461,
+    "eth": 8.949928,
+    "usd": 14521.85
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.356983,
+   "timestamp": "2026-12-03T20:13:49+00:00",
+   "last_traded_at": "2026-12-03T20:13:49+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.com/trade/spot/PYTH/USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "EUR",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 0.04147,
+   "volume": 308934.091,
+   "cost_to_move_up_usd": 1960.0408655165668,
+   "cost_to_move_down_usd": 3717.624404772848,
+   "converted_last": {
+    "btc": 8.51415e-7,
+    "eth": 0.00002767,
+    "usd": 0.04489594
+   },
+   "converted_volume": {
+    "btc": 0.26303116,
+    "eth": 8.548117,
+    "usd": 13869.89
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.265252,
+   "timestamp": "2026-12-03T20:15:28+00:00",
+   "last_traded_at": "2026-12-03T20:15:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/pyth-eur",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "TRY",
+   "market": {
+    "name": "Bitlo",
+    "identifier": "bitlo",
+    "has_trading_incentive": false
+   },
+   "last": 2.28,
+   "volume": 274330.84,
+   "cost_to_move_up_usd": 12167.098061583518,
+   "cost_to_move_down_usd": 8793.737692029496,
+   "converted_last": {
+    "btc": 8.50764e-7,
+    "eth": 0.00002765,
+    "usd": 0.04486162
+   },
+   "converted_volume": {
+    "btc": 0.23339091,
+    "eth": 7.584853,
+    "usd": 12306.93
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.873362,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitlo.com/kolay-alis-satis/PYTH-TRY",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Crypto.com Exchange",
+    "identifier": "crypto_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.0448,
+   "volume": 273474,
+   "cost_to_move_up_usd": 14115.138398281746,
+   "cost_to_move_down_usd": 17305.631444742077,
+   "converted_last": {
+    "btc": 8.5471e-7,
+    "eth": 0.00002758,
+    "usd": 0.04474965
+   },
+   "converted_volume": {
+    "btc": 0.2337409,
+    "eth": 7.54229,
+    "usd": 12237.86
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.133929,
+   "timestamp": "2026-12-03T20:16:00+00:00",
+   "last_traded_at": "2026-12-03T20:16:00+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://crypto.com/exchange/trade/spot/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 0.04481,
+   "volume": 260569.58845,
+   "cost_to_move_up_usd": 3427.3371553980433,
+   "cost_to_move_down_usd": 1007.5022437692909,
+   "converted_last": {
+    "btc": 8.54901e-7,
+    "eth": 0.00002759,
+    "usd": 0.04475963
+   },
+   "converted_volume": {
+    "btc": 0.22276109,
+    "eth": 7.187996,
+    "usd": 11663
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.75244,
+   "timestamp": "2026-12-03T20:15:00+00:00",
+   "last_traded_at": "2026-12-03T20:15:00+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "Kanga Global",
+    "identifier": "kanga",
+    "has_trading_incentive": false
+   },
+   "last": 0.045,
+   "volume": 249956.75989,
+   "cost_to_move_up_usd": 429.8855006061687,
+   "cost_to_move_down_usd": 475.08627457195774,
+   "converted_last": {
+    "btc": 8.58525e-7,
+    "eth": 0.0000277,
+    "usd": 0.04494942
+   },
+   "converted_volume": {
+    "btc": 0.21459424,
+    "eth": 6.92447,
+    "usd": 11235.41
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.076923,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.kanga.global/market/PYTH-USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "VALR",
+    "identifier": "valr",
+    "has_trading_incentive": false
+   },
+   "last": 0.044,
+   "volume": 194494.3,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 8.39447e-7,
+    "eth": 0.00002709,
+    "usd": 0.04395055
+   },
+   "converted_volume": {
+    "btc": 0.16326768,
+    "eth": 5.268278,
+    "usd": 8548.13
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 31.230769,
+   "timestamp": "2026-12-03T19:31:28+00:00",
+   "last_traded_at": "2026-12-03T19:31:28+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.valr.com/exchange/PYTH/USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "Bybit EU",
+    "identifier": "bybit-eu",
+    "has_trading_incentive": false
+   },
+   "last": 0.04414,
+   "volume": 150764.1,
+   "cost_to_move_up_usd": 42887.27412744489,
+   "cost_to_move_down_usd": 105158.14893819475,
+   "converted_last": {
+    "btc": 8.42118e-7,
+    "eth": 0.00002717,
+    "usd": 0.04409039
+   },
+   "converted_volume": {
+    "btc": 0.12696117,
+    "eth": 4.09675,
+    "usd": 6647.25
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.31257,
+   "timestamp": "2026-12-03T19:28:50+00:00",
+   "last_traded_at": "2026-12-03T19:28:50+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.bybit.eu/en-EU/trade/spot/PYTH/USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 22.2456339487,
+   "volume": 6196.386177,
+   "cost_to_move_up_usd": 187.255416000122,
+   "cost_to_move_down_usd": 186.69277691837206,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.1168735,
+    "eth": 3.798241,
+    "usd": 6162.9
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.676891,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v ",
+   "token_info_url": null,
+   "coin_id": "usd-coin",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 68433628587.48962
+  },
+  {
+   "base": "PYTH",
+   "target": "USDC",
+   "market": {
+    "name": "Backpack Exchange ",
+    "identifier": "backpack_exchange",
+    "has_trading_incentive": false
+   },
+   "last": 0.044751,
+   "volume": 101464,
+   "cost_to_move_up_usd": 4123.742743601011,
+   "cost_to_move_down_usd": 4488.930856534868,
+   "converted_last": {
+    "btc": 8.53775e-7,
+    "eth": 0.00002755,
+    "usd": 0.0447007
+   },
+   "converted_volume": {
+    "btc": 0.08662742,
+    "eth": 2.795271,
+    "usd": 4535.51
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.127272,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://backpack.exchange/trade/PYTH_USDC",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "KRW",
+   "market": {
+    "name": "Coinone",
+    "identifier": "coinone",
+    "has_trading_incentive": false
+   },
+   "last": 60,
+   "volume": 92630.44411667,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 8.63334e-7,
+    "eth": 0.00002806,
+    "usd": 0.04552444
+   },
+   "converted_volume": {
+    "btc": 0.07997104,
+    "eth": 2.598938,
+    "usd": 4216.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 13.639627,
+   "timestamp": "2026-12-03T19:54:13+00:00",
+   "last_traded_at": "2026-12-03T19:54:13+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://coinone.co.kr/exchange/trade/pyth/krw",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "TokoCrypto",
+    "identifier": "toko_crypto",
+    "has_trading_incentive": false
+   },
+   "last": 0.04471,
+   "volume": 87155.3,
+   "cost_to_move_up_usd": 26737.146452186185,
+   "cost_to_move_down_usd": 51849.91121852474,
+   "converted_last": {
+    "btc": 8.52993e-7,
+    "eth": 0.00002752,
+    "usd": 0.04465975
+   },
+   "converted_volume": {
+    "btc": 0.07434284,
+    "eth": 2.398875,
+    "usd": 3892.33
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.111557,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.tokocrypto.com/trade/PYTHUSDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "BRL",
+   "market": {
+    "name": "Foxbit",
+    "identifier": "foxbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.25569,
+   "volume": 75193.60974579,
+   "cost_to_move_up_usd": 16244.811182312947,
+   "cost_to_move_down_usd": 6277.685633546499,
+   "converted_last": {
+    "btc": 8.55252e-7,
+    "eth": 0.00002779,
+    "usd": 0.04509826
+   },
+   "converted_volume": {
+    "btc": 0.06430948,
+    "eth": 2.089961,
+    "usd": 3391.1
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.830526,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "EUR",
+   "market": {
+    "name": "Bitstamp by Robinhood",
+    "identifier": "bitstamp",
+    "has_trading_incentive": false
+   },
+   "last": 0.040339,
+   "volume": 74324.3,
+   "cost_to_move_up_usd": 3514.36889160199,
+   "cost_to_move_down_usd": 13575.06942570326,
+   "converted_last": {
+    "btc": 8.28195e-7,
+    "eth": 0.00002692,
+    "usd": 0.0436715
+   },
+   "converted_volume": {
+    "btc": 0.06155499,
+    "eth": 2.000445,
+    "usd": 3245.85
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.046767,
+   "timestamp": "2026-12-03T20:14:25+00:00",
+   "last_traded_at": "2026-12-03T20:14:25+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.bitstamp.net/markets/pyth/eur/",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USD",
+   "market": {
+    "name": "Gemini",
+    "identifier": "gemini",
+    "has_trading_incentive": false
+   },
+   "last": 0.04474,
+   "volume": 69250.526692,
+   "cost_to_move_up_usd": 8266.6320698052,
+   "cost_to_move_down_usd": 5675.142620128069,
+   "converted_last": {
+    "btc": 8.49413e-7,
+    "eth": 0.0000276,
+    "usd": 0.04479034
+   },
+   "converted_volume": {
+    "btc": 0.05882227,
+    "eth": 1.911635,
+    "usd": 3101.75
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.535714,
+   "timestamp": "2026-12-03T20:16:38+00:00",
+   "last_traded_at": "2026-12-03T20:16:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://exchange.gemini.com/trade/PYTHUSD",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "BTSE",
+    "identifier": "btse",
+    "has_trading_incentive": false
+   },
+   "last": 0.04494,
+   "volume": 59615.2,
+   "cost_to_move_up_usd": 1935.8013463388652,
+   "cost_to_move_down_usd": 1989.2433982109612,
+   "converted_last": {
+    "btc": 8.57381e-7,
+    "eth": 0.00002767,
+    "usd": 0.04488949
+   },
+   "converted_volume": {
+    "btc": 0.05111293,
+    "eth": 1.649298,
+    "usd": 2676.1
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.379549,
+   "timestamp": "2026-12-03T20:17:56+00:00",
+   "last_traded_at": "2026-12-03T20:17:56+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.btse.com/en/trading/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "XBO.com",
+    "identifier": "xbo_com",
+    "has_trading_incentive": false
+   },
+   "last": 0.04488,
+   "volume": 53211.337,
+   "cost_to_move_up_usd": 16007.928805966487,
+   "cost_to_move_down_usd": 14593.034060151465,
+   "converted_last": {
+    "btc": 8.56236e-7,
+    "eth": 0.00002763,
+    "usd": 0.04482956
+   },
+   "converted_volume": {
+    "btc": 0.04556147,
+    "eth": 1.470165,
+    "usd": 2385.44
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.178691,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.xbo.com/platform/spot/PYTH-USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 22.3726049554,
+   "volume": 2161.392642,
+   "cost_to_move_up_usd": 227.6380106933004,
+   "cost_to_move_down_usd": 226.95403559637836,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.04099992,
+    "eth": 1.332446,
+    "usd": 2161.98
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.053345,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v ",
+   "token_info_url": null,
+   "coin_id": "usd-coin",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 68433628587.48962
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 5.0722726616,
+   "volume": 8134.501117,
+   "cost_to_move_up_usd": 654.6133266860736,
+   "cost_to_move_down_usd": 652.6464354265562,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.03498375,
+    "eth": 1.136927,
+    "usd": 1844.74
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.763378,
+   "timestamp": "2026-12-03T20:07:14+00:00",
+   "last_traded_at": "2026-12-03T20:07:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn&outputCurrency=hz1jovnivvgrgniiyveozevgz58xau3rkwx8eacqbct3",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.04507456471,
+   "volume": 36898.705912,
+   "cost_to_move_up_usd": 52.55430941370317,
+   "cost_to_move_down_usd": 52.396401519650546,
+   "converted_last": {
+    "btc": 8.59948e-7,
+    "eth": 0.00002775,
+    "usd": 0.0450239
+   },
+   "converted_volume": {
+    "btc": 0.03173097,
+    "eth": 1.023887,
+    "usd": 1661.32
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.682691,
+   "timestamp": "2026-12-03T19:40:10+00:00",
+   "last_traded_at": "2026-12-03T19:40:10+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Azbit",
+    "identifier": "azbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.04478,
+   "volume": 35850.05,
+   "cost_to_move_up_usd": 25787.968611724395,
+   "cost_to_move_down_usd": 30299.134585584503,
+   "converted_last": {
+    "btc": 8.54328e-7,
+    "eth": 0.00002757,
+    "usd": 0.04472967
+   },
+   "converted_volume": {
+    "btc": 0.03062771,
+    "eth": 0.98828686,
+    "usd": 1603.56
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.022336,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://azbit.com/exchange/PYTH_USDT?referralCode=OH5QDS1",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "HTX",
+    "identifier": "huobi",
+    "has_trading_incentive": false
+   },
+   "last": 0.045401,
+   "volume": 33065.20984802936,
+   "cost_to_move_up_usd": 45.50912814164621,
+   "cost_to_move_down_usd": 93.55787122702938,
+   "converted_last": {
+    "btc": 8.66176e-7,
+    "eth": 0.00002795,
+    "usd": 0.04534997
+   },
+   "converted_volume": {
+    "btc": 0.02864029,
+    "eth": 0.92415724,
+    "usd": 1499.51
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.004628,
+   "timestamp": "2026-12-03T18:03:35+00:00",
+   "last_traded_at": "2026-12-03T18:03:35+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.huobi.com/en-us/exchange/pyth_usdt",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "BTC",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 8.6e-7,
+   "volume": 30000,
+   "cost_to_move_up_usd": 1537.0288442929357,
+   "cost_to_move_down_usd": 691.1097147827643,
+   "converted_last": {
+    "btc": 8.53893e-7,
+    "eth": 0.00002775,
+    "usd": 0.04502662
+   },
+   "converted_volume": {
+    "btc": 0.0256168,
+    "eth": 0.83250761,
+    "usd": 1350.8
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.448276,
+   "timestamp": "2026-12-03T14:18:19+00:00",
+   "last_traded_at": "2026-12-03T14:18:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.BTC-PYTH",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "bitcoin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "BTC",
+   "market": {
+    "name": "Upbit Indonesia ",
+    "identifier": "upbit_indonesia",
+    "has_trading_incentive": false
+   },
+   "last": 8.6e-7,
+   "volume": 30000,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 8.53893e-7,
+    "eth": 0.00002775,
+    "usd": 0.04502662
+   },
+   "converted_volume": {
+    "btc": 0.0256168,
+    "eth": 0.83250761,
+    "usd": 1350.8
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T14:18:57+00:00",
+   "last_traded_at": "2026-12-03T14:18:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://id.upbit.com/exchange?code=CRIX.UPBIT.BTC-PYTH",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "bitcoin",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "HNTYVP6YFM1HG25TN9WGLQM12B8TQMCKNKRDU1OXWUX",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 4.319284229,
+   "volume": 6120.27580716,
+   "cost_to_move_up_usd": 38.29334162490035,
+   "cost_to_move_down_usd": 38.17828310734614,
+   "converted_last": {
+    "btc": 8.47877e-7,
+    "eth": 0.00002755,
+    "usd": 0.04470969
+   },
+   "converted_volume": {
+    "btc": 0.0224138,
+    "eth": 0.72842027,
+    "usd": 1181.91
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.749713,
+   "timestamp": "2026-12-03T19:56:39+00:00",
+   "last_traded_at": "2026-12-03T19:56:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux ",
+   "token_info_url": null,
+   "coin_id": "helium",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 39433570.4781225
+  },
+  {
+   "base": "PYTH",
+   "target": "THB",
+   "market": {
+    "name": "Bitkub",
+    "identifier": "bitkub",
+    "has_trading_incentive": false
+   },
+   "last": 1.52984,
+   "volume": 25824.2,
+   "cost_to_move_up_usd": 11228.22398780509,
+   "cost_to_move_down_usd": 13043.713716423914,
+   "converted_last": {
+    "btc": 8.58856e-7,
+    "eth": 0.00002791,
+    "usd": 0.04528829
+   },
+   "converted_volume": {
+    "btc": 0.02217927,
+    "eth": 0.72079276,
+    "usd": 1169.53
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.534791,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.bitkub.com/th/market/PYTH_THB",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "coin_mcap_usd": 352591520.6851604
+  },
+  {
+   "base": "PYTH",
+   "target": "USDT",
+   "market": {
+    "name": "Webot",
+    "identifier": "webot",
+    "has_trading_incentive": false
+   },
+   "last": 0.0449,
+   "volume": 20727.89,
+   "cost_to_move_up_usd": 11693.297945188413,
+   "cost_to_move_down_usd": 12602.26510465383,
+   "converted_last": {
+    "btc": 8.56618e-7,
+    "eth": 0.00002764,
+    "usd": 0.04484953
+   },
+   "converted_volume": {
+    "btc": 0.01775588,
+    "eth": 0.57294193,
+    "usd": 929.64
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.446429,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.webot.com/us/en/trade/PYTH_USDT",
+   "token_info_url": null,
+   "coin_id": "pyth-network",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 352591520.6851604
+  }
+ ]
+}

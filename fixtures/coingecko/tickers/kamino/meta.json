@@ -1,0 +1,12 @@
+{
+  "recorded_at": "2026-12-03T20:19:45.834Z",
+  "endpoint": "/coins/kamino/tickers",
+  "params": {
+    "depth": "true",
+    "order": "volume_desc",
+    "page": "1"
+  },
+  "pages_read": 1,
+  "hit_page_cap": false,
+  "tickers": 56
+}

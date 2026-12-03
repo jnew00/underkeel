@@ -1,0 +1,2516 @@
+{
+ "name": "Jupiter",
+ "tickers": [
+  {
+   "base": "AX8PSFCXXMXB8C8KYTZN5CPPTE6PYEZFFF8RRXNCJUPX",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003924286285,
+   "volume": 4996553.791715,
+   "cost_to_move_up_usd": 31.910616794913516,
+   "cost_to_move_down_usd": 31.814736202965495,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.08383117,
+    "eth": 2.724407,
+    "usd": 4420.53
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.774348,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "milk-money",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 887600.0552345199
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Azbit",
+    "identifier": "azbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.226,
+   "volume": 18893.974,
+   "cost_to_move_up_usd": 33939.47967237367,
+   "cost_to_move_down_usd": 22256.810437202563,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013913,
+    "usd": 0.225746
+   },
+   "converted_volume": {
+    "btc": 0.08146525,
+    "eth": 2.628699,
+    "usd": 4265.24
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088222,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://azbit.com/exchange/JUP_USDT?referralCode=OH5QDS1",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "TRY",
+   "market": {
+    "name": "OKX",
+    "identifier": "okex",
+    "has_trading_incentive": false
+   },
+   "last": 11.555,
+   "volume": 18422.418,
+   "cost_to_move_up_usd": 36039.53914789543,
+   "cost_to_move_down_usd": 35001.16794195123,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00014012,
+    "usd": 0.227358
+   },
+   "converted_volume": {
+    "btc": 0.07943118,
+    "eth": 2.581394,
+    "usd": 4188.48
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.669604,
+   "timestamp": "2026-12-03T18:05:40+00:00",
+   "last_traded_at": "2026-12-03T18:05:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.okx.com/trade-spot/jup-try",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "THB",
+   "market": {
+    "name": "Bitkub",
+    "identifier": "bitkub",
+    "has_trading_incentive": false
+   },
+   "last": 7.7227,
+   "volume": 16504.7,
+   "cost_to_move_up_usd": 31429.716978292243,
+   "cost_to_move_down_usd": 17888.363453448903,
+   "converted_last": {
+    "btc": 0.00000434,
+    "eth": 0.0001409,
+    "usd": 0.228617
+   },
+   "converted_volume": {
+    "btc": 0.07155683,
+    "eth": 2.325489,
+    "usd": 3773.26
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.580334,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitkub.com/th/market/JUP_THB",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Webot",
+    "identifier": "webot",
+    "has_trading_incentive": false
+   },
+   "last": 0.2259,
+   "volume": 15183.382,
+   "cost_to_move_up_usd": 40598.9832174219,
+   "cost_to_move_down_usd": 63430.07841219324,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013907,
+    "usd": 0.225646
+   },
+   "converted_volume": {
+    "btc": 0.06543731,
+    "eth": 2.111514,
+    "usd": 3426.07
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.264901,
+   "timestamp": "2026-12-03T20:17:54+00:00",
+   "last_traded_at": "2026-12-03T20:17:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.webot.com/us/en/trade/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "TokoCrypto",
+    "identifier": "toko_crypto",
+    "has_trading_incentive": false
+   },
+   "last": 0.2258,
+   "volume": 15067.1,
+   "cost_to_move_up_usd": 67950.56108604113,
+   "cost_to_move_down_usd": 60405.27888511124,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013901,
+    "usd": 0.225546
+   },
+   "converted_volume": {
+    "btc": 0.06490741,
+    "eth": 2.094415,
+    "usd": 3398.33
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.088496,
+   "timestamp": "2026-12-03T20:17:58+00:00",
+   "last_traded_at": "2026-12-03T20:17:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.tokocrypto.com/trade/JUPUSDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USD",
+   "market": {
+    "name": "Binance US",
+    "identifier": "binance_us",
+    "has_trading_incentive": false
+   },
+   "last": 0.2266,
+   "volume": 13017.561165048544,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013981,
+    "usd": 0.226855
+   },
+   "converted_volume": {
+    "btc": 0.05600313,
+    "eth": 1.820017,
+    "usd": 2953.1
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 10.84,
+   "timestamp": "2026-12-03T19:06:54+00:00",
+   "last_traded_at": "2026-12-03T19:06:54+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.us/trade/pro/JUP_USD",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.2270866719,
+   "volume": 11658.246667,
+   "cost_to_move_up_usd": 447.86761997033864,
+   "cost_to_move_down_usd": 446.52192951273673,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.0001398,
+    "usd": 0.226831
+   },
+   "converted_volume": {
+    "btc": 0.05050863,
+    "eth": 1.629799,
+    "usd": 2644.46
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.614381,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Manifest",
+    "identifier": "manifest",
+    "has_trading_incentive": false
+   },
+   "last": 0.24341162830000002,
+   "volume": 10853.300663,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000406,
+    "eth": 0.00014987,
+    "usd": 0.243177
+   },
+   "converted_volume": {
+    "btc": 0.04404956,
+    "eth": 1.626606,
+    "usd": 2639.28
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 63.865316,
+   "timestamp": "2026-12-01T19:05:04+00:00",
+   "last_traded_at": "2026-12-01T19:05:04+00:00",
+   "last_fetch_at": "2026-12-02T03:05:00+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://app.manifest.trade/market/go9WHmcxro3bV23iuXiAAFq7eFkTBDgdYDDqdTiwFoo",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003326492537,
+   "volume": 9826.105585,
+   "cost_to_move_up_usd": 153.8233042699701,
+   "cost_to_move_down_usd": 153.36111735695636,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.04201029,
+    "eth": 1.365281,
+    "usd": 2215.26
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.635127,
+   "timestamp": "2026-12-03T19:56:03+00:00",
+   "last_traded_at": "2026-12-03T19:56:03+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "BHVPQ9DFAIZJUSYJFPEMDFMMGZ48ILOHYXYIXBFZJUPS",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora DAMM V2",
+    "identifier": "meteora-damm-v2",
+    "has_trading_incentive": false
+   },
+   "last": 0.004692070922,
+   "volume": 1997492.331105,
+   "cost_to_move_up_usd": 1026.2311513686323,
+   "cost_to_move_down_usd": 1023.1476744524352,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.04007043,
+    "eth": 1.302238,
+    "usd": 2112.97
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.610547,
+   "timestamp": "2026-12-03T18:47:35+00:00",
+   "last_traded_at": "2026-12-03T18:47:35+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://jup.ag/swap/bhvpq9dfaizjusyjfpemdfmmgz48ilohyxyixbfzjups-jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn",
+   "token_info_url": null,
+   "coin_id": "shack-token",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 1031614.3404173242
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Binance US",
+    "identifier": "binance_us",
+    "has_trading_incentive": false
+   },
+   "last": 0.2248,
+   "volume": 8451.888879003558,
+   "cost_to_move_up_usd": 1127.439340329196,
+   "cost_to_move_down_usd": 112.68348365349556,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013839,
+    "usd": 0.224547
+   },
+   "converted_volume": {
+    "btc": 0.03624856,
+    "eth": 1.169659,
+    "usd": 1897.85
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.186381,
+   "timestamp": "2026-12-03T18:05:44+00:00",
+   "last_traded_at": "2026-12-03T18:05:44+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.us/trade/pro/JUP_USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "METVSVVRAPDJ9CFLZQ4TR43XK4TAJQFWX76Z3N6MWQL",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.7057901237,
+   "volume": 11798.676293,
+   "cost_to_move_up_usd": 315.679334049754,
+   "cost_to_move_down_usd": 314.73082460510824,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.03560272,
+    "eth": 1.157043,
+    "usd": 1877.38
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.617472,
+   "timestamp": "2026-12-03T19:02:57+00:00",
+   "last_traded_at": "2026-12-03T19:02:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "meteora",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 91026985.77696942
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 5.0722726616,
+   "volume": 8134.501117,
+   "cost_to_move_up_usd": 654.6133266860736,
+   "cost_to_move_down_usd": 652.6464354265562,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013977,
+    "usd": 0.22678
+   },
+   "converted_volume": {
+    "btc": 0.03498375,
+    "eth": 1.136927,
+    "usd": 1844.74
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.763378,
+   "timestamp": "2026-12-03T20:07:14+00:00",
+   "last_traded_at": "2026-12-03T20:07:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn&outputCurrency=hz1jovnivvgrgniiyveozevgz58xau3rkwx8eacqbct3",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2258384991,
+   "volume": 7980.346156,
+   "cost_to_move_up_usd": 236.1334375345149,
+   "cost_to_move_down_usd": 235.42393655823986,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013903,
+    "usd": 0.225585
+   },
+   "converted_volume": {
+    "btc": 0.03438431,
+    "eth": 1.109504,
+    "usd": 1800.24
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.625128,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003324057832,
+   "volume": 7748.858736,
+   "cost_to_move_up_usd": 22.103190699559498,
+   "cost_to_move_down_usd": 22.036778100209442,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.03312928,
+    "eth": 1.07666,
+    "usd": 1746.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.100588,
+   "timestamp": "2026-12-03T19:44:23+00:00",
+   "last_traded_at": "2026-12-03T19:44:23+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "J9BCRQFX4P9D1BVLZRNCBMDV8F44A9LFDEQNE4YK2WMD",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.105231422,
+   "volume": 6731.201076,
+   "cost_to_move_up_usd": 161.2719288088535,
+   "cost_to_move_down_usd": 160.78736130274194,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00014117,
+    "usd": 0.229065
+   },
+   "converted_volume": {
+    "btc": 0.02879722,
+    "eth": 0.95027541,
+    "usd": 1541.88
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.653351,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "international-stable-currency",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2272769375,
+   "volume": 6320.323335,
+   "cost_to_move_up_usd": 472.59418122479394,
+   "cost_to_move_down_usd": 471.17419582813915,
+   "converted_last": {
+    "btc": 0.00000434,
+    "eth": 0.00013992,
+    "usd": 0.227021
+   },
+   "converted_volume": {
+    "btc": 0.02740535,
+    "eth": 0.88430857,
+    "usd": 1434.85
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.61986,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.2257448555,
+   "volume": 4538.169883,
+   "cost_to_move_up_usd": 223.60667034739504,
+   "cost_to_move_down_usd": 222.93480806236857,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013897,
+    "usd": 0.225491
+   },
+   "converted_volume": {
+    "btc": 0.01954516,
+    "eth": 0.63067814,
+    "usd": 1023.32
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.626199,
+   "timestamp": "2026-12-03T20:16:03+00:00",
+   "last_traded_at": "2026-12-03T20:16:03+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USD",
+   "market": {
+    "name": "Gemini",
+    "identifier": "gemini",
+    "has_trading_incentive": false
+   },
+   "last": 0.22982,
+   "volume": 3336.146117,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000436,
+    "eth": 0.0001418,
+    "usd": 0.230079
+   },
+   "converted_volume": {
+    "btc": 0.01455646,
+    "eth": 0.47306288,
+    "usd": 767.58
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 5.627579,
+   "timestamp": "2026-12-03T19:33:26+00:00",
+   "last_traded_at": "2026-12-03T19:33:26+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://exchange.gemini.com/trade/JUPUSD",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "Mudrex",
+    "identifier": "mudrex",
+    "has_trading_incentive": false
+   },
+   "last": 0.2256,
+   "volume": 3340.026595744681,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013888,
+    "usd": 0.225346
+   },
+   "converted_volume": {
+    "btc": 0.01437572,
+    "eth": 0.46387203,
+    "usd": 752.66
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T20:17:55+00:00",
+   "last_traded_at": "2026-12-03T20:17:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://mudrex.com/trading-volume-mudrex",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "KRW",
+   "market": {
+    "name": "Coinone",
+    "identifier": "coinone",
+    "has_trading_incentive": false
+   },
+   "last": 295.6,
+   "volume": 3267.28589059,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000425,
+    "eth": 0.00013823,
+    "usd": 0.224284
+   },
+   "converted_volume": {
+    "btc": 0.01389694,
+    "eth": 0.45162975,
+    "usd": 732.8
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 11.310649,
+   "timestamp": "2026-12-03T18:47:36+00:00",
+   "last_traded_at": "2026-12-03T18:47:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://coinone.co.kr/exchange/trade/jup/krw",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003341989737,
+   "volume": 3188.258167,
+   "cost_to_move_up_usd": 585.4007862839342,
+   "cost_to_move_down_usd": 583.6418552586746,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.013631,
+    "eth": 0.44299029,
+    "usd": 718.78
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.615518,
+   "timestamp": "2026-12-03T19:34:38+00:00",
+   "last_traded_at": "2026-12-03T19:34:38+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.003317507418,
+   "volume": 2941.260258,
+   "cost_to_move_up_usd": 145.22044724420172,
+   "cost_to_move_down_usd": 144.78410900184753,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.01257499,
+    "eth": 0.40867134,
+    "usd": 663.1
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.658567,
+   "timestamp": "2026-12-03T20:16:40+00:00",
+   "last_traded_at": "2026-12-03T20:16:40+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "WENWENVQQNYA429UBCDR81ZMD69BRWQAABYY6P3LCPK",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 57894.8418820139,
+   "volume": 2188.978047,
+   "cost_to_move_up_usd": 48.77240699780015,
+   "cost_to_move_down_usd": 48.625862439174625,
+   "converted_last": {
+    "btc": 0.00000423,
+    "eth": 0.00013946,
+    "usd": 0.226288
+   },
+   "converted_volume": {
+    "btc": 0.00925127,
+    "eth": 0.30528136,
+    "usd": 495.34
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.787453,
+   "timestamp": "2026-12-03T20:16:03+00:00",
+   "last_traded_at": "2026-12-03T20:16:03+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wen-4",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "EUR",
+   "market": {
+    "name": "Bitstamp by Robinhood",
+    "identifier": "bitstamp",
+    "has_trading_incentive": false
+   },
+   "last": 0.207771,
+   "volume": 1876.21,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.00000427,
+    "eth": 0.00013863,
+    "usd": 0.224935
+   },
+   "converted_volume": {
+    "btc": 0.00800338,
+    "eth": 0.26009796,
+    "usd": 422.03
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 4.639781,
+   "timestamp": "2026-12-03T17:57:46+00:00",
+   "last_traded_at": "2026-12-03T17:57:46+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.bitstamp.net/markets/jup/eur/",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003330320863,
+   "volume": 1799.483818,
+   "cost_to_move_up_usd": 92.33731896914033,
+   "cost_to_move_down_usd": 92.05987661011123,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00769347,
+    "eth": 0.25002801,
+    "usd": 405.69
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.649372,
+   "timestamp": "2026-12-03T19:54:14+00:00",
+   "last_traded_at": "2026-12-03T19:54:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003328340089,
+   "volume": 1776.721617,
+   "cost_to_move_up_usd": 70.141321574517,
+   "cost_to_move_down_usd": 69.93057066751312,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00759615,
+    "eth": 0.24686534,
+    "usd": 400.56
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.686644,
+   "timestamp": "2026-12-03T19:17:44+00:00",
+   "last_traded_at": "2026-12-03T19:17:44+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "27G8MTK7VTTCCHKPASJSDDKWWYFOQT6GGEUKIDVJIDD4",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.06422841831,
+   "volume": 1695.586533,
+   "cost_to_move_up_usd": 81.24791099510982,
+   "cost_to_move_down_usd": 81.00378854988047,
+   "converted_last": {
+    "btc": 0.00000423,
+    "eth": 0.00013956,
+    "usd": 0.226452
+   },
+   "converted_volume": {
+    "btc": 0.00717125,
+    "eth": 0.23664319,
+    "usd": 383.97
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.700672,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "jupiter-perpetuals-liquidity-provider-token",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003281517041,
+   "volume": 1716.178954,
+   "cost_to_move_up_usd": 20.077244561019196,
+   "cost_to_move_down_usd": 20.016919243411966,
+   "converted_last": {
+    "btc": 0.00000399,
+    "eth": 0.00013007,
+    "usd": 0.211051
+   },
+   "converted_volume": {
+    "btc": 0.00685523,
+    "eth": 0.22322745,
+    "usd": 362.2
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.954364,
+   "timestamp": "2026-12-03T04:31:25+00:00",
+   "last_traded_at": "2026-12-03T04:31:25+00:00",
+   "last_fetch_at": "2026-12-03T12:31:20+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.2258054023,
+   "volume": 1548.591201,
+   "cost_to_move_up_usd": 364.73001668340504,
+   "cost_to_move_down_usd": 363.63412655612956,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013901,
+    "usd": 0.225552
+   },
+   "converted_volume": {
+    "btc": 0.00667132,
+    "eth": 0.2152684,
+    "usd": 349.29
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.620121,
+   "timestamp": "2026-12-03T20:16:03+00:00",
+   "last_traded_at": "2026-12-03T20:16:03+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "VALR",
+    "identifier": "valr",
+    "has_trading_incentive": false
+   },
+   "last": 0.222,
+   "volume": 1493.74,
+   "cost_to_move_up_usd": 857.6758379782666,
+   "cost_to_move_down_usd": 836.2444025770716,
+   "converted_last": {
+    "btc": 0.00000424,
+    "eth": 0.00013667,
+    "usd": 0.22175
+   },
+   "converted_volume": {
+    "btc": 0.00632657,
+    "eth": 0.20414425,
+    "usd": 331.24
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.483942,
+   "timestamp": "2026-12-03T19:27:02+00:00",
+   "last_traded_at": "2026-12-03T19:27:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.valr.com/exchange/JUP/USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "KuCoin",
+    "identifier": "kucoin",
+    "has_trading_incentive": false
+   },
+   "last": 0.2209,
+   "volume": 1354.08,
+   "cost_to_move_up_usd": 801.5810723290886,
+   "cost_to_move_down_usd": 1399.2837614528455,
+   "converted_last": {
+    "btc": 0.00000421,
+    "eth": 0.00013599,
+    "usd": 0.220652
+   },
+   "converted_volume": {
+    "btc": 0.00570664,
+    "eth": 0.18414045,
+    "usd": 298.78
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.008772,
+   "timestamp": "2026-12-03T19:44:51+00:00",
+   "last_traded_at": "2026-12-03T19:44:51+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.kucoin.com/trade/JUP-USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "DefiTuna",
+    "identifier": "fusion-amm",
+    "has_trading_incentive": false
+   },
+   "last": 0.2243865335,
+   "volume": 1258.173725,
+   "cost_to_move_up_usd": 24.358243523419475,
+   "cost_to_move_down_usd": 24.28505525436001,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013814,
+    "usd": 0.224134
+   },
+   "converted_volume": {
+    "btc": 0.00538615,
+    "eth": 0.17379872,
+    "usd": 282
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.809663,
+   "timestamp": "2026-12-03T20:15:02+00:00",
+   "last_traded_at": "2026-12-03T20:15:02+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.003335922575,
+   "volume": 1194.768099,
+   "cost_to_move_up_usd": 71.91837548056368,
+   "cost_to_move_down_usd": 71.70228512864935,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00510808,
+    "eth": 0.16600621,
+    "usd": 269.36
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.714746,
+   "timestamp": "2026-12-03T20:14:29+00:00",
+   "last_traded_at": "2026-12-03T20:14:29+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "J1TOSO1UCK3RLMJORHTTRVWY9HJ7X8V9YYAC6Y7KGCPN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.002538890898,
+   "volume": 1180.310583,
+   "cost_to_move_up_usd": 62.133359095403634,
+   "cost_to_move_down_usd": 61.94666940250068,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013967,
+    "usd": 0.226627
+   },
+   "converted_volume": {
+    "btc": 0.00509668,
+    "eth": 0.1648564,
+    "usd": 267.49
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.736134,
+   "timestamp": "2026-12-03T20:08:14+00:00",
+   "last_traded_at": "2026-12-03T20:08:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "jito-staked-sol",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "ORCAEKTDK7LKZ57VAAYR9QENSVEPFIU6QEMU1KEKTZE",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.1882559701,
+   "volume": 1022.742629,
+   "cost_to_move_up_usd": 95.3657676060016,
+   "cost_to_move_down_usd": 95.07922578487646,
+   "converted_last": {
+    "btc": 0.00000422,
+    "eth": 0.00013942,
+    "usd": 0.226217
+   },
+   "converted_volume": {
+    "btc": 0.00432107,
+    "eth": 0.14259028,
+    "usd": 231.36
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.656794,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "orca",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.2094872932,
+   "volume": 1061.412358,
+   "cost_to_move_up_usd": 221.84962267501479,
+   "cost_to_move_down_usd": 221.18303972294487,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00012896,
+    "usd": 0.209251
+   },
+   "converted_volume": {
+    "btc": 0.00424209,
+    "eth": 0.13688308,
+    "usd": 222.1
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.639728,
+   "timestamp": "2026-12-03T12:17:06+00:00",
+   "last_traded_at": "2026-12-03T12:17:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:00+00:00",
+   "is_anomaly": true,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.003325117488,
+   "volume": 982.283661,
+   "cost_to_move_up_usd": 179.76565549903475,
+   "cost_to_move_down_usd": 179.2255206100119,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00419963,
+    "eth": 0.13648271,
+    "usd": 221.45
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.631006,
+   "timestamp": "2026-12-03T20:14:58+00:00",
+   "last_traded_at": "2026-12-03T20:14:58+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003299819541,
+   "volume": 894.140183,
+   "cost_to_move_up_usd": 62.4288964274505,
+   "cost_to_move_down_usd": 62.241318744994686,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00382279,
+    "eth": 0.12423568,
+    "usd": 201.58
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.71626,
+   "timestamp": "2026-12-03T19:56:03+00:00",
+   "last_traded_at": "2026-12-03T19:56:03+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "BTC",
+   "market": {
+    "name": "Upbit",
+    "identifier": "upbit",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000432,
+   "volume": 885.22739922,
+   "cost_to_move_up_usd": 3.2944124479764776,
+   "cost_to_move_down_usd": 4748.403859742593,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.0001394,
+    "usd": 0.22618
+   },
+   "converted_volume": {
+    "btc": 0.00379703,
+    "eth": 0.12339771,
+    "usd": 200.22
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 3.669725,
+   "timestamp": "2026-12-03T19:06:19+00:00",
+   "last_traded_at": "2026-12-03T19:06:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.BTC-JUP",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "bitcoin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "BTC",
+   "market": {
+    "name": "Upbit Indonesia ",
+    "identifier": "upbit_indonesia",
+    "has_trading_incentive": false
+   },
+   "last": 0.00000432,
+   "volume": 885.22739922,
+   "cost_to_move_up_usd": null,
+   "cost_to_move_down_usd": null,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.0001394,
+    "usd": 0.22618
+   },
+   "converted_volume": {
+    "btc": 0.00379703,
+    "eth": 0.12339771,
+    "usd": 200.22
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": null,
+   "timestamp": "2026-12-03T19:06:55+00:00",
+   "last_traded_at": "2026-12-03T19:06:55+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://id.upbit.com/exchange?code=CRIX.UPBIT.BTC-JUP",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "bitcoin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium",
+    "identifier": "raydium2",
+    "has_trading_incentive": false
+   },
+   "last": 0.003335169681,
+   "volume": 870.664062,
+   "cost_to_move_up_usd": 51.735666851014805,
+   "cost_to_move_down_usd": 51.58021870050173,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00372242,
+    "eth": 0.12097381,
+    "usd": 196.29
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.762384,
+   "timestamp": "2026-12-03T19:39:09+00:00",
+   "last_traded_at": "2026-12-03T19:39:09+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap/?outputCurrency=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003315186246,
+   "volume": 804.5273,
+   "cost_to_move_up_usd": 199.9308014962615,
+   "cost_to_move_down_usd": 199.33007717559718,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00343966,
+    "eth": 0.11178448,
+    "usd": 181.38
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.627118,
+   "timestamp": "2026-12-03T17:59:00+00:00",
+   "last_traded_at": "2026-12-03T17:59:00+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2266300009,
+   "volume": 778.275195,
+   "cost_to_move_up_usd": 38.82122572122511,
+   "cost_to_move_down_usd": 38.70458109081195,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00013952,
+    "usd": 0.226375
+   },
+   "converted_volume": {
+    "btc": 0.00336505,
+    "eth": 0.10858248,
+    "usd": 176.18
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.734988,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.2353703442,
+   "volume": 733.192184,
+   "cost_to_move_up_usd": 20.068663868942238,
+   "cost_to_move_down_usd": 20.008364333407506,
+   "converted_last": {
+    "btc": 0.00000395,
+    "eth": 0.00014496,
+    "usd": 0.235214
+   },
+   "converted_volume": {
+    "btc": 0.00289885,
+    "eth": 0.10628656,
+    "usd": 172.46
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.285018,
+   "timestamp": "2026-11-28T21:52:18+00:00",
+   "last_traded_at": "2026-11-28T21:52:18+00:00",
+   "last_fetch_at": "2026-11-29T05:52:10+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "WENWENVQQNYA429UBCDR81ZMD69BRWQAABYY6P3LCPK",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 58964.7225583294,
+   "volume": 702.414545,
+   "cost_to_move_up_usd": 31.122864322454024,
+   "cost_to_move_down_usd": 31.02935065979018,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00014204,
+    "usd": 0.23047
+   },
+   "converted_volume": {
+    "btc": 0.00302347,
+    "eth": 0.0997711,
+    "usd": 161.89
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.863545,
+   "timestamp": "2026-12-03T13:50:21+00:00",
+   "last_traded_at": "2026-12-03T13:50:21+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wen-4",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "EUR",
+   "market": {
+    "name": "Young Platform",
+    "identifier": "young-platform",
+    "has_trading_incentive": false
+   },
+   "last": 0.21025,
+   "volume": 658.274,
+   "cost_to_move_up_usd": 100676.70085355743,
+   "cost_to_move_down_usd": 103840.05369373444,
+   "converted_last": {
+    "btc": 0.00000432,
+    "eth": 0.00014028,
+    "usd": 0.227619
+   },
+   "converted_volume": {
+    "btc": 0.00284152,
+    "eth": 0.09234498,
+    "usd": 149.84
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.764693,
+   "timestamp": "2026-12-03T20:17:18+00:00",
+   "last_traded_at": "2026-12-03T20:17:18+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://pro.youngplatform.com/trade/JUP-EUR",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.003333887909,
+   "volume": 537.452547,
+   "cost_to_move_up_usd": 40.24874833547109,
+   "cost_to_move_down_usd": 40.1278144832559,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00229781,
+    "eth": 0.07467597,
+    "usd": 121.17
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.79978,
+   "timestamp": "2026-12-03T19:37:33+00:00",
+   "last_traded_at": "2026-12-03T19:37:33+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "5CVYSD4GB7MRP3X5UXHWQQEKN96GXO7RPC71NKX8PUMP",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora DAMM V2",
+    "identifier": "meteora-damm-v2",
+    "has_trading_incentive": false
+   },
+   "last": 0.000397365256,
+   "volume": 1267660.10659,
+   "cost_to_move_up_usd": 20.365739987714154,
+   "cost_to_move_down_usd": 20.3045478390938,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00215361,
+    "eth": 0.06998959,
+    "usd": 113.56
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.998804,
+   "timestamp": "2026-12-03T20:16:36+00:00",
+   "last_traded_at": "2026-12-03T20:16:36+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://jup.ag/swap/5cvysd4gb7mrp3x5uxhwqqekn96gxo7rpc71nkx8pump-jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn",
+   "token_info_url": null,
+   "coin_id": "elur-coin",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 89599.41489971476
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "PumpSwap",
+    "identifier": "pumpswap",
+    "has_trading_incentive": false
+   },
+   "last": 0.003333535888,
+   "volume": 454.434489,
+   "cost_to_move_up_usd": 32.748539332083894,
+   "cost_to_move_down_usd": 32.65014106680518,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00194288,
+    "eth": 0.06314108,
+    "usd": 102.45
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.849068,
+   "timestamp": "2026-12-03T19:44:23+00:00",
+   "last_traded_at": "2026-12-03T19:44:23+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://swap.pump.fun/?input=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&output=So11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "ES9VMFRZACERMJFRF4H2FYD4KCONKY11MCCE8BENWNYB",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2273813101,
+   "volume": 450.006595,
+   "cost_to_move_up_usd": 29.55844586442241,
+   "cost_to_move_down_usd": 29.469632749189987,
+   "converted_last": {
+    "btc": 0.00000434,
+    "eth": 0.00013998,
+    "usd": 0.227126
+   },
+   "converted_volume": {
+    "btc": 0.00195216,
+    "eth": 0.06299162,
+    "usd": 102.21
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.905244,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora DAMM V2",
+    "identifier": "meteora-damm-v2",
+    "has_trading_incentive": false
+   },
+   "last": 0.003331265881,
+   "volume": 358.579499,
+   "cost_to_move_up_usd": 20.103405941585834,
+   "cost_to_move_down_usd": 20.043002017893645,
+   "converted_last": {
+    "btc": 0.000004,
+    "eth": 0.00014777,
+    "usd": 0.239762
+   },
+   "converted_volume": {
+    "btc": 0.0014346,
+    "eth": 0.05298617,
+    "usd": 85.97
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.999395,
+   "timestamp": "2026-12-02T08:56:53+00:00",
+   "last_traded_at": "2026-12-02T08:56:53+00:00",
+   "last_fetch_at": "2026-12-02T16:56:50+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": "https://jup.ag/swap/jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn-so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.003350228694,
+   "volume": 372.356345,
+   "cost_to_move_up_usd": 569.860370498637,
+   "cost_to_move_down_usd": 568.1481331576202,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00159196,
+    "eth": 0.05173679,
+    "usd": 83.95
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.610909,
+   "timestamp": "2026-12-03T19:33:27+00:00",
+   "last_traded_at": "2026-12-03T19:33:27+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "27G8MTK7VTTCCHKPASJSDDKWWYFOQT6GGEUKIDVJIDD4",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.06510586625,
+   "volume": 308.562386,
+   "cost_to_move_up_usd": 122.76176872378458,
+   "cost_to_move_down_usd": 122.3929112012406,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00014147,
+    "usd": 0.229546
+   },
+   "converted_volume": {
+    "btc": 0.00132285,
+    "eth": 0.04365258,
+    "usd": 70.83
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.674855,
+   "timestamp": "2026-12-03T19:01:17+00:00",
+   "last_traded_at": "2026-12-03T19:01:17+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "jupiter-perpetuals-liquidity-provider-token",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.003332827505,
+   "volume": 260.85614,
+   "cost_to_move_up_usd": 139.89805480477767,
+   "cost_to_move_down_usd": 139.47770854844342,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00111526,
+    "eth": 0.03624447,
+    "usd": 58.81
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.638752,
+   "timestamp": "2026-12-03T20:07:14+00:00",
+   "last_traded_at": "2026-12-03T20:07:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn&outputCurrency=so11111111111111111111111111111111111111112",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "EPJFWDD5AUFQSSQEM2QN1XZYBAPC8G4WEGGKZWYTDT1V",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.2271657078,
+   "volume": 256.861019,
+   "cost_to_move_up_usd": 53.176713534769966,
+   "cost_to_move_down_usd": 53.01693552720802,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.00013985,
+    "usd": 0.22691
+   },
+   "converted_volume": {
+    "btc": 0.00111322,
+    "eth": 0.03592114,
+    "usd": 58.28
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.705883,
+   "timestamp": "2026-12-03T20:16:39+00:00",
+   "last_traded_at": "2026-12-03T20:16:39+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn&outputCurrency=epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USDC",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.22577,
+   "volume": 245.52,
+   "cost_to_move_up_usd": 249751.55309183442,
+   "cost_to_move_down_usd": 16273.896621701897,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013899,
+    "usd": 0.225516
+   },
+   "converted_volume": {
+    "btc": 0.00105753,
+    "eth": 0.03412418,
+    "usd": 55.37
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.36288,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/JUP-USDC",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "usd-coin",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.000009049288113,
+   "volume": 25330087.86048,
+   "cost_to_move_up_usd": 31.020929231563656,
+   "cost_to_move_down_usd": 30.927721849311677,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00098,
+    "eth": 0.03184871,
+    "usd": 51.68
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.815438,
+   "timestamp": "2026-12-03T20:01:14+00:00",
+   "last_traded_at": "2026-12-03T20:01:14+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "bonk",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 179453807.95462325
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "DEZXAZ8Z7PNRNRJJZ3WXBORGIXCA6XJNB7YAB1PPB263",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 109258.354114713,
+   "volume": 201.867852,
+   "cost_to_move_up_usd": 105.73896364972182,
+   "cost_to_move_down_usd": 105.42125388899035,
+   "converted_last": {
+    "btc": 0.00000422,
+    "eth": 0.00013721,
+    "usd": 0.222637
+   },
+   "converted_volume": {
+    "btc": 0.0008523,
+    "eth": 0.02769881,
+    "usd": 44.94
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.699504,
+   "timestamp": "2026-12-03T19:11:16+00:00",
+   "last_traded_at": "2026-12-03T19:11:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "bonk",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "BQVHWPWUDGMIK5GBTCIFFOZADPE2OZTH5BXCDRGBDT52",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 1.9927904219,
+   "volume": 189.889624,
+   "cost_to_move_up_usd": 42.687428371026115,
+   "cost_to_move_down_usd": 42.55916711154444,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013994,
+    "usd": 0.227061
+   },
+   "converted_volume": {
+    "btc": 0.00081925,
+    "eth": 0.02657299,
+    "usd": 43.12
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.787393,
+   "timestamp": "2026-12-03T20:16:06+00:00",
+   "last_traded_at": "2026-12-03T20:16:06+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=BqVHWpwUDgMik5gbTciFfozadpE2oZth5bxCDrgbDt52&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "only-possible-on-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "KRW",
+   "market": {
+    "name": "Digital X",
+    "identifier": "korbit",
+    "has_trading_incentive": false
+   },
+   "last": 306,
+   "volume": 150.28554253,
+   "cost_to_move_up_usd": 0,
+   "cost_to_move_down_usd": 0,
+   "converted_last": {
+    "btc": 0.0000044,
+    "eth": 0.00014309,
+    "usd": 0.232175
+   },
+   "converted_volume": {
+    "btc": 0.00066171,
+    "eth": 0.02150451,
+    "usd": 34.89
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 18.97463,
+   "timestamp": "2026-12-03T17:57:46+00:00",
+   "last_traded_at": "2026-12-03T17:57:46+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": true,
+   "is_stale": false,
+   "trade_url": "https://lightning.korbit.co.kr/trade/?market=jup-krw",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "HZ1JOVNIVVGRGNIIYVEOZEVGZ58XAU3RKWX8EACQBCT3",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 5.0686487171,
+   "volume": 152.788171,
+   "cost_to_move_up_usd": 25.06447641178661,
+   "cost_to_move_down_usd": 24.98916615217382,
+   "converted_last": {
+    "btc": 0.0000043,
+    "eth": 0.00013967,
+    "usd": 0.226618
+   },
+   "converted_volume": {
+    "btc": 0.00065662,
+    "eth": 0.02133935,
+    "usd": 34.62
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.957385,
+   "timestamp": "2026-12-03T20:07:42+00:00",
+   "last_traded_at": "2026-12-03T20:07:42+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "pyth-network",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUP",
+   "target": "USD",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.22593,
+   "volume": 136.4,
+   "cost_to_move_up_usd": 248229.18489219152,
+   "cost_to_move_down_usd": 143352.8847477155,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.0001394,
+    "usd": 0.226184
+   },
+   "converted_volume": {
+    "btc": 0.00058507,
+    "eth": 0.01901403,
+    "usd": 30.85
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.529521,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/JUP-USD",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "EEUIUS4JWYZRP72DJAGF1A8PHPR6RHPHGEGN7GBVLP6",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Raydium (CLMM)",
+    "identifier": "raydium-clmm",
+    "has_trading_incentive": false
+   },
+   "last": 0.00589004912,
+   "volume": 21191.10597385,
+   "cost_to_move_up_usd": 266.56064587031557,
+   "cost_to_move_down_usd": 265.75972144192383,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00053364,
+    "eth": 0.01734256,
+    "usd": 28.14
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.618518,
+   "timestamp": "2026-12-03T20:17:19+00:00",
+   "last_traded_at": "2026-12-03T20:17:19+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://raydium.io/swap?inputCurrency=eeuius4jwyzrp72djagf1a8phpr6rhphgegn7gbvlp6&outputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn",
+   "token_info_url": null,
+   "coin_id": "gala",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 68613349.19554105
+  },
+  {
+   "base": "JUP",
+   "target": "USDT",
+   "market": {
+    "name": "CEX.IO",
+    "identifier": "cex",
+    "has_trading_incentive": false
+   },
+   "last": 0.226,
+   "volume": 122.76,
+   "cost_to_move_up_usd": 285419.81782783073,
+   "cost_to_move_down_usd": 82599.54571107362,
+   "converted_last": {
+    "btc": 0.00000431,
+    "eth": 0.00013913,
+    "usd": 0.225746
+   },
+   "converted_volume": {
+    "btc": 0.0005293,
+    "eth": 0.01707947,
+    "usd": 27.71
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.185668,
+   "timestamp": "2026-12-03T20:17:57+00:00",
+   "last_traded_at": "2026-12-03T20:17:57+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://trade.cex.io/spot/JUP-USDT",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "27G8MTK7VTTCCHKPASJSDDKWWYFOQT6GGEUKIDVJIDD4",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 15.5551026252,
+   "volume": 7.276937,
+   "cost_to_move_up_usd": 33.83509930916109,
+   "cost_to_move_down_usd": 33.73343629928471,
+   "converted_last": {
+    "btc": 0.00000428,
+    "eth": 0.00013894,
+    "usd": 0.225446
+   },
+   "converted_volume": {
+    "btc": 0.00048394,
+    "eth": 0.01572759,
+    "usd": 25.52
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 1.147057,
+   "timestamp": "2026-12-03T19:02:29+00:00",
+   "last_traded_at": "2026-12-03T19:02:29+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&tokenOut=27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4 ",
+   "token_info_url": null,
+   "coin_id": "jupiter-perpetuals-liquidity-provider-token",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 642437724.7592572
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "ES9VMFRZACERMJFRF4H2FYD4KCONKY11MCCE8BENWNYB",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.2270386251,
+   "volume": 94.240214,
+   "cost_to_move_up_usd": 33.03399731014558,
+   "cost_to_move_down_usd": 32.934741340357775,
+   "converted_last": {
+    "btc": 0.00000433,
+    "eth": 0.00013977,
+    "usd": 0.226783
+   },
+   "converted_volume": {
+    "btc": 0.0004082,
+    "eth": 0.0131718,
+    "usd": 21.37
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.74238,
+   "timestamp": "2026-12-03T20:17:16+00:00",
+   "last_traded_at": "2026-12-03T20:17:16+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "METVSVVRAPDJ9CFLZQ4TR43XK4TAJQFWX76Z3N6MWQL",
+   "target": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.7425742574,
+   "volume": 104.959118,
+   "cost_to_move_up_usd": 21.21193826835366,
+   "cost_to_move_down_usd": 21.14820358059736,
+   "converted_last": {
+    "btc": 0.00000388,
+    "eth": 0.00013458,
+    "usd": 0.218371
+   },
+   "converted_volume": {
+    "btc": 0.00030209,
+    "eth": 0.01048943,
+    "usd": 17.02
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.914544,
+   "timestamp": "2026-12-02T23:25:01+00:00",
+   "last_traded_at": "2026-12-02T23:25:01+00:00",
+   "last_fetch_at": "2026-12-03T07:25:00+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "meteora",
+   "target_coin_id": "jupiter-exchange-solana",
+   "coin_mcap_usd": 91026985.77696942
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "BSO13R4TKIE4KUML71LSHTPPL2EUBYLFX6H9HP3PIY1",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.002498280774,
+   "volume": 71.174491,
+   "cost_to_move_up_usd": 161.48233933577586,
+   "cost_to_move_down_usd": 160.99713961731936,
+   "converted_last": {
+    "btc": 0.00000429,
+    "eth": 0.00013929,
+    "usd": 0.226009
+   },
+   "converted_volume": {
+    "btc": 0.00030565,
+    "eth": 0.00991398,
+    "usd": 16.09
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.629817,
+   "timestamp": "2026-12-03T20:08:47+00:00",
+   "last_traded_at": "2026-12-03T20:08:47+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "blazestake-staked-sol",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "27G8MTK7VTTCCHKPASJSDDKWWYFOQT6GGEUKIDVJIDD4",
+   "market": {
+    "name": "Orca",
+    "identifier": "orca",
+    "has_trading_incentive": false
+   },
+   "last": 0.06314208899,
+   "volume": 11.252015,
+   "cost_to_move_up_usd": 23.703623186927903,
+   "cost_to_move_down_usd": 23.63240183019005,
+   "converted_last": {
+    "btc": 0.00000416,
+    "eth": 0.0001372,
+    "usd": 0.222622
+   },
+   "converted_volume": {
+    "btc": 0.00004678,
+    "eth": 0.00154382,
+    "usd": 2.5
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.787606,
+   "timestamp": "2026-12-03T18:36:09+00:00",
+   "last_traded_at": "2026-12-03T18:36:09+00:00",
+   "last_fetch_at": "2026-12-03T20:17:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.orca.so/?tokenIn=27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "jupiter-perpetuals-liquidity-provider-token",
+   "coin_mcap_usd": 750193643.433274
+  },
+  {
+   "base": "JUPYIWRYJFSKUPIHA7HKER8VUTAEFOSYBKEDZNSDVCN",
+   "target": "SO11111111111111111111111111111111111111112",
+   "market": {
+    "name": "Meteora",
+    "identifier": "meteora",
+    "has_trading_incentive": false
+   },
+   "last": 0.003428571429,
+   "volume": 5.285992,
+   "cost_to_move_up_usd": 892.0096145866052,
+   "cost_to_move_down_usd": 889.3294279133246,
+   "converted_last": {
+    "btc": 0.00000409,
+    "eth": 0.0001505,
+    "usd": 0.244197
+   },
+   "converted_volume": {
+    "btc": 0.00002161,
+    "eth": 0.00079554,
+    "usd": 1.29
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.607218,
+   "timestamp": "2026-11-27T23:26:42+00:00",
+   "last_traded_at": "2026-11-27T23:26:42+00:00",
+   "last_fetch_at": "2026-11-28T07:26:40+00:00",
+   "is_anomaly": false,
+   "is_stale": true,
+   "trade_url": null,
+   "token_info_url": null,
+   "coin_id": "jupiter-exchange-solana",
+   "target_coin_id": "wrapped-solana",
+   "coin_mcap_usd": 750193643.433274
+  }
+ ]
+}
