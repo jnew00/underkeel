@@ -8,6 +8,16 @@
     "not_found_handling": "single-page-application",
     "run_worker_first": ["/api/*"]
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "last-venue-standing",
+      "database_id": "7bcbed11-5fca-446c-bfb7-a8c1b979ea9c",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  // Hourly snapshot job (R8), five minutes past the hour.
+  "triggers": { "crons": ["5 * * * *"] },
   // Local dev reads these from the process environment (opr); production uses `wrangler secret put`.
   "secrets": { "required": ["CG_API_KEY"] }
 }

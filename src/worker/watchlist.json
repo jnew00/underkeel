@@ -1,0 +1,1083 @@
+{
+  "picked_at": "2026-12-03T21:57:54.157Z",
+  "rule": "Solana Ecosystem by market cap; home platform Solana; not a stablecoin or USD token, staking or LP token, bridged, wrapped or tokenized asset; depth on 2+ venues",
+  "calls": 256,
+  "tokens": [
+    {
+      "coinId": "pump-fun",
+      "symbol": "pump",
+      "name": "Pump.fun",
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "marketCapRank": 69,
+      "venues": 62,
+      "tickerPages": 2
+    },
+    {
+      "coinId": "jupiter-exchange-solana",
+      "symbol": "jup",
+      "name": "Jupiter",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "marketCapRank": 75,
+      "venues": 70,
+      "tickerPages": 2
+    },
+    {
+      "coinId": "pyth-network",
+      "symbol": "pyth",
+      "name": "Pyth Network",
+      "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "marketCapRank": 110,
+      "venues": 68,
+      "tickerPages": 2
+    },
+    {
+      "coinId": "raydium",
+      "symbol": "ray",
+      "name": "Raydium",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "marketCapRank": 111,
+      "venues": 54,
+      "tickerPages": 2
+    },
+    {
+      "coinId": "pudgy-penguins",
+      "symbol": "pengu",
+      "name": "Pudgy Penguins",
+      "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+      "marketCapRank": 134,
+      "venues": 79,
+      "tickerPages": 2
+    },
+    {
+      "coinId": "official-trump",
+      "symbol": "trump",
+      "name": "Official Trump",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "marketCapRank": 139,
+      "venues": 76,
+      "tickerPages": 2
+    },
+    {
+      "coinId": "grass",
+      "symbol": "grass",
+      "name": "Grass",
+      "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+      "marketCapRank": 140,
+      "venues": 40,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "backpack",
+      "symbol": "bp",
+      "name": "Backpack",
+      "mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+      "marketCapRank": 156,
+      "venues": 11,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "bonk",
+      "symbol": "bonk",
+      "name": "Bonk",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "marketCapRank": 161,
+      "venues": 71,
+      "tickerPages": 2
+    },
+    {
+      "coinId": "zebec-network",
+      "symbol": "zbcn",
+      "name": "Zebec Network",
+      "mint": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
+      "marketCapRank": 175,
+      "venues": 20,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "soon-2",
+      "symbol": "soon",
+      "name": "SOON",
+      "mint": "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe",
+      "marketCapRank": 178,
+      "venues": 19,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "collector-crypt",
+      "symbol": "cards",
+      "name": "Collector Crypt",
+      "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "marketCapRank": 189,
+      "venues": 21,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "kamino",
+      "symbol": "kmno",
+      "name": "Kamino",
+      "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "marketCapRank": 192,
+      "venues": 31,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "dogwifcoin",
+      "symbol": "wif",
+      "name": "dogwifhat",
+      "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+      "marketCapRank": 193,
+      "venues": 76,
+      "tickerPages": 2
+    },
+    {
+      "coinId": "jito-governance-token",
+      "symbol": "jto",
+      "name": "Jito",
+      "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+      "marketCapRank": 211,
+      "venues": 58,
+      "tickerPages": 2
+    },
+    {
+      "coinId": "meteora",
+      "symbol": "met",
+      "name": "Meteora",
+      "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+      "marketCapRank": 242,
+      "venues": 38,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "useless-3",
+      "symbol": "useless",
+      "name": "Useless Coin",
+      "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "marketCapRank": 256,
+      "venues": 29,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "debridge",
+      "symbol": "dbr",
+      "name": "deBridge",
+      "mint": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+      "marketCapRank": 257,
+      "venues": 22,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "doublezero",
+      "symbol": "2z",
+      "name": "DoubleZero",
+      "mint": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+      "marketCapRank": 260,
+      "venues": 30,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "fartcoin",
+      "symbol": "fartcoin",
+      "name": "Fartcoin",
+      "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+      "marketCapRank": 264,
+      "venues": 45,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "bc-token",
+      "symbol": "bc",
+      "name": "BCGame Coin",
+      "mint": "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin",
+      "marketCapRank": 270,
+      "venues": 2,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "orca",
+      "symbol": "orca",
+      "name": "Orca",
+      "mint": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "marketCapRank": 289,
+      "venues": 35,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "seeker",
+      "symbol": "skr",
+      "name": "Seeker",
+      "mint": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+      "marketCapRank": 323,
+      "venues": 22,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "wormhole",
+      "symbol": "w",
+      "name": "Wormhole",
+      "mint": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+      "marketCapRank": 339,
+      "venues": 54,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "meta-2-2",
+      "symbol": "meta",
+      "name": "MetaDAO",
+      "mint": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+      "marketCapRank": 369,
+      "venues": 7,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "comedian",
+      "symbol": "ban",
+      "name": "Comedian",
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "marketCapRank": 389,
+      "venues": 17,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "melania-meme",
+      "symbol": "melania",
+      "name": "Melania Meme",
+      "mint": "FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P",
+      "marketCapRank": 405,
+      "venues": 23,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "stonk-3",
+      "symbol": "stonk",
+      "name": "STONK",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "marketCapRank": 416,
+      "venues": 11,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "unitywallet-token",
+      "symbol": "unt",
+      "name": "UnityWallet Token",
+      "mint": "UNTyTuyNPhLufn4K4SMsW6BxbvfYEMgQ4qUT9orPapp",
+      "marketCapRank": 417,
+      "venues": 2,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "fight-2",
+      "symbol": "fight",
+      "name": "FIGHT",
+      "mint": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+      "marketCapRank": 422,
+      "venues": 10,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "helium",
+      "symbol": "hnt",
+      "name": "Helium",
+      "mint": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+      "marketCapRank": 453,
+      "venues": 33,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "io",
+      "symbol": "io",
+      "name": "io.net",
+      "mint": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+      "marketCapRank": 455,
+      "venues": 44,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "jelly-my-jelly",
+      "symbol": "jellyjelly",
+      "name": "Jelly-My-Jelly",
+      "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+      "marketCapRank": 470,
+      "venues": 19,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "ore",
+      "symbol": "ore",
+      "name": "ORE",
+      "mint": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
+      "marketCapRank": 486,
+      "venues": 5,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "book-of-meme",
+      "symbol": "bome",
+      "name": "BOOK OF MEME",
+      "mint": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+      "marketCapRank": 494,
+      "venues": 47,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "mango-markets",
+      "symbol": "mngo",
+      "name": "Mango",
+      "mint": "MangoCzJ36AjZyKwVj3VnYU4GTonjfVEnJmvvWaxLac",
+      "marketCapRank": 495,
+      "venues": 2,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "gohome",
+      "symbol": "gohome",
+      "name": "GOHOME",
+      "mint": "2Wu1g2ft7qZHfTpfzP3wLdfPeV1is4EwQ3CXBfRYAciD",
+      "marketCapRank": 505,
+      "venues": 11,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "arcium",
+      "symbol": "arx",
+      "name": "Arcium",
+      "mint": "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs",
+      "marketCapRank": 509,
+      "venues": 17,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "nosana",
+      "symbol": "nos",
+      "name": "Nosana",
+      "mint": "nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7",
+      "marketCapRank": 563,
+      "venues": 11,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "peanut-the-squirrel",
+      "symbol": "pnut",
+      "name": "Peanut the Squirrel",
+      "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+      "marketCapRank": 576,
+      "venues": 50,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "moo-deng",
+      "symbol": "moodeng",
+      "name": "Moo Deng",
+      "mint": "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+      "marketCapRank": 580,
+      "venues": 34,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "popcat",
+      "symbol": "popcat",
+      "name": "Popcat",
+      "mint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+      "marketCapRank": 581,
+      "venues": 39,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "sanctum-2",
+      "symbol": "sanc",
+      "name": "Sanctum",
+      "mint": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+      "marketCapRank": 589,
+      "venues": 10,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "cat-in-a-dogs-world",
+      "symbol": "mew",
+      "name": "cat in a dogs world",
+      "mint": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+      "marketCapRank": 603,
+      "venues": 37,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "ai-rig-complex",
+      "symbol": "arc",
+      "name": "AI Rig Complex",
+      "mint": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+      "marketCapRank": 612,
+      "venues": 18,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "bless-2",
+      "symbol": "bless",
+      "name": "Bless",
+      "mint": "A1t2UviBYwyfYZDJyKY2W6Td8ritgsCriUDuNaAQN49S",
+      "marketCapRank": 641,
+      "venues": 11,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "alchemist-ai",
+      "symbol": "alch",
+      "name": "Alchemist AI",
+      "mint": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+      "marketCapRank": 649,
+      "venues": 18,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "metaplex",
+      "symbol": "mplx",
+      "name": "Metaplex",
+      "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+      "marketCapRank": 681,
+      "venues": 15,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "troll-2",
+      "symbol": "troll",
+      "name": "TROLL",
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "marketCapRank": 692,
+      "venues": 17,
+      "tickerPages": 1
+    },
+    {
+      "coinId": "anonymous-cat",
+      "symbol": "zcat",
+      "name": "Anonymous Cat",
+      "mint": "HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
+      "marketCapRank": 717,
+      "venues": 9,
+      "tickerPages": 1
+    }
+  ],
+  "skipped": [
+    {
+      "coinId": "tether",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "usd-coin",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "solana",
+      "reason": "home platform is its own chain"
+    },
+    {
+      "coinId": "usds",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "chainlink",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "wrapped-bitcoin",
+      "reason": "wrapped asset"
+    },
+    {
+      "coinId": "coinbase-wrapped-btc",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "ethena-usde",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "global-dollar",
+      "reason": "category stablecoins"
+    },
+    {
+      "coinId": "ondo-us-dollar-yield",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "usd1-wlfi",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "paypal-usd",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "hashnote-usyc",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "pax-gold",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "blackrock-usd-institutional-digital-liquidity-fund",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "aave",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "ethena",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "open-usd",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "ethena-staked-usde",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "wrapped-solana",
+      "reason": "wrapped asset"
+    },
+    {
+      "coinId": "usdgo",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "jito-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "render-token",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "superstate-short-duration-us-government-securities-fund-ustb",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "binance-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "jupiter-perpetuals-liquidity-provider-token",
+      "reason": "category lp-tokens"
+    },
+    {
+      "coinId": "injective-protocol",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "janus-henderson-anemoy-aaa-clo-fund",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "syrupusdc",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "euro-coin",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "pancakeswap-token",
+      "reason": "home platform is binance-smart-chain"
+    },
+    {
+      "coinId": "ignition-fbtc",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "payfi-strategy-token-usdc",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "sofiusd",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "susdai",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "jupiter-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "hastra-prime",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "re-protocol-reusd",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "ousg",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "usdtb",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "world-liberty-financial",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "solv-btc",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "drift-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "starknet",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "apxusd",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "onyc",
+      "reason": "category yield-bearing-stablecoins"
+    },
+    {
+      "coinId": "lombard-staked-btc",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "spx6900",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "hastra-wrapped-ylds",
+      "reason": "0 venue(s) with depth"
+    },
+    {
+      "coinId": "virtual-protocol",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "olympus",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "dfdv-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "usx",
+      "reason": "category stablecoins"
+    },
+    {
+      "coinId": "gate-wrapped-btc",
+      "reason": "home platform is binance-smart-chain"
+    },
+    {
+      "coinId": "societe-generale-forge-eurcv",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "tbtc",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "agora-dollar",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "msol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "nest-blackopal-liquidstone-ii-vault",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "geodnet",
+      "reason": "home platform is polygon-pos"
+    },
+    {
+      "coinId": "nvidia-xstock",
+      "reason": "home platform is arbitrum-one"
+    },
+    {
+      "coinId": "cash-4",
+      "reason": "category stablecoins"
+    },
+    {
+      "coinId": "zama",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "socean-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "apyusd",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "swissborg",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "phantom-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "instadapp",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "hastra-auto",
+      "reason": "1 venue(s) with depth"
+    },
+    {
+      "coinId": "basic-attention-token",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "tether-gold-tokens",
+      "reason": "home platform is hyperevm"
+    },
+    {
+      "coinId": "strategy-pp-variable-xstock",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "omnibridge-bridged-zcash-solana",
+      "reason": "category bridged-tokens"
+    },
+    {
+      "coinId": "circle-xstock",
+      "reason": "category tokenized-products"
+    },
+    {
+      "coinId": "wrapped-savings-rusd",
+      "reason": "wrapped asset"
+    },
+    {
+      "coinId": "allunity-chf",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "the-vault-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "chiliz",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "jpool",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "frax-usd",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "yzy",
+      "reason": "1 venue(s) with depth"
+    },
+    {
+      "coinId": "microstrategy-xstock",
+      "reason": "home platform is arbitrum-one"
+    },
+    {
+      "coinId": "usd-infra",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "nasdaq-xstock",
+      "reason": "home platform is arbitrum-one"
+    },
+    {
+      "coinId": "sp500-xstock",
+      "reason": "home platform is arbitrum-one"
+    },
+    {
+      "coinId": "spacex-xstocks",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "ozapay",
+      "reason": "1 venue(s) with depth"
+    },
+    {
+      "coinId": "non-playable-coin",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "universal-btc",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "apollo-diversified-credit-securitize-fund",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "bybit-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "tesla-xstock",
+      "reason": "home platform is arbitrum-one"
+    },
+    {
+      "coinId": "gala",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "alphabet-xstock",
+      "reason": "home platform is arbitrum-one"
+    },
+    {
+      "coinId": "wrappedm-by-m0",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "aethir",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "matrixdock-gold",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "dog-go-to-the-moon-rune",
+      "reason": "home platform is ordinals"
+    },
+    {
+      "coinId": "wrapped-ethereum-sollet",
+      "reason": "wrapped asset"
+    },
+    {
+      "coinId": "ishares-core-s-p-500-etf-ondo-tokenized-etf",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "circle-internet-group-ondo-tokenized-stock",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "blazestake-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "swop-2",
+      "reason": "1 venue(s) with depth"
+    },
+    {
+      "coinId": "vaneck-treasury-fund",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "apecoin",
+      "reason": "home platform is its own chain"
+    },
+    {
+      "coinId": "brz",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "peaq-2",
+      "reason": "home platform is peaq"
+    },
+    {
+      "coinId": "ordinals",
+      "reason": "home platform is ordinals"
+    },
+    {
+      "coinId": "chip-2",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "unitas",
+      "reason": "home platform is binance-smart-chain"
+    },
+    {
+      "coinId": "solv-protocol-solvbtc-bbn",
+      "reason": "home platform is binance-smart-chain"
+    },
+    {
+      "coinId": "wormhole-bridged-hype",
+      "reason": "home platform is unichain"
+    },
+    {
+      "coinId": "spdr-s-p-500-etf-ondo-tokenized-etf",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "blackrock-daily-reinvestment-stablecoin-reserve-vehicle",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "capybobo",
+      "reason": "home platform is the-open-network"
+    },
+    {
+      "coinId": "infinity-gaming",
+      "reason": "1 venue(s) with depth"
+    },
+    {
+      "coinId": "prize-protocol",
+      "reason": "1 venue(s) with depth"
+    },
+    {
+      "coinId": "gate-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "baby-doge-coin",
+      "reason": "home platform is binance-smart-chain"
+    },
+    {
+      "coinId": "sushi",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "hex-trust-wrapped-xrp",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "okx-wrapped-btc",
+      "reason": "home platform is aptos"
+    },
+    {
+      "coinId": "strategy-stretch-preferred-ondo-tokenized",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "invesco-qqq-etf-ondo-tokenized-etf",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "threshold-network-token",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "mexc-staked-sol",
+      "reason": "1 venue(s) with depth"
+    },
+    {
+      "coinId": "ondo-high-growth-powered-by-blackrock",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "zignaly",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "straitsx-xusd",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "helius-staked-sol",
+      "reason": "category liquid-staking-tokens"
+    },
+    {
+      "coinId": "jupusd",
+      "reason": "home platform is its own chain"
+    },
+    {
+      "coinId": "usdu",
+      "reason": "USD token"
+    },
+    {
+      "coinId": "nvidia-ondo-tokenized-stock",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "cortex-2",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "holoworld",
+      "reason": "home platform is binance-smart-chain"
+    },
+    {
+      "coinId": "rif-token",
+      "reason": "home platform is rootstock"
+    },
+    {
+      "coinId": "securitize-corp",
+      "reason": "home platform is avalanche"
+    },
+    {
+      "coinId": "intel-xstock",
+      "reason": "home platform is arbitrum-one"
+    },
+    {
+      "coinId": "bio-protocol",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "deapcoin",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "anthropic-xstock",
+      "reason": "home platform is arbitrum-one"
+    },
+    {
+      "coinId": "obligate-trade-finance-yield",
+      "reason": "1 venue(s) with depth"
+    },
+    {
+      "coinId": "tokenised-gbp",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "rekt-4",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "micron-technology-ondo-tokenized-stock",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "nyc-token",
+      "reason": "0 venue(s) with depth"
+    },
+    {
+      "coinId": "sandisk-corporation-xstock",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "alphabet-class-a-ondo-tokenized-stock",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "tesla-ondo-tokenized-stock",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "loaded-lions",
+      "reason": "home platform is cronos"
+    },
+    {
+      "coinId": "ishares-0-3-month-treasury-bond-etf-ondo-tokenized-etf",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "paxos-standard",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "ishares-silver-trust-ondo-tokenized-stock",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "frax-share",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "ondo-magnificent-7-and-crypto-portfolio",
+      "reason": "home platform is ethereum"
+    },
+    {
+      "coinId": "openai-republic-pre-ipo",
+      "reason": "category tokenized-products"
+    }
+  ]
+}

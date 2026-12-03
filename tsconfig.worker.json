@@ -5,6 +5,6 @@
     "lib": ["ES2023"],
     "types": ["./worker-configuration.d.ts"]
   },
-  "include": ["src/worker", "src/lib"],
+  "include": ["src/worker", "src/lib", "src/db"],
   "exclude": ["src/**/*.test.ts"]
 }

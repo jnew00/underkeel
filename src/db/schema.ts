@@ -1,37 +1,45 @@
-// Tables from the PRD (Architecture > Tables). Used by the snapshot job (R8);
-// the token page reads the API directly and does not touch the database yet.
-import { bigserial, boolean, doublePrecision, index, pgTable, text, timestamp } from "drizzle-orm/pg-core";
+// Tables from the PRD (Architecture > Tables), on Cloudflare D1 (SQLite).
+// Written by the hourly snapshot job (R8); the token page reads the API directly.
+import { index, integer, real, sqliteTable, text } from "drizzle-orm/sqlite-core";
 
-export const tokens = pgTable("tokens", {
+export const tokens = sqliteTable("tokens", {
   coinId: text("coin_id").primaryKey(),
   solanaMint: text("solana_mint").unique(),
   name: text("name").notNull(),
   symbol: text("symbol").notNull(),
-  onWatchlist: boolean("on_watchlist").notNull().default(false),
+  onWatchlist: integer("on_watchlist", { mode: "boolean" }).notNull().default(false),
 });
 
-export const venues = pgTable("venues", {
+export const venues = sqliteTable("venues", {
   /** market.identifier for exchanges and DEXs; pool address once pools are mapped. */
   id: text("id").primaryKey(),
   type: text("type", { enum: ["exchange", "solana_dex", "solana_pool"] }).notNull(),
   name: text("name").notNull(),
-  dex: text("dex"),
-  poolAddress: text("pool_address"),
 });
 
-export const depthSnapshots = pgTable(
+/** One row per token, venue and hourly run. Raw figures only: trust is recomputed when read. */
+export const depthSnapshots = sqliteTable(
   "depth_snapshots",
   {
-    id: bigserial("id", { mode: "number" }).primaryKey(),
+    id: integer("id").primaryKey({ autoIncrement: true }),
     coinId: text("coin_id").notNull().references(() => tokens.coinId),
     venueId: text("venue_id").notNull().references(() => venues.id),
-    takenAt: timestamp("taken_at", { withTimezone: true }).notNull(),
-    sellDepthUsd: doublePrecision("sell_depth_usd"),
-    buyDepthUsd: doublePrecision("buy_depth_usd"),
-    spreadPct: doublePrecision("spread_pct"),
-    volumeUsd: doublePrecision("volume_usd"),
+    takenAt: integer("taken_at", { mode: "timestamp_ms" }).notNull(),
+    sellDepthUsd: real("sell_depth_usd").notNull(),
+    volumeUsd: real("volume_usd").notNull(),
+    spreadPct: real("spread_pct"),
     method: text("method", { enum: ["reported", "estimated", "quoted"] }).notNull(),
-    flags: text("flags").array().notNull().default([]),
   },
   (t) => [index("depth_snapshots_coin_taken_idx").on(t.coinId, t.takenAt)],
 );
+
+/** One row per hourly run, so gaps and failures are visible without scanning snapshots. */
+export const snapshotRuns = sqliteTable("snapshot_runs", {
+  takenAt: integer("taken_at", { mode: "timestamp_ms" }).primaryKey(),
+  finishedAt: integer("finished_at", { mode: "timestamp_ms" }).notNull(),
+  tokensOk: integer("tokens_ok").notNull(),
+  /** JSON array of coin IDs that failed, with the HTTP status. */
+  failed: text("failed").notNull(),
+  calls: integer("calls").notNull(),
+  rows: integer("rows").notNull(),
+});
