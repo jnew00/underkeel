@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { COIN_ID } from "./api.ts";
 import { coinListSolana, SEEDS, searchResponse, tokenInfo } from "../test/fixtures.ts";
 import { hitFromTokenInfo, rankSearch, SOLANA_ADDRESS, solanaCoins } from "./search.ts";
 
@@ -15,6 +16,10 @@ describe("R1: every seed token resolves from name, ticker and mint", () => {
     // The onchain fallback, for mints listed since the daily coin list refresh.
     expect(hitFromTokenInfo(tokenInfo(s.mint))?.id).toBe(s.coinId);
   });
+});
+
+it("every Solana coin ID passes the token route's check", () => {
+  expect(coins.filter((c) => !COIN_ID.test(c.id)).map((c) => c.id)).toEqual([]);
 });
 
 describe("rankSearch", () => {

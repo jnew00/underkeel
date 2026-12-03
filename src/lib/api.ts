@@ -5,7 +5,8 @@ export type TokenReport =
   | { ok: true; map: VenueMap; fetchedAt: string; pagesRead: number; hitPageCap: boolean }
   | { ok: false; status: number };
 
-export const COIN_ID = /^[a-z0-9-]{1,100}$/;
+// CoinGecko coin IDs: lowercase letters, digits, hyphens, and a few underscores (dash_eats).
+export const COIN_ID = /^[a-z0-9_-]{1,100}$/;
 
 export interface SearchHit {
   id: string;
@@ -41,5 +42,7 @@ export type WalletReport =
       holdings: WalletHolding[];
       /** Holdings worth $1 or more that are not ranked: no CoinGecko coin, or past the limit. */
       unranked: { mint: string; name: string; symbol: string; valueUsd: number | null; reason: "no_coin" | "limit" }[];
+      /** Smaller holdings worth $1 or more that were not read (past the pages fetched). */
+      unread: number;
     }
   | { ok: false; status: number };

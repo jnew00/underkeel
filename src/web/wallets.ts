@@ -11,7 +11,7 @@ export interface StandardWallet {
   readonly features: Readonly<Record<string, unknown>>;
 }
 interface ConnectFeature {
-  connect(): Promise<{ accounts: readonly { address: string }[] }>;
+  connect(): Promise<{ accounts: readonly { address: string; chains: readonly string[] }[] }>;
 }
 
 let wallets: readonly StandardWallet[] = [];
@@ -42,8 +42,8 @@ export function useSolanaWallets() {
   );
 }
 
-/** Asks the wallet for its accounts (no signature) and returns the first address. */
+/** Asks the wallet for its accounts (no signature) and returns the first Solana address. */
 export async function connectAddress(w: StandardWallet): Promise<string | null> {
   const { accounts } = await (w.features["standard:connect"] as ConnectFeature).connect();
-  return accounts[0]?.address ?? null;
+  return accounts.find((a) => a.chains?.some((c) => c.startsWith("solana:")))?.address ?? null;
 }

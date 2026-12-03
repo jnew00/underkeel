@@ -9,6 +9,7 @@ type Load = { state: "loading" } | { state: "done"; result: SearchResult } | { s
 /** R1. Opens the token page directly when the query is a mint or names a coin exactly; otherwise lists matches. */
 export function SearchPage({ q }: { q: string }) {
   const [load, setLoad] = useState<Load>({ state: "loading" });
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     if (!q) return;
@@ -23,15 +24,31 @@ export function SearchPage({ q }: { q: string }) {
         if (!ctrl.signal.aborted) setLoad({ state: "failed" });
       });
     return () => ctrl.abort();
-  }, [q]);
+  }, [q, attempt]);
+
+  const retry = (
+    <button
+      type="button"
+      onClick={() => {
+        setLoad({ state: "loading" });
+        setAttempt((n) => n + 1);
+      }}
+    >
+      Try again
+    </button>
+  );
 
   if (!q) return <p>Search by token name, ticker or Solana mint address.</p>;
   if (load.state === "loading") return <p>Searching…</p>;
-  if (load.state === "failed") return <p>Could not reach the server. Try again in a minute.</p>;
+  if (load.state === "failed") return <p>Could not reach the server. {retry}</p>;
   const res = load.result;
   if (!res.ok) {
     if (res.status === 400) return <p>Search for a name, ticker or mint of up to 100 characters.</p>;
-    return <p>CoinGecko returned an error ({res.status || "network"}). Try again in a minute.</p>;
+    return (
+      <p>
+        CoinGecko returned an error ({res.status || "network"}). {retry}
+      </p>
+    );
   }
   if (res.hits.length === 0) {
     return SOLANA_ADDRESS.test(q) ? (

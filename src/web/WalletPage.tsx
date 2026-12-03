@@ -40,7 +40,7 @@ function WalletInput({ initial }: { initial: string }) {
     try {
       const a = await connectAddress(wallets[i]);
       if (a) navigate(`/wallet/${encodeURIComponent(a)}`);
-      else setError("The wallet returned no account.");
+      else setError("The wallet returned no Solana account.");
     } catch {
       setError("The wallet did not connect.");
     }
@@ -68,6 +68,7 @@ function WalletInput({ initial }: { initial: string }) {
 
 function Holdings({ address, search }: { address: string; search: URLSearchParams }) {
   const [load, setLoad] = useState<Load>({ state: "loading" });
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     const ctrl = new AbortController();
@@ -78,14 +79,29 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
         if (!ctrl.signal.aborted) setLoad({ state: "failed" });
       });
     return () => ctrl.abort();
-  }, [address]);
+  }, [address, attempt]);
 
+  const retry = (
+    <button
+      type="button"
+      onClick={() => {
+        setLoad({ state: "loading" });
+        setAttempt((n) => n + 1);
+      }}
+    >
+      Try again
+    </button>
+  );
   if (load.state === "loading") return <p>Reading holdings and venue depth…</p>;
-  if (load.state === "failed") return <p>Could not reach the server. Try again in a minute.</p>;
+  if (load.state === "failed") return <p>Could not reach the server. {retry}</p>;
   const res = load.report;
   if (!res.ok) {
     if (res.status === 400 || res.status === 404) return <p>CoinGecko has no Solana holdings for {address}.</p>;
-    return <p>CoinGecko returned an error ({res.status || "network"}). Try again in a minute.</p>;
+    return (
+      <p>
+        CoinGecko returned an error ({res.status || "network"}). {retry}
+      </p>
+    );
   }
 
   const view: DepthView = search.get("view") === "reported" ? "reported" : "trusted";
@@ -99,21 +115,17 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
   };
   const rows = rankHoldings(res.holdings, view, sort);
   const flagged = rows.filter((r) => r.flagged).length;
+  const assessed = rows.filter((r) => r.exitRatio !== null).length;
   const noCoin = res.unranked.filter((u) => u.reason === "no_coin").length;
   const overLimit = res.unranked.length - noCoin;
-
-  if (rows.length === 0) {
-    return <p>No holding worth $1 or more in this wallet has a CoinGecko coin page.</p>;
-  }
 
   return (
     <>
       <section className="headline">
-        <p className="lead">
-          {flagged === 0
-            ? `Every ranked holding is smaller than the ${view} sell depth left if its top venue went away.`
-            : `${flagged} of ${rows.length} holdings are larger than the ${view} sell depth left if their top venue went away.`}
-        </p>
+        <p className="lead">{summary(rows.length, assessed, flagged, view)}</p>
+        {assessed > 0 && assessed < rows.length && (
+          <p>{rows.length - assessed} more could not be assessed: no venue depth for them in this view.</p>
+        )}
         <p className="note">
           Position ÷ surviving depth: above 1 means selling the whole position would take more than everything left
           within 2% of the price. Fetched {utc(res.fetchedAt)}.
@@ -133,32 +145,35 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
         )}
       </p>
 
-      <table className="venues holdings">
-        <thead>
-          <tr>
-            <th>Token</th>
-            <th className="num">Value</th>
-            <th>Top venue</th>
-            <th className="num">Its share</th>
-            <th className="num">Score</th>
-            <th className="num">Surviving depth</th>
-            <th className="num">Position ÷ surviving</th>
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r) => (
-            <HoldingLine key={r.holding.coinId} r={r} view={view} />
-          ))}
-        </tbody>
-      </table>
+      {rows.length > 0 && (
+        <table className="venues holdings">
+          <thead>
+            <tr>
+              <th>Token</th>
+              <th className="num">Value</th>
+              <th>Top venue</th>
+              <th className="num">Its share</th>
+              <th className="num">Score</th>
+              <th className="num">Surviving depth</th>
+              <th className="num">Position ÷ surviving</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <HoldingLine key={r.holding.coinId} r={r} view={view} />
+            ))}
+          </tbody>
+        </table>
+      )}
       <Attribution />
 
-      {res.unranked.length > 0 && (
+      {(res.unranked.length > 0 || res.unread > 0) && (
         <details>
           <summary>
             Not ranked: {res.unranked.length} holding(s)
             {noCoin > 0 && `, ${noCoin} with no CoinGecko coin`}
             {overLimit > 0 && `, ${overLimit} past the ${res.holdings.length} largest`}
+            {res.unread > 0 && `; ${res.unread} smaller holding(s) not read`}
           </summary>
           <table className="venues">
             <thead>
@@ -193,9 +208,13 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
 
 function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
   const { holding: hd, h } = r;
+  const q = new URLSearchParams();
+  if (view === "reported") q.set("view", "reported");
+  if (h?.top) q.set("ko", h.top.id);
+  const qs = q.toString();
   const token = (
     <td>
-      <Link to={`/token/${encodeURIComponent(hd.coinId)}${view === "reported" ? "?view=reported" : ""}`}>
+      <Link to={`/token/${encodeURIComponent(hd.coinId)}${qs ? `?${qs}` : ""}`}>
         {hd.symbol.toUpperCase()}
       </Link>{" "}
       <span className="note">
@@ -231,6 +250,13 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
       </td>
     </tr>
   );
+}
+
+function summary(ranked: number, assessed: number, flagged: number, view: DepthView) {
+  if (ranked === 0) return "No holding worth $1 or more in this wallet has a CoinGecko coin page.";
+  if (assessed === 0) return `None of the ${ranked} ranked holdings has ${view} ±2% depth to assess.`;
+  if (flagged === 0) return `All ${assessed} assessed holdings are smaller than the ${view} sell depth left if their top venue went away.`;
+  return `${flagged} of ${assessed} assessed holdings are larger than the ${view} sell depth left if their top venue went away.`;
 }
 
 const ratio = (x: number) => (x >= 10 ? Math.round(x).toLocaleString("en-US") : x >= 0.01 ? x.toFixed(2) : "<0.01");
