@@ -1,9 +1,9 @@
-import Link from "next/link";
+import { Link } from "./router.tsx";
 
 // Search (R1) comes later. These link to live token pages.
 const EXAMPLES = ["kamino", "raydium", "orca"];
 
-export default function Home() {
+export function Home() {
   return (
     <>
       <h1>Last Venue Standing</h1>
@@ -11,7 +11,7 @@ export default function Home() {
       <ul>
         {EXAMPLES.map((id) => (
           <li key={id}>
-            <Link href={`/token/${id}`}>{id}</Link>
+            <Link to={`/token/${id}`}>{id}</Link>
           </li>
         ))}
       </ul>

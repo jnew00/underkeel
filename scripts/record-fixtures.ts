@@ -14,6 +14,7 @@ const DEFAULT_COINS = [
   "raydium", "drift-protocol", "kamino", "popcat", "orca",
 ];
 
+const key = process.env.CG_API_KEY ?? "";
 const root = join(import.meta.dirname, "..", "fixtures", "coingecko", "tickers");
 const coins = process.argv.slice(2).length ? process.argv.slice(2) : DEFAULT_COINS;
 
@@ -23,7 +24,7 @@ for (const coin of coins) {
   await mkdir(dir, { recursive: true });
   const recordedAt = new Date().toISOString();
   const result = await fetchAllTickers(coin, async (id, page) => {
-    const body = await cgGet<TickersPage>(`/coins/${id}/tickers`, tickersQuery(page));
+    const body = await cgGet<TickersPage>(key, `/coins/${id}/tickers`, tickersQuery(page));
     await writeFile(join(dir, `page-${page}.json`), JSON.stringify(body, null, 1));
     return body;
   });

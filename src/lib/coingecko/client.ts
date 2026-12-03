@@ -1,5 +1,5 @@
-// Server-side CoinGecko client. The key is read from CG_API_KEY and only ever
-// sent in the request header; it is never logged or returned.
+// Server-side CoinGecko client (Worker and Node scripts). The caller passes the
+// key; it is only ever sent in the request header, never logged or returned.
 
 export const CG_BASE = "https://pro-api.coingecko.com/api/v3";
 
@@ -25,8 +25,7 @@ export class CoinGeckoError extends Error {
   }
 }
 
-export async function cgGet<T>(path: string, query?: URLSearchParams): Promise<T> {
-  const key = process.env.CG_API_KEY;
+export async function cgGet<T>(key: string, path: string, query?: URLSearchParams): Promise<T> {
   if (!key) throw new Error("CG_API_KEY is not set");
   const url = `${CG_BASE}${path}${query ? `?${query}` : ""}`;
   for (let attempt = 0; ; attempt++) {

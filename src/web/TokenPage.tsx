@@ -1,45 +1,47 @@
-import Link from "next/link";
-import { notFound } from "next/navigation";
-import { Suspense } from "react";
-import { Attribution } from "@/components/Attribution";
-import { getTickers } from "@/lib/coingecko/cached";
-import { pct, usd, utc } from "@/lib/format";
-import { dependence } from "@/lib/method/dependence";
-import { costToSell, knockOut, presetIds, type CostToSell, type Preset } from "@/lib/method/knockout";
-import { MAX_DEPTH_TO_VOLUME } from "@/lib/method/trust";
-import { buildVenueMap, totalDepth, venuesInView, type DepthView, type Venue } from "@/lib/method/venues";
+import { useEffect, useState } from "react";
+import { COIN_ID, type TokenReport } from "../lib/api.ts";
+import { pct, usd, utc } from "../lib/format.ts";
+import { dependence } from "../lib/method/dependence.ts";
+import { costToSell, knockOut, presetIds, type CostToSell, type Preset } from "../lib/method/knockout.ts";
+import { MAX_DEPTH_TO_VOLUME } from "../lib/method/trust.ts";
+import { totalDepth, venuesInView, type DepthView, type Venue } from "../lib/method/venues.ts";
+import { Attribution } from "./Attribution.tsx";
+import { Link } from "./router.tsx";
 
-const COIN_ID = /^[a-z0-9-]{1,100}$/;
 const SALE_SIZES = [10_000, 100_000];
 
-export default function Page(props: PageProps<"/token/[id]">) {
-  return (
-    <Suspense fallback={<p>Loading venue data…</p>}>
-      <TokenView params={props.params} searchParams={props.searchParams} />
-    </Suspense>
-  );
-}
+type Load = { state: "loading" } | { state: "done"; report: TokenReport } | { state: "failed" };
 
-type Search = Record<string, string | string[] | undefined>;
+export function TokenPage({ id, search }: { id: string; search: URLSearchParams }) {
+  const [load, setLoad] = useState<Load>({ state: "loading" });
 
-async function TokenView({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<Search> }) {
-  const { id } = await params;
-  const sp = await searchParams;
-  if (!COIN_ID.test(id)) notFound();
+  useEffect(() => {
+    if (!COIN_ID.test(id)) return;
+    const ctrl = new AbortController();
+    fetch(`/api/token/${encodeURIComponent(id)}`, { signal: ctrl.signal })
+      .then((r) => r.json() as Promise<TokenReport>)
+      .then((report) => setLoad({ state: "done", report }))
+      .catch(() => {
+        if (!ctrl.signal.aborted) setLoad({ state: "failed" });
+      });
+    return () => ctrl.abort();
+  }, [id]);
 
-  const view: DepthView = sp.view === "reported" ? "reported" : "trusted";
-  const ko = new Set(String(sp.ko ?? "").split(",").filter(Boolean));
-
-  const res = await getTickers(id);
+  if (!COIN_ID.test(id)) return <p>Not a CoinGecko coin ID: {id}</p>;
+  if (load.state === "loading") return <p>Loading venue data…</p>;
+  if (load.state === "failed") return <p>Could not reach the server. Try again in a minute.</p>;
+  const res = load.report;
   if (!res.ok) {
-    if (res.status === 404) notFound();
+    if (res.status === 404) return <p>No CoinGecko coin with ID “{id}”.</p>;
     return <p>CoinGecko returned an error ({res.status || "network"}). Try again in a minute.</p>;
   }
 
-  const map = buildVenueMap(id, res.all.name, res.all.tickers);
+  const view: DepthView = search.get("view") === "reported" ? "reported" : "trusted";
+  const ko = new Set((search.get("ko") ?? "").split(",").filter(Boolean));
+
+  const map = res.map;
   const reported = totalDepth(map.venues);
-  const trustedVenues = venuesInView(map, "trusted");
-  const trusted = totalDepth(trustedVenues);
+  const trusted = totalDepth(venuesInView(map, "trusted"));
   const venues = venuesInView(map, view);
   const dep = dependence(venues);
   const result = knockOut(venues, ko);
@@ -92,19 +94,19 @@ async function TokenView({ params, searchParams }: { params: Promise<{ id: strin
         <dt>Data</dt>
         <dd>
           venues last read by CoinGecko {map.dataAsOf ? utc(map.dataAsOf) : "unknown"} · fetched {utc(res.fetchedAt)} ·{" "}
-          {map.tickerCount} tickers over {res.all.pagesRead} page(s)
-          {res.all.hitPageCap ? " (page cap reached, totals may be incomplete)" : ""}
+          {map.tickerCount} tickers over {res.pagesRead} page(s)
+          {res.hitPageCap ? " (page cap reached, totals may be incomplete)" : ""}
         </dd>
       </dl>
 
       <p className="controls">
         Depth:{" "}
-        {view === "trusted" ? <strong>trusted</strong> : <Link href={href({ view: "trusted", ko: [] })}>trusted</Link>} ·{" "}
-        {view === "reported" ? <strong>reported</strong> : <Link href={href({ view: "reported", ko: [] })}>reported</Link>}
+        {view === "trusted" ? <strong>trusted</strong> : <Link to={href({ view: "trusted", ko: [] })}>trusted</Link>} ·{" "}
+        {view === "reported" ? <strong>reported</strong> : <Link to={href({ view: "reported", ko: [] })}>reported</Link>}
         <br />
-        Knock out: <Link href={preset("largest")}>largest venue</Link> ·{" "}
-        <Link href={preset("exchanges")}>all exchanges</Link> ·{" "}
-        <Link href={preset("solana_dexs")}>all Solana DEXs</Link> · <Link href={href({ ko: [] })}>reset</Link>
+        Knock out: <Link to={preset("largest")}>largest venue</Link> ·{" "}
+        <Link to={preset("exchanges")}>all exchanges</Link> ·{" "}
+        <Link to={preset("solana_dexs")}>all Solana DEXs</Link> · <Link to={href({ ko: [] })}>reset</Link>
       </p>
 
       {venues.length === 0 ? (
@@ -164,7 +166,7 @@ async function TokenView({ params, searchParams }: { params: Promise<{ id: strin
                   <td className="num">{volumeTotal > 0 ? pct(v.volumeUsd / volumeTotal) : "–"}</td>
                   <td>{flags(v)}</td>
                   <td>
-                    <Link href={toggle(v.id)}>{out ? "restore" : "knock out"}</Link>
+                    <Link to={toggle(v.id)}>{out ? "restore" : "knock out"}</Link>
                   </td>
                 </tr>
               );
