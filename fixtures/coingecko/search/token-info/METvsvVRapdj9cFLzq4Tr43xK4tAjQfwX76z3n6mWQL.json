@@ -1,0 +1,60 @@
+{
+ "data": {
+  "id": "solana_METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+  "type": "token",
+  "attributes": {
+   "address": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "name": "Meteora",
+   "symbol": "MET",
+   "decimals": 6,
+   "image_url": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png?1757517561",
+   "image": {
+    "thumb": "https://coin-images.coingecko.com/coins/images/69110/thumb/meteora.png?1757517561",
+    "small": "https://coin-images.coingecko.com/coins/images/69110/small/meteora.png?1757517561",
+    "large": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png?1757517561"
+   },
+   "banner_image_url": "https://assets.geckoterminal.com/7zwkosbgwg05jwxzamoxielflzqg",
+   "coingecko_coin_id": "meteora",
+   "websites": [
+    "https://www.meteora.ag"
+   ],
+   "discord_url": null,
+   "farcaster_url": null,
+   "zora_url": null,
+   "telegram_handle": null,
+   "twitter_handle": "MeteoraAG",
+   "description": "",
+   "gt_score": 92.20779220779221,
+   "gt_score_details": {
+    "pool": 100,
+    "transaction": 100,
+    "creation": 100,
+    "info": 100,
+    "holders": 81.25
+   },
+   "gt_verified": true,
+   "categories": [
+    "Defi"
+   ],
+   "gt_category_ids": [
+    "defi"
+   ],
+   "holders": {
+    "count": 44068,
+    "distribution_percentage": {
+     "top_10": "79.9572",
+     "11_20": "9.3555",
+     "21_40": "4.348",
+     "rest": "6.3393"
+    },
+    "last_updated": "2026-12-03T22:16:10Z"
+   },
+   "mint_authority": "no",
+   "freeze_authority": "no",
+   "is_honeypot": "unknown",
+   "is_nsfw": false,
+   "developer_address": "AYkFETDnuhiZkSKEQVVDywqMCej1otqhTfrAvGLuxA41",
+   "developer_holding_percentage": "0.0"
+  }
+ }
+}

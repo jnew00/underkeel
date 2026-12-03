@@ -1,0 +1,70 @@
+{
+ "coins": [
+  {
+   "id": "pyth-network",
+   "name": "Pyth Network",
+   "api_symbol": "pyth-network",
+   "symbol": "PYTH",
+   "market_cap_rank": 110,
+   "thumb": "https://coin-images.coingecko.com/coins/images/31924/thumb/pyth.png",
+   "large": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png"
+  },
+  {
+   "id": "pyth-usdc",
+   "name": "Pyth USDC",
+   "api_symbol": "pyth-usdc",
+   "symbol": "PYTHUSDC",
+   "market_cap_rank": 2928,
+   "thumb": "https://coin-images.coingecko.com/coins/images/51550/thumb/pngtree-usd-coin-usdc-digital-stablecoin-icon-technology-pay-web-vector-png-image_37843734.png",
+   "large": "https://coin-images.coingecko.com/coins/images/51550/large/pngtree-usd-coin-usdc-digital-stablecoin-icon-technology-pay-web-vector-png-image_37843734.png"
+  },
+  {
+   "id": "pyth-eth",
+   "name": "Pyth ETH",
+   "api_symbol": "pyth-eth",
+   "symbol": "PYTHETH",
+   "market_cap_rank": 3061,
+   "thumb": "https://coin-images.coingecko.com/coins/images/51548/thumb/ethereum-eth-logo.png",
+   "large": "https://coin-images.coingecko.com/coins/images/51548/large/ethereum-eth-logo.png"
+  },
+  {
+   "id": "pythia",
+   "name": "PYTHIA",
+   "api_symbol": "pythia",
+   "symbol": "PYTHIA",
+   "market_cap_rank": 5463,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53301/thumb/PYTHIA-Coingecko.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53301/large/PYTHIA-Coingecko.png"
+  },
+  {
+   "id": "cyclo-cyweth-pyth",
+   "name": "Cyclo cyWETH.pyth",
+   "api_symbol": "cyclo-cyweth-pyth",
+   "symbol": "CYWETH.PYTH",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102171887/thumb/favicon.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102171887/large/favicon.png"
+  },
+  {
+   "id": "cyclo-cywbtc",
+   "name": "Cyclo cyWBTC.pyth",
+   "api_symbol": "cyclo-cywbtc",
+   "symbol": "CYWBTC",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102171827/thumb/favicon.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102171827/large/favicon.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": [
+  {
+   "id": "pythenians",
+   "name": "Pythenians",
+   "symbol": "PTN",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15186/thumb/pythenians.png"
+  }
+ ]
+}

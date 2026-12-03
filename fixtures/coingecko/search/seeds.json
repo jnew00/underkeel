@@ -1,0 +1,122 @@
+[
+ {
+  "coinId": "pump-fun",
+  "name": "Pump.fun",
+  "ticker": "PUMP",
+  "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+ },
+ {
+  "coinId": "jupiter-exchange-solana",
+  "name": "Jupiter",
+  "ticker": "JUP",
+  "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+ },
+ {
+  "coinId": "pyth-network",
+  "name": "Pyth Network",
+  "ticker": "PYTH",
+  "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3"
+ },
+ {
+  "coinId": "raydium",
+  "name": "Raydium",
+  "ticker": "RAY",
+  "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+ },
+ {
+  "coinId": "pudgy-penguins",
+  "name": "Pudgy Penguins",
+  "ticker": "PENGU",
+  "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv"
+ },
+ {
+  "coinId": "official-trump",
+  "name": "Official Trump",
+  "ticker": "TRUMP",
+  "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
+ },
+ {
+  "coinId": "grass",
+  "name": "Grass",
+  "ticker": "GRASS",
+  "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs"
+ },
+ {
+  "coinId": "backpack",
+  "name": "Backpack",
+  "ticker": "BP",
+  "mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy"
+ },
+ {
+  "coinId": "bonk",
+  "name": "Bonk",
+  "ticker": "BONK",
+  "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+ },
+ {
+  "coinId": "zebec-network",
+  "name": "Zebec Network",
+  "ticker": "ZBCN",
+  "mint": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU"
+ },
+ {
+  "coinId": "soon-2",
+  "name": "SOON",
+  "ticker": "SOON",
+  "mint": "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe"
+ },
+ {
+  "coinId": "collector-crypt",
+  "name": "Collector Crypt",
+  "ticker": "CARDS",
+  "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp"
+ },
+ {
+  "coinId": "kamino",
+  "name": "Kamino",
+  "ticker": "KMNO",
+  "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS"
+ },
+ {
+  "coinId": "dogwifcoin",
+  "name": "dogwifhat",
+  "ticker": "WIF",
+  "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+ },
+ {
+  "coinId": "jito-governance-token",
+  "name": "Jito",
+  "ticker": "JTO",
+  "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+ },
+ {
+  "coinId": "meteora",
+  "name": "Meteora",
+  "ticker": "MET",
+  "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL"
+ },
+ {
+  "coinId": "useless-3",
+  "name": "Useless Coin",
+  "ticker": "USELESS",
+  "mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+ },
+ {
+  "coinId": "debridge",
+  "name": "deBridge",
+  "ticker": "DBR",
+  "mint": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5"
+ },
+ {
+  "coinId": "doublezero",
+  "name": "DoubleZero",
+  "ticker": "2Z",
+  "mint": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd"
+ },
+ {
+  "coinId": "fartcoin",
+  "name": "Fartcoin",
+  "ticker": "FARTCOIN",
+  "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump"
+ }
+]

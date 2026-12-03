@@ -1,0 +1,18 @@
+{
+ "coins": [
+  {
+   "id": "kamino",
+   "name": "Kamino",
+   "api_symbol": "kamino",
+   "symbol": "KMNO",
+   "market_cap_rank": 194,
+   "thumb": "https://coin-images.coingecko.com/coins/images/35801/thumb/Kamino_200x200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

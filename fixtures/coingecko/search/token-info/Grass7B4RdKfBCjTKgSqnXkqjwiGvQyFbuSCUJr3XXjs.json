@@ -1,0 +1,57 @@
+{
+ "data": {
+  "id": "solana_Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+  "type": "token",
+  "attributes": {
+   "address": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+   "name": "Grass",
+   "symbol": "GRASS",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
+   "image": {
+    "thumb": "https://coin-images.coingecko.com/coins/images/40094/thumb/Grass.jpg?1725697048",
+    "small": "https://coin-images.coingecko.com/coins/images/40094/small/Grass.jpg?1725697048",
+    "large": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048"
+   },
+   "banner_image_url": null,
+   "coingecko_coin_id": "grass",
+   "websites": [
+    "https://grass.io",
+    "https://www.getgrass.io"
+   ],
+   "discord_url": null,
+   "farcaster_url": null,
+   "zora_url": null,
+   "telegram_handle": null,
+   "twitter_handle": "grass",
+   "description": "",
+   "gt_score": 63.740259740259745,
+   "gt_score_details": {
+    "pool": 37.143,
+    "transaction": 64,
+    "creation": 100,
+    "info": 100,
+    "holders": 81.25
+   },
+   "gt_verified": true,
+   "categories": [],
+   "gt_category_ids": [],
+   "holders": {
+    "count": 318559,
+    "distribution_percentage": {
+     "top_10": "49.8549",
+     "11_20": "10.0639",
+     "21_40": "12.055",
+     "rest": "28.0262"
+    },
+    "last_updated": "2026-12-03T22:16:49Z"
+   },
+   "mint_authority": "yes",
+   "freeze_authority": "no",
+   "is_honeypot": "unknown",
+   "is_nsfw": true,
+   "developer_address": "7peJtgDG9y43L8V1Etfs9haSCWmumYnELYs2AyfnEUZ7",
+   "developer_holding_percentage": "0.0"
+  }
+ }
+}

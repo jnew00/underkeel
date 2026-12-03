@@ -1,0 +1,36 @@
+{
+ "coins": [
+  {
+   "id": "useless-3",
+   "name": "Useless Coin",
+   "api_symbol": "useless-3",
+   "symbol": "USELESS",
+   "market_cap_rank": 253,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55684/thumb/coingeckoupdate.png",
+   "large": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png"
+  },
+  {
+   "id": "super-useless-token",
+   "name": "Super Useless Token",
+   "api_symbol": "super-useless-token",
+   "symbol": "SUT",
+   "market_cap_rank": 7520,
+   "thumb": "https://coin-images.coingecko.com/coins/images/39928/thumb/SUT.png",
+   "large": "https://coin-images.coingecko.com/coins/images/39928/large/SUT.png"
+  },
+  {
+   "id": "useless-stonk",
+   "name": "USELESS STONK",
+   "api_symbol": "useless-stonk",
+   "symbol": "STONKLESS",
+   "market_cap_rank": 14467,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102176879/thumb/wCQSSuqP_400x400.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102176879/large/wCQSSuqP_400x400.jpg"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

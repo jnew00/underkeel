@@ -1,0 +1,54 @@
+{
+ "coins": [
+  {
+   "id": "jito-governance-token",
+   "name": "Jito",
+   "api_symbol": "jito-governance-token",
+   "symbol": "JTO",
+   "market_cap_rank": 211,
+   "thumb": "https://coin-images.coingecko.com/coins/images/33228/thumb/jto.png",
+   "large": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png"
+  },
+  {
+   "id": "wrapped-fragjto",
+   "name": "Wrapped fragJTO",
+   "api_symbol": "wrapped-fragjto",
+   "symbol": "WFRAGJTO",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/54575/thumb/wfragJTO.png",
+   "large": "https://coin-images.coingecko.com/coins/images/54575/large/wfragJTO.png"
+  },
+  {
+   "id": "renzo-restaked-jto",
+   "name": "Renzo Restaked JTO",
+   "api_symbol": "renzo-restaked-jto",
+   "symbol": "EZJTO",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53752/thumb/ezJTO_dark_200x200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53752/large/ezJTO_dark_200x200.png"
+  },
+  {
+   "id": "kyros-restaked-jto",
+   "name": "Kyros Restaked JTO",
+   "api_symbol": "kyros-restaked-jto",
+   "symbol": "KYJTO",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53933/thumb/kyJTO.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53933/large/kyJTO.png"
+  },
+  {
+   "id": "galaconnect-bridged-jto-galachain",
+   "name": "GalaConnect Bridged JTO (GalaChain)",
+   "api_symbol": "galaconnect-bridged-jto-galachain",
+   "symbol": "GJTO",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174275/thumb/gjto.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174275/large/gjto.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

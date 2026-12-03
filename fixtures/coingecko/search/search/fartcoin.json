@@ -1,0 +1,72 @@
+{
+ "coins": [
+  {
+   "id": "fartcoin",
+   "name": "Fartcoin",
+   "api_symbol": "fartcoin",
+   "symbol": "FARTCOIN",
+   "market_cap_rank": 264,
+   "thumb": "https://coin-images.coingecko.com/coins/images/50891/thumb/fart.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/50891/large/fart.jpg"
+  },
+  {
+   "id": "based-fartcoin",
+   "name": "Based Fartcoin",
+   "api_symbol": "based-fartcoin",
+   "symbol": "FARTCOIN",
+   "market_cap_rank": 4434,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53113/thumb/farrtcoin_logo.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53113/large/farrtcoin_logo.png"
+  },
+  {
+   "id": "fartcoin-2",
+   "name": "FartCoin",
+   "api_symbol": "fartcoin-2",
+   "symbol": "FART",
+   "market_cap_rank": 10001,
+   "thumb": "https://coin-images.coingecko.com/coins/images/66861/thumb/2025-06-24_00.22.50.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/66861/large/2025-06-24_00.22.50.jpg"
+  },
+  {
+   "id": "fartcoin-killer",
+   "name": "fartcoin killer",
+   "api_symbol": "fartcoin-killer",
+   "symbol": "BUTTPLUG",
+   "market_cap_rank": 10426,
+   "thumb": "https://coin-images.coingecko.com/coins/images/68525/thumb/Your_paragraph_text_%2810%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/68525/large/Your_paragraph_text_%2810%29.png"
+  },
+  {
+   "id": "fartcoincro",
+   "name": "FartcoinCRO",
+   "api_symbol": "fartcoincro",
+   "symbol": "PFFT",
+   "market_cap_rank": 10903,
+   "thumb": "https://coin-images.coingecko.com/coins/images/67092/thumb/PFFT_200x200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/67092/large/PFFT_200x200.png"
+  },
+  {
+   "id": "small-fartcoin",
+   "name": "small fartcoin",
+   "api_symbol": "small-fartcoin",
+   "symbol": "TOOTCOIN",
+   "market_cap_rank": 13047,
+   "thumb": "https://coin-images.coingecko.com/coins/images/67376/thumb/ub0sbrwi60lf6hqiy6z72xoy4sr8.",
+   "large": "https://coin-images.coingecko.com/coins/images/67376/large/ub0sbrwi60lf6hqiy6z72xoy4sr8."
+  },
+  {
+   "id": "unit-fartcoin",
+   "name": "Unit Fartcoin",
+   "api_symbol": "unit-fartcoin",
+   "symbol": "UFART",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/67158/thumb/fartcoin.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/67158/large/fartcoin.jpg"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

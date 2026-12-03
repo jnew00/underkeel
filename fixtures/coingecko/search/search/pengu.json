@@ -1,0 +1,272 @@
+{
+ "coins": [
+  {
+   "id": "pudgy-penguins",
+   "name": "Pudgy Penguins",
+   "api_symbol": "pudgy-penguins",
+   "symbol": "PENGU",
+   "market_cap_rank": 132,
+   "thumb": "https://coin-images.coingecko.com/coins/images/52622/thumb/PUDGY_PENGUINS_PENGU_PFP.png",
+   "large": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png"
+  },
+  {
+   "id": "penguin-solutions-bstocks-tokenized-stock",
+   "name": "Penguin Solutions (bStocks Tokenized Stock)",
+   "api_symbol": "penguin-solutions-bstocks-tokenized-stock",
+   "symbol": "PENGB",
+   "market_cap_rank": 3471,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102179674/thumb/PENGB.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102179674/large/PENGB.png"
+  },
+  {
+   "id": "petro-penguins",
+   "name": "PETRO PENGUINS",
+   "api_symbol": "petro-penguins",
+   "symbol": "PENGO",
+   "market_cap_rank": 3677,
+   "thumb": "https://coin-images.coingecko.com/coins/images/70258/thumb/IMG_2965.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/70258/large/IMG_2965.jpeg"
+  },
+  {
+   "id": "nietzschean-penguin",
+   "name": "Nietzschean Penguin",
+   "api_symbol": "nietzschean-penguin",
+   "symbol": "PENGUIN",
+   "market_cap_rank": 4036,
+   "thumb": "https://coin-images.coingecko.com/coins/images/71738/thumb/pxj105e7lnk78m1rao0mub8oosl3.",
+   "large": "https://coin-images.coingecko.com/coins/images/71738/large/pxj105e7lnk78m1rao0mub8oosl3."
+  },
+  {
+   "id": "penguin-solutions-robinhood-tokenized-stock",
+   "name": "Penguin Solutions • Robinhood Token",
+   "api_symbol": "penguin-solutions-robinhood-tokenized-stock",
+   "symbol": "PENG",
+   "market_cap_rank": 6189,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174204/thumb/0x9b23573b156b52565012f5ce02cdf60afbaa70be.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174204/large/0x9b23573b156b52565012f5ce02cdf60afbaa70be.png"
+  },
+  {
+   "id": "pesto-the-baby-king-penguin",
+   "name": "Pesto the Baby King Penguin",
+   "api_symbol": "pesto-the-baby-king-penguin",
+   "symbol": "PESTO",
+   "market_cap_rank": 6589,
+   "thumb": "https://coin-images.coingecko.com/coins/images/50374/thumb/pesto-cg.png",
+   "large": "https://coin-images.coingecko.com/coins/images/50374/large/pesto-cg.png"
+  },
+  {
+   "id": "vulgar-penguin",
+   "name": "三维威廉泰尔企鹅 (Vulgar Penguin)",
+   "api_symbol": "vulgar-penguin",
+   "symbol": "恶俗企鹅",
+   "market_cap_rank": 7061,
+   "thumb": "https://coin-images.coingecko.com/coins/images/70589/thumb/IMG_2577.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/70589/large/IMG_2577.jpeg"
+  },
+  {
+   "id": "spacepenguin",
+   "name": "SpacePenguin",
+   "api_symbol": "spacepenguin",
+   "symbol": "P3NGUIN",
+   "market_cap_rank": 7838,
+   "thumb": "https://coin-images.coingecko.com/coins/images/15435/thumb/PNGN_LOGO_WHITE_BG.png",
+   "large": "https://coin-images.coingecko.com/coins/images/15435/large/PNGN_LOGO_WHITE_BG.png"
+  },
+  {
+   "id": "penguin-finance",
+   "name": "Penguin Finance",
+   "api_symbol": "penguin-finance",
+   "symbol": "PEFI",
+   "market_cap_rank": 7943,
+   "thumb": "https://coin-images.coingecko.com/coins/images/14643/thumb/pefi.png",
+   "large": "https://coin-images.coingecko.com/coins/images/14643/large/pefi.png"
+  },
+  {
+   "id": "polly-penguin",
+   "name": "Polly Penguin",
+   "api_symbol": "polly-penguin",
+   "symbol": "POLLY",
+   "market_cap_rank": 9019,
+   "thumb": "https://coin-images.coingecko.com/coins/images/71544/thumb/IMG_20260107_115724_555.png",
+   "large": "https://coin-images.coingecko.com/coins/images/71544/large/IMG_20260107_115724_555.png"
+  },
+  {
+   "id": "nihilist-penguin",
+   "name": "Nihilist Penguin",
+   "api_symbol": "nihilist-penguin",
+   "symbol": "PENGUIN",
+   "market_cap_rank": 9277,
+   "thumb": "https://coin-images.coingecko.com/coins/images/71790/thumb/b5q7242mlg5ohgfkie57wopkxwli.",
+   "large": "https://coin-images.coingecko.com/coins/images/71790/large/b5q7242mlg5ohgfkie57wopkxwli."
+  },
+  {
+   "id": "penguinxbt",
+   "name": "penguinxbt",
+   "api_symbol": "penguinxbt",
+   "symbol": "PENGXBT",
+   "market_cap_rank": 9717,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102173659/thumb/2026-06-04_17.06.54.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102173659/large/2026-06-04_17.06.54.jpg"
+  },
+  {
+   "id": "copper-penguin",
+   "name": "Copper Penguin",
+   "api_symbol": "copper-penguin",
+   "symbol": "COPPERPENGUIN",
+   "market_cap_rank": 10614,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174061/thumb/sntc9ju3xtd4lw1iirya8g7gyxrf.",
+   "large": "https://coin-images.coingecko.com/coins/images/102174061/large/sntc9ju3xtd4lw1iirya8g7gyxrf."
+  },
+  {
+   "id": "penguin-tariff",
+   "name": "Penguin Tariff",
+   "api_symbol": "penguin-tariff",
+   "symbol": "PT",
+   "market_cap_rank": 11351,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55201/thumb/200photo_2025-04-08_07-30-44.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/55201/large/200photo_2025-04-08_07-30-44.jpg"
+  },
+  {
+   "id": "penguru",
+   "name": "Penguru",
+   "api_symbol": "penguru",
+   "symbol": "PENGURU",
+   "market_cap_rank": 12491,
+   "thumb": "https://coin-images.coingecko.com/coins/images/68372/thumb/photo_2025-08-13_20-41-11.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/68372/large/photo_2025-08-13_20-41-11.jpg"
+  },
+  {
+   "id": "world-s-tiniest-penguin",
+   "name": "World's Tiniest Penguin",
+   "api_symbol": "world-s-tiniest-penguin",
+   "symbol": "HENRY",
+   "market_cap_rank": 12645,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102172081/thumb/henry.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102172081/large/henry.png"
+  },
+  {
+   "id": "the-black-penguin",
+   "name": "The Black Penguin",
+   "api_symbol": "the-black-penguin",
+   "symbol": "BPENGU",
+   "market_cap_rank": 12889,
+   "thumb": "https://coin-images.coingecko.com/coins/images/71800/thumb/mls5tw3cxm7noapr7jbnicsyptk8.",
+   "large": "https://coin-images.coingecko.com/coins/images/71800/large/mls5tw3cxm7noapr7jbnicsyptk8."
+  },
+  {
+   "id": "penguin-wif-backpack",
+   "name": "penguin wif backpack",
+   "api_symbol": "penguin-wif-backpack",
+   "symbol": "WIFBAG",
+   "market_cap_rank": 13258,
+   "thumb": "https://coin-images.coingecko.com/coins/images/69797/thumb/6cd92n4lkktunm87n5yu3kdqsc3y.",
+   "large": "https://coin-images.coingecko.com/coins/images/69797/large/6cd92n4lkktunm87n5yu3kdqsc3y."
+  },
+  {
+   "id": "penguin-solutions-ondo-tokenized",
+   "name": "Penguin Solutions (Ondo Tokenized)",
+   "api_symbol": "penguin-solutions-ondo-tokenized",
+   "symbol": "PENGON",
+   "market_cap_rank": 13770,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102173800/thumb/pengon_160x160.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102173800/large/pengon_160x160.png"
+  },
+  {
+   "id": "the-ascending-penguin",
+   "name": "The Ascending Penguin",
+   "api_symbol": "the-ascending-penguin",
+   "symbol": "ASCEND",
+   "market_cap_rank": 14314,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174089/thumb/191z9rco6ibjik3q5x9wrfmeuzag.",
+   "large": "https://coin-images.coingecko.com/coins/images/102174089/large/191z9rco6ibjik3q5x9wrfmeuzag."
+  },
+  {
+   "id": "galaconnect-bridged-pengu-galachain",
+   "name": "GalaConnect Bridged PENGU (GalaChain)",
+   "api_symbol": "galaconnect-bridged-pengu-galachain",
+   "symbol": "GPENGU",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174705/thumb/pengu.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174705/large/pengu.png"
+  }
+ ],
+ "rwas": [
+  {
+   "id": "penguin-solutions",
+   "name": "Penguin Solutions",
+   "symbol": "PENG",
+   "asset_type": "stock"
+  }
+ ],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": [
+  {
+   "id": "pixel-pengus",
+   "name": "Pixel Pengus",
+   "symbol": "PENGUS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15497/thumb/pixel-pengus.gif"
+  },
+  {
+   "id": "pudgy-penguins",
+   "name": "Pudgy Penguins",
+   "symbol": "PPG",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/38/thumb/pudgy.jpg"
+  },
+  {
+   "id": "cozy-penguins-nft",
+   "name": "Cozy Penguin",
+   "symbol": "CZPG",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3786/thumb/cozy-penguins-nft."
+  },
+  {
+   "id": "penguin-on-abstract",
+   "name": "Penguin On Abstract",
+   "symbol": "PENG",
+   "thumb": "missing_thumb.png"
+  },
+  {
+   "id": "the-penguin-squad",
+   "name": "The Penguin Squad",
+   "symbol": "TPS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1522/thumb/the-penguin-squad.png"
+  },
+  {
+   "id": "gay-penguins",
+   "name": "Gay Penguins",
+   "symbol": "GAY",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15501/thumb/gay-penguins.gif"
+  },
+  {
+   "id": "abstract-pixel-pengu",
+   "name": "Abstract Pixel Pengu",
+   "symbol": "APP",
+   "thumb": "missing_thumb.png"
+  },
+  {
+   "id": "blastpenguin",
+   "name": "BlastPenguin",
+   "symbol": "BP",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4511/thumb/blastpenguin.png"
+  },
+  {
+   "id": "abstract_penguins",
+   "name": "Abstract_Penguins",
+   "symbol": "ABSTRACT_PENGUINS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15486/thumb/abstract_penguins.png"
+  },
+  {
+   "id": "penguin-life",
+   "name": "Penguin Life",
+   "symbol": "PENG",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15498/thumb/penguin-life.png"
+  },
+  {
+   "id": "abstract-penguins",
+   "name": "Abstract Penguins",
+   "symbol": "APENG",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15542/thumb/abstract-penguins.jpg"
+  }
+ ]
+}

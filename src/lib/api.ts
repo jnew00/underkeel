@@ -6,3 +6,16 @@ export type TokenReport =
   | { ok: false; status: number };
 
 export const COIN_ID = /^[a-z0-9-]{1,100}$/;
+
+export interface SearchHit {
+  id: string;
+  name: string;
+  symbol: string;
+  marketCapRank: number | null;
+  mint: string;
+}
+
+/** GET /api/search?q=. best is the coin to open directly, when the query names one. */
+export type SearchResult =
+  | { ok: true; query: string; hits: SearchHit[]; best: string | null }
+  | { ok: false; status: number };

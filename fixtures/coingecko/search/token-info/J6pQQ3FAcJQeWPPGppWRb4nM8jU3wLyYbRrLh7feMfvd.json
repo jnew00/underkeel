@@ -1,0 +1,56 @@
+{
+ "data": {
+  "id": "solana_J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+  "type": "token",
+  "attributes": {
+   "address": "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+   "name": "DoubleZero",
+   "symbol": "2Z",
+   "decimals": 8,
+   "image_url": "https://coin-images.coingecko.com/coins/images/68339/large/Coingecko_-_PFP.png?1755694420",
+   "image": {
+    "thumb": "https://coin-images.coingecko.com/coins/images/68339/thumb/Coingecko_-_PFP.png?1755694420",
+    "small": "https://coin-images.coingecko.com/coins/images/68339/small/Coingecko_-_PFP.png?1755694420",
+    "large": "https://coin-images.coingecko.com/coins/images/68339/large/Coingecko_-_PFP.png?1755694420"
+   },
+   "banner_image_url": null,
+   "coingecko_coin_id": "doublezero",
+   "websites": [
+    "https://doublezero.xyz"
+   ],
+   "discord_url": "https://discord.com/invite/doublezerotech",
+   "farcaster_url": null,
+   "zora_url": null,
+   "telegram_handle": null,
+   "twitter_handle": "doublezero",
+   "description": "DoubleZero is a protocol that enables a global fiber network for high-performance data distribution. Powered by independent fiber contributors and coordinated onchain, it delivers low-latency networking and real-time market data for blockchains, prediction markets and other systems where milliseconds matter. Validators route traffic over a private fiber overlay with automatic fallback to the public internet, and DoubleZero Edge delivers real-time market data by multicast over dedicated fiber. 2Z is the network’s native utility token, connecting the people who use the network with the people who build it.",
+   "gt_score": 69.87012987012987,
+   "gt_score_details": {
+    "pool": 48.571,
+    "transaction": 80,
+    "creation": 100,
+    "info": 100,
+    "holders": 80
+   },
+   "gt_verified": true,
+   "categories": [],
+   "gt_category_ids": [],
+   "holders": {
+    "count": 9686,
+    "distribution_percentage": {
+     "top_10": "43.542",
+     "11_20": "18.4069",
+     "21_40": "19.2459",
+     "rest": "18.8052"
+    },
+    "last_updated": "2026-12-03T22:08:20Z"
+   },
+   "mint_authority": "yes",
+   "freeze_authority": "no",
+   "is_honeypot": "unknown",
+   "is_nsfw": false,
+   "developer_address": "5LEz5xCiZAkk3msNCtHKE4hU6TGrDiwsnxgoVsjWGMs1",
+   "developer_holding_percentage": "0.0"
+  }
+ }
+}

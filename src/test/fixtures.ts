@@ -2,7 +2,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fetchAllTickers, type AllTickers } from "../lib/coingecko/tickers.ts";
-import type { TickersPage } from "../lib/coingecko/types.ts";
+import type { CoinListEntry, SearchResponse, TickersPage, TokenInfo } from "../lib/coingecko/types.ts";
 
 const ROOT = join(import.meta.dirname, "..", "..", "fixtures", "coingecko", "tickers");
 
@@ -19,3 +19,13 @@ export function fixtureMeta(coin: string): { pages_read: number; tickers: number
 export function loadFixture(coin: string): Promise<AllTickers> {
   return fetchAllTickers(coin, async (id, page) => fixturePage(id, page));
 }
+
+// Search fixtures (scripts/record-search-fixtures.ts).
+const SEARCH = join(import.meta.dirname, "..", "..", "fixtures", "coingecko", "search");
+const readSearch = <T>(...path: string[]): T => JSON.parse(readFileSync(join(SEARCH, ...path), "utf8"));
+
+export const SEEDS = readSearch<{ coinId: string; name: string; ticker: string; mint: string }[]>("seeds.json");
+export const coinListSolana = () => readSearch<CoinListEntry[]>("coins-list-solana.json");
+export const searchResponse = (query: string) =>
+  readSearch<SearchResponse>("search", `${encodeURIComponent(query.toLowerCase())}.json`);
+export const tokenInfo = (mint: string) => readSearch<TokenInfo>("token-info", `${mint}.json`);

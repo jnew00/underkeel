@@ -12,8 +12,9 @@ export function useLocation(): URL {
   return new URL(useSyncExternalStore(subscribe, current), location.origin);
 }
 
-export function navigate(to: string) {
-  history.pushState(null, "", to);
+export function navigate(to: string, { replace = false } = {}) {
+  if (replace) history.replaceState(null, "", to);
+  else history.pushState(null, "", to);
   dispatchEvent(new PopStateEvent("popstate"));
 }
 

@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-12-03T22:19:04.885Z",
+  "seeds": "first 20 tokens of src/worker/watchlist.json (market cap order)",
+  "endpoints": [
+    "/coins/list?include_platform=true",
+    "/search?query=",
+    "/onchain/networks/solana/tokens/{mint}/info"
+  ],
+  "coins_list": "21083 coins returned; 7026 with a Solana address kept in coins-list-solana.json",
+  "calls": 61
+}

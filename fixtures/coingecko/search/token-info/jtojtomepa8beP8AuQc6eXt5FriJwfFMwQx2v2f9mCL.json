@@ -1,0 +1,58 @@
+{
+ "data": {
+  "id": "solana_jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+  "type": "token",
+  "attributes": {
+   "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "name": "JITO",
+   "symbol": "JTO",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
+   "image": {
+    "thumb": "https://coin-images.coingecko.com/coins/images/33228/thumb/jto.png?1701137022",
+    "small": "https://coin-images.coingecko.com/coins/images/33228/small/jto.png?1701137022",
+    "large": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022"
+   },
+   "banner_image_url": null,
+   "coingecko_coin_id": "jito-governance-token",
+   "websites": [
+    "https://www.jito.network",
+    "https://www.jito.network/blog/announcing-jto-the-jito-governance-token",
+    "http://jtx.trade"
+   ],
+   "discord_url": "https://discord.gg/jtxcommunity",
+   "farcaster_url": null,
+   "zora_url": null,
+   "telegram_handle": "jtx_trade",
+   "twitter_handle": "jito",
+   "description": "JTO is the governance token of the Jito Network. Jito Network is a major contributor to the Solana ecosystem through its JitoSOL liquid staking pool, and its collection of MEV products. Users can exchange their SOL for JitoSOL. In return, holders maintain SOL’s liquidity and DeFi opportunities while earning yield from staking. JitoSOL uniquely provides its holders with additional rewards from transaction revenue associated with MEV extraction on Solana. Maximum extractable value (MEV) describes profit opportunities attributable to the specific order of transaction execution. For example, a large swap on Orca can lower the pool’s price below that of Raydium or Serum. Traders will race to profit from that price difference and this arbitrage is considered MEV. The Jito Foundation was created to minimize the negative impacts of MEV, equitably distribute the profits and increase transparency. Jito published an open source validator client designed to create a competitive market for MEV extraction. The client enables auctions within each block for the opportunity to capture that block’s MEV. Traders submit bids, and the highest bidders within each block can harvest available MEV.",
+   "gt_score": 37.66409090909091,
+   "gt_score_details": {
+    "pool": 74.286,
+    "transaction": 80,
+    "creation": 100,
+    "info": 100,
+    "holders": 68.75
+   },
+   "gt_verified": true,
+   "categories": [],
+   "gt_category_ids": [],
+   "holders": {
+    "count": 89450,
+    "distribution_percentage": {
+     "top_10": "49.248",
+     "11_20": "11.8147",
+     "21_40": "9.9781",
+     "rest": "28.9592"
+    },
+    "last_updated": "2026-12-03T22:18:57Z"
+   },
+   "mint_authority": "no",
+   "freeze_authority": "no",
+   "is_honeypot": "unknown",
+   "is_nsfw": false,
+   "developer_address": "7kJKF7XfhknEANJ93oUPJzYeswdGFkL86B6TPuQY8kFp",
+   "developer_holding_percentage": "0.0"
+  }
+ }
+}

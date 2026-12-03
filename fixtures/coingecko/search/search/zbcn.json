@@ -1,0 +1,18 @@
+{
+ "coins": [
+  {
+   "id": "zebec-network",
+   "name": "Zebec Network",
+   "api_symbol": "zebec-network",
+   "symbol": "ZBCN",
+   "market_cap_rank": 175,
+   "thumb": "https://coin-images.coingecko.com/coins/images/37052/thumb/zbcn.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/37052/large/zbcn.jpeg"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

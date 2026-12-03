@@ -1,0 +1,40 @@
+{
+ "coins": [
+  {
+   "id": "meteora",
+   "name": "Meteora",
+   "api_symbol": "meteora",
+   "symbol": "MET",
+   "market_cap_rank": 243,
+   "thumb": "https://coin-images.coingecko.com/coins/images/69110/thumb/meteora.png",
+   "large": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [
+  {
+   "id": "meteora",
+   "name": "Meteora",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1520/thumb/meteora.jpeg",
+   "large": "https://coin-images.coingecko.com/markets/images/1520/large/meteora.jpeg"
+  },
+  {
+   "id": "meteora-damm-v2",
+   "name": "Meteora DAMM V2",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/22002/thumb/meteora.jpg",
+   "large": "https://coin-images.coingecko.com/markets/images/22002/large/meteora.jpg"
+  },
+  {
+   "id": "meteora-dlmm-pro",
+   "name": "Meteora DLMM Pro",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/22427/thumb/meteora.png",
+   "large": "https://coin-images.coingecko.com/markets/images/22427/large/meteora.png"
+  }
+ ],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

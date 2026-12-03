@@ -1,0 +1,27 @@
+{
+ "coins": [
+  {
+   "id": "doublezero",
+   "name": "DoubleZero",
+   "api_symbol": "doublezero",
+   "symbol": "2Z",
+   "market_cap_rank": 260,
+   "thumb": "https://coin-images.coingecko.com/coins/images/68339/thumb/Coingecko_-_PFP.png",
+   "large": "https://coin-images.coingecko.com/coins/images/68339/large/Coingecko_-_PFP.png"
+  },
+  {
+   "id": "arena-z",
+   "name": "Arena-Z",
+   "api_symbol": "arena-z",
+   "symbol": "A2Z",
+   "market_cap_rank": 5449,
+   "thumb": "https://coin-images.coingecko.com/coins/images/67345/thumb/logo_transparent_200x200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/67345/large/logo_transparent_200x200.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

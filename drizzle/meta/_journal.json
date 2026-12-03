@@ -8,6 +8,13 @@
       "when": 1796334856918,
       "tag": "0000_init",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796336463533,
+      "tag": "0001_coin_mints",
+      "breakpoints": true
     }
   ]
 }

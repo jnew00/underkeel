@@ -38,3 +38,31 @@ export interface TickersPage {
   name: string;
   tickers: Ticker[];
 }
+
+// GET /search (https://docs.coingecko.com/reference/search-data), checked 3 Dec 2026.
+// Coins come back ordered by market cap; other groups (exchanges, nfts, ...) are unused.
+export interface SearchCoin {
+  id: string;
+  name: string;
+  api_symbol: string;
+  symbol: string;
+  market_cap_rank: number | null;
+  thumb: string;
+  large: string;
+}
+export interface SearchResponse {
+  coins: SearchCoin[];
+}
+
+// GET /coins/list?include_platform=true (https://docs.coingecko.com/reference/coins-list).
+export interface CoinListEntry {
+  id: string;
+  symbol: string;
+  name: string;
+  platforms: Record<string, string | null>;
+}
+
+// GET /onchain/networks/{network}/tokens/{address}/info (https://docs.coingecko.com/reference/token-info-contract-address).
+export interface TokenInfo {
+  data: { id: string; attributes: { address: string; name: string; symbol: string; coingecko_coin_id: string | null } };
+}

@@ -1,0 +1,18 @@
+{
+ "coins": [
+  {
+   "id": "useless-3",
+   "name": "Useless Coin",
+   "api_symbol": "useless-3",
+   "symbol": "USELESS",
+   "market_cap_rank": 253,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55684/thumb/coingeckoupdate.png",
+   "large": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

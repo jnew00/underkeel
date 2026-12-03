@@ -1,0 +1,54 @@
+{
+ "coins": [
+  {
+   "id": "grass",
+   "name": "Grass",
+   "api_symbol": "grass",
+   "symbol": "GRASS",
+   "market_cap_rank": 140,
+   "thumb": "https://coin-images.coingecko.com/coins/images/40094/thumb/Grass.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg"
+  },
+  {
+   "id": "touch-grass-2",
+   "name": "Touch Grass",
+   "api_symbol": "touch-grass-2",
+   "symbol": "GRASS",
+   "market_cap_rank": 4115,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102176732/thumb/tg.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102176732/large/tg.jpg"
+  },
+  {
+   "id": "touch-grass",
+   "name": "Touch Grass",
+   "api_symbol": "touch-grass",
+   "symbol": "TOUCHGRASS",
+   "market_cap_rank": 4251,
+   "thumb": "https://coin-images.coingecko.com/coins/images/69359/thumb/touchgrass-transparent_%281%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/69359/large/touchgrass-transparent_%281%29.png"
+  },
+  {
+   "id": "grassito",
+   "name": "Grassito",
+   "api_symbol": "grassito",
+   "symbol": "GRASSITO",
+   "market_cap_rank": 6647,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55430/thumb/EUPW7QhX_400x400.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/55430/large/EUPW7QhX_400x400.jpg"
+  },
+  {
+   "id": "grass-2",
+   "name": "Grass",
+   "api_symbol": "grass-2",
+   "symbol": "GRASS",
+   "market_cap_rank": 9696,
+   "thumb": "https://coin-images.coingecko.com/coins/images/52557/thumb/GRASS_Logo_%281%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/52557/large/GRASS_Logo_%281%29.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

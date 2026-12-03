@@ -1,6 +1,5 @@
 import { Link } from "./router.tsx";
 
-// Search (R1) comes later. These link to live token pages.
 const EXAMPLES = ["kamino", "raydium", "orca"];
 
 export function Home() {
@@ -8,6 +7,7 @@ export function Home() {
     <>
       <h1>Last Venue Standing</h1>
       <p>How much of a Solana token&apos;s ±2% sell depth survives if its biggest venue disappears.</p>
+      <p>Search by token name, ticker or Solana mint address, or try one of these:</p>
       <ul>
         {EXAMPLES.map((id) => (
           <li key={id}>

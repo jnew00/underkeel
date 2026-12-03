@@ -1,0 +1,642 @@
+{
+ "coins": [
+  {
+   "id": "meteora",
+   "name": "Meteora",
+   "api_symbol": "meteora",
+   "symbol": "MET",
+   "market_cap_rank": 243,
+   "thumb": "https://coin-images.coingecko.com/coins/images/69110/thumb/meteora.png",
+   "large": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png"
+  },
+  {
+   "id": "meta-2-2",
+   "name": "MetaDAO",
+   "api_symbol": "meta-2-2",
+   "symbol": "META",
+   "market_cap_rank": 371,
+   "thumb": "https://coin-images.coingecko.com/coins/images/68320/thumb/META.png",
+   "large": "https://coin-images.coingecko.com/coins/images/68320/large/META.png"
+  },
+  {
+   "id": "metal-blockchain",
+   "name": "Metal Blockchain",
+   "api_symbol": "metal-blockchain",
+   "symbol": "METAL",
+   "market_cap_rank": 386,
+   "thumb": "https://coin-images.coingecko.com/coins/images/27222/thumb/MB-Logo.png",
+   "large": "https://coin-images.coingecko.com/coins/images/27222/large/MB-Logo.png"
+  },
+  {
+   "id": "metamask-usd",
+   "name": "MetaMask USD",
+   "api_symbol": "metamask-usd",
+   "symbol": "MUSD",
+   "market_cap_rank": 460,
+   "thumb": "https://coin-images.coingecko.com/coins/images/68451/thumb/MetaMask-mUSD-Icon-200x200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/68451/large/MetaMask-mUSD-Icon-200x200.png"
+  },
+  {
+   "id": "metronome-synth-usd",
+   "name": "Metronome Synth USD",
+   "api_symbol": "metronome-synth-usd",
+   "symbol": "MSUSD",
+   "market_cap_rank": 468,
+   "thumb": "https://coin-images.coingecko.com/coins/images/67504/thumb/metronome_msusd.png",
+   "large": "https://coin-images.coingecko.com/coins/images/67504/large/metronome_msusd.png"
+  },
+  {
+   "id": "precious-metals-usd",
+   "name": "Precious Metals USD",
+   "api_symbol": "precious-metals-usd",
+   "symbol": "PMUSD",
+   "market_cap_rank": 546,
+   "thumb": "https://coin-images.coingecko.com/coins/images/71149/thumb/pmUSD.png",
+   "large": "https://coin-images.coingecko.com/coins/images/71149/large/pmUSD.png"
+  },
+  {
+   "id": "metaplex",
+   "name": "Metaplex",
+   "api_symbol": "metaplex",
+   "symbol": "MPLX",
+   "market_cap_rank": 680,
+   "thumb": "https://coin-images.coingecko.com/coins/images/27344/thumb/mplx.png",
+   "large": "https://coin-images.coingecko.com/coins/images/27344/large/mplx.png"
+  },
+  {
+   "id": "metamui",
+   "name": "MetaMUI",
+   "api_symbol": "metamui",
+   "symbol": "MMUI",
+   "market_cap_rank": 728,
+   "thumb": "https://coin-images.coingecko.com/coins/images/16588/thumb/MetaMUI_Logo.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/16588/large/MetaMUI_Logo.jpg"
+  },
+  {
+   "id": "metal",
+   "name": "Metal DAO",
+   "api_symbol": "metal",
+   "symbol": "MTL",
+   "market_cap_rank": 779,
+   "thumb": "https://coin-images.coingecko.com/coins/images/763/thumb/Metal.png",
+   "large": "https://coin-images.coingecko.com/coins/images/763/large/Metal.png"
+  },
+  {
+   "id": "metis-token",
+   "name": "Metis",
+   "api_symbol": "metis-token",
+   "symbol": "METIS",
+   "market_cap_rank": 813,
+   "thumb": "https://coin-images.coingecko.com/coins/images/15595/thumb/Metis_Black_Bg.png",
+   "large": "https://coin-images.coingecko.com/coins/images/15595/large/Metis_Black_Bg.png"
+  },
+  {
+   "id": "metya",
+   "name": "MetYa",
+   "api_symbol": "metya",
+   "symbol": "MY",
+   "market_cap_rank": 929,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53633/thumb/%E7%BE%8E%E7%89%B9%E7%9A%84LOGO_%282%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53633/large/%E7%BE%8E%E7%89%B9%E7%9A%84LOGO_%282%29.png"
+  },
+  {
+   "id": "metadium",
+   "name": "Metadium",
+   "api_symbol": "metadium",
+   "symbol": "META",
+   "market_cap_rank": 1041,
+   "thumb": "https://coin-images.coingecko.com/coins/images/5247/thumb/metadium_symbol_black.png",
+   "large": "https://coin-images.coingecko.com/coins/images/5247/large/metadium_symbol_black.png"
+  },
+  {
+   "id": "meta-xstock",
+   "name": "Meta xStock",
+   "api_symbol": "meta-xstock",
+   "symbol": "METAX",
+   "market_cap_rank": 1092,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55628/thumb/Ticker_META__Company_Name_Meta_Platforms_Inc.__size_200x200_2x.png",
+   "large": "https://coin-images.coingecko.com/coins/images/55628/large/Ticker_META__Company_Name_Meta_Platforms_Inc.__size_200x200_2x.png"
+  },
+  {
+   "id": "meta-platforms-ondo-tokenized-stock",
+   "name": "Meta Platforms (Ondo Tokenized Stock)",
+   "api_symbol": "meta-platforms-ondo-tokenized-stock",
+   "symbol": "METAON",
+   "market_cap_rank": 1144,
+   "thumb": "https://coin-images.coingecko.com/coins/images/68645/thumb/metaon_160x160.png",
+   "large": "https://coin-images.coingecko.com/coins/images/68645/large/metaon_160x160.png"
+  },
+  {
+   "id": "metfi-2",
+   "name": "MetFi",
+   "api_symbol": "metfi-2",
+   "symbol": "METFI",
+   "market_cap_rank": 1348,
+   "thumb": "https://coin-images.coingecko.com/coins/images/29676/thumb/logo-200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/29676/large/logo-200.png"
+  },
+  {
+   "id": "earthmeta-2",
+   "name": "EarthMeta",
+   "api_symbol": "earthmeta-2",
+   "symbol": "EMT",
+   "market_cap_rank": 1369,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102175482/thumb/logo__200x200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102175482/large/logo__200x200.png"
+  },
+  {
+   "id": "meta-coinbase-tokenized-stock",
+   "name": "Meta (Coinbase Tokenized Stock)",
+   "api_symbol": "meta-coinbase-tokenized-stock",
+   "symbol": "METAC",
+   "market_cap_rank": 1395,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102175599/thumb/meta_200x200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102175599/large/meta_200x200.png"
+  },
+  {
+   "id": "meta-platforms-robinhood-tokenized-stock",
+   "name": "Meta Platforms • Robinhood Token",
+   "api_symbol": "meta-platforms-robinhood-tokenized-stock",
+   "symbol": "META",
+   "market_cap_rank": 1406,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174122/thumb/0xc0d6457c16cc70d6790dd43521c899c87ce02f35.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174122/large/0xc0d6457c16cc70d6790dd43521c899c87ce02f35.png"
+  },
+  {
+   "id": "memetern",
+   "name": "Memetern",
+   "api_symbol": "memetern",
+   "symbol": "MXT",
+   "market_cap_rank": 1464,
+   "thumb": "https://coin-images.coingecko.com/coins/images/68065/thumb/memetern-logo.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/68065/large/memetern-logo.jpg"
+  },
+  {
+   "id": "meta-platforms-eqx-tokenized-stock",
+   "name": "Meta Platforms (EQX Tokenized Stock)",
+   "api_symbol": "meta-platforms-eqx-tokenized-stock",
+   "symbol": "EQMETA",
+   "market_cap_rank": 1505,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102180163/thumb/eqx-META.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102180163/large/eqx-META.png"
+  },
+  {
+   "id": "metahero",
+   "name": "Metahero",
+   "api_symbol": "metahero",
+   "symbol": "HERO",
+   "market_cap_rank": 1709,
+   "thumb": "https://coin-images.coingecko.com/coins/images/16911/thumb/AVATAR2.png",
+   "large": "https://coin-images.coingecko.com/coins/images/16911/large/AVATAR2.png"
+  },
+  {
+   "id": "metronome",
+   "name": "Metronome",
+   "api_symbol": "metronome",
+   "symbol": "MET",
+   "market_cap_rank": 1945,
+   "thumb": "https://coin-images.coingecko.com/coins/images/3249/thumb/met.png",
+   "large": "https://coin-images.coingecko.com/coins/images/3249/large/met.png"
+  },
+  {
+   "id": "hermetica-usdh",
+   "name": "Hermetica USDh",
+   "api_symbol": "hermetica-usdh",
+   "symbol": "USDH",
+   "market_cap_rank": 1998,
+   "thumb": "https://coin-images.coingecko.com/coins/images/54325/thumb/USDh.png",
+   "large": "https://coin-images.coingecko.com/coins/images/54325/large/USDh.png"
+  },
+  {
+   "id": "meta-platforms-rstock",
+   "name": "Meta Platforms Tokenized Stock (Reality)",
+   "api_symbol": "meta-platforms-rstock",
+   "symbol": "RMETA",
+   "market_cap_rank": 2171,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102176987/thumb/b205bcff98548fda26e612c8a829b212.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102176987/large/b205bcff98548fda26e612c8a829b212.png"
+  },
+  {
+   "id": "meta-pool",
+   "name": "Meta Pool DAO",
+   "api_symbol": "meta-pool",
+   "symbol": "MPDAO",
+   "market_cap_rank": 2182,
+   "thumb": "https://coin-images.coingecko.com/coins/images/24249/thumb/aB2d0Nmn_400x400.png",
+   "large": "https://coin-images.coingecko.com/coins/images/24249/large/aB2d0Nmn_400x400.png"
+  }
+ ],
+ "rwas": [
+  {
+   "id": "meta-platforms",
+   "name": "Meta Platforms",
+   "symbol": "META",
+   "asset_type": "stock"
+  },
+  {
+   "id": "vaneck-rare-earth-and-strategic-metals-etf",
+   "name": "VanEck Rare Earth and Strategic Metals ETF",
+   "symbol": "REMX",
+   "asset_type": "etf"
+  },
+  {
+   "id": "homwet-aerospace",
+   "name": "Howmet Aerospace",
+   "symbol": "HWM",
+   "asset_type": "stock"
+  },
+  {
+   "id": "abrdn-physical-precious-metals-basket-shares-etf",
+   "name": "abrdn Physical Precious Metals Basket Shares ETF",
+   "symbol": "GLTR",
+   "asset_type": "etf"
+  },
+  {
+   "id": "metlife",
+   "name": "MetLife",
+   "symbol": "MET",
+   "asset_type": "stock"
+  },
+  {
+   "id": "methode-electronics",
+   "name": "Methode Electronics",
+   "symbol": "MEI",
+   "asset_type": "stock"
+  },
+  {
+   "id": "ametek",
+   "name": "AMETEK",
+   "symbol": "AME",
+   "asset_type": "stock"
+  },
+  {
+   "id": "wheaton-precious-metals",
+   "name": "Wheaton Precious Metals",
+   "symbol": "WPM",
+   "asset_type": "stock"
+  },
+  {
+   "id": "zimmer-biomet",
+   "name": "Zimmer Biomet",
+   "symbol": "ZBH",
+   "asset_type": "stock"
+  },
+  {
+   "id": "critical-metals",
+   "name": "Critical Metals",
+   "symbol": "CRML",
+   "asset_type": "stock"
+  },
+  {
+   "id": "ramaco-resources-class-a",
+   "name": "Ramaco Resources Class A",
+   "symbol": "METC",
+   "asset_type": "stock"
+  },
+  {
+   "id": "mettler-toledo-international",
+   "name": "Mettler-Toledo International",
+   "symbol": "MTD",
+   "asset_type": "stock"
+  },
+  {
+   "id": "direxion-daily-meta-bull-2x-etf",
+   "name": "Direxion Daily META Bull 2X ETF",
+   "symbol": "METU",
+   "asset_type": "etf"
+  }
+ ],
+ "exchanges": [
+  {
+   "id": "metric-ethereum",
+   "name": "Metric (Ethereum)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/22399/thumb/data.",
+   "large": "https://coin-images.coingecko.com/markets/images/22399/large/data."
+  },
+  {
+   "id": "meteora",
+   "name": "Meteora",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1520/thumb/meteora.jpeg",
+   "large": "https://coin-images.coingecko.com/markets/images/1520/large/meteora.jpeg"
+  },
+  {
+   "id": "metric-bsc",
+   "name": "Metric (BSC)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/22398/thumb/data.",
+   "large": "https://coin-images.coingecko.com/markets/images/22398/large/data."
+  },
+  {
+   "id": "metric-robinhood",
+   "name": "Metric (Robinhood)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/22400/thumb/data.",
+   "large": "https://coin-images.coingecko.com/markets/images/22400/large/data."
+  },
+  {
+   "id": "meteora-damm-v2",
+   "name": "Meteora DAMM V2",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/22002/thumb/meteora.jpg",
+   "large": "https://coin-images.coingecko.com/markets/images/22002/large/meteora.jpg"
+  },
+  {
+   "id": "meteora-dlmm-pro",
+   "name": "Meteora DLMM Pro",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/22427/thumb/meteora.png",
+   "large": "https://coin-images.coingecko.com/markets/images/22427/large/meteora.png"
+  },
+  {
+   "id": "metalx",
+   "name": "Metal X",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1309/thumb/logo.png",
+   "large": "https://coin-images.coingecko.com/markets/images/1309/large/logo.png"
+  },
+  {
+   "id": "metadao-futarchy-amm",
+   "name": "MetaDAO (Futarchy AMM)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/22184/thumb/META.png",
+   "large": "https://coin-images.coingecko.com/markets/images/22184/large/META.png"
+  },
+  {
+   "id": "metropolis-dlmm-sonic",
+   "name": "Metropolis DLMM (Sonic)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/11871/thumb/metropolis.jpg",
+   "large": "https://coin-images.coingecko.com/markets/images/11871/large/metropolis.jpg"
+  },
+  {
+   "id": "comet-swap",
+   "name": "Comet Swap",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/22225/thumb/symbol_white.png",
+   "large": "https://coin-images.coingecko.com/markets/images/22225/large/symbol_white.png"
+  },
+  {
+   "id": "comethswap",
+   "name": "ComethSwap",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/644/thumb/comethswap.png",
+   "large": "https://coin-images.coingecko.com/markets/images/644/large/comethswap.png"
+  },
+  {
+   "id": "wagmi-metis",
+   "name": "WAGMI (Metis)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1403/thumb/WAGMI_NEW_LOGO_PNG.png",
+   "large": "https://coin-images.coingecko.com/markets/images/1403/large/WAGMI_NEW_LOGO_PNG.png"
+  },
+  {
+   "id": "metropolis-sonic",
+   "name": "Metropolis Simple (Sonic)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/11806/thumb/metropolis.jpg",
+   "large": "https://coin-images.coingecko.com/markets/images/11806/large/metropolis.jpg"
+  },
+  {
+   "id": "velocimeter-iota-evm",
+   "name": "Velocimeter (Iota EVM)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/11746/thumb/velocimeter.jpg",
+   "large": "https://coin-images.coingecko.com/markets/images/11746/large/velocimeter.jpg"
+  },
+  {
+   "id": "velocimeter-base",
+   "name": "Velocimeter (Base)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1241/thumb/velocimeter.png",
+   "large": "https://coin-images.coingecko.com/markets/images/1241/large/velocimeter.png"
+  },
+  {
+   "id": "velocimeter-fantom",
+   "name": "Velocimeter (Fantom)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1240/thumb/velocimeter.png",
+   "large": "https://coin-images.coingecko.com/markets/images/1240/large/velocimeter.png"
+  },
+  {
+   "id": "velocimeter_v2",
+   "name": "Velocimeter V2",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1094/thumb/velocimeter.jpg",
+   "large": "https://coin-images.coingecko.com/markets/images/1094/large/velocimeter.jpg"
+  },
+  {
+   "id": "velocimeter-v3",
+   "name": "Velocimeter V3",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1446/thumb/velocimeter.png",
+   "large": "https://coin-images.coingecko.com/markets/images/1446/large/velocimeter.png"
+  },
+  {
+   "id": "voltswap_meter",
+   "name": "Voltswap (Meter)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/783/thumb/voltswap.png",
+   "large": "https://coin-images.coingecko.com/markets/images/783/large/voltswap.png"
+  },
+  {
+   "id": "methlab",
+   "name": "Methlab (Mantle)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1512/thumb/methlab.jpeg",
+   "large": "https://coin-images.coingecko.com/markets/images/1512/large/methlab.jpeg"
+  },
+  {
+   "id": "vanillaswap-v2-defimetachain",
+   "name": "VanillaSwap V2 (DefiMetaChain)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1630/thumb/vanilla.jpeg",
+   "large": "https://coin-images.coingecko.com/markets/images/1630/large/vanilla.jpeg"
+  },
+  {
+   "id": "vanillaswap-v3-defimetachain",
+   "name": "VanillaSwap V3 (DefiMetaChain)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1664/thumb/VanillaLabs_Ice_Favicon-400x583.png",
+   "large": "https://coin-images.coingecko.com/markets/images/1664/large/VanillaLabs_Ice_Favicon-400x583.png"
+  }
+ ],
+ "icos": [],
+ "categories": [
+  {
+   "id": "metagovernance",
+   "name": "Metagovernance"
+  },
+  {
+   "id": "metis-ecosystem",
+   "name": "Metis Ecosystem"
+  },
+  {
+   "id": "metaverse",
+   "name": "Metaverse"
+  },
+  {
+   "id": "defimetachain-ecosystem",
+   "name": "DefiMetaChain Ecosystem"
+  },
+  {
+   "id": "metadao-launchpad",
+   "name": "MetaDAO Launchpad"
+  },
+  {
+   "id": "meter-ecosystem",
+   "name": "Meter Ecosystem"
+  },
+  {
+   "id": "metals-io-ecosystem",
+   "name": "Metals.io Ecosystem"
+  }
+ ],
+ "nfts": [
+  {
+   "id": "metavoxel-petrichor",
+   "name": "MetaVoxel Petrichor",
+   "symbol": "MEPE",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3069/thumb/metavoxel-petrichor.jpg"
+  },
+  {
+   "id": "adidas-originals-into-the-metaverse",
+   "name": "adidas Originals Into the Metaverse",
+   "symbol": "ADI",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1320/thumb/adidas-originals-into-the-metaverse.jpg"
+  },
+  {
+   "id": "prometheans",
+   "name": "Prometheans",
+   "symbol": "PROMETHEANS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4308/thumb/prom-ezgif.com-resize.gif"
+  },
+  {
+   "id": "metacity-building-tickets",
+   "name": "MetaCity - Building Tickets",
+   "symbol": "BUILDING",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/2331/thumb/aaaaaa.png"
+  },
+  {
+   "id": "prometheus-by-xborg",
+   "name": "Prometheus by XBorg",
+   "symbol": "XBORG",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4064/thumb/prometheus-by-xborg.png"
+  },
+  {
+   "id": "full-send-metacard-nft",
+   "name": "FULL SEND METACARD NFT",
+   "symbol": "FSMC",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/544/thumb/full-send-metacard-nft.jpg"
+  },
+  {
+   "id": "rsic-metaprotocol",
+   "name": "RSIC METAPROTOCOL",
+   "symbol": "RSIC",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3947/thumb/rsic-metaprotocol.png"
+  },
+  {
+   "id": "metamorph",
+   "name": "Metamorph",
+   "symbol": "META",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1429/thumb/metamorph.png"
+  },
+  {
+   "id": "ash-chapter-two-metamorphosis",
+   "name": "Ash Chapter Two: Metamorphosis",
+   "symbol": "MORPH",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/321/thumb/ash-chapter-two-metamorphosis.gif"
+  },
+  {
+   "id": "meta-legends",
+   "name": "Meta Legends",
+   "symbol": "ML",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/688/thumb/meta-legends.png"
+  },
+  {
+   "id": "wrestling-metaverse-originals",
+   "name": "Wrestling Metaverse Originals",
+   "symbol": "WRESTLING METAVERSE - WM ORIGINALS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1479/thumb/wrestling-metaverse-originals.png"
+  },
+  {
+   "id": "metaverseape",
+   "name": "MetaverseApe",
+   "symbol": "APE",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1484/thumb/metaverseape.png"
+  },
+  {
+   "id": "meta-monopoly",
+   "name": "Meta Monopoly NFT",
+   "symbol": "MMNFT",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3603/thumb/meta-monopoly.png"
+  },
+  {
+   "id": "isekai-meta",
+   "name": "Isekai Meta",
+   "symbol": "ISEKAI",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1276/thumb/isekai-meta.jpg"
+  },
+  {
+   "id": "metawinners",
+   "name": "MetaWinners",
+   "symbol": "MW",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15244/thumb/metawinners.png"
+  },
+  {
+   "id": "animetas",
+   "name": "Animetas",
+   "symbol": "ANMT",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/44/thumb/animetas.png"
+  },
+  {
+   "id": "the-meta-key",
+   "name": "The Meta Key",
+   "symbol": "METAKEY",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/724/thumb/the-meta-key.png"
+  },
+  {
+   "id": "metaverse-hq",
+   "name": "Metaverse HQ",
+   "symbol": "MVHQ",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15412/thumb/metaverse-hq.png"
+  },
+  {
+   "id": "metahero-universe-core-identities",
+   "name": "MetaHero Universe: Core Identities",
+   "symbol": "HERO",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1252/thumb/metahero-universe-core-identities.jpg"
+  },
+  {
+   "id": "metalcore-infantry-genesis",
+   "name": "MetalCore Infantry",
+   "symbol": "INF",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3810/thumb/metalcore-infantry-genesis."
+  },
+  {
+   "id": "parallel-cosmetics",
+   "name": "Parallel Cosmetics",
+   "symbol": "LLCM",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3726/thumb/parallel-cosmetics.png"
+  },
+  {
+   "id": "toonlands-metaverse",
+   "name": "Toonlands Metaverse",
+   "symbol": "TOONLANDS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1397/thumb/toonlands-metaverse.png"
+  },
+  {
+   "id": "meta-racing-ability-cards",
+   "name": "Meta Racing Ability Cards",
+   "symbol": "MRCARDS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/26173/thumb/meta-racing-ability-cards.png"
+  },
+  {
+   "id": "meta-merge-pet",
+   "name": "Meta Merge Pet",
+   "symbol": "MPET",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3425/thumb/meta-merge-pet.png"
+  }
+ ]
+}

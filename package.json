@@ -14,7 +14,8 @@
     "watchlist": "node scripts/pick-watchlist.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate:local": "wrangler d1 migrations apply DB --local",
-    "db:migrate:remote": "wrangler d1 migrations apply DB --remote"
+    "db:migrate:remote": "wrangler d1 migrations apply DB --remote",
+    "record:search": "node scripts/record-search-fixtures.ts"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",

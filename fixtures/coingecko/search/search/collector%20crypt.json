@@ -1,0 +1,31 @@
+{
+ "coins": [
+  {
+   "id": "collector-crypt",
+   "name": "Collector Crypt",
+   "api_symbol": "collector-crypt",
+   "symbol": "CARDS",
+   "market_cap_rank": 189,
+   "thumb": "https://coin-images.coingecko.com/coins/images/68728/thumb/cards-logo.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": [
+  {
+   "id": "collector-crypt",
+   "name": "Collector Crypt",
+   "symbol": "COLLECTOR",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/26164/thumb/collector-crypt.png"
+  },
+  {
+   "id": "collector-crypt-rwa-tokenized-trading-card-club-membership-pass",
+   "name": "Collector Crypt RWA Tokenized Trading Card Club Membership Pass",
+   "symbol": "PACK",
+   "thumb": "missing_thumb.png"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "coins": [
+  {
+   "id": "backpack",
+   "name": "Backpack",
+   "api_symbol": "backpack",
+   "symbol": "BP",
+   "market_cap_rank": 157,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102171961/thumb/image_%285%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102171961/large/image_%285%29.png"
+  },
+  {
+   "id": "spacex-backpack-securities",
+   "name": "SpaceX (Backpack Securities)",
+   "api_symbol": "spacex-backpack-securities",
+   "symbol": "SPCX",
+   "market_cap_rank": 878,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102173747/thumb/HbrI04tM_400x400.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102173747/large/HbrI04tM_400x400.jpg"
+  },
+  {
+   "id": "micron-technology-backpack-securities",
+   "name": "Micron Technology (Backpack Securities)",
+   "api_symbol": "micron-technology-backpack-securities",
+   "symbol": "MU",
+   "market_cap_rank": 1573,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174045/thumb/PNG_image.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174045/large/PNG_image.png"
+  },
+  {
+   "id": "take-two-interactive-software-backpack-securities",
+   "name": "Take-Two Interactive Software (Backpack Securities)",
+   "api_symbol": "take-two-interactive-software-backpack-securities",
+   "symbol": "TTWO",
+   "market_cap_rank": 1716,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102175225/thumb/backpack_securities.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102175225/large/backpack_securities.png"
+  },
+  {
+   "id": "sk-hynix-backpack-securities",
+   "name": "SK Hynix (Backpack Securities)",
+   "api_symbol": "sk-hynix-backpack-securities",
+   "symbol": "SKHY",
+   "market_cap_rank": 1809,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174381/thumb/images_%281%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174381/large/images_%281%29.png"
+  },
+  {
+   "id": "nvidia-backpack-securities",
+   "name": "Nvidia (Backpack Securities)",
+   "api_symbol": "nvidia-backpack-securities",
+   "symbol": "NVDA",
+   "market_cap_rank": 1897,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174828/thumb/NVDA.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174828/large/NVDA.png"
+  },
+  {
+   "id": "tesla-backpack-securities",
+   "name": "Tesla (Backpack Securities)",
+   "api_symbol": "tesla-backpack-securities",
+   "symbol": "TSLA",
+   "market_cap_rank": 2631,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174829/thumb/TSLA.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174829/large/TSLA.png"
+  },
+  {
+   "id": "meta-platforms-backpack-securities",
+   "name": "Meta Platforms (Backpack Securities)",
+   "api_symbol": "meta-platforms-backpack-securities",
+   "symbol": "META",
+   "market_cap_rank": 2760,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174778/thumb/META.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174778/large/META.png"
+  },
+  {
+   "id": "robostrategy-backpack-securities",
+   "name": "RoboStrategy (Backpack Securities)",
+   "api_symbol": "robostrategy-backpack-securities",
+   "symbol": "BOT",
+   "market_cap_rank": 2913,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174238/thumb/rwY4c-Zc_400x400.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102174238/large/rwY4c-Zc_400x400.jpg"
+  },
+  {
+   "id": "sandisk-backpack-securities",
+   "name": "Sandisk (Backpack Securities)",
+   "api_symbol": "sandisk-backpack-securities",
+   "symbol": "SNDK",
+   "market_cap_rank": 2968,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174094/thumb/Sandisk-Symbol.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174094/large/Sandisk-Symbol.png"
+  },
+  {
+   "id": "trump-media-technology-group-corp-common-stock-backpack-securities",
+   "name": "Trump Media & Technology Group Corp. Common Stock (Backpack Securities)",
+   "api_symbol": "trump-media-technology-group-corp-common-stock-backpack-securities",
+   "symbol": "DJT",
+   "market_cap_rank": 3020,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102178274/thumb/djt.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102178274/large/djt.png"
+  },
+  {
+   "id": "advanced-micro-devices-backpack-securities",
+   "name": "Advanced Micro Devices (Backpack Securities)",
+   "api_symbol": "advanced-micro-devices-backpack-securities",
+   "symbol": "AMD",
+   "market_cap_rank": 3223,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174772/thumb/amd.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174772/large/amd.png"
+  },
+  {
+   "id": "invesco-qqq-trust-backpack-securities",
+   "name": "Invesco QQQ Trust (Backpack Securities)",
+   "api_symbol": "invesco-qqq-trust-backpack-securities",
+   "symbol": "QQQ",
+   "market_cap_rank": 3229,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174866/thumb/QQQ.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174866/large/QQQ.png"
+  },
+  {
+   "id": "alphabet-backpack-securities",
+   "name": "Alphabet (Backpack Securities)",
+   "api_symbol": "alphabet-backpack-securities",
+   "symbol": "GOOGL",
+   "market_cap_rank": 3364,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174832/thumb/GOOGL.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174832/large/GOOGL.png"
+  },
+  {
+   "id": "roundhill-memory-etf-backpack-securities",
+   "name": "Roundhill Memory ETF (Backpack Securities)",
+   "api_symbol": "roundhill-memory-etf-backpack-securities",
+   "symbol": "DRAM",
+   "market_cap_rank": 3412,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174108/thumb/Roundhill_Investments_Logo.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102174108/large/Roundhill_Investments_Logo.jpg"
+  },
+  {
+   "id": "strategy-backpack-securities",
+   "name": "Strategy (Backpack Securities)",
+   "api_symbol": "strategy-backpack-securities",
+   "symbol": "MSTR",
+   "market_cap_rank": 3415,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174826/thumb/MSTR.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174826/large/MSTR.png"
+  },
+  {
+   "id": "eli-lilly-and-company-backpack-securities",
+   "name": "Eli Lilly and Company (Backpack Securities)",
+   "api_symbol": "eli-lilly-and-company-backpack-securities",
+   "symbol": "LLY",
+   "market_cap_rank": 3761,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102175592/thumb/LLY.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102175592/large/LLY.png"
+  },
+  {
+   "id": "state-street-spdr-s-p-500-etf-trust-backpack-securities",
+   "name": "State Street SPDR S&P 500 ETF Trust (Backpack Securities)",
+   "api_symbol": "state-street-spdr-s-p-500-etf-trust-backpack-securities",
+   "symbol": "SPY",
+   "market_cap_rank": 3808,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174865/thumb/SPY.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174865/large/SPY.png"
+  },
+  {
+   "id": "cypherpunk-technologies-backpack-securities",
+   "name": "Cypherpunk Technologies (Backpack Securities)",
+   "api_symbol": "cypherpunk-technologies-backpack-securities",
+   "symbol": "CYPH",
+   "market_cap_rank": 3866,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102178790/thumb/CYPH.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102178790/large/CYPH.png"
+  },
+  {
+   "id": "hims-hers-health-backpack-securities",
+   "name": "Hims & Hers Health (Backpack Securities)",
+   "api_symbol": "hims-hers-health-backpack-securities",
+   "symbol": "HIMS",
+   "market_cap_rank": 3883,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174867/thumb/HIMS.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174867/large/HIMS.png"
+  },
+  {
+   "id": "amc-entertainment-backpack-securities",
+   "name": "AMC Entertainment (Backpack Securities)",
+   "api_symbol": "amc-entertainment-backpack-securities",
+   "symbol": "AMC",
+   "market_cap_rank": 3915,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102176746/thumb/backpack_securities.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102176746/large/backpack_securities.png"
+  },
+  {
+   "id": "amazon-backpack-securities",
+   "name": "Amazon (Backpack Securities)",
+   "api_symbol": "amazon-backpack-securities",
+   "symbol": "AMZN",
+   "market_cap_rank": 3984,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174773/thumb/AMZN.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174773/large/AMZN.png"
+  },
+  {
+   "id": "nebius-group-n-v-backpack-securities",
+   "name": "Nebius Group N.V. (Backpack Securities)",
+   "api_symbol": "nebius-group-n-v-backpack-securities",
+   "symbol": "NBIS",
+   "market_cap_rank": 4003,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102175484/thumb/NBIS.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102175484/large/NBIS.png"
+  },
+  {
+   "id": "draftkings-backpack-securities",
+   "name": "DraftKings (Backpack Securities)",
+   "api_symbol": "draftkings-backpack-securities",
+   "symbol": "DKNG",
+   "market_cap_rank": 4090,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102178403/thumb/DKNG.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102178403/large/DKNG.png"
+  },
+  {
+   "id": "robinhood-markets-backpack-securities",
+   "name": "Robinhood Markets (Backpack Securities)",
+   "api_symbol": "robinhood-markets-backpack-securities",
+   "symbol": "HOOD",
+   "market_cap_rank": 4097,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174599/thumb/HOOD.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174599/large/HOOD.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [
+  {
+   "id": "backpack_exchange",
+   "name": "Backpack Exchange ",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1387/thumb/backpack.jpeg",
+   "large": "https://coin-images.coingecko.com/markets/images/1387/large/backpack.jpeg"
+  },
+  {
+   "id": "backpack-futures",
+   "name": "Backpack (Futures)",
+   "market_type": "futures",
+   "thumb": "https://coin-images.coingecko.com/markets/images/11822/thumb/backpack_copy.png",
+   "large": "https://coin-images.coingecko.com/markets/images/11822/large/backpack_copy.png"
+  }
+ ],
+ "icos": [],
+ "categories": [
+  {
+   "id": "backpack-securities-ecosystem",
+   "name": "Backpack Securities Ecosystem"
+  }
+ ],
+ "nfts": []
+}

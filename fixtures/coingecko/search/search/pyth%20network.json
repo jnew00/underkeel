@@ -1,0 +1,18 @@
+{
+ "coins": [
+  {
+   "id": "pyth-network",
+   "name": "Pyth Network",
+   "api_symbol": "pyth-network",
+   "symbol": "PYTH",
+   "market_cap_rank": 110,
+   "thumb": "https://coin-images.coingecko.com/coins/images/31924/thumb/pyth.png",
+   "large": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

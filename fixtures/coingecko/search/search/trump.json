@@ -1,0 +1,283 @@
+{
+ "coins": [
+  {
+   "id": "official-trump",
+   "name": "Official Trump",
+   "api_symbol": "official-trump",
+   "symbol": "TRUMP",
+   "market_cap_rank": 137,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53746/thumb/trump.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png"
+  },
+  {
+   "id": "trump-media-technology-group-cord-bstocks-tokenized-stock",
+   "name": "Trump Media & Technology Group Corp (bStocks Tokenized Stock)",
+   "api_symbol": "trump-media-technology-group-cord-bstocks-tokenized-stock",
+   "symbol": "DJTB",
+   "market_cap_rank": 2896,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102175855/thumb/bstocks_DJTB_64.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102175855/large/bstocks_DJTB_64.png"
+  },
+  {
+   "id": "trump-media-technology-group-corp-robinhood-token",
+   "name": "Trump Media & Technology Group Corp. • Robinhood Token",
+   "api_symbol": "trump-media-technology-group-corp-robinhood-token",
+   "symbol": "DJT",
+   "market_cap_rank": 2983,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102175474/thumb/DJT.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102175474/large/DJT.png"
+  },
+  {
+   "id": "trump-media-technology-group-corp-common-stock-backpack-securities",
+   "name": "Trump Media & Technology Group Corp. Common Stock (Backpack Securities)",
+   "api_symbol": "trump-media-technology-group-corp-common-stock-backpack-securities",
+   "symbol": "DJT",
+   "market_cap_rank": 3021,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102178274/thumb/djt.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102178274/large/djt.png"
+  },
+  {
+   "id": "maga",
+   "name": "MAGA",
+   "api_symbol": "maga",
+   "symbol": "TRUMP",
+   "market_cap_rank": 3210,
+   "thumb": "https://coin-images.coingecko.com/coins/images/31498/thumb/Maga-Trump-Logo-200px.png",
+   "large": "https://coin-images.coingecko.com/coins/images/31498/large/Maga-Trump-Logo-200px.png"
+  },
+  {
+   "id": "voldemorttrumpshadow10neko",
+   "name": "VoldemortTrumpShadow10Neko",
+   "api_symbol": "voldemorttrumpshadow10neko",
+   "symbol": "ETHEREUM",
+   "market_cap_rank": 4238,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102179939/thumb/logo_200_transparent.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102179939/large/logo_200_transparent.png"
+  },
+  {
+   "id": "trumpow",
+   "name": "TrumPOW",
+   "api_symbol": "trumpow",
+   "symbol": "TRMP",
+   "market_cap_rank": 4981,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102173087/thumb/trumpow_200x200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102173087/large/trumpow_200x200.png"
+  },
+  {
+   "id": "pepe-trump",
+   "name": "Pepe Trump",
+   "api_symbol": "pepe-trump",
+   "symbol": "PTRUMP",
+   "market_cap_rank": 5127,
+   "thumb": "https://coin-images.coingecko.com/coins/images/37560/thumb/Icon_2.png",
+   "large": "https://coin-images.coingecko.com/coins/images/37560/large/Icon_2.png"
+  },
+  {
+   "id": "trump-wars",
+   "name": "Trump Wars",
+   "api_symbol": "trump-wars",
+   "symbol": "TRUMPWARS",
+   "market_cap_rank": 5585,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102180081/thumb/046DB77B-5836-4CA5-82AD-F11823DAA690.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/102180081/large/046DB77B-5836-4CA5-82AD-F11823DAA690.jpeg"
+  },
+  {
+   "id": "super-trump",
+   "name": "Super Trump",
+   "api_symbol": "super-trump",
+   "symbol": "STRUMP",
+   "market_cap_rank": 5664,
+   "thumb": "https://coin-images.coingecko.com/coins/images/36083/thumb/Super_Trump.png",
+   "large": "https://coin-images.coingecko.com/coins/images/36083/large/Super_Trump.png"
+  },
+  {
+   "id": "trumpty-dumpty",
+   "name": "Trumpty Dumpty",
+   "api_symbol": "trumpty-dumpty",
+   "symbol": "TRUMPTY",
+   "market_cap_rank": 5824,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102179135/thumb/Trumpty_Dumpty.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102179135/large/Trumpty_Dumpty.jpg"
+  },
+  {
+   "id": "trump-oil-reserve",
+   "name": "Trump Oil Reserve",
+   "api_symbol": "trump-oil-reserve",
+   "symbol": "OIL",
+   "market_cap_rank": 6131,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102172299/thumb/oilonusd-dex.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102172299/large/oilonusd-dex.png"
+  },
+  {
+   "id": "elon-trump-fart",
+   "name": "Elon Trump Fart",
+   "api_symbol": "elon-trump-fart",
+   "symbol": "ETF500",
+   "market_cap_rank": 6258,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53380/thumb/GgiVuxwWIAA6Lcn.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/53380/large/GgiVuxwWIAA6Lcn.jpeg"
+  },
+  {
+   "id": "trump-47",
+   "name": "TRUMP 47",
+   "api_symbol": "trump-47",
+   "symbol": "47",
+   "market_cap_rank": 6466,
+   "thumb": "https://coin-images.coingecko.com/coins/images/51066/thumb/President_Trump.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/51066/large/President_Trump.jpg"
+  },
+  {
+   "id": "voldemorttrumprobotnik-10neko",
+   "name": "VoldemortTrumpRobotnik-10Neko",
+   "api_symbol": "voldemorttrumprobotnik-10neko",
+   "symbol": "ETHEREUM",
+   "market_cap_rank": 6815,
+   "thumb": "https://coin-images.coingecko.com/coins/images/31061/thumb/287c04f2-bf5c-4b54-956e-ea4e4857fc3f.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/31061/large/287c04f2-bf5c-4b54-956e-ea4e4857fc3f.jpeg"
+  },
+  {
+   "id": "sui-trump",
+   "name": "SUITRUMP",
+   "api_symbol": "sui-trump",
+   "symbol": "SUITRUMP",
+   "market_cap_rank": 6828,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53791/thumb/suitrumplogo200x.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53791/large/suitrumplogo200x.png"
+  },
+  {
+   "id": "maga-trump",
+   "name": "MAGA Trump",
+   "api_symbol": "maga-trump",
+   "symbol": "MAGATRUMP",
+   "market_cap_rank": 6933,
+   "thumb": "https://coin-images.coingecko.com/coins/images/38803/thumb/logo200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/38803/large/logo200.png"
+  },
+  {
+   "id": "harrypottertrumphomersimpson777inu",
+   "name": "HarryPotterTrumpHomerSimpson777Inu",
+   "api_symbol": "harrypottertrumphomersimpson777inu",
+   "symbol": "ETHEREUM",
+   "market_cap_rank": 7039,
+   "thumb": "https://coin-images.coingecko.com/coins/images/31320/thumb/hp777_%281%29.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/31320/large/hp777_%281%29.jpg"
+  },
+  {
+   "id": "trump-media-technology-group-corp-coinbase-tokenized-stock",
+   "name": "Trump Media & Technology Group Corp. (Coinbase Tokenized Stock)",
+   "api_symbol": "trump-media-technology-group-corp-coinbase-tokenized-stock",
+   "symbol": "DJTC",
+   "market_cap_rank": 7466,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102179271/thumb/DJTc-icon-200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102179271/large/DJTc-icon-200.png"
+  },
+  {
+   "id": "trumpius-maximus",
+   "name": "Trumpius Maximus",
+   "api_symbol": "trumpius-maximus",
+   "symbol": "TRUMPIUS",
+   "market_cap_rank": 7851,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53229/thumb/Trumpius_Maximus.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/53229/large/Trumpius_Maximus.jpg"
+  },
+  {
+   "id": "baby-trump-bsc",
+   "name": "Baby Trump (BSC)",
+   "api_symbol": "baby-trump-bsc",
+   "symbol": "BABYTRUMP",
+   "market_cap_rank": 7852,
+   "thumb": "https://coin-images.coingecko.com/coins/images/38010/thumb/photo_2024-02-22_13.png",
+   "large": "https://coin-images.coingecko.com/coins/images/38010/large/photo_2024-02-22_13.png"
+  },
+  {
+   "id": "trump-derangement-syndrome",
+   "name": "Trump Derangement Syndrome",
+   "api_symbol": "trump-derangement-syndrome",
+   "symbol": "TDS",
+   "market_cap_rank": 8653,
+   "thumb": "https://coin-images.coingecko.com/coins/images/51436/thumb/IMG_4964.PNG",
+   "large": "https://coin-images.coingecko.com/coins/images/51436/large/IMG_4964.PNG"
+  },
+  {
+   "id": "fisttrumppump",
+   "name": "Fisttrumppump",
+   "api_symbol": "fisttrumppump",
+   "symbol": "FTP",
+   "market_cap_rank": 9490,
+   "thumb": "https://coin-images.coingecko.com/coins/images/51187/thumb/FTP_logo.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/51187/large/FTP_logo.jpg"
+  },
+  {
+   "id": "trump-media-technology-rstock",
+   "name": "Trump Media & Technology Group Tokenized Stock (Reality)",
+   "api_symbol": "trump-media-technology-rstock",
+   "symbol": "RDJT",
+   "market_cap_rank": 9833,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102177730/thumb/finnhub_logo20260911-1-p81938.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102177730/large/finnhub_logo20260911-1-p81938.png"
+  },
+  {
+   "id": "official-baby-trump",
+   "name": "OFFICIAL BABY TRUMP",
+   "api_symbol": "official-baby-trump",
+   "symbol": "BTRUMP",
+   "market_cap_rank": 10268,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53798/thumb/caer1UmwhRsfFk5huGYkXcFmiL2tj4cyT7YjVxUpump.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53798/large/caer1UmwhRsfFk5huGYkXcFmiL2tj4cyT7YjVxUpump.png"
+  }
+ ],
+ "rwas": [
+  {
+   "id": "trump-media-technology-group",
+   "name": "Trump Media & Technology Group",
+   "symbol": "DJT",
+   "asset_type": "stock"
+  }
+ ],
+ "exchanges": [],
+ "icos": [],
+ "categories": [
+  {
+   "id": "trump-affiliated-tokens",
+   "name": "Trump-Affiliated"
+  }
+ ],
+ "nfts": [
+  {
+   "id": "bitcoin-trumps",
+   "name": "Bitcoin Trumps",
+   "symbol": "BITCOINTRUMPS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4046/thumb/bitcoin-trumps.png"
+  },
+  {
+   "id": "trump-digital-trading-cards",
+   "name": "Trump Digital Trading Cards",
+   "symbol": "TRUMP",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/2317/thumb/trump-digital-trading-cards.png"
+  },
+  {
+   "id": "trump-bitcoin-digital-trading-cards",
+   "name": "Trump Bitcoin Digital Trading Cards",
+   "symbol": "TRUMP-BITCOIN-TRADING-CARDS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15370/thumb/trump-bitcoin-digital-trading-cards.png"
+  },
+  {
+   "id": "trumphood",
+   "name": "TRUMP HOOD",
+   "symbol": "TRUMPHOOD",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/102126310/thumb/trumphood.png"
+  },
+  {
+   "id": "trump-digital-trading-cards-series-2",
+   "name": "Trump Digital Trading Cards Series 2",
+   "symbol": "TRUMP2",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3181/thumb/trump-digital-trading-cards-series-2.png"
+  },
+  {
+   "id": "trumptardio",
+   "name": "TRUMPTARDIO",
+   "symbol": "TRDIO",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4714/thumb/trumptardio.jpg"
+  }
+ ]
+}

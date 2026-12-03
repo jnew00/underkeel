@@ -43,3 +43,16 @@ export const snapshotRuns = sqliteTable("snapshot_runs", {
   calls: integer("calls").notNull(),
   rows: integer("rows").notNull(),
 });
+
+/** Every CoinGecko coin with a Solana address, from /coins/list?include_platform=true; replaced daily. Search (R1) reads it. */
+export const coinMints = sqliteTable(
+  "coin_mints",
+  {
+    coinId: text("coin_id").primaryKey(),
+    mint: text("mint").notNull(),
+    name: text("name").notNull(),
+    symbol: text("symbol").notNull(),
+    listedAt: integer("listed_at", { mode: "timestamp_ms" }).notNull(),
+  },
+  (t) => [index("coin_mints_mint_idx").on(t.mint)],
+);

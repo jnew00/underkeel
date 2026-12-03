@@ -1,0 +1,51 @@
+{
+ "coins": [
+  {
+   "id": "raydium",
+   "name": "Raydium",
+   "api_symbol": "raydium",
+   "symbol": "RAY",
+   "market_cap_rank": 111,
+   "thumb": "https://coin-images.coingecko.com/coins/images/13928/thumb/PSigc4ie_400x400.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg"
+  },
+  {
+   "id": "raydium-cat",
+   "name": "Raydium Cat",
+   "api_symbol": "raydium-cat",
+   "symbol": "RAYCAT",
+   "market_cap_rank": 4501,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102176773/thumb/5odvlfddqijvfrzedylna2xd0fes.",
+   "large": "https://coin-images.coingecko.com/coins/images/102176773/large/5odvlfddqijvfrzedylna2xd0fes."
+  },
+  {
+   "id": "raydium-launchpad",
+   "name": "RAYDIUM LAUNCHPAD",
+   "api_symbol": "raydium-launchpad",
+   "symbol": "RAYPAD",
+   "market_cap_rank": 12890,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102179798/thumb/z54s44h29v25snqnnybg7a6ubpal.",
+   "large": "https://coin-images.coingecko.com/coins/images/102179798/large/z54s44h29v25snqnnybg7a6ubpal."
+  }
+ ],
+ "rwas": [],
+ "exchanges": [
+  {
+   "id": "raydium-clmm",
+   "name": "Raydium (CLMM)",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/1421/thumb/raydium.jpeg",
+   "large": "https://coin-images.coingecko.com/markets/images/1421/large/raydium.jpeg"
+  },
+  {
+   "id": "raydium2",
+   "name": "Raydium",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/649/thumb/raydium.jpeg",
+   "large": "https://coin-images.coingecko.com/markets/images/649/large/raydium.jpeg"
+  }
+ ],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

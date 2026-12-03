@@ -36,3 +36,10 @@ footer { margin-top: 2rem; border-top: 1px solid #e5e5e5; }
 .label.spread { background: #e2f0e2; color: #1d5e20; }
 .label.concentrated { background: #fbeccc; color: #6e4400; }
 .label.single-venue { background: #f9dede; color: #8a1c1c; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.search { display: flex; gap: 0.4rem; font-weight: 400; }
+.search input { width: 22rem; max-width: 60vw; padding: 0.3rem 0.5rem; font: inherit; }
+.search button { font: inherit; padding: 0.3rem 0.8rem; }
+.hits { list-style: none; padding: 0; }
+.hits li { padding: 0.3rem 0; border-bottom: 1px solid #e5e5e5; }
+.hits code { color: #666; }

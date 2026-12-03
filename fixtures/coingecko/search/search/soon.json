@@ -1,0 +1,45 @@
+{
+ "coins": [
+  {
+   "id": "soon-2",
+   "name": "SOON",
+   "api_symbol": "soon-2",
+   "symbol": "SOON",
+   "market_cap_rank": 178,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55124/thumb/red_2.PNG",
+   "large": "https://coin-images.coingecko.com/coins/images/55124/large/red_2.PNG"
+  },
+  {
+   "id": "united-states-oil-fund-ondo-tokenized",
+   "name": "United States Oil Fund (Ondo Tokenized)",
+   "api_symbol": "united-states-oil-fund-ondo-tokenized",
+   "symbol": "USOON",
+   "market_cap_rank": 1591,
+   "thumb": "https://coin-images.coingecko.com/coins/images/71471/thumb/usoon_160x160.png",
+   "large": "https://coin-images.coingecko.com/coins/images/71471/large/usoon_160x160.png"
+  },
+  {
+   "id": "tonstation",
+   "name": "TON Station",
+   "api_symbol": "tonstation",
+   "symbol": "MRSOON",
+   "market_cap_rank": 6756,
+   "thumb": "https://coin-images.coingecko.com/coins/images/52805/thumb/Group_2085666565.png",
+   "large": "https://coin-images.coingecko.com/coins/images/52805/large/Group_2085666565.png"
+  },
+  {
+   "id": "southern-ondo-tokenized-stock",
+   "name": "Southern (Ondo Tokenized Stock)",
+   "api_symbol": "southern-ondo-tokenized-stock",
+   "symbol": "SOON",
+   "market_cap_rank": 14597,
+   "thumb": "https://coin-images.coingecko.com/coins/images/71580/thumb/soon_160x160.webp",
+   "large": "https://coin-images.coingecko.com/coins/images/71580/large/soon_160x160.webp"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

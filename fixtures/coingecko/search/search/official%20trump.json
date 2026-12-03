@@ -1,0 +1,18 @@
+{
+ "coins": [
+  {
+   "id": "official-trump",
+   "name": "Official Trump",
+   "api_symbol": "official-trump",
+   "symbol": "TRUMP",
+   "market_cap_rank": 137,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53746/thumb/trump.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png"
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

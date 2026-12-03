@@ -1,0 +1,345 @@
+{
+ "coins": [
+  {
+   "id": "backpack",
+   "name": "Backpack",
+   "api_symbol": "backpack",
+   "symbol": "BP",
+   "market_cap_rank": 157,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102171961/thumb/image_%285%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102171961/large/image_%285%29.png"
+  },
+  {
+   "id": "spiko-amundi-overnight-swap-fund-gbp",
+   "name": "Spiko Amundi Overnight Swap Fund (GBP)",
+   "api_symbol": "spiko-amundi-overnight-swap-fund-gbp",
+   "symbol": "GBPSAFO",
+   "market_cap_rank": 335,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102172592/thumb/Fund_gbpSAFO.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102172592/large/Fund_gbpSAFO.png"
+  },
+  {
+   "id": "tokenised-gbp",
+   "name": "Tokenised GBP",
+   "api_symbol": "tokenised-gbp",
+   "symbol": "TGBP",
+   "market_cap_rank": 617,
+   "thumb": "https://coin-images.coingecko.com/coins/images/70647/thumb/tgbp-square.png",
+   "large": "https://coin-images.coingecko.com/coins/images/70647/large/tgbp-square.png"
+  },
+  {
+   "id": "barking-puppy",
+   "name": "Barking Puppy",
+   "api_symbol": "barking-puppy",
+   "symbol": "BP",
+   "market_cap_rank": 1831,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102171885/thumb/barkingpuppyicon.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102171885/large/barkingpuppyicon.png"
+  },
+  {
+   "id": "agant-gbp",
+   "name": "Agant GBP",
+   "api_symbol": "agant-gbp",
+   "symbol": "GBPA",
+   "market_cap_rank": 2031,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102173633/thumb/gbpa.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102173633/large/gbpa.png"
+  },
+  {
+   "id": "best-patent-token",
+   "name": "Best Patent Token",
+   "api_symbol": "best-patent-token",
+   "symbol": "BPT",
+   "market_cap_rank": 2318,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53756/thumb/BPTimage.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/53756/large/BPTimage.jpg"
+  },
+  {
+   "id": "cashbackpro",
+   "name": "CashBackPro",
+   "api_symbol": "cashbackpro",
+   "symbol": "CBP",
+   "market_cap_rank": 2340,
+   "thumb": "https://coin-images.coingecko.com/coins/images/12893/thumb/logo_%2818%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/12893/large/logo_%2818%29.png"
+  },
+  {
+   "id": "monerium-gbp-emoney",
+   "name": "Monerium GBP emoney",
+   "api_symbol": "monerium-gbp-emoney",
+   "symbol": "GBPE",
+   "market_cap_rank": 3245,
+   "thumb": "https://coin-images.coingecko.com/coins/images/39004/thumb/gbp.png",
+   "large": "https://coin-images.coingecko.com/coins/images/39004/large/gbp.png"
+  },
+  {
+   "id": "bubble-protocol",
+   "name": "Bubble Protocol",
+   "api_symbol": "bubble-protocol",
+   "symbol": "BPL",
+   "market_cap_rank": 4263,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102172839/thumb/bpl.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102172839/large/bpl.png"
+  },
+  {
+   "id": "celo-british-pound",
+   "name": "Mento British Pound",
+   "api_symbol": "celo-british-pound",
+   "symbol": "GBPM",
+   "market_cap_rank": 4490,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55374/thumb/GBPm__%28Mento_British_Pound%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/55374/large/GBPm__%28Mento_British_Pound%29.png"
+  },
+  {
+   "id": "coinbarpay",
+   "name": "CoinbarPay",
+   "api_symbol": "coinbarpay",
+   "symbol": "CBPAY",
+   "market_cap_rank": 4648,
+   "thumb": "https://coin-images.coingecko.com/coins/images/38794/thumb/cbpay-icon_resized2.png",
+   "large": "https://coin-images.coingecko.com/coins/images/38794/large/cbpay-icon_resized2.png"
+  },
+  {
+   "id": "black-phoenix",
+   "name": "Black Phoenix",
+   "api_symbol": "black-phoenix",
+   "symbol": "BPX",
+   "market_cap_rank": 4706,
+   "thumb": "https://coin-images.coingecko.com/coins/images/16948/thumb/photo_2021-05-11_01-35-19.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/16948/large/photo_2021-05-11_01-35-19.jpg"
+  },
+  {
+   "id": "vnx-british-pound",
+   "name": "VNX British Pound",
+   "api_symbol": "vnx-british-pound",
+   "symbol": "VGBP",
+   "market_cap_rank": 4739,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55301/thumb/VGBP_2.png",
+   "large": "https://coin-images.coingecko.com/coins/images/55301/large/VGBP_2.png"
+  },
+  {
+   "id": "bundle-pepe",
+   "name": "Bundle Pepe",
+   "api_symbol": "bundle-pepe",
+   "symbol": "BPEPE",
+   "market_cap_rank": 6581,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102178993/thumb/Bpepe.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102178993/large/Bpepe.png"
+  },
+  {
+   "id": "blackpool-token",
+   "name": "BlackPool",
+   "api_symbol": "blackpool-token",
+   "symbol": "BPT",
+   "market_cap_rank": 7731,
+   "thumb": "https://coin-images.coingecko.com/coins/images/15887/thumb/uyO7dQzR_400x400.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/15887/large/uyO7dQzR_400x400.jpg"
+  },
+  {
+   "id": "base-pro-shops",
+   "name": "Base Pro Shops",
+   "api_symbol": "base-pro-shops",
+   "symbol": "BPS",
+   "market_cap_rank": 8318,
+   "thumb": "https://coin-images.coingecko.com/coins/images/36855/thumb/BPS_2.png",
+   "large": "https://coin-images.coingecko.com/coins/images/36855/large/BPS_2.png"
+  },
+  {
+   "id": "blackpill",
+   "name": "blackpill",
+   "api_symbol": "blackpill",
+   "symbol": "BP",
+   "market_cap_rank": 8963,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102172052/thumb/hudj2u3379lt0z8cbgnuw0i8wug4.",
+   "large": "https://coin-images.coingecko.com/coins/images/102172052/large/hudj2u3379lt0z8cbgnuw0i8wug4."
+  },
+  {
+   "id": "bp-plc-rstock",
+   "name": "BP PLC Tokenized Stock (Reality)",
+   "api_symbol": "bp-plc-rstock",
+   "symbol": "RBP",
+   "market_cap_rank": 8977,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102177394/thumb/BP.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102177394/large/BP.png"
+  },
+  {
+   "id": "bnb-pepe",
+   "name": "BNB PEPE",
+   "api_symbol": "bnb-pepe",
+   "symbol": "BNBPEPE",
+   "market_cap_rank": 9453,
+   "thumb": "https://coin-images.coingecko.com/coins/images/70875/thumb/LALkodRm_400x400.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/70875/large/LALkodRm_400x400.jpg"
+  },
+  {
+   "id": "bitizens",
+   "name": "BITIZENS",
+   "api_symbol": "bitizens",
+   "symbol": "BPEG",
+   "market_cap_rank": 10710,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102173579/thumb/IMG_7092.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102173579/large/IMG_7092.png"
+  },
+  {
+   "id": "believepad",
+   "name": "BelievePad",
+   "api_symbol": "believepad",
+   "symbol": "BPAD",
+   "market_cap_rank": 11647,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55986/thumb/BPAD_LOGO.png",
+   "large": "https://coin-images.coingecko.com/coins/images/55986/large/BPAD_LOGO.png"
+  },
+  {
+   "id": "the-black-penguin",
+   "name": "The Black Penguin",
+   "api_symbol": "the-black-penguin",
+   "symbol": "BPENGU",
+   "market_cap_rank": 12891,
+   "thumb": "https://coin-images.coingecko.com/coins/images/71800/thumb/mls5tw3cxm7noapr7jbnicsyptk8.",
+   "large": "https://coin-images.coingecko.com/coins/images/71800/large/mls5tw3cxm7noapr7jbnicsyptk8."
+  },
+  {
+   "id": "bpc-157-tb-500",
+   "name": "BPC-157 & TB-500",
+   "api_symbol": "bpc-157-tb-500",
+   "symbol": "WOLVERINE",
+   "market_cap_rank": 13552,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102173199/thumb/logo.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102173199/large/logo.png"
+  },
+  {
+   "id": "bitpro",
+   "name": "BitPRO",
+   "api_symbol": "bitpro",
+   "symbol": "BPRO",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/33002/thumb/moc-token-bpro.png",
+   "large": "https://coin-images.coingecko.com/coins/images/33002/large/moc-token-bpro.png"
+  },
+  {
+   "id": "keeta-gbp",
+   "name": "Keeta GBP",
+   "api_symbol": "keeta-gbp",
+   "symbol": "KGBP",
+   "market_cap_rank": null,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102174818/thumb/pound.png",
+   "large": "https://coin-images.coingecko.com/coins/images/102174818/large/pound.png"
+  }
+ ],
+ "rwas": [
+  {
+   "id": "bp-plc",
+   "name": "BP PLC",
+   "symbol": "BP",
+   "asset_type": "stock"
+  },
+  {
+   "id": "popular",
+   "name": "Popular",
+   "symbol": "BPOP",
+   "asset_type": "stock"
+  },
+  {
+   "id": "sino-biopharmaceutical",
+   "name": "Sino Biopharmaceutical (SBP)",
+   "symbol": "1177.HK",
+   "asset_type": "stock"
+  }
+ ],
+ "exchanges": [
+  {
+   "id": "zebpay",
+   "name": "ZebPay",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/151/thumb/Zebpay.jpg",
+   "large": "https://coin-images.coingecko.com/markets/images/151/large/Zebpay.jpg"
+  }
+ ],
+ "icos": [],
+ "categories": [
+  {
+   "id": "gbp-stablecoin",
+   "name": "GBP Stablecoin"
+  }
+ ],
+ "nfts": [
+  {
+   "id": "bonk-puppets",
+   "name": "Bonk Puppets",
+   "symbol": "BPW",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/25940/thumb/bonk-puppets.jpg"
+  },
+  {
+   "id": "bbpacman",
+   "name": "BBpacman",
+   "symbol": "BBPACMAN",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4475/thumb/bbpacman.png"
+  },
+  {
+   "id": "parallel-battle-pass-cards",
+   "name": "Parallel Battlepass",
+   "symbol": "LLBP",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3725/thumb/parallel-battle-pass-cards.png"
+  },
+  {
+   "id": "bunnypark-pass",
+   "name": "BunnyPark Pass",
+   "symbol": "BPP",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/2358/thumb/bunnypark-pass.jpg"
+  },
+  {
+   "id": "burger-pics",
+   "name": "Burger Pics",
+   "symbol": "BPIX",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1426/thumb/burger-pics.png"
+  },
+  {
+   "id": "boringpunks",
+   "name": "BoringPunks",
+   "symbol": "BPUNK",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3229/thumb/boringpunks.png"
+  },
+  {
+   "id": "bold-point",
+   "name": "Bold Point",
+   "symbol": "BPTBOX",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1507/thumb/bold-point.png"
+  },
+  {
+   "id": "blastin-pepes",
+   "name": "Blastin Pepes",
+   "symbol": "BPEPE",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4474/thumb/blastin-pepes.jpg"
+  },
+  {
+   "id": "based-onchain-punks",
+   "name": "Based OnChain Punks",
+   "symbol": "BPUNK",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4649/thumb/based-onchain-punks.png"
+  },
+  {
+   "id": "blever-pass",
+   "name": "Blever Pass",
+   "symbol": "BP",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/25883/thumb/blever-pass.png"
+  },
+  {
+   "id": "basedpunks",
+   "name": "based punks",
+   "symbol": "BP",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4572/thumb/based-punks.png"
+  },
+  {
+   "id": "binance-nft-mystery-box-polychain-monsters",
+   "name": "Binance NFT Mystery Box-Polychain Monsters",
+   "symbol": "BMBPMON",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/2363/thumb/binance-nft-mystery-box-polychain-monsters.png"
+  },
+  {
+   "id": "blastpenguin",
+   "name": "BlastPenguin",
+   "symbol": "BP",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4511/thumb/blastpenguin.png"
+  }
+ ]
+}

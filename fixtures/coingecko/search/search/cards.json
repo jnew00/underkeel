@@ -1,0 +1,118 @@
+{
+ "coins": [
+  {
+   "id": "collector-crypt",
+   "name": "Collector Crypt",
+   "api_symbol": "collector-crypt",
+   "symbol": "CARDS",
+   "market_cap_rank": 189,
+   "thumb": "https://coin-images.coingecko.com/coins/images/68728/thumb/cards-logo.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg"
+  },
+  {
+   "id": "ready",
+   "name": "Ready Cards",
+   "api_symbol": "ready",
+   "symbol": "READY",
+   "market_cap_rank": 2954,
+   "thumb": "https://coin-images.coingecko.com/coins/images/52129/thumb/Ready.png",
+   "large": "https://coin-images.coingecko.com/coins/images/52129/large/Ready.png"
+  },
+  {
+   "id": "cardstack",
+   "name": "Cardstack",
+   "api_symbol": "cardstack",
+   "symbol": "CARD",
+   "market_cap_rank": 3190,
+   "thumb": "https://coin-images.coingecko.com/coins/images/3247/thumb/cardstack.png",
+   "large": "https://coin-images.coingecko.com/coins/images/3247/large/cardstack.png"
+  },
+  {
+   "id": "filled-cards",
+   "name": "filled.cards",
+   "api_symbol": "filled-cards",
+   "symbol": "FILLED",
+   "market_cap_rank": 7089,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102179032/thumb/aifw50sd5ws985kyrlwwif7ibpfb.",
+   "large": "https://coin-images.coingecko.com/coins/images/102179032/large/aifw50sd5ws985kyrlwwif7ibpfb."
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": [
+  {
+   "id": "my-curio-cards",
+   "name": "My Curio Cards",
+   "symbol": "MY-CURIO-CARDS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/511/thumb/my-curio-cards.png"
+  },
+  {
+   "id": "world-peace-cards",
+   "name": "World Peace Cards",
+   "symbol": "WORLD_PEACE_CARDS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15324/thumb/world-peace-cards.jpg"
+  },
+  {
+   "id": "tower-battle-cards",
+   "name": "TOWER Battle Cards",
+   "symbol": "TOWERTBC",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/2705/thumb/towertbc.png"
+  },
+  {
+   "id": "ether-cards-founder",
+   "name": "Ether Cards Founder",
+   "symbol": "ECF",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/589/thumb/ether-cards-founder.jpg"
+  },
+  {
+   "id": "crypto-trading-cards-1880-1979",
+   "name": "Crypto Trading Cards (1880-1979)",
+   "symbol": "CARDS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3909/thumb/crypto-trading-cards-1880-1979.png"
+  },
+  {
+   "id": "trump-digital-trading-cards",
+   "name": "Trump Digital Trading Cards",
+   "symbol": "TRUMP",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/2317/thumb/trump-digital-trading-cards.png"
+  },
+  {
+   "id": "trump-bitcoin-digital-trading-cards",
+   "name": "Trump Bitcoin Digital Trading Cards",
+   "symbol": "TRUMP-BITCOIN-TRADING-CARDS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/15370/thumb/trump-bitcoin-digital-trading-cards.png"
+  },
+  {
+   "id": "gib-meme-gigapack-memecards",
+   "name": "Gib Meme Gigapack Memecards",
+   "symbol": "GIBMEME",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/102126222/thumb/gib-meme-gigapack-memecards.gif"
+  },
+  {
+   "id": "forkchain-cards",
+   "name": "Unity Cards",
+   "symbol": "UNITY",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1594/thumb/forkchain-cards."
+  },
+  {
+   "id": "game-cards",
+   "name": "Game Cards",
+   "symbol": "CARDS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4781/thumb/game-cards.jpg"
+  },
+  {
+   "id": "trump-digital-trading-cards-series-2",
+   "name": "Trump Digital Trading Cards Series 2",
+   "symbol": "TRUMP2",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3181/thumb/trump-digital-trading-cards-series-2.png"
+  },
+  {
+   "id": "meta-racing-ability-cards",
+   "name": "Meta Racing Ability Cards",
+   "symbol": "MRCARDS",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/26173/thumb/meta-racing-ability-cards.png"
+  }
+ ]
+}

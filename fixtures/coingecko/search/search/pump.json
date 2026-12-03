@@ -1,0 +1,283 @@
+{
+ "coins": [
+  {
+   "id": "pump-fun",
+   "name": "Pump.fun",
+   "api_symbol": "pump-fun",
+   "symbol": "PUMP",
+   "market_cap_rank": 69,
+   "thumb": "https://coin-images.coingecko.com/coins/images/67164/thumb/pump.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg"
+  },
+  {
+   "id": "pumpcade",
+   "name": "PUMPCADE",
+   "api_symbol": "pumpcade",
+   "symbol": "PUMPCADE",
+   "market_cap_rank": 914,
+   "thumb": "https://coin-images.coingecko.com/coins/images/70626/thumb/pumpcade_logo.png",
+   "large": "https://coin-images.coingecko.com/coins/images/70626/large/pumpcade_logo.png"
+  },
+  {
+   "id": "clawpump-tech",
+   "name": "clawpump.tech",
+   "api_symbol": "clawpump-tech",
+   "symbol": "CLAW",
+   "market_cap_rank": 1649,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102172189/thumb/3jhcxebbu41dadfjhffe4m6gcpno.",
+   "large": "https://coin-images.coingecko.com/coins/images/102172189/large/3jhcxebbu41dadfjhffe4m6gcpno."
+  },
+  {
+   "id": "pumpstop",
+   "name": "PUMPSTOP",
+   "api_symbol": "pumpstop",
+   "symbol": "XCAT",
+   "market_cap_rank": 1844,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102179942/thumb/PUMPSTOP.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102179942/large/PUMPSTOP.jpg"
+  },
+  {
+   "id": "solpump",
+   "name": "SOLPUMP",
+   "api_symbol": "solpump",
+   "symbol": "SOLPUMP",
+   "market_cap_rank": 2533,
+   "thumb": "https://coin-images.coingecko.com/coins/images/69372/thumb/astronauttt.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/69372/large/astronauttt.jpg"
+  },
+  {
+   "id": "big-pump",
+   "name": "Big Pump",
+   "api_symbol": "big-pump",
+   "symbol": "PUMP",
+   "market_cap_rank": 3006,
+   "thumb": "https://coin-images.coingecko.com/coins/images/37588/thumb/YF5EakvX_400x400.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/37588/large/YF5EakvX_400x400.jpg"
+  },
+  {
+   "id": "pumpkin-pepe",
+   "name": "Pumpkin Pepe",
+   "api_symbol": "pumpkin-pepe",
+   "symbol": "PUMPE",
+   "market_cap_rank": 4053,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102179078/thumb/pumpe.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102179078/large/pumpe.jpg"
+  },
+  {
+   "id": "pumpmindvirus",
+   "name": "PumpMindVirus",
+   "api_symbol": "pumpmindvirus",
+   "symbol": "PMV",
+   "market_cap_rank": 5030,
+   "thumb": "https://coin-images.coingecko.com/coins/images/70532/thumb/unnamed.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/70532/large/unnamed.jpg"
+  },
+  {
+   "id": "pumpmas",
+   "name": "PumpMas",
+   "api_symbol": "pumpmas",
+   "symbol": "PUMPMAS",
+   "market_cap_rank": 5053,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102180408/thumb/IMG_2417.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/102180408/large/IMG_2417.jpeg"
+  },
+  {
+   "id": "pumpfun-pepe",
+   "name": "Pumpfun Pepe",
+   "api_symbol": "pumpfun-pepe",
+   "symbol": "PFP",
+   "market_cap_rank": 5281,
+   "thumb": "https://coin-images.coingecko.com/coins/images/69775/thumb/8uwkyzqcas6zkxd9crm9fmzrudh6.",
+   "large": "https://coin-images.coingecko.com/coins/images/69775/large/8uwkyzqcas6zkxd9crm9fmzrudh6."
+  },
+  {
+   "id": "pandapump",
+   "name": "PandaPump",
+   "api_symbol": "pandapump",
+   "symbol": "PPUMP",
+   "market_cap_rank": 5661,
+   "thumb": "https://coin-images.coingecko.com/coins/images/67801/thumb/IMG_2134.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/67801/large/IMG_2134.jpeg"
+  },
+  {
+   "id": "pumpkin-4",
+   "name": "Pumpkin",
+   "api_symbol": "pumpkin-4",
+   "symbol": "PKIN",
+   "market_cap_rank": 6508,
+   "thumb": "https://coin-images.coingecko.com/coins/images/54125/thumb/pumpkin_logo-200x200.png",
+   "large": "https://coin-images.coingecko.com/coins/images/54125/large/pumpkin_logo-200x200.png"
+  },
+  {
+   "id": "pumper",
+   "name": "Pumper",
+   "api_symbol": "pumper",
+   "symbol": "PUMPER",
+   "market_cap_rank": 6651,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102176824/thumb/pumper_logo.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/102176824/large/pumper_logo.jpg"
+  },
+  {
+   "id": "pumpfun-pirates",
+   "name": "PUMPFUN PIRATES",
+   "api_symbol": "pumpfun-pirates",
+   "symbol": "AHOY",
+   "market_cap_rank": 8043,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102179341/thumb/IMG_7498.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/102179341/large/IMG_7498.jpeg"
+  },
+  {
+   "id": "launch-on-pump",
+   "name": "Launch On Pump",
+   "api_symbol": "launch-on-pump",
+   "symbol": "LAUNCH",
+   "market_cap_rank": 8849,
+   "thumb": "https://coin-images.coingecko.com/coins/images/55902/thumb/JYAeGhjS_400x400.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/55902/large/JYAeGhjS_400x400.jpg"
+  },
+  {
+   "id": "lil-pump",
+   "name": "Lil Pump",
+   "api_symbol": "lil-pump",
+   "symbol": "LILPUMP",
+   "market_cap_rank": 8903,
+   "thumb": "https://coin-images.coingecko.com/coins/images/39015/thumb/Untitled_design_%2833%29_%281%29.png",
+   "large": "https://coin-images.coingecko.com/coins/images/39015/large/Untitled_design_%2833%29_%281%29.png"
+  },
+  {
+   "id": "pumpcorn",
+   "name": "PUMPCORN",
+   "api_symbol": "pumpcorn",
+   "symbol": "PUMPCORN",
+   "market_cap_rank": 9358,
+   "thumb": "https://coin-images.coingecko.com/coins/images/52510/thumb/Avatar.png",
+   "large": "https://coin-images.coingecko.com/coins/images/52510/large/Avatar.png"
+  },
+  {
+   "id": "fisttrumppump",
+   "name": "Fisttrumppump",
+   "api_symbol": "fisttrumppump",
+   "symbol": "FTP",
+   "market_cap_rank": 9490,
+   "thumb": "https://coin-images.coingecko.com/coins/images/51187/thumb/FTP_logo.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/51187/large/FTP_logo.jpg"
+  },
+  {
+   "id": "aipump",
+   "name": "aiPump",
+   "api_symbol": "aipump",
+   "symbol": "AIPUMP",
+   "market_cap_rank": 10060,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53407/thumb/Socials-20.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53407/large/Socials-20.png"
+  },
+  {
+   "id": "supa-pump",
+   "name": "Supa Pump",
+   "api_symbol": "supa-pump",
+   "symbol": "SUPA",
+   "market_cap_rank": 10272,
+   "thumb": "https://coin-images.coingecko.com/coins/images/54328/thumb/supa.png",
+   "large": "https://coin-images.coingecko.com/coins/images/54328/large/supa.png"
+  },
+  {
+   "id": "pump-cat-coin",
+   "name": "Pump Cat Coin",
+   "api_symbol": "pump-cat-coin",
+   "symbol": "PUMPCAT",
+   "market_cap_rank": 10676,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102176977/thumb/p2ehjzg9yleoifd1qhzy0tf5rwur.",
+   "large": "https://coin-images.coingecko.com/coins/images/102176977/large/p2ehjzg9yleoifd1qhzy0tf5rwur."
+  },
+  {
+   "id": "pumpkin-5",
+   "name": "Pumpkin",
+   "api_symbol": "pumpkin-5",
+   "symbol": "PUMPKIN",
+   "market_cap_rank": 11107,
+   "thumb": "https://coin-images.coingecko.com/coins/images/70307/thumb/e2p322bg8wc7emahx893bksytnro.",
+   "large": "https://coin-images.coingecko.com/coins/images/70307/large/e2p322bg8wc7emahx893bksytnro."
+  },
+  {
+   "id": "pump-guy",
+   "name": "Pump Guy",
+   "api_symbol": "pump-guy",
+   "symbol": "PUMPGUY",
+   "market_cap_rank": 11174,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102175463/thumb/wmh0ms74ailf5jmd4wj82273kzo2.",
+   "large": "https://coin-images.coingecko.com/coins/images/102175463/large/wmh0ms74ailf5jmd4wj82273kzo2."
+  },
+  {
+   "id": "goosepumpsai",
+   "name": "GoosepumpsAI",
+   "api_symbol": "goosepumpsai",
+   "symbol": "GOOSEPUMPS",
+   "market_cap_rank": 11685,
+   "thumb": "https://coin-images.coingecko.com/coins/images/53243/thumb/chatbot_logo.png",
+   "large": "https://coin-images.coingecko.com/coins/images/53243/large/chatbot_logo.png"
+  },
+  {
+   "id": "pumpville",
+   "name": "PUMPVILLE",
+   "api_symbol": "pumpville",
+   "symbol": "PUMPVILLE",
+   "market_cap_rank": 12313,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102173963/thumb/IMG_8968.jpeg",
+   "large": "https://coin-images.coingecko.com/coins/images/102173963/large/IMG_8968.jpeg"
+  }
+ ],
+ "rwas": [
+  {
+   "id": "propetro-holding",
+   "name": "Propetro Holding",
+   "symbol": "PUMP",
+   "asset_type": "stock"
+  }
+ ],
+ "exchanges": [
+  {
+   "id": "pumpswap",
+   "name": "PumpSwap",
+   "market_type": "spot",
+   "thumb": "https://coin-images.coingecko.com/markets/images/11879/thumb/pumpfun.jpg",
+   "large": "https://coin-images.coingecko.com/markets/images/11879/large/pumpfun.jpg"
+  }
+ ],
+ "icos": [],
+ "categories": [
+  {
+   "id": "sun-pump-ecosystem",
+   "name": "Sun Pump Ecosystem"
+  },
+  {
+   "id": "pump-fun-creator",
+   "name": "Pump.fun Creator"
+  },
+  {
+   "id": "pump-fund-portfolio",
+   "name": "Pump Fund Portfolio"
+  },
+  {
+   "id": "pump-science-ecosystem",
+   "name": "Pump Science Ecosystem"
+  },
+  {
+   "id": "pump-fun",
+   "name": "Pump.fun Ecosystem"
+  }
+ ],
+ "nfts": [
+  {
+   "id": "pumpskin-nft",
+   "name": "pumpskin NFT",
+   "symbol": "PMSKN",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/1447/thumb/pumpskin-nft.png"
+  },
+  {
+   "id": "pumpfun-pepe",
+   "name": "Pumpfun Pepe",
+   "symbol": "PFP",
+   "thumb": "https://coin-images.coingecko.com/nft_contracts/images/26133/thumb/pumpfun-pepe.png"
+  }
+ ]
+}

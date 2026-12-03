@@ -1,0 +1,56 @@
+{
+ "data": {
+  "id": "solana_4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe",
+  "type": "token",
+  "attributes": {
+   "address": "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe",
+   "name": "SOON Token",
+   "symbol": "SOON",
+   "decimals": 9,
+   "image_url": "https://coin-images.coingecko.com/coins/images/55124/large/red_2.PNG?1743843131",
+   "image": {
+    "thumb": "https://coin-images.coingecko.com/coins/images/55124/thumb/red_2.PNG?1743843131",
+    "small": "https://coin-images.coingecko.com/coins/images/55124/small/red_2.PNG?1743843131",
+    "large": "https://coin-images.coingecko.com/coins/images/55124/large/red_2.PNG?1743843131"
+   },
+   "banner_image_url": null,
+   "coingecko_coin_id": "soon-2",
+   "websites": [
+    "https://soo.network"
+   ],
+   "discord_url": "https://discord.gg/soon-svm",
+   "farcaster_url": null,
+   "zora_url": null,
+   "telegram_handle": null,
+   "twitter_handle": "soon_svm",
+   "description": "SOON stack is the most efficient rollup stack delivering high performance to every L1, powered by SVM. SOON team pioneered Decoupled SVM, which allows SVM rollups to be spun up across different L1s with native fraud proofs, reduced DA cost and horizontal scaling capacity. \n\nSOON's SAS (Super Adoption Stack) creates a native interop among all SOON chains as well as with SOL &amp; TON. We launched the first SOL x TON bridge with native TG mini app. Devs can access users without leaving the SOON ecosystem, making it a more effective user acquisition tool at a fraction of the cost of TVL game.",
+   "gt_score": 47.01298701298702,
+   "gt_score_details": {
+    "pool": 11.429,
+    "transaction": 0,
+    "creation": 100,
+    "info": 100,
+    "holders": 87.5
+   },
+   "gt_verified": true,
+   "categories": [],
+   "gt_category_ids": [],
+   "holders": {
+    "count": 18133,
+    "distribution_percentage": {
+     "top_10": "95.5411",
+     "11_20": "2.652",
+     "21_40": "1.3296",
+     "rest": "0.4773"
+    },
+    "last_updated": "2026-12-03T22:06:35Z"
+   },
+   "mint_authority": null,
+   "freeze_authority": null,
+   "is_honeypot": "unknown",
+   "is_nsfw": false,
+   "developer_address": null,
+   "developer_holding_percentage": null
+  }
+ }
+}

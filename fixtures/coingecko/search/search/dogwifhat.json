@@ -1,0 +1,45 @@
+{
+ "coins": [
+  {
+   "id": "dogwifcoin",
+   "name": "dogwifhat",
+   "api_symbol": "dogwifcoin",
+   "symbol": "WIF",
+   "market_cap_rank": 191,
+   "thumb": "https://coin-images.coingecko.com/coins/images/33566/thumb/dogwifhat.jpg",
+   "large": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg"
+  },
+  {
+   "id": "dogwifhat-eth",
+   "name": "dogwifhat Eth",
+   "api_symbol": "dogwifhat-eth",
+   "symbol": "DOGWIFHAT",
+   "market_cap_rank": 5897,
+   "thumb": "https://coin-images.coingecko.com/coins/images/35029/thumb/dogwifhat_Eth.png",
+   "large": "https://coin-images.coingecko.com/coins/images/35029/large/dogwifhat_Eth.png"
+  },
+  {
+   "id": "dogwifhat-base",
+   "name": "DogWifHat",
+   "api_symbol": "dogwifhat-base",
+   "symbol": "WIF",
+   "market_cap_rank": 8860,
+   "thumb": "https://coin-images.coingecko.com/coins/images/37353/thumb/Picsart_24-04-24_05-46-35-547.png",
+   "large": "https://coin-images.coingecko.com/coins/images/37353/large/Picsart_24-04-24_05-46-35-547.png"
+  },
+  {
+   "id": "dogwifhat2",
+   "name": "dogwifhat2",
+   "api_symbol": "dogwifhat2",
+   "symbol": "WIF2",
+   "market_cap_rank": 12374,
+   "thumb": "https://coin-images.coingecko.com/coins/images/102172957/thumb/cfzhl98wdal60dx2piask5wvhteg.",
+   "large": "https://coin-images.coingecko.com/coins/images/102172957/large/cfzhl98wdal60dx2piask5wvhteg."
+  }
+ ],
+ "rwas": [],
+ "exchanges": [],
+ "icos": [],
+ "categories": [],
+ "nfts": []
+}

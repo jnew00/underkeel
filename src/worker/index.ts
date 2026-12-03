@@ -1,5 +1,7 @@
 import { Hono } from "hono";
 import { COIN_ID } from "../lib/api.ts";
+import { MAX_QUERY } from "../lib/search.ts";
+import { refreshCoinMintsIfStale, search } from "./search.ts";
 import { takeSnapshot } from "./snapshot.ts";
 import { tokenReport } from "./token.ts";
 
@@ -14,6 +16,15 @@ app.get("/api/token/:id", async (c) => {
   return c.json(report);
 });
 
+app.get("/api/search", async (c) => {
+  const q = (c.req.query("q") ?? "").trim();
+  if (!q || q.length > MAX_QUERY) return c.json({ ok: false, status: 400 }, 400);
+  const result = await search(c.env, q);
+  if (!result.ok) return c.json(result, 502);
+  c.header("cache-control", "public, max-age=60");
+  return c.json(result);
+});
+
 export default {
   fetch: app.fetch,
   async scheduled(controller, env) {
@@ -21,5 +32,11 @@ export default {
     console.log(
       `snapshot ${r.takenAt.toISOString()}: ${r.tokensOk} tokens ok, ${r.failed.length} failed, ${r.calls} calls, ${r.rows} rows`,
     );
+    try {
+      const n = await refreshCoinMintsIfStale(env);
+      if (n !== null) console.log(`coin_mints refreshed: ${n} Solana coins`);
+    } catch (e) {
+      console.log(`coin_mints refresh failed: ${e instanceof Error ? e.message : e}`);
+    }
   },
 } satisfies ExportedHandler<Env>;
