@@ -1,0 +1,10 @@
+{
+  "recorded_at": "2026-12-03T22:29:30.181Z",
+  "endpoint": "/onchain/wallets/9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM/balances",
+  "params": {
+    "networks": "solana",
+    "token_type": "non_native",
+    "value_usd_min": "1",
+    "per_page": "100"
+  }
+}

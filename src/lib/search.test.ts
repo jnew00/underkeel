@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { coinListSolana, SEEDS, searchResponse, tokenInfo } from "../test/fixtures.ts";
-import { hitFromTokenInfo, rankSearch, SOLANA_MINT, solanaCoins } from "./search.ts";
+import { hitFromTokenInfo, rankSearch, SOLANA_ADDRESS, solanaCoins } from "./search.ts";
 
 const coins = solanaCoins(coinListSolana());
 const mintOf = new Map(coins.map((c) => [c.id, c.mint]));
@@ -10,7 +10,7 @@ describe("R1: every seed token resolves from name, ticker and mint", () => {
   it.each(SEEDS)("$coinId", (s) => {
     expect(rankSearch(s.name, searchResponse(s.name).coins, mintOf).best).toBe(s.coinId);
     expect(rankSearch(s.ticker, searchResponse(s.ticker).coins, mintOf).best).toBe(s.coinId);
-    expect(SOLANA_MINT.test(s.mint)).toBe(true);
+    expect(SOLANA_ADDRESS.test(s.mint)).toBe(true);
     expect(coinOf.get(s.mint)).toBe(s.coinId);
     // The onchain fallback, for mints listed since the daily coin list refresh.
     expect(hitFromTokenInfo(tokenInfo(s.mint))?.id).toBe(s.coinId);

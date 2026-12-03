@@ -19,3 +19,27 @@ export interface SearchHit {
 export type SearchResult =
   | { ok: true; query: string; hits: SearchHit[]; best: string | null }
   | { ok: false; status: number };
+
+export interface WalletHolding {
+  coinId: string;
+  mint: string;
+  name: string;
+  symbol: string;
+  valueUsd: number | null;
+  /** Venue map without its excluded tickers; null when CoinGecko returned an error for the coin. */
+  map: VenueMap | null;
+  /** The ticker page cap was reached, so depth totals may be incomplete. */
+  partial: boolean;
+}
+
+/** GET /api/wallet/:address. Holdings with a CoinGecko coin are ranked, the largest first up to a limit. */
+export type WalletReport =
+  | {
+      ok: true;
+      address: string;
+      fetchedAt: string;
+      holdings: WalletHolding[];
+      /** Holdings worth $1 or more that are not ranked: no CoinGecko coin, or past the limit. */
+      unranked: { mint: string; name: string; symbol: string; valueUsd: number | null; reason: "no_coin" | "limit" }[];
+    }
+  | { ok: false; status: number };

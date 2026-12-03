@@ -4,7 +4,7 @@ import { coinMints } from "../db/schema.ts";
 import type { SearchHit, SearchResult } from "../lib/api.ts";
 import { cgGet, CoinGeckoError } from "../lib/coingecko/client.ts";
 import type { CoinListEntry, SearchResponse, TokenInfo } from "../lib/coingecko/types.ts";
-import { hitFromTokenInfo, rankSearch, SOLANA_MINT, solanaCoins } from "../lib/search.ts";
+import { hitFromTokenInfo, rankSearch, SOLANA_ADDRESS, solanaCoins } from "../lib/search.ts";
 
 const DAY_MS = 86_400_000;
 // Rows go in as one JSON parameter per insert; D1 caps a value at 2 MB (2,000 rows is about 220 KB).
@@ -15,7 +15,7 @@ export async function search(env: Env, query: string): Promise<SearchResult> {
   const db = drizzle(env.DB);
   try {
     if ((await listedAt(db)) === null) await refreshCoinMints(env);
-    if (SOLANA_MINT.test(query)) {
+    if (SOLANA_ADDRESS.test(query)) {
       const hit = await byMint(env, db, query);
       return { ok: true, query, hits: hit ? [hit] : [], best: hit?.id ?? null };
     }

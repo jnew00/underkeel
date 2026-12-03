@@ -1,9 +1,10 @@
 import { Hono } from "hono";
 import { COIN_ID } from "../lib/api.ts";
-import { MAX_QUERY } from "../lib/search.ts";
+import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
 import { refreshCoinMintsIfStale, search } from "./search.ts";
 import { takeSnapshot } from "./snapshot.ts";
 import { tokenReport } from "./token.ts";
+import { walletReport } from "./wallet.ts";
 
 const app = new Hono<{ Bindings: Env }>();
 
@@ -23,6 +24,15 @@ app.get("/api/search", async (c) => {
   if (!result.ok) return c.json(result, 502);
   c.header("cache-control", "public, max-age=60");
   return c.json(result);
+});
+
+app.get("/api/wallet/:address", async (c) => {
+  const address = c.req.param("address");
+  if (!SOLANA_ADDRESS.test(address)) return c.json({ ok: false, status: 400 }, 400);
+  const report = await walletReport(c.env.CG_API_KEY, address);
+  if (!report.ok) return c.json(report, report.status === 400 || report.status === 404 ? report.status : 502);
+  c.header("cache-control", "public, max-age=60");
+  return c.json(report);
 });
 
 export default {

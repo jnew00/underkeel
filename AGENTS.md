@@ -27,11 +27,12 @@ opr npm run watchlist         # re-pick src/worker/watchlist.json (~260 calls)
 npx wrangler d1 execute DB --remote --command "SELECT datetime(taken_at/1000,'unixepoch') t, tokens_ok, failed FROM snapshot_runs ORDER BY taken_at DESC LIMIT 30"  # R8 gap check
 opr npm run record:fixtures   # re-record fixtures/coingecko/tickers/* (~15 calls)
 opr npm run record:search     # re-record fixtures/coingecko/search/* for the 20 seed tokens (~61 calls)
+opr npm run record:wallet -- <address>  # record a wallet's balances into fixtures/coingecko/wallet/ (1 call)
 opr python3 lvs_trust_probe.py  # venue trust probe -> lvs_trust_results.json (~40 calls)
 opr sh -c 'git grep -qF "$CG_API_KEY" && echo LEAK || echo clean'  # before every commit
 ```
 
-Call budget: under 150,000 calls/month for this project (the key's 500k/month and 500/minute are shared with another entry). Hourly snapshots use about 59 calls a run, 42k a month. Search costs 1 call per query, plus 1 a day for the coin list.
+Call budget: under 150,000 calls/month for this project (the key's 500k/month and 500/minute are shared with another entry). Hourly snapshots use about 59 calls a run, 42k a month. Search costs 1 call per query, plus 1 a day for the coin list. A wallet view costs 1 call plus the ticker pages of up to 20 holdings (about 30 calls cold; stablecoins hit the 10-page cap), shared with the 60 s token cache.
 
 ## Method notes not in the PRD
 
@@ -41,6 +42,7 @@ Call budget: under 150,000 calls/month for this project (the key's 500k/month an
 - Watchlist rule (`scripts/pick-watchlist.ts`): Solana Ecosystem coins by market cap whose home platform is Solana, excluding stablecoins and USD tokens, staking and LP tokens, bridged, wrapped and tokenized assets, and anything with depth on fewer than two venues. `watchlist.json` lists every skipped coin and why.
 - Seed tokens (R1, R7) are the first 20 of `watchlist.json`, frozen in `fixtures/coingecko/search/seeds.json`.
 - Search opens a token directly when the query is a mint or equals a coin's ticker or name (case ignored); among several, the largest market cap wins (`/search` order). Otherwise it lists the Solana matches.
+- Wallet view (R5): `/onchain/wallets/{address}/balances` (Analyst plan; Solana since 1 Dec 2026), SPL tokens worth $1 or more; SOL itself is left out. The 20 largest holdings with a CoinGecko coin are ranked by position value ÷ depth left after losing the top venue; the rest are listed as not ranked. Wallet connect speaks the Wallet Standard events directly (`src/web/wallets.ts`), no wallet-adapter dependency.
 - Snapshots store raw per-venue figures (`method = reported`); trust is recomputed when read, so changing the threshold does not invalidate history.
 - CoinGecko's DEX ticker depth is about 2% of pool reserve, roughly 3.9× the constant-product estimate (0.51% of reserve). To be settled by the Jupiter cross-check (R7).
 
@@ -61,11 +63,11 @@ Call budget: under 150,000 calls/month for this project (the key's 500k/month an
 
 One Cloudflare Worker: Hono serves `/api/*` and static assets serve the React SPA (Vite + `@cloudflare/vite-plugin`, config in `wrangler.jsonc`).
 
-- `src/worker/`: Hono app. `GET /api/token/:id` returns the venue map; `GET /api/search?q=` resolves a name, ticker or mint (`search.ts`, R1) using `coin_mints`, a D1 copy of every CoinGecko coin with a Solana address that the cron replaces daily (and search fills if empty); `token.ts` keeps reports 60 s per isolate (the Cache API does nothing on `*.workers.dev`). `snapshot.ts` is the hourly cron (R8) over `watchlist.json`, writing to D1 one token per batch.
+- `src/worker/`: Hono app. `GET /api/token/:id` returns the venue map; `GET /api/wallet/:address` returns ranked holdings with their venue maps (`wallet.ts`, R5); `GET /api/search?q=` resolves a name, ticker or mint (`search.ts`, R1) using `coin_mints`, a D1 copy of every CoinGecko coin with a Solana address that the cron replaces daily (and search fills if empty); `token.ts` keeps reports 60 s per isolate (the Cache API does nothing on `*.workers.dev`). `snapshot.ts` is the hourly cron (R8) over `watchlist.json`, writing to D1 one token per batch.
 - `src/web/`: React SPA. `router.tsx` is a small History API router; all view state (`?view=`, `?ko=`) lives in the URL. Views, scores and knock-outs are computed in the browser from the venue map.
 - `src/lib/coingecko/`: API client (rate-limited, key passed in), ticker paging, response types. Never imported by `src/web/`.
 - `src/lib/method/`: pure functions for the method (classify, venues, trust, dependence, knock-out) with tests beside them. Shared by Worker and browser.
 - `src/lib/api.ts`: the API response types. `src/lib/search.ts`: search ranking and mint helpers.
 - `src/db/schema.ts`: Drizzle tables on Cloudflare D1 (binding `DB`); migrations in `drizzle/`. Local dev gets its own D1 under `.wrangler/state`, so no database setup or connection string is needed.
-- `scripts/record-fixtures.ts`, `scripts/record-search-fixtures.ts`: record real responses into `fixtures/`. `scripts/pick-watchlist.ts`: picks the 50-token watchlist.
+- `scripts/record-fixtures.ts`, `scripts/record-search-fixtures.ts`, `scripts/record-wallet-fixture.ts`: record real responses into `fixtures/`. The wallet fixture is an exchange hot wallet (the largest labelled holder of KMNO, JTO, ORCA and MET). `scripts/pick-watchlist.ts`: picks the 50-token watchlist.
 - `worker-configuration.d.ts` is generated by `wrangler types` and gitignored.

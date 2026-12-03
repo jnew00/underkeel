@@ -43,3 +43,9 @@ header { display: flex; align-items: center; justify-content: space-between; gap
 .hits { list-style: none; padding: 0; }
 .hits li { padding: 0.3rem 0; border-bottom: 1px solid #e5e5e5; }
 .hits code { color: #666; }
+header nav { display: flex; gap: 1.25rem; align-items: baseline; }
+header nav a + a { font-weight: 400; }
+.wallet-input { flex-wrap: wrap; align-items: center; margin-bottom: 1rem; }
+.wallet-input input { width: 30rem; }
+.wallet-input img { vertical-align: -3px; }
+.holdings tr.flagged td:last-child { color: #8a1c1c; font-weight: 600; }

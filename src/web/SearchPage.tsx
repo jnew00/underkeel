@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import type { SearchResult } from "../lib/api.ts";
-import { SOLANA_MINT } from "../lib/search.ts";
+import { SOLANA_ADDRESS } from "../lib/search.ts";
 import { Attribution } from "./Attribution.tsx";
 import { Link, navigate } from "./router.tsx";
 
@@ -34,7 +34,7 @@ export function SearchPage({ q }: { q: string }) {
     return <p>CoinGecko returned an error ({res.status || "network"}). Try again in a minute.</p>;
   }
   if (res.hits.length === 0) {
-    return SOLANA_MINT.test(q) ? (
+    return SOLANA_ADDRESS.test(q) ? (
       <p>No CoinGecko coin has the Solana mint {q}.</p>
     ) : (
       <p>No Solana token on CoinGecko matches “{q}”.</p>

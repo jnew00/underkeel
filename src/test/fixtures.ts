@@ -2,7 +2,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fetchAllTickers, type AllTickers } from "../lib/coingecko/tickers.ts";
-import type { CoinListEntry, SearchResponse, TickersPage, TokenInfo } from "../lib/coingecko/types.ts";
+import type { CoinListEntry, SearchResponse, TickersPage, TokenInfo, WalletBalances } from "../lib/coingecko/types.ts";
 
 const ROOT = join(import.meta.dirname, "..", "..", "fixtures", "coingecko", "tickers");
 
@@ -29,3 +29,7 @@ export const coinListSolana = () => readSearch<CoinListEntry[]>("coins-list-sola
 export const searchResponse = (query: string) =>
   readSearch<SearchResponse>("search", `${encodeURIComponent(query.toLowerCase())}.json`);
 export const tokenInfo = (mint: string) => readSearch<TokenInfo>("token-info", `${mint}.json`);
+
+// Wallet fixtures (scripts/record-wallet-fixture.ts).
+export const walletBalances = (address: string): WalletBalances =>
+  JSON.parse(readFileSync(join(import.meta.dirname, "..", "..", "fixtures", "coingecko", "wallet", `${address}.json`), "utf8"));

@@ -15,6 +15,9 @@ export function Home() {
           </li>
         ))}
       </ul>
+      <p>
+        Or <Link to="/wallet">check a wallet</Link>: every holding ranked by how its exit holds up without its top venue.
+      </p>
     </>
   );
 }

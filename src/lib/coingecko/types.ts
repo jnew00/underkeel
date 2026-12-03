@@ -66,3 +66,23 @@ export interface CoinListEntry {
 export interface TokenInfo {
   data: { id: string; attributes: { address: string; name: string; symbol: string; coingecko_coin_id: string | null } };
 }
+
+// GET /onchain/wallets/{address}/balances (https://docs.coingecko.com/reference/wallet-token-balances),
+// Analyst plan and up; Solana since 1 Dec 2026. Numbers come back as strings.
+export interface WalletBalance {
+  network: string;
+  address: string;
+  token_type: string;
+  name: string;
+  symbol: string;
+  decimals: number;
+  coingecko_coin_id: string | null;
+  balance_raw: string;
+  balance: string | null;
+  price_usd: string | null;
+  value_usd: string | null;
+  total_reserve_in_usd: string | null;
+}
+export interface WalletBalances {
+  data: { attributes: { wallet_address: string; total_value_usd: string; total_holdings: number; balances: WalletBalance[] } };
+}

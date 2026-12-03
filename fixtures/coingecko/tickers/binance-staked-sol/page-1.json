@@ -1,0 +1,75 @@
+{
+ "name": "Binance Staked SOL",
+ "tickers": [
+  {
+   "base": "BNSOL",
+   "target": "SOL",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 1.1408,
+   "volume": 26259.684,
+   "cost_to_move_up_usd": 5768874.408138991,
+   "cost_to_move_down_usd": 802770.7823008077,
+   "converted_last": {
+    "btc": 0.00148607,
+    "eth": 0.04910422,
+    "usd": 80.31
+   },
+   "converted_volume": {
+    "btc": 39.023704,
+    "eth": 1289,
+    "usd": 2109046
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.04381,
+   "timestamp": "2026-12-03T22:26:49+00:00",
+   "last_traded_at": "2026-12-03T22:26:49+00:00",
+   "last_fetch_at": "2026-12-03T22:26:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/BNSOL_SOL",
+   "token_info_url": null,
+   "coin_id": "binance-staked-sol",
+   "target_coin_id": "solana",
+   "coin_mcap_usd": 663443094.5993221
+  },
+  {
+   "base": "BNSOL",
+   "target": "USDT",
+   "market": {
+    "name": "Binance",
+    "identifier": "binance",
+    "has_trading_incentive": false
+   },
+   "last": 80.3,
+   "volume": 21981.508,
+   "cost_to_move_up_usd": 21212.88474577545,
+   "cost_to_move_down_usd": 44235.94659082703,
+   "converted_last": {
+    "btc": 0.0014853,
+    "eth": 0.049034,
+    "usd": 80.2
+   },
+   "converted_volume": {
+    "btc": 32.649237,
+    "eth": 1078,
+    "usd": 1762920
+   },
+   "trust_score": null,
+   "bid_ask_spread_percentage": 0.124378,
+   "timestamp": "2026-12-03T22:26:49+00:00",
+   "last_traded_at": "2026-12-03T22:26:49+00:00",
+   "last_fetch_at": "2026-12-03T22:26:50+00:00",
+   "is_anomaly": false,
+   "is_stale": false,
+   "trade_url": "https://www.binance.com/en/trade/BNSOL_USDT",
+   "token_info_url": null,
+   "coin_id": "binance-staked-sol",
+   "target_coin_id": "tether",
+   "coin_mcap_usd": 663443094.5993221
+  }
+ ]
+}
