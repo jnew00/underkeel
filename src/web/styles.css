@@ -28,3 +28,11 @@ details { margin-top: 1rem; }
 summary { cursor: pointer; }
 .attribution { font-size: 0.85em; color: #555; }
 footer { margin-top: 2rem; border-top: 1px solid #e5e5e5; }
+.headline { margin: 0.25rem 0 1.5rem; max-width: 50rem; }
+.headline p { margin: 0.4rem 0; font-size: 1.05rem; }
+.headline .lead { font-size: 1.6rem; line-height: 1.25; font-weight: 600; margin: 0 0 0.5rem; }
+.headline .score { font-size: 0.95rem; color: #444; }
+.label { padding: 0.05em 0.45em; border-radius: 3px; font-weight: 600; }
+.label.spread { background: #e2f0e2; color: #1d5e20; }
+.label.concentrated { background: #fbeccc; color: #6e4400; }
+.label.single-venue { background: #f9dede; color: #8a1c1c; }

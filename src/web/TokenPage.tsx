@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
 import { COIN_ID, type TokenReport } from "../lib/api.ts";
 import { pct, usd, utc } from "../lib/format.ts";
-import { dependence } from "../lib/method/dependence.ts";
+import { headline } from "../lib/method/headline.ts";
 import { costToSell, knockOut, presetIds, type CostToSell, type Preset } from "../lib/method/knockout.ts";
 import { MAX_DEPTH_TO_VOLUME } from "../lib/method/trust.ts";
 import { totalDepth, venuesInView, type DepthView, type Venue } from "../lib/method/venues.ts";
 import { Attribution } from "./Attribution.tsx";
+import { HeadlineAnswer } from "./Headline.tsx";
 import { Link } from "./router.tsx";
 
 const SALE_SIZES = [10_000, 100_000];
@@ -43,7 +44,6 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   const reported = totalDepth(map.venues);
   const trusted = totalDepth(venuesInView(map, "trusted"));
   const venues = venuesInView(map, view);
-  const dep = dependence(venues);
   const result = knockOut(venues, ko);
   const volumeTotal = venues.reduce((a, v) => a + v.volumeUsd, 0);
   const untrusted = map.venues.filter((v) => !v.trust.trusted);
@@ -66,6 +66,8 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
         {map.name} <small>{id}</small>
       </h1>
 
+      <HeadlineAnswer name={map.name} h={headline(map, view)} />
+
       <dl className="facts">
         <dt>Market cap</dt>
         <dd>{map.marketCapUsd !== null ? usd(map.marketCapUsd) : "not reported"}</dd>
@@ -73,19 +75,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
         <dd>
           {reported > 0 ? (
             <>
-              reported {usd(reported)} · trusted {usd(trusted)} · gap {usd(reported - trusted)} (
-              {pct((reported - trusted) / reported)} of reported depth fails the trust rule)
-            </>
-          ) : (
-            "depth unavailable"
-          )}
-        </dd>
-        <dt>Dependence score ({view})</dt>
-        <dd>
-          {dep ? (
-            <>
-              <strong>{Math.round(dep.score)}</strong> {dep.label}: {venueName(venues, dep.topVenueId)} holds{" "}
-              {pct(dep.topShare)} · sum of squared shares {dep.hhi.toFixed(3)}
+              reported {usd(reported)} · trusted {usd(trusted)} · gap {usd(reported - trusted)}
             </>
           ) : (
             "depth unavailable"
@@ -252,10 +242,6 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
 }
 
 const REASON = { stale: "stale", anomaly: "anomaly", other_chain: "other chain", no_depth: "no depth figure" } as const;
-
-function venueName(venues: Venue[], id: string) {
-  return venues.find((v) => v.id === id)?.name ?? id;
-}
 
 function flags(v: Venue) {
   const out: string[] = [];
