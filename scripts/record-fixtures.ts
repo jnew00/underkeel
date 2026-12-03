@@ -1,6 +1,6 @@
 // Records real /coins/{id}/tickers?depth=true responses as test fixtures.
-//   node scripts/record-fixtures.ts [coin-id ...]
-// Needs CG_API_KEY. Writes response bodies only; the key never touches disk.
+//   opr node scripts/record-fixtures.ts [coin-id ...]
+// Run with opr (needs CG_API_KEY). Writes response bodies only; the key never touches disk.
 
 import { mkdir, rm, writeFile } from "node:fs/promises";
 import { join } from "node:path";

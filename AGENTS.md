@@ -5,22 +5,22 @@ Shows how much of a Solana token's ±2% sell depth survives if its biggest venue
 ## Rules
 
 - All code is new work for this hackathon, from 1 Dec 2026. Do not copy any CoinGecko Builder Kit recipe.
-- The CoinGecko key lives only in the `CG_API_KEY` environment variable. Never print it, log it, write it to a file or commit it. A leaked key disqualifies the entry. `.env` is gitignored; `.env.example` is the committed template.
+- The CoinGecko key lives in 1Password (vault Dev). `env.op` holds the `op://` reference and is committed; run anything that needs the key with `opr <command>`, which puts `CG_API_KEY` in that command's environment only. Never print it, log it, write it to a file or commit it. No `.env` files. A leaked key disqualifies the entry.
 - Every number shown must come from real API data. Tests run on recorded responses in `fixtures/`; never invent sample data.
 - Show "Data by Coingecko API" wherever data appears (`src/components/Attribution.tsx`).
-- Confirm endpoint paths and fields against the CoinGecko docs MCP server (`https://docs.coingecko.com/mcp`) before coding against them.
+- Confirm endpoint paths and fields with the `coingecko-docs` MCP server before coding against them.
 - Keep scope to P0. Ask before adding a dependency P0 does not need.
 - The API key is server-side only: CoinGecko is called from server components and scripts, never from the browser.
 
 ## Commands
 
 ```bash
-npm run dev               # http://localhost:3000/token/kamino (needs CG_API_KEY)
-npm test                  # Vitest on fixtures, offline
+opr npm run dev               # http://localhost:3000/token/kamino
+npm test                      # Vitest on fixtures, offline, no key needed
 npm run typecheck
-npm run record:fixtures   # re-record fixtures/coingecko/tickers/* (needs CG_API_KEY; ~15 calls)
-python3 lvs_trust_probe.py  # venue trust probe -> lvs_trust_results.json (~40 calls)
-grep -rqF "$CG_API_KEY" . --exclude-dir=node_modules --exclude-dir=.next && echo LEAK  # before every commit
+opr npm run record:fixtures   # re-record fixtures/coingecko/tickers/* (~15 calls)
+opr python3 lvs_trust_probe.py  # venue trust probe -> lvs_trust_results.json (~40 calls)
+opr sh -c 'git grep -qF "$CG_API_KEY" && echo LEAK || echo clean'  # before every commit
 ```
 
 Call budget: under 150,000 calls/month for this project (the key's 500k/month and 500/minute are shared with another entry).
