@@ -15,6 +15,7 @@ type Load = { state: "loading" } | { state: "done"; report: TokenReport } | { st
 
 export function TokenPage({ id, search }: { id: string; search: URLSearchParams }) {
   const [load, setLoad] = useState<Load>({ state: "loading" });
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     if (!COIN_ID.test(id)) return;
@@ -26,15 +27,30 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
         if (!ctrl.signal.aborted) setLoad({ state: "failed" });
       });
     return () => ctrl.abort();
-  }, [id]);
+  }, [id, attempt]);
 
+  const retry = (
+    <button
+      type="button"
+      onClick={() => {
+        setLoad({ state: "loading" });
+        setAttempt((n) => n + 1);
+      }}
+    >
+      Try again
+    </button>
+  );
   if (!COIN_ID.test(id)) return <p>Not a CoinGecko coin ID: {id}</p>;
   if (load.state === "loading") return <p>Loading venue data…</p>;
-  if (load.state === "failed") return <p>Could not reach the server. Try again in a minute.</p>;
+  if (load.state === "failed") return <p>Could not reach the server. {retry}</p>;
   const res = load.report;
   if (!res.ok) {
     if (res.status === 404) return <p>No CoinGecko coin with ID “{id}”.</p>;
-    return <p>CoinGecko returned an error ({res.status || "network"}). Try again in a minute.</p>;
+    return (
+      <p>
+        CoinGecko returned an error ({res.status || "network"}). {retry}
+      </p>
+    );
   }
 
   const view: DepthView = search.get("view") === "reported" ? "reported" : "trusted";
