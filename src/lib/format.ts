@@ -1,10 +1,17 @@
 const usd0 = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
 const usd2 = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 2 });
 
-export const usd = (n: number) => (Math.abs(n) < 10 ? usd2 : usd0).format(n);
+/** Whole dollars; cents under $10; "<$1" for a positive amount under a dollar. */
+export const usd = (n: number) => (n > 0 && n < 1 ? "<$1" : (Math.abs(n) < 10 ? usd2 : usd0).format(n));
 
-/** Fraction 0-1 to a percentage string. */
-export const pct = (f: number, digits = 1) => `${(f * 100).toFixed(digits)}%`;
+/** Fraction 0-1 to a percentage string; a positive share too small to show reads "<0.1%". */
+export const pct = (f: number, digits = 1) => {
+  const floor = 10 ** -digits;
+  return f > 0 && f * 100 < floor ? `<${floor}%` : `${(f * 100).toFixed(digits)}%`;
+};
+
+/** A multiple: 7.6×, or 183× from 10 up. */
+export const times = (r: number) => `${r >= 10 ? Math.round(r).toLocaleString("en-US") : r.toFixed(1)}×`;
 
 export const utc = (iso: string) => `${iso.slice(0, 16).replace("T", " ")} UTC`;
 
@@ -15,5 +22,5 @@ const usdCompact = new Intl.NumberFormat("en-US", {
   maximumSignificantDigits: 3,
 });
 
-/** $395K, $3.52M: for sentences. */
-export const usdShort = (n: number) => usdCompact.format(n);
+/** $395K, $3.52M: for sentences. "<$1" for a positive amount under a dollar. */
+export const usdShort = (n: number) => (n > 0 && n < 1 ? "<$1" : usdCompact.format(n));

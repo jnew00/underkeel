@@ -7,7 +7,7 @@ describe("dependence", () => {
   it.each(FIXTURE_COINS)("%s: score is 100 × the largest share, HHI between top share² and 1", async (coin) => {
     const all = await loadFixture(coin);
     const map = buildVenueMap(coin, all.name, all.tickers);
-    for (const view of ["reported", "trusted"] as const) {
+    for (const view of ["quoted", "counted"] as const) {
       const vs = venuesInView(map, view);
       const d = dependence(vs)!;
       const max = Math.max(...vs.map((v) => v.sellDepthUsd));
@@ -25,13 +25,13 @@ describe("dependence", () => {
     expect(reported.score).toBeCloseTo(56.7527, 3);
     expect(reported.topVenueId).toBe("btcc");
     expect(reported.label).toBe("concentrated");
-    expect(dependence(venuesInView(kamino, "trusted"))!.score).toBeCloseTo(30.7444, 3);
+    expect(dependence(venuesInView(kamino, "counted"))!.score).toBeCloseTo(30.7444, 3);
 
     const p = await loadFixture("pyth-network");
     const pyth = buildVenueMap("pyth-network", p.name, p.tickers);
-    const trusted = dependence(venuesInView(pyth, "trusted"))!;
-    expect(trusted.score).toBeCloseTo(53.3415, 3);
-    expect(trusted.topVenueId).toBe("hotcoin_global");
+    const counted = dependence(venuesInView(pyth, "counted"))!;
+    expect(counted.score).toBeCloseTo(53.3399, 3);
+    expect(counted.topVenueId).toBe("hotcoin_global");
   });
 
   it("labels follow the PRD bands", () => {

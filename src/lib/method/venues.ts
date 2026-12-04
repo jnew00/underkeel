@@ -7,8 +7,8 @@ import {
   type ExcludeReason,
   type VenueType,
 } from "./classify.ts";
-import { matchPools, trustedDepth } from "./pools.ts";
-import { trustVerdict, type TrustVerdict } from "./trust.ts";
+import { countedDepth, matchPools } from "./pools.ts";
+import { isIdle } from "./turnover.ts";
 
 export interface Venue {
   /** market.identifier; stable, used in knock-out URLs. */
@@ -20,15 +20,17 @@ export interface Venue {
   volumeUsd: number;
   /** Median bid-ask spread of the venue's counted tickers. */
   spreadPct: number | null;
+  /** Depth ÷ 24h volume: the days of the venue's own trading its depth equals. */
   depthToVolume: number | null;
-  trust: TrustVerdict;
+  /** Exchanges only: the book is larger than a day of the exchange's trading (turnover.ts), so it is left out of counted depth. False for pools. */
+  idle: boolean;
   /** Solana pools: the onchain pool this ticker was matched to; null when no pool matched. */
   pool?: { address: string; dexId: string; reserveUsd: number | null } | null;
   /** Solana pools: the latest converged Jupiter check (R7), added by withChecks. */
   check?: { reportedUsd: number; jupiterUsd: number; checkedAt: string };
-  /** Trusted view, pools only: where sellDepthUsd came from (see trustedDepth), and CoinGecko's figure. */
+  /** Counted view, pools only: where sellDepthUsd came from (see countedDepth), and CoinGecko's figure. */
   depthSource?: "measured" | "estimated";
-  reportedDepthUsd?: number;
+  quotedDepthUsd?: number;
 }
 
 export interface ExcludedTicker {
@@ -52,7 +54,8 @@ export interface VenueMap {
   dataAsOf: string | null;
 }
 
-export type DepthView = "reported" | "trusted";
+/** Quoted: depth as CoinGecko lists it. Counted: what we count after checking each venue. */
+export type DepthView = "counted" | "quoted";
 
 /**
  * Builds the venues. Exchanges are grouped by market.identifier. Each Solana DEX
@@ -106,7 +109,7 @@ export function buildVenueMap(coinId: string, name: string, tickers: Ticker[], p
       volumeUsd,
       spreadPct: median(list.map((c) => c.spreadPct).filter((s): s is number => s !== null)),
       depthToVolume: volumeUsd > 0 ? sellDepthUsd / volumeUsd : null,
-      trust: trustVerdict(sellDepthUsd, volumeUsd),
+      idle: isIdle(sellDepthUsd, volumeUsd),
     });
   }
 
@@ -135,7 +138,7 @@ export function buildVenueMap(coinId: string, name: string, tickers: Ticker[], p
       volumeUsd: c.volumeUsd,
       spreadPct: c.spreadPct,
       depthToVolume: c.volumeUsd > 0 ? sellDepthUsd / c.volumeUsd : null,
-      trust: trustVerdict(sellDepthUsd, c.volumeUsd),
+      idle: false,
       pool: pool && { address: pool.address, dexId: pool.dexId, reserveUsd: pool.reserveUsd },
     });
   }
@@ -147,16 +150,16 @@ export function buildVenueMap(coinId: string, name: string, tickers: Ticker[], p
 const byDepth = (a: Venue, b: Venue) => b.sellDepthUsd - a.sellDepthUsd || a.id.localeCompare(b.id);
 
 /**
- * Reported: every venue as CoinGecko reports it. Trusted: venues that pass the trust test on
- * reported figures, with Solana pools at their measured or estimated depth (trustedDepth).
+ * Quoted: every venue as CoinGecko lists it. Counted: active exchanges at their reported depth,
+ * and every Solana pool at its measured or estimated depth (countedDepth). Idle exchanges are left out.
  */
 export function venuesInView(map: VenueMap, view: DepthView): Venue[] {
-  if (view === "reported") return map.venues;
+  if (view === "quoted") return map.venues;
   return map.venues
-    .filter((v) => v.trust.trusted)
+    .filter((v) => !v.idle)
     .map((v) => {
-      const d = trustedDepth(v);
-      return d.source === "reported" ? v : { ...v, sellDepthUsd: d.usd, depthSource: d.source, reportedDepthUsd: v.sellDepthUsd };
+      const d = countedDepth(v);
+      return d.source === "reported" ? v : { ...v, sellDepthUsd: d.usd, depthSource: d.source, quotedDepthUsd: v.sellDepthUsd };
     })
     .sort(byDepth);
 }

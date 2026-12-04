@@ -91,11 +91,11 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
     chosen.length === 0
       ? `Without ${gone[0]?.name}, its largest venue`
       : `Without ${names(gone.map((v) => v.name))}`;
-  const depthLabel = `${view} ±2% sell depth`;
+  const depthLabel = `${view} sell depth within 2% of the price`;
 
   const body =
     venues.length === 0
-      ? [h("div", { marginTop: 40, fontSize: 34 }, `No venue reports ${depthLabel}.`)]
+      ? [h("div", { marginTop: 40, fontSize: 34 }, `No ${depthLabel}.`)]
       : [
           h("div", { marginTop: 18, fontSize: 30 }, `${who}:`),
           h(
@@ -118,7 +118,7 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
                   fontSize: 22,
                   fontWeight: 600,
                 },
-                `Score ${Math.round(h0.dependence.score)}, ${h0.dependence.label}`,
+                `Dependence ${Math.round(h0.dependence.score)}, ${h0.dependence.label}`,
               ),
           ),
           strip(venues, new Set(removed)),

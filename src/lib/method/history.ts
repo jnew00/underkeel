@@ -1,10 +1,11 @@
-// Depth history (R12) from the hourly snapshots (R8). Snapshots hold reported per-venue figures;
-// each hour is scored here as the token page scores it now: the trust test on that hour's depth
-// and volume, and pools at their Jupiter-measured or estimated depth with the checks of that hour.
+// Depth history (R12) from the hourly snapshots (R8). Snapshots hold per-venue figures as
+// CoinGecko lists them; each hour is counted here as the token page counts it now: the idle test
+// on that hour's exchange depth and volume, and pools at their Jupiter-measured or estimated depth
+// with the checks of that hour.
 import type { HistoryReport, HistorySeries, PoolCheckView, VenueEvent } from "../api.ts";
 import type { VenueType } from "./classify.ts";
 import { withChecks } from "./pools.ts";
-import { trustVerdict } from "./trust.ts";
+import { isIdle } from "./turnover.ts";
 import { venuesInView, type DepthView, type Venue, type VenueMap } from "./venues.ts";
 
 export const HISTORY_DAYS = 14;
@@ -51,7 +52,7 @@ export function buildHistory(
   }
   const allRuns = [...new Set([...runs, ...byRun.keys()])].sort((a, b) => a - b);
   const hours = allRuns.filter((t) => byRun.has(t));
-  const empty = { ok: true as const, coinId, snapshots: 0, stepHours: 1, times: [], views: { trusted: [], reported: [] }, events: [] };
+  const empty = { ok: true as const, coinId, snapshots: 0, stepHours: 1, times: [], views: { counted: [], quoted: [] }, events: [] };
   if (hours.length === 0) return empty;
 
   const t0 = allRuns[0];
@@ -61,8 +62,8 @@ export function buildHistory(
   const steps = Math.floor((allRuns.at(-1)! - t0) / stepMs) + 1;
   const covered = new Array<number>(steps).fill(0);
   const acc: Record<DepthView, Map<string, { name: string; type: VenueType; sums: number[] }>> = {
-    trusted: new Map(),
-    reported: new Map(),
+    counted: new Map(),
+    quoted: new Map(),
   };
 
   for (const t of hours) {
@@ -77,7 +78,7 @@ export function buildHistory(
       volumeUsd: r.volumeUsd,
       spreadPct: r.spreadPct,
       depthToVolume: r.volumeUsd > 0 ? r.sellDepthUsd / r.volumeUsd : null,
-      trust: trustVerdict(r.sellDepthUsd, r.volumeUsd),
+      idle: r.type === "exchange" && isIdle(r.sellDepthUsd, r.volumeUsd),
     }));
     const map: VenueMap = { coinId, name: coinId, venues, excluded: [], tickerCount: 0, marketCapUsd: null, dataAsOf: null };
     const scored = withChecks(
@@ -87,7 +88,7 @@ export function buildHistory(
         return at <= t && t - at < CHECK_MAX_AGE_MS;
       }),
     );
-    for (const view of ["trusted", "reported"] as const) {
+    for (const view of ["counted", "quoted"] as const) {
       for (const v of venuesInView(scored, view)) {
         const a = acc[view].get(v.id) ?? { name: v.name, type: v.type, sums: new Array<number>(steps).fill(0) };
         a.sums[step] += v.sellDepthUsd;
@@ -112,7 +113,7 @@ export function buildHistory(
     snapshots: hours.length,
     stepHours,
     times: Array.from({ length: steps }, (_, i) => new Date(t0 + i * stepMs).toISOString()),
-    views: { trusted: series("trusted"), reported: series("reported") },
+    views: { counted: series("counted"), quoted: series("quoted") },
     events: venueEvents(hours, byRun),
   };
 }

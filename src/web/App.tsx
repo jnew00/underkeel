@@ -46,7 +46,7 @@ export function App() {
             Wallet
           </Link>
           <Link to="/method" aria-current={url.pathname === "/method" ? "page" : undefined}>
-            Method
+            Help
           </Link>
         </nav>
         {url.pathname !== "/" && <SearchBox key={q} initial={q} />}

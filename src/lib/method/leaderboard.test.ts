@@ -15,7 +15,7 @@ const maps = await Promise.all(
 describe("leaderView", () => {
   it("gives the token page's score and depth left, and a strip that sums to the total", () => {
     for (const map of maps) {
-      for (const view of ["trusted", "reported"] as const) {
+      for (const view of ["counted", "quoted"] as const) {
         const h = headline(map, view);
         const l = leaderView(map, view)!;
         expect(l.score).toBe(h.dependence!.score);
@@ -29,7 +29,7 @@ describe("leaderView", () => {
   });
 
   it("is null for a view with no depth", () => {
-    expect(leaderView(buildVenueMap("none", "None", []), "trusted")).toBeNull();
+    expect(leaderView(buildVenueMap("none", "None", []), "counted")).toBeNull();
   });
 });
 
@@ -43,11 +43,11 @@ describe("rankEntries", () => {
       marketCapRank: i + 1,
       marketCapUsd: map.marketCapUsd,
       partial: false,
-      views: { trusted: leaderView(map, "trusted"), reported: leaderView(map, "reported") },
+      views: { counted: leaderView(map, "counted"), quoted: leaderView(map, "quoted") },
     }));
-    const empty = { ...entries[0], coinId: "empty", marketCapRank: 999, views: { trusted: null, reported: null } };
-    const ranked = rankEntries([empty, ...entries], "trusted");
-    const scores = ranked.slice(0, -1).map((e) => e.views.trusted!.score);
+    const empty = { ...entries[0], coinId: "empty", marketCapRank: 999, views: { counted: null, quoted: null } };
+    const ranked = rankEntries([empty, ...entries], "counted");
+    const scores = ranked.slice(0, -1).map((e) => e.views.counted!.score);
     expect(scores).toEqual([...scores].sort((a, b) => b - a));
     expect(ranked.at(-1)!.coinId).toBe("empty");
   });

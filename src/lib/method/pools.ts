@@ -79,12 +79,12 @@ export function withChecks(map: VenueMap, checks: PoolCheckView[]): VenueMap {
 }
 
 /**
- * A venue's depth in the trusted view. Exchanges count as reported. A pool with a check counts
+ * A venue's depth in the counted view. Exchanges count as reported. A pool with a check counts
  * CoinGecko's current figure times the check's Jupiter ÷ CoinGecko ratio (a check can be 48 h old).
  * A pool without one counts the constant-product estimate: 0.51% of its reserve, or of depth ÷ 2%
  * when no pool matched. That understates concentrated-liquidity pools, the cautious direction.
  */
-export function trustedDepth(v: Venue): { usd: number; source: "reported" | "measured" | "estimated" } {
+export function countedDepth(v: Venue): { usd: number; source: "reported" | "measured" | "estimated" } {
   if (v.type !== "solana_pool") return { usd: v.sellDepthUsd, source: "reported" };
   if (v.check) return { usd: v.sellDepthUsd * (v.check.jupiterUsd / v.check.reportedUsd), source: "measured" };
   const reserve = v.pool?.reserveUsd ?? v.sellDepthUsd / DEX_DEPTH_SHARE_OF_RESERVE;

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadFixture } from "../../test/fixtures.ts";
-import { costToSell, knockOut, presetIds } from "./knockout.ts";
+import { knockOut, presetIds, saleRatio } from "./knockout.ts";
 import { buildVenueMap, totalDepth, venuesInView } from "./venues.ts";
 
 async function kamino() {
@@ -28,29 +28,25 @@ describe("knockOut", () => {
   });
 
   it("ignores venue IDs that are not in the current view", async () => {
-    const trusted = venuesInView(await kamino(), "trusted");
-    const ko = knockOut(trusted, ["btcc", "no-such-venue"]);
+    const counted = venuesInView(await kamino(), "counted");
+    const ko = knockOut(counted, ["btcc", "no-such-venue"]);
     expect(ko.removedIds).toEqual([]);
     expect(ko.survivingUsd).toBe(ko.totalUsd);
   });
 });
 
-describe("costToSell", () => {
-  it("estimates 2% × X / S when the sale fits, and a multiple when it does not", async () => {
-    const trusted = venuesInView(await kamino(), "trusted");
-    const ko = knockOut(trusted, presetIds(trusted, "largest"));
-    const S = ko.survivingUsd;
+describe("saleRatio", () => {
+  it("is the sale over the depth, a share up to 1 and a multiple above it", async () => {
+    const counted = venuesInView(await kamino(), "counted");
+    const S = knockOut(counted, presetIds(counted, "largest")).survivingUsd;
+    expect(saleRatio(10_000, S)).toBe(10_000 / S);
 
-    const small = costToSell(10_000, S);
-    expect(small).toEqual({ kind: "estimate", sizeUsd: 10_000, impactPct: (2 * 10_000) / S });
-
-    const solanaOnly = knockOut(trusted, presetIds(trusted, "exchanges")).survivingUsd;
+    const solanaOnly = knockOut(counted, presetIds(counted, "exchanges")).survivingUsd;
     expect(solanaOnly).toBeLessThan(100_000);
-    const big = costToSell(100_000, solanaOnly);
-    expect(big).toEqual({ kind: "exceeds", sizeUsd: 100_000, multiple: 100_000 / solanaOnly });
+    expect(saleRatio(100_000, solanaOnly)!).toBeGreaterThan(1);
   });
 
-  it("is unavailable when nothing survives", () => {
-    expect(costToSell(10_000, 0)).toEqual({ kind: "unavailable", sizeUsd: 10_000 });
+  it("is null when there is no depth", () => {
+    expect(saleRatio(10_000, 0)).toBeNull();
   });
 });

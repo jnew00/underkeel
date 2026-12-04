@@ -1,24 +1,36 @@
 import { dependence, type Dependence } from "./dependence.ts";
-import { costToSell, knockOut, type CostToSell } from "./knockout.ts";
-import { totalDepth, venuesInView, type DepthView, type Venue, type VenueMap } from "./venues.ts";
+import { knockOut } from "./knockout.ts";
+import { sum, totalDepth, venuesInView, type DepthView, type Venue, type VenueMap } from "./venues.ts";
 
-export const HEADLINE_SALE_USD = 100_000;
-
-/** The token page's one-line answer: what is lost if the largest venue goes away. */
+/** The token page's figures: counted and quoted depth, what separates them, and the largest venue. */
 export interface Headline {
   view: DepthView;
   venueCount: number;
+  /** Depth in the view. */
   totalUsd: number;
-  reportedUsd: number;
+  quotedUsd: number;
   dependence: Dependence | null;
-  /** Largest venue in the view; null when no venue reports depth. */
+  /** Largest venue in the view; null when no venue has depth. */
   top: Venue | null;
-  /** Depth left with `top` gone. */
+  /** Depth left in the view with `top` gone. */
   survivingUsd: number;
-  /** A HEADLINE_SALE_USD sale into the surviving depth. */
-  sale: CostToSell;
-  /** Reported depth that fails the trust test, with its deepest venue. Null when every venue passes. */
-  untrusted: { totalUsd: number; fractionOfReported: number; largest: Venue } | null;
+  /** Counted depth by kind. quotedUsd − idleUsd − poolCutUsd = countedUsd. */
+  parts: {
+    countedUsd: number;
+    poolsUsd: number;
+    measuredUsd: number;
+    estimatedUsd: number;
+    activeUsd: number;
+    activeCount: number;
+    idleUsd: number;
+    idleCount: number;
+    /** Quoted pool depth less counted pool depth; negative when Jupiter measured more. */
+    poolCutUsd: number;
+  };
+  /** Where trading happens: Solana pools' share of quoted and counted depth, and of 24h volume over all venues. */
+  pools: { quotedShare: number | null; countedShare: number | null; volumeShare: number | null };
+  /** Idle exchanges, deepest first. */
+  idle: Venue[];
 }
 
 export function headline(map: VenueMap, view: DepthView): Headline {
@@ -26,20 +38,39 @@ export function headline(map: VenueMap, view: DepthView): Headline {
   const dep = dependence(venues);
   const top = dep ? venues.find((v) => v.id === dep.topVenueId)! : null;
   const ko = knockOut(venues, top ? [top.id] : []);
-  const failing = map.venues.filter((v) => !v.trust.trusted); // deepest first
-  const failingUsd = totalDepth(failing);
+  const counted = venuesInView(map, "counted");
+  const countedPools = counted.filter((v) => v.type === "solana_pool");
+  const active = counted.filter((v) => v.type === "exchange");
+  const idle = map.venues.filter((v) => v.idle);
+  const quotedPools = map.venues.filter((v) => v.type === "solana_pool");
+  const quotedUsd = totalDepth(map.venues);
+  const countedUsd = totalDepth(counted);
+  const poolsUsd = totalDepth(countedPools);
+  const volume = sum(map.venues.map((v) => v.volumeUsd));
   return {
     view,
     venueCount: venues.length,
     totalUsd: ko.totalUsd,
-    reportedUsd: totalDepth(map.venues),
+    quotedUsd,
     dependence: dep,
     top,
     survivingUsd: ko.survivingUsd,
-    sale: costToSell(HEADLINE_SALE_USD, ko.survivingUsd),
-    untrusted:
-      failingUsd > 0
-        ? { totalUsd: failingUsd, fractionOfReported: failingUsd / totalDepth(map.venues), largest: failing[0] }
-        : null,
+    parts: {
+      countedUsd,
+      poolsUsd,
+      measuredUsd: totalDepth(countedPools.filter((v) => v.depthSource === "measured")),
+      estimatedUsd: totalDepth(countedPools.filter((v) => v.depthSource === "estimated")),
+      activeUsd: totalDepth(active),
+      activeCount: active.length,
+      idleUsd: totalDepth(idle),
+      idleCount: idle.length,
+      poolCutUsd: totalDepth(quotedPools) - poolsUsd,
+    },
+    pools: {
+      quotedShare: quotedUsd > 0 ? totalDepth(quotedPools) / quotedUsd : null,
+      countedShare: countedUsd > 0 ? poolsUsd / countedUsd : null,
+      volumeShare: volume > 0 ? sum(quotedPools.map((v) => v.volumeUsd)) / volume : null,
+    },
+    idle,
   };
 }

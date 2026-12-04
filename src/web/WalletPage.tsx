@@ -108,11 +108,11 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
     );
   }
 
-  const view: DepthView = search.get("view") === "reported" ? "reported" : "trusted";
+  const view: DepthView = search.get("view") === "quoted" ? "quoted" : "counted";
   const sort: WalletSort = search.get("sort") === "dependence" ? "dependence" : "exit";
   const href = (next: { view?: DepthView; sort?: WalletSort }) => {
     const q = new URLSearchParams();
-    if ((next.view ?? view) !== "trusted") q.set("view", next.view ?? view);
+    if ((next.view ?? view) !== "counted") q.set("view", next.view ?? view);
     if ((next.sort ?? sort) !== "exit") q.set("sort", next.sort ?? sort);
     const s = q.toString();
     return `/wallet/${address}${s ? `?${s}` : ""}`;
@@ -131,25 +131,26 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
           <p className="sub">{rows.length - assessed} more could not be assessed: no venue depth for them in this view.</p>
         )}
         <p className="note">
-          Position ÷ surviving depth: above 1 means selling the whole position would take more than everything left
-          within 2% of the price. Fetched {utc(res.fetchedAt)}.
+          Position ÷ depth left: the holding's value divided by the sell depth within 2% of the price that is left without
+          its largest venue. Above 1×, selling the whole position would take more than all of it. Fetched{" "}
+          {utc(res.fetchedAt)}.
         </p>
       </section>
 
       <div className="controls">
-        <span className="toggle" role="group" aria-label="Depth view">
-          <Link to={href({ view: "trusted" })} aria-current={view === "trusted" ? "true" : undefined}>
-            Trusted
+        <span className="toggle" role="group" aria-label="Depth shown">
+          <Link to={href({ view: "counted" })} aria-current={view === "counted" ? "true" : undefined}>
+            Counted
           </Link>
-          <Link to={href({ view: "reported" })} aria-current={view === "reported" ? "true" : undefined}>
-            Reported
+          <Link to={href({ view: "quoted" })} aria-current={view === "quoted" ? "true" : undefined}>
+            As quoted
           </Link>
         </span>
         <span className="sep" aria-hidden="true" />
         <span className="k">Rank by:</span>
         <span className="toggle" role="group" aria-label="Rank holdings by">
           <Link to={href({ sort: "exit" })} aria-current={sort === "exit" ? "true" : undefined}>
-            Position ÷ surviving depth
+            Position ÷ depth left
           </Link>
           <Link to={href({ sort: "dependence" })} aria-current={sort === "dependence" ? "true" : undefined}>
             Dependence on one venue
@@ -166,9 +167,9 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
                 <th className="num">Value</th>
                 <th>Top venue</th>
                 <th className="num">Its share</th>
-                <th className="num">Score</th>
-                <th className="num">Surviving depth</th>
-                <th className="num">Position ÷ surviving</th>
+                <th className="num">Sell depth</th>
+                <th className="num">Left without it</th>
+                <th className="num">Position ÷ left</th>
               </tr>
             </thead>
             <tbody>
@@ -217,7 +218,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
           </div>
         </details>
       )}
-      <p className="note">Holdings under $1 and SOL itself are not read. Static what-if: in practice some liquidity would move to the surviving venues.</p>
+      <p className="note">Holdings under $1 and SOL itself are not read. Static what-if: in practice some liquidity would move to the venues left.</p>
     </>
   );
 }
@@ -225,7 +226,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
 function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
   const { holding: hd, h } = r;
   const q = new URLSearchParams();
-  if (view === "reported") q.set("view", "reported");
+  if (view === "quoted") q.set("view", "quoted");
   if (h?.top) q.set("ko", h.top.id);
   const qs = q.toString();
   const token = (
@@ -250,7 +251,7 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
         {token}
         {value}
         <td colSpan={5} className="note wide-cell">
-          {h ? `no ${view} venue reports ±2% depth` : "venue data unavailable"}
+          {h ? `no ${view} sell depth within 2%` : "venue data unavailable"}
         </td>
       </tr>
     );
@@ -263,13 +264,13 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
       <td className="num" data-label="Its share">
         {pct(h.dependence.topShare, 0)}
       </td>
-      <td className="num" data-label="Score">
-        <span className={`label ${h.dependence.label}`}>{Math.round(h.dependence.score)}</span>
+      <td className="num dep" data-label="Sell depth">
+        {usdShort(h.totalUsd)}
       </td>
-      <td className="num dep" data-label="Surviving">
+      <td className="num dep" data-label="Left without it">
         {usdShort(h.survivingUsd)}
       </td>
-      <td className="num ratio end" data-label="Position ÷ surviving">
+      <td className="num ratio end" data-label="Position ÷ left">
         {r.flagged && <Hazard label="Larger than the depth left" />}{" "}
         {r.exitRatio === Infinity ? "nothing left" : r.exitRatio !== null ? `${ratio(r.exitRatio)}×` : "–"}
       </td>
@@ -279,7 +280,7 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
 
 function summary(ranked: number, assessed: number, flagged: number, view: DepthView) {
   if (ranked === 0) return "No holding worth $1 or more in this wallet has a CoinGecko coin page.";
-  if (assessed === 0) return `None of the ${ranked} ranked holdings has ${view} ±2% depth to assess.`;
+  if (assessed === 0) return `None of the ${ranked} ranked holdings has ${view} sell depth to assess.`;
   if (flagged === 0) return `All ${assessed} assessed holdings are smaller than the ${view} sell depth left if their top venue went away.`;
   return `${flagged} of ${assessed} assessed holdings are larger than the ${view} sell depth left if their top venue went away.`;
 }

@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 import { COIN_ID, type TokenReport } from "../lib/api.ts";
-import { pct, usd, utc } from "../lib/format.ts";
+import { pct, times, usd, utc } from "../lib/format.ts";
 import { TARGET_SHORTFALL } from "../lib/method/crosscheck.ts";
 import { headline } from "../lib/method/headline.ts";
-import { costToSell } from "../lib/method/knockout.ts";
+import { saleRatio } from "../lib/method/knockout.ts";
 import { CP_DEPTH_SHARE_OF_RESERVE, DEX_DEPTH_SHARE_OF_RESERVE } from "../lib/method/pools.ts";
-import { MAX_DEPTH_TO_VOLUME } from "../lib/method/trust.ts";
+import { MAX_DAYS_OF_TRADING } from "../lib/method/turnover.ts";
 import { venuesInView, type Venue, type VenueMap } from "../lib/method/venues.ts";
 import { Attribution } from "./Attribution.tsx";
 import { Link } from "./router.tsx";
@@ -15,52 +15,90 @@ const EXAMPLES = ["kamino", "pyth-network", "raydium", "dogwifcoin", "binance-st
 const CP = `${(CP_DEPTH_SHARE_OF_RESERVE * 100).toFixed(2)}%`;
 const DEX = `${DEX_DEPTH_SHARE_OF_RESERVE * 100}%`;
 
+/** R16: the site's terms, in the words the pages use. */
+const GLOSSARY: [string, string][] = [
+  ["Sell depth, or depth", "The dollars of a token you can sell before the price falls 2%."],
+  ["Venue", "An exchange, or one Solana pool."],
+  ["Solana pool", "Funds locked in a program on Solana that anyone can trade against."],
+  ["Quoted", "Depth as CoinGecko lists it."],
+  ["Counted", "Depth after our checks: what a holder can count on."],
+  ["Measured", "A pool's depth found by asking Jupiter for sale quotes through that pool alone."],
+  ["Estimated", "A pool's depth worked out from the funds in it, when no Jupiter quote is recent."],
+  ["Active exchange", "One that trades at least its listed depth in a day. Its depth is counted."],
+  ["Idle exchange", "One whose listed depth is more than a day of its own trading. Its depth is not counted."],
+  ["Days of trading", "An exchange's listed depth ÷ its last 24 hours of trading."],
+  ["Dependence", "The largest venue's share of counted depth, as a score from 0 to 100."],
+  ["Knock out, stress test", "Remove a venue to see what is left without it."],
+  ["Land and water", "In the charts, blue is depth you can sell into; buff is depth removed by the stress test."],
+  ["Position check", "A sale compared with counted depth, with Solana pools alone, and with what is left without the largest venue."],
+  ["Thinnest hour", "The lowest counted depth in any hour of the depth history."],
+];
+
 export function MethodPage({ search }: { search: URLSearchParams }) {
   const asked = search.get("token") ?? "";
   const id = COIN_ID.test(asked) ? asked : EXAMPLES[0];
   return (
     <div className="sheet solo">
-      <h1 className="cartouche">Method</h1>
+      <h1 className="cartouche">Help and method</h1>
       <div className="method-grid">
         <div className="method-text">
           <p>
-            Last Venue Standing shows how much of a Solana token&apos;s ±2% sell depth survives if its biggest venue, an
-            exchange or a Solana pool, goes away. Every figure comes from CoinGecko&apos;s API, except the pool cross-check,
-            which uses Jupiter quotes.
+            Last Venue Standing shows how much of a Solana token you can actually sell before the price falls 2%, where that
+            depth sits, and what is left if one venue goes away. Every figure comes from CoinGecko&apos;s API, except the pool
+            check, which uses Jupiter quotes.
           </p>
+
+          <h2 id="glossary">Words used on this site</h2>
+          <dl className="glossary">
+            {GLOSSARY.map(([term, meaning]) => (
+              <div key={term}>
+                <dt>{term}</dt>
+                <dd>{meaning}</dd>
+              </div>
+            ))}
+          </dl>
 
           <h2>1. Sell depth per venue</h2>
           <p>
             CoinGecko&apos;s coin tickers endpoint gives, for each market where the token trades, the US dollars it takes to
             push the price down 2% (<code>cost_to_move_down_usd</code>, or <code>cost_to_move_up_usd</code> when the token is
-            the quote asset of the pair). Every page of tickers is read. Tickers marked stale or anomalous, tickers on other
-            chains&apos; DEXs and tickers with no depth figure are left out of every total and listed under &quot;Excluded
-            tickers&quot; on the token page.
+            the quote asset of the pair). Every page of markets is read. Markets marked stale or anomalous, markets on other
+            chains&apos; DEXs and markets with no depth figure are left out of every total and listed under &quot;Markets left
+            out&quot; on the token page.
           </p>
           <p>
-            An exchange&apos;s depth is the sum over its tickers for the token. Each Solana DEX ticker is a pool and is listed
-            on its own. Tickers carry no pool address, so each is matched to an onchain pool by its two tokens and by reserve;
-            a pool that cannot be matched is marked &quot;pool not identified&quot;.
+            An exchange&apos;s depth is the sum over its markets for the token. Each Solana DEX market is a pool and is listed
+            on its own. CoinGecko gives no pool address for these markets, so each is matched to an onchain pool by its two
+            tokens and by the funds in it; a pool that cannot be matched is marked &quot;pool not identified&quot;.
           </p>
 
-          <h2>2. Reported and trusted depth</h2>
-          <p>Every total is shown twice. Reported depth counts every venue at CoinGecko&apos;s figures. Trusted depth, the default:</p>
+          <h2>2. Quoted and counted depth</h2>
+          <p>
+            Quoted depth is every venue at CoinGecko&apos;s figure. Counted depth, the default, is what a holder can count on:
+          </p>
           <ul>
             <li>
-              leaves out a venue whose reported depth is more than {MAX_DEPTH_TO_VOLUME}× its 24-hour volume, or which has no
-              volume: an order book bigger than a whole day of trading is not likely to be filled. CoinGecko returns no trust
-              score for these tickers, so volume is the only test.
+              Solana pools at the depth we measured through Jupiter, or estimated from the funds in the pool (next section).
             </li>
-            <li>counts Solana pools at a depth that can actually be sold into (next section).</li>
+            <li>
+              Exchanges as CoinGecko lists them, when the exchange is active: it traded at least its listed depth in the last
+              24 hours. An exchange whose listed depth is more than {MAX_DAYS_OF_TRADING} day of its own trading, or that had
+              no trading, is idle and left out. Its &quot;days of trading&quot; (listed depth ÷ 24h volume) is shown beside
+              it. CoinGecko returns no trust score for these markets, so trading is the only test.
+            </li>
           </ul>
+          <p>
+            The token page lists quoted depth, then takes off idle exchanges and the pool recheck to reach counted depth, so
+            every dollar between the two is accounted for.
+          </p>
 
           <h2>3. Solana pool depth</h2>
           <p>
-            CoinGecko reports every Solana pool&apos;s ±2% depth as {DEX} of the pool&apos;s reserve, whatever the pool type.
-            In a constant-product pool, selling <var>d</var> into a token reserve <var>x</var> moves the price by (
-            <var>x</var> ÷ (<var>x</var> + <var>d</var>))². A 2% fall takes <var>d</var> = <var>x</var> × (1 ÷ √0.98 − 1),
-            about 1.02% of <var>x</var>, and <var>x</var> is half the reserve: so the depth is {CP} of reserve, about a
-            quarter of CoinGecko&apos;s figure.
+            CoinGecko lists every Solana pool&apos;s depth as {DEX} of the funds in the pool, whatever the pool type. In a
+            constant-product pool, selling <var>d</var> into a token balance <var>x</var> moves the price by (<var>x</var> ÷
+            (<var>x</var> + <var>d</var>))². A 2% fall takes <var>d</var> = <var>x</var> × (1 ÷ √0.98 − 1), about 1.02% of{" "}
+            <var>x</var>, and <var>x</var> is half the funds: so the depth is {CP} of the funds, about a quarter of
+            CoinGecko&apos;s figure.
           </p>
           <p>
             Each hour the three largest pools of four seed tokens are quoted on Jupiter, routed through that one pool only, so
@@ -69,64 +107,66 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
             constant-product pool 2%. The search stops within 5% of that target or gives up after seven quotes.
           </p>
           <p>
-            In the trusted view, a pool checked in the last 48 hours counts CoinGecko&apos;s current figure times the
-            Jupiter ÷ CoinGecko ratio at the check (&quot;measured&quot;). Any other pool counts {CP} of its reserve
-            (&quot;estimated&quot;). The estimate understates concentrated-liquidity pools (Orca Whirlpool, Raydium CLMM,
-            Meteora DLMM), which can hold several times that near the price. The token page lists CoinGecko&apos;s figure,
-            Jupiter&apos;s and the estimate for every checked pool, and marks pools where CoinGecko and Jupiter are more than
-            25% apart.
+            A pool checked in the last 48 hours counts CoinGecko&apos;s current figure times the Jupiter ÷ CoinGecko ratio at
+            the check (&quot;measured&quot;). Any other pool counts {CP} of its funds (&quot;estimated&quot;). The estimate
+            understates concentrated-liquidity pools (Orca Whirlpool, Raydium CLMM, Meteora DLMM), which can hold several
+            times that near the price. The token page lists CoinGecko&apos;s figure, Jupiter&apos;s and the estimate for every
+            checked pool, and marks pools where CoinGecko and Jupiter are more than 25% apart.
           </p>
 
-          <h2>4. Knock-out and dependence score</h2>
+          <h2>4. Dependence and the stress test</h2>
           <p>
             Total depth <var>T</var> is the sum over venues; a venue&apos;s share is its depth ÷ <var>T</var>. Knocking out
-            venues leaves surviving depth <var>S</var> = <var>T</var> − their depth, and loses 1 − <var>S</var> ÷{" "}
-            <var>T</var> of it.
+            venues leaves <var>S</var> = <var>T</var> − their depth, and loses 1 − <var>S</var> ÷ <var>T</var> of it.
           </p>
           <p>
-            The dependence score is 100 × the largest venue&apos;s share: under 35 is spread, 35 to 65 concentrated, over 65
-            single-venue. The sum of squared shares is shown beside it as a concentration index: 1 for a single venue, 1 ÷{" "}
+            Dependence is 100 × the largest venue&apos;s share of counted depth: under 35 is spread, 35 to 65 concentrated,
+            over 65 single-venue. The sum of squared shares is a second measure of concentration: 1 for a single venue, 1 ÷{" "}
             <var>n</var> for <var>n</var> equal venues.
           </p>
 
-          <h2>5. Cost to sell</h2>
+          <h2>5. Position check</h2>
           <p>
-            <var>S</var> is what it takes to push the price down 2%. A sale <var>X</var> no larger than <var>S</var> is shown
-            as an approximate impact of 2% × <var>X</var> ÷ <var>S</var>. A larger sale is shown only as &quot;exceeds the 2%
-            depth by <var>X</var> ÷ <var>S</var> times&quot;, with no price: beyond 2% the order books are not known.
+            A sale <var>X</var> is divided by three depths: all counted depth, Solana pools alone, and <var>S</var>, what is
+            left without the knocked-out venues (or the largest, when none is knocked out). Up to 1, it is the share of that
+            depth the sale would use. Above 1, the sale is larger than the depth and we give no price: beyond 2% the order
+            books are not known.
           </p>
 
           <h2>6. Wallet ranking</h2>
           <p>
-            Each holding&apos;s value is divided by the depth left after losing its top venue. Above 1, the position is bigger
-            than what could be sold within 2% of the price if that venue went away, and the row is flagged.
+            Each holding&apos;s value is divided by the depth left after losing its largest venue. Above 1×, the position is
+            bigger than what could be sold within 2% of the price if that venue went away, and the row is flagged.
           </p>
 
           <h2>What the numbers do not capture</h2>
           <ul>
-            <li>±2% depth is the depth displayed at the time, not guaranteed execution: orders can be pulled.</li>
+            <li>Depth within 2% is the depth displayed at the time, not guaranteed execution: orders can be pulled.</li>
             <li>
-              The knock-out is a static what-if. If a venue went away, some liquidity would move to the others and some
+              The stress test is a static what-if. If a venue went away, some liquidity would move to the others and some
               arbitrage links would break.
             </li>
-            <li>Exchange depth is self-reported through each exchange&apos;s API, and checked only against its own volume.</li>
+            <li>
+              Exchange depth is the exchange&apos;s own figure through its API. Being active shows the book is not much
+              larger than the exchange&apos;s trading; it does not prove the orders are real.
+            </li>
             <li>
               Pool estimates understate concentrated-liquidity pools, and Jupiter checks cover only the three largest pools of
               the 20 seed tokens.
             </li>
-            <li>CoinGecko refreshes tickers about every 60 seconds, and this site keeps an answer for 60 seconds.</li>
+            <li>CoinGecko refreshes markets about every 60 seconds, and this site keeps an answer for 60 seconds.</li>
           </ul>
 
           <h2>Data</h2>
           <ul>
             <li>
               CoinGecko: <code>/coins/{"{id}"}/tickers?depth=true</code> for venue depth,{" "}
-              <code>/onchain/networks/solana/tokens/{"{mint}"}/pools</code> for pools and reserves,{" "}
+              <code>/onchain/networks/solana/tokens/{"{mint}"}/pools</code> for pools and their funds,{" "}
               <code>/onchain/wallets/{"{address}"}/balances</code> for holdings, and <code>/search</code>,{" "}
               <code>/coins/list</code> and <code>/onchain/networks/solana/tokens/{"{mint}"}/info</code> to find a token.
             </li>
             <li>
-              Jupiter: <code>/swap/v1/quote</code>, direct routes on the pool&apos;s DEX only, for the pool cross-check.
+              Jupiter: <code>/swap/v1/quote</code>, direct routes on the pool&apos;s DEX only, for the pool check.
             </li>
           </ul>
         </div>
@@ -167,26 +207,53 @@ function WorkedExample({ id }: { id: string }) {
 }
 
 function Steps({ map, fetchedAt }: { map: VenueMap; fetchedAt: string }) {
-  const h = headline(map, "trusted");
-  const reported = headline(map, "reported");
-  const venues = venuesInView(map, "trusted");
-  if (!h.top || !h.dependence) return <p>{map.name} has no trusted ±2% depth to work through.</p>;
+  const h = headline(map, "counted");
+  const venues = venuesInView(map, "counted");
+  if (!h.top || !h.dependence) return <p>No venue for {map.name} passes our checks, so there is no counted depth to work through.</p>;
   const top = h.top;
+  const p = h.parts;
   const pool = venues.find((v) => v.type === "solana_pool");
+  const idle = h.idle[0];
   return (
     <div className="worked">
       <p>
-        {map.name}, trusted view, from CoinGecko data read {map.dataAsOf ? utc(map.dataAsOf) : "at an unknown time"}{" "}
-        (fetched {utc(fetchedAt)}).
+        {map.name}, from CoinGecko data read {map.dataAsOf ? utc(map.dataAsOf) : "at an unknown time"} (fetched{" "}
+        {utc(fetchedAt)}).
       </p>
       <ol>
         <li>
-          {venues.length} of {map.venues.length} venues pass the trust test. Their depth adds up to <var>T</var> ={" "}
-          {usd(h.totalUsd)}.
+          CoinGecko lists {usd(h.quotedUsd)} across {map.venues.length} venues.
+          {p.idleCount > 0 && (
+            <>
+              {" "}
+              {p.idleCount} idle {p.idleCount === 1 ? "exchange" : "exchanges"} with {usd(p.idleUsd)} {p.idleCount === 1 ? "is" : "are"} left
+              out
+              {idle?.depthToVolume != null && (
+                <>
+                  {" "}
+                  (the largest, {idle.name}, lists {usd(idle.sellDepthUsd)} against {usd(idle.volumeUsd)} of 24h trading:{" "}
+                  {daysOf(idle.depthToVolume)})
+                </>
+              )}
+              .
+            </>
+          )}
+        </li>
+        {pool && <li>{poolStep(pool)}</li>}
+        <li>
+          Counted depth <var>T</var> = {usd(h.quotedUsd)}
+          {p.idleCount > 0 && <> − {usd(p.idleUsd)}</>}
+          {Math.round(p.poolCutUsd) !== 0 && (
+            <>
+              {" "}
+              {p.poolCutUsd > 0 ? "−" : "+"} {usd(Math.abs(p.poolCutUsd))} (pools rechecked)
+            </>
+          )}{" "}
+          = {usd(h.totalUsd)}.
         </li>
         <li>
-          The largest is {top.name} with {usd(top.sellDepthUsd)}. Score = 100 × {usd(top.sellDepthUsd)} ÷ {usd(h.totalUsd)}{" "}
-          = <strong>{h.dependence.score.toFixed(1)}</strong>, {h.dependence.label}. Sum of squared shares{" "}
+          The largest is {top.name} with {usd(top.sellDepthUsd)}. Dependence = 100 × {usd(top.sellDepthUsd)} ÷{" "}
+          {usd(h.totalUsd)} = <strong>{h.dependence.score.toFixed(1)}</strong>, {h.dependence.label}. Sum of squared shares{" "}
           {h.dependence.hhi.toFixed(3)}.
         </li>
         <li>
@@ -196,11 +263,8 @@ function Steps({ map, fetchedAt }: { map: VenueMap; fetchedAt: string }) {
         {[10_000, 100_000].map((x) => (
           <li key={x}>{saleStep(x, h.survivingUsd)}</li>
         ))}
-        {pool && <li>{poolStep(pool)}</li>}
       </ol>
       <p>
-        The reported view repeats these steps on all {reported.venueCount} venues at CoinGecko&apos;s figures: score{" "}
-        {reported.dependence ? reported.dependence.score.toFixed(1) : "none"}.{" "}
         <Link to={`/token/${map.coinId}?ko=${encodeURIComponent(top.id)}`}>Same figures on the token page</Link>.
       </p>
       <Attribution />
@@ -208,21 +272,23 @@ function Steps({ map, fetchedAt }: { map: VenueMap; fetchedAt: string }) {
   );
 }
 
+const daysOf = (r: number) => `${times(r).slice(0, -1)} ${r === 1 ? "day" : "days"} of trading`;
+
 function saleStep(x: number, s: number) {
-  const c = costToSell(x, s);
-  if (c.kind === "estimate") return `Selling ${usd(x)}: 2% × ${usd(x)} ÷ ${usd(s)} = about ${c.impactPct.toFixed(2)}% price impact.`;
-  if (c.kind === "exceeds") return `Selling ${usd(x)}: ${usd(x)} ÷ ${usd(s)} = ${c.multiple.toFixed(1)}, so the sale exceeds the 2% depth ${c.multiple.toFixed(1)} times; no price estimate.`;
-  return `Selling ${usd(x)}: no depth left.`;
+  const r = saleRatio(x, s);
+  if (r === null) return `Selling ${usd(x)}: no depth left.`;
+  if (r <= 1) return `Selling ${usd(x)}: ${usd(x)} ÷ ${usd(s)} = ${r.toFixed(3)}, so the sale uses ${pct(r)} of the depth left.`;
+  return `Selling ${usd(x)}: ${usd(x)} ÷ ${usd(s)} = ${times(r)} the depth left; no price.`;
 }
 
 function poolStep(v: Venue) {
-  const reported = usd(v.reportedDepthUsd ?? v.sellDepthUsd);
+  const quoted = usd(v.quotedDepthUsd ?? v.sellDepthUsd);
   if (v.depthSource === "measured" && v.check) {
     const ratio = v.check.jupiterUsd / v.check.reportedUsd;
-    return `Largest trusted pool, ${v.name}: CoinGecko ${reported}. Jupiter measured ${usd(v.check.jupiterUsd)} against CoinGecko's ${usd(v.check.reportedUsd)} at ${utc(v.check.checkedAt)}, a ratio of ${ratio.toFixed(3)}, so it counts ${reported} × ${ratio.toFixed(3)} = ${usd(v.sellDepthUsd)}.`;
+    return `Largest pool, ${v.name}: CoinGecko lists ${quoted}. Jupiter measured ${usd(v.check.jupiterUsd)} against CoinGecko's ${usd(v.check.reportedUsd)} at ${utc(v.check.checkedAt)}, a ratio of ${ratio.toFixed(3)}, so it counts ${quoted} × ${ratio.toFixed(3)} = ${usd(v.sellDepthUsd)}.`;
   }
-  const reserve = v.pool?.reserveUsd;
-  return reserve != null
-    ? `Largest trusted pool, ${v.name}: CoinGecko ${reported}, ${DEX} of its ${usd(reserve)} reserve. Not checked on Jupiter, so it counts ${CP} × ${usd(reserve)} = ${usd(v.sellDepthUsd)}.`
-    : `Largest trusted pool, ${v.name}: CoinGecko ${reported}; no pool matched, so it counts ${reported} × ${CP} ÷ ${DEX} = ${usd(v.sellDepthUsd)}.`;
+  const funds = v.pool?.reserveUsd;
+  return funds != null
+    ? `Largest pool, ${v.name}: CoinGecko lists ${quoted}, ${DEX} of the ${usd(funds)} in the pool. Not measured on Jupiter, so it counts ${CP} × ${usd(funds)} = ${usd(v.sellDepthUsd)}.`
+    : `Largest pool, ${v.name}: CoinGecko lists ${quoted}; no pool matched, so it counts ${quoted} × ${CP} ÷ ${DEX} = ${usd(v.sellDepthUsd)}.`;
 }

@@ -3,21 +3,21 @@
 import { describe, expect, it } from "vitest";
 import { loadFixture } from "../../test/fixtures.ts";
 import { headline } from "./headline.ts";
-import { costToSell } from "./knockout.ts";
+import { saleRatio } from "./knockout.ts";
 import { buildVenueMap, type DepthView } from "./venues.ts";
 
 type Sale = number | "no depth left";
 const HAND: [coin: string, view: DepthView, venues: number, total: number, top: string, score: number, hhi: number, surviving: number, sale10k: Sale, sale100k: Sale][] = [
-  ["kamino", "reported", 37, 2_848_786.14, "btcc", 56.7527, 0.3355, 1_232_022.15, 0.0162, 0.1623],
-  ["kamino", "trusted", 28, 586_373.32, "binance", 30.7444, 0.1573, 406_096.55, 0.0492, 0.4925],
-  ["pyth-network", "reported", 91, 5_771_913.19, "hotcoin_global", 32.1242, 0.2073, 3_917_731.64, 0.0051, 0.051],
-  ["pyth-network", "trusted", 76, 3_476_060.91, "hotcoin_global", 53.3415, 0.2964, 1_621_879.36, 0.0123, 0.1233],
-  ["raydium", "reported", 98, 5_308_071.41, "btcc", 44.1324, 0.2079, 2_965_494.52, 0.0067, 0.0674],
-  ["raydium", "trusted", 84, 1_705_882.71, "hotcoin_global", 10.3735, 0.0521, 1_528_923.14, 0.0131, 0.1308],
-  ["dogwifcoin", "reported", 88, 5_277_835.92, "btcc", 26.0413, 0.1092, 3_903_418.13, 0.0051, 0.0512],
-  ["dogwifcoin", "trusted", 69, 4_429_250.36, "btcc", 31.0305, 0.1498, 3_054_832.57, 0.0065, 0.0655],
-  ["binance-staked-sol", "reported", 1, 847_006.73, "binance", 100, 1, 0, "no depth left", "no depth left"],
-  ["binance-staked-sol", "trusted", 1, 847_006.73, "binance", 100, 1, 0, "no depth left", "no depth left"],
+  ["kamino", "quoted", 37, 2_848_786.14, "btcc", 56.7527, 0.3355, 1_232_022.15, 0.008117, 0.081167],
+  ["kamino", "counted", 28, 586_373.32, "binance", 30.7444, 0.1573, 406_096.55, 0.024625, 0.246247],
+  ["pyth-network", "quoted", 91, 5_771_913.19, "hotcoin_global", 32.1242, 0.2073, 3_917_731.64, 0.002552, 0.025525],
+  ["pyth-network", "counted", 80, 3_476_162.96, "hotcoin_global", 53.3399, 0.2964, 1_621_981.41, 0.006165, 0.061653],
+  ["raydium", "quoted", 98, 5_308_071.41, "btcc", 44.1324, 0.2079, 2_965_494.52, 0.003372, 0.033721],
+  ["raydium", "counted", 87, 1_705_940.03, "hotcoin_global", 10.3731, 0.0521, 1_528_980.46, 0.00654, 0.065403],
+  ["dogwifcoin", "quoted", 88, 5_277_835.92, "btcc", 26.0413, 0.1092, 3_903_418.13, 0.002562, 0.025619],
+  ["dogwifcoin", "counted", 73, 4_429_351.19, "btcc", 31.0298, 0.1498, 3_054_933.39, 0.003273, 0.032734],
+  ["binance-staked-sol", "quoted", 1, 847_006.73, "binance", 100, 1, 0, "no depth left", "no depth left"],
+  ["binance-staked-sol", "counted", 1, 847_006.73, "binance", 100, 1, 0, "no depth left", "no depth left"],
 ];
 
 describe("hand check (scripts/hand-check.py)", () => {
@@ -31,9 +31,9 @@ describe("hand check (scripts/hand-check.py)", () => {
     expect(h.dependence!.hhi).toBeCloseTo(hhi, 4);
     expect(h.survivingUsd).toBeCloseTo(surviving, 2);
     for (const [size, want] of [[10_000, sale10k], [100_000, sale100k]] as const) {
-      const c = costToSell(size, h.survivingUsd);
-      if (want === "no depth left") expect(c.kind).toBe("unavailable");
-      else expect(c.kind === "estimate" && c.impactPct).toBeCloseTo(want, 4);
+      const r = saleRatio(size, h.survivingUsd);
+      if (want === "no depth left") expect(r).toBeNull();
+      else expect(r).toBeCloseTo(want, 6);
     }
   });
 });

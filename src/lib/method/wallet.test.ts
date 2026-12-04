@@ -34,9 +34,9 @@ describe("rankHoldings", () => {
     expect(holdings.length).toBeGreaterThanOrEqual(8);
   });
 
-  it("divides position value by the trusted depth left after losing the top venue", () => {
-    for (const r of rankHoldings(holdings, "trusted", "exit")) {
-      const h = headline(r.holding.map!, "trusted");
+  it("divides position value by the counted depth left after losing the top venue", () => {
+    for (const r of rankHoldings(holdings, "counted", "exit")) {
+      const h = headline(r.holding.map!, "counted");
       const expected = h.survivingUsd > 0 ? r.holding.valueUsd! / h.survivingUsd : Infinity;
       expect(r.exitRatio).toBeCloseTo(expected, 9);
       expect(r.flagged).toBe(expected > 1);
@@ -44,14 +44,14 @@ describe("rankHoldings", () => {
   });
 
   it("puts the worst exit first and flags positions larger than surviving depth", () => {
-    const rows = rankHoldings(holdings, "trusted", "exit");
+    const rows = rankHoldings(holdings, "counted", "exit");
     const ratios = rows.map((r) => r.exitRatio!);
     expect(ratios).toEqual([...ratios].sort((a, b) => b - a));
     expect(rows.some((r) => r.flagged)).toBe(true);
   });
 
   it("treats a single-venue token as having nothing left", () => {
-    const bnsol = rankHoldings(holdings, "reported", "exit").find((r) => r.holding.coinId === "binance-staked-sol")!;
+    const bnsol = rankHoldings(holdings, "quoted", "exit").find((r) => r.holding.coinId === "binance-staked-sol")!;
     expect(bnsol.h!.venueCount).toBe(1);
     expect(bnsol.exitRatio).toBe(Infinity);
     expect(bnsol.flagged).toBe(true);
@@ -59,7 +59,7 @@ describe("rankHoldings", () => {
 
   it("sorts by dependence score when asked, unknowns last", () => {
     const withMissing = [...holdings, { ...holdings[0], coinId: "unread", map: null }];
-    const rows = rankHoldings(withMissing, "trusted", "dependence");
+    const rows = rankHoldings(withMissing, "counted", "dependence");
     expect(rows.at(-1)!.holding.coinId).toBe("unread");
     expect(rows.at(-1)!.exitRatio).toBeNull();
     const scores = rows.slice(0, -1).map((r) => r.h!.dependence!.score);

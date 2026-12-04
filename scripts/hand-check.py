@@ -1,10 +1,11 @@
 # Hand check of the method (R3, R4) on the recorded ticker fixtures, written apart from
 # the TypeScript so the two can be compared. Prints, for each token and both views, the
 # total, largest venue, dependence score, sum of squared shares, the knock-out of the
-# largest venue and the cost to sell $10k and $100k into what is left.
+# largest venue and the sale of $10k and $100k as a multiple of what is left.
 #   python3 scripts/hand-check.py [coin-id ...]
-# Pools are unmatched here (no pools file is read), so the trusted view counts each at
-# its reported depth x 0.51% / 2%, the constant-product estimate.
+# Counted depth keeps every pool and the active exchanges (24h volume at least their depth).
+# Pools are unmatched here (no pools file is read), so it counts each at its quoted depth
+# x 0.51% / 2%, the constant-product estimate.
 import glob, json, math, re, sys
 
 BASE58_UPPER = re.compile(r"^[1-9A-Z]{39,44}$")
@@ -44,8 +45,8 @@ def venues(coin):
 
 def report(coin, view):
     vs = venues(coin)
-    if view == "trusted":
-        vs = [(k, name, d * POOL_SCALE if k == "pool" else d, v) for k, name, d, v in vs if v > 0 and d <= v]
+    if view == "counted":
+        vs = [(k, name, d * POOL_SCALE if k == "pool" else d, v) for k, name, d, v in vs if k == "pool" or (v > 0 and d <= v)]
     total = sum(d for _, _, d, _ in vs)
     kind, top, top_depth, _ = max(vs, key=lambda x: x[2])
     share = top_depth / total
@@ -56,7 +57,7 @@ def report(coin, view):
     def sale(x):
         if surviving <= 0:
             return "no depth left"
-        return f"{2 * x / surviving:.4f}% impact" if x <= surviving else f"exceeds by {x / surviving:.2f}x"
+        return f"{x / surviving:.6f}x"
 
     print(f"{coin} {view}: {len(vs)} venues, total {total:,.2f}")
     print(f"  largest {top} ({kind}) {top_depth:,.2f}; score 100 x {top_depth:,.2f} / {total:,.2f} = {100 * share:.4f} ({label}); sum of squares {hhi:.4f}")
@@ -64,5 +65,5 @@ def report(coin, view):
 
 
 for coin in sys.argv[1:] or ["kamino", "raydium", "pyth-network", "dogwifcoin", "jito-governance-token"]:
-    for view in ("reported", "trusted"):
+    for view in ("quoted", "counted"):
         report(coin, view)

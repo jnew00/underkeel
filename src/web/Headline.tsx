@@ -1,86 +1,80 @@
 import type { ReactNode } from "react";
 import { pct, usdShort } from "../lib/format.ts";
-import { HEADLINE_SALE_USD, type Headline } from "../lib/method/headline.ts";
+import type { Headline } from "../lib/method/headline.ts";
 import type { Venue } from "../lib/method/venues.ts";
-import { Hazard } from "./Hazard.tsx";
 
 const BAND = { spread: "under 35", concentrated: "35 to 65", "single-venue": "over 65" } as const;
+const d = (n: number) => <span className="d">{usdShort(n)}</span>;
 
+/** The token page's answer, always on counted depth: what can be sold, what CoinGecko lists, and the venue it depends on. */
 export function HeadlineAnswer({ name, h }: { name: string; h: Headline }) {
-  const scope = h.view;
+  const p = h.parts;
+  if (!h.top || !h.dependence) {
+    return (
+      <section className="headline">
+        <p className="lead">No venue for {name} passes our checks.</p>
+        <p className="sub">
+          {h.quotedUsd > 0 ? <>CoinGecko lists {d(h.quotedUsd)} of sell depth within 2% of the price, all of it on idle exchanges.</> : "CoinGecko lists no sell depth within 2% of the price."}
+        </p>
+      </section>
+    );
+  }
   return (
     <section className="headline">
-      {h.top && h.dependence ? (
-        <>
-          {h.venueCount === 1 ? (
-            <>
-              <p className="lead">
-                All of {name}&apos;s {scope} sell depth is on {venueLabel(h.top)}.
-              </p>
-              <p className="sub">If it went away, there would be nothing left to sell into within 2% of the price.</p>
-            </>
-          ) : (
-            <>
-              <p className="lead">
-                If {venueLabel(h.top)} went away, {name} would lose {pct(h.dependence.topShare, 0)} of its {scope} sell
-                depth.
-              </p>
-              <p className="sub">
-                <span className="d">{usdShort(h.survivingUsd)}</span> of <span className="d">{usdShort(h.totalUsd)}</span>{" "}
-                would be left. {saleSentence(h)}
-              </p>
-            </>
-          )}
-          <p className="score">
-            Dependence score <strong>{Math.round(h.dependence.score)}</strong> of 100{" "}
-            <span className={`label ${h.dependence.label}`}>{h.dependence.label}</span> ({BAND[h.dependence.label]}) · sum
-            of squared shares {h.dependence.hhi.toFixed(3)}
-          </p>
-        </>
-      ) : (
-        <p className="lead">
-          No {scope} venue reports a ±2% sell depth for {name}.
+      <p className="lead">
+        About {d(p.countedUsd)} of {name} can be sold before the price falls 2%.
+      </p>
+      <p className="sub">
+        CoinGecko lists {d(h.quotedUsd)}. We count {parts(h)}
+        {p.idleCount > 0 && (
+          <>
+            ; {d(p.idleUsd)} on {p.idleCount} idle {p.idleCount === 1 ? "exchange is" : "exchanges is"} not counted
+          </>
+        )}
+        .
+      </p>
+      <p className="score">
+        {h.venueCount === 1 ? (
+          <>
+            All of it is on {venueLabel(h.top)}. Without it, nothing is left.
+          </>
+        ) : (
+          <>
+            {venueLabel(h.top, true)} holds {pct(h.dependence.topShare, 0)} of it. Without it, {d(h.survivingUsd)} is left.
+          </>
+        )}{" "}
+        Dependence <strong>{Math.round(h.dependence.score)}</strong> of 100{" "}
+        <span className={`label ${h.dependence.label}`}>{h.dependence.label}</span> ({BAND[h.dependence.label]})
+      </p>
+      {h.pools.volumeShare !== null && h.pools.quotedShare !== null && h.pools.quotedShare > 0 && (
+        <p className="where">
+          Solana pools hold {pct(h.pools.quotedShare, h.pools.quotedShare < 0.1 ? 1 : 0)} of the depth CoinGecko lists and carry{" "}
+          {pct(h.pools.volumeShare, 0)} of the last 24 hours of trading.
         </p>
       )}
     </section>
   );
 }
 
-/** Reported depth that fails the trust test, as a hazard note beside the totals. */
-export function UntrustedFlag({ h }: { h: Headline }) {
-  const u = h.untrusted;
-  if (!u) return null;
-  return (
-    <section className="hazard-box">
-      <h2>
-        <Hazard /> Left out of trusted depth
-      </h2>
-      <p>
-        {pct(u.fractionOfReported, 0)} of the <span className="d">{usdShort(h.reportedUsd)}</span> CoinGecko reports is on
-        venues whose order books are bigger than a whole day of their trading.{" "}
-        {u.largest.sellDepthUsd > u.totalUsd / 2 ? "Most of that is on" : "The largest part is on"} {venueLabel(u.largest)}:{" "}
-        <span className="d">{usdShort(u.largest.sellDepthUsd)}</span>,{" "}
-        {u.largest.depthToVolume !== null ? `${ratio(u.largest.depthToVolume)}× its 24h volume.` : "with no trading in the last 24h."}
-      </p>
-    </section>
+/** "$27K in Solana pools and $846K on 9 active exchanges", leaving out a part at $0. */
+function parts(h: Headline): ReactNode {
+  const p = h.parts;
+  const pools = p.poolsUsd > 0 && <>{d(p.poolsUsd)} in Solana pools</>;
+  const ex = p.activeCount > 0 && (
+    <>
+      {d(p.activeUsd)} on {p.activeCount} active {p.activeCount === 1 ? "exchange" : "exchanges"}
+    </>
+  );
+  return pools && ex ? (
+    <>
+      {pools} and {ex}
+    </>
+  ) : (
+    pools || ex
   );
 }
 
 // A DEX can share the token's name (Raydium on Raydium), so pools read as pools.
-function venueLabel(v: Venue) {
-  return v.type === "solana_pool" ? `the ${v.name} pool` : v.name;
-}
-
-const ratio = (r: number) => (r >= 10 ? Math.round(r).toLocaleString("en-US") : r.toFixed(1));
-
-function saleSentence(h: Headline): ReactNode {
-  const size = <span className="d">{usdShort(HEADLINE_SALE_USD)}</span>;
-  const s = h.sale;
-  if (s.kind === "estimate") {
-    return <>Selling {size} into that would push the price down about {s.impactPct.toFixed(s.impactPct < 1 ? 2 : 1)}%.</>;
-  }
-  if (s.kind === "exceeds") {
-    return <>A {size} sale would be {s.multiple.toFixed(1)}× everything left within 2% of the price.</>;
-  }
-  return null;
+export function venueLabel(v: Venue, start = false) {
+  return v.type === "solana_pool" ? `${start ? "The" : "the"} ${v.name} pool` : v.name;
 }

@@ -16,7 +16,7 @@ describe("buildVenueMap on every fixture", () => {
     const counted = all.tickers.length - map.excluded.length;
     expect(map.venues.reduce((n, v) => n + v.pairs.length, 0)).toBe(counted);
 
-    for (const view of ["reported", "trusted"] as const) {
+    for (const view of ["quoted", "counted"] as const) {
       const vs = venuesInView(map, view);
       const rowSum = vs.reduce((a, v) => a + v.sellDepthUsd, 0);
       expect(rowSum).toBeCloseTo(totalDepth(vs), 6);
@@ -43,10 +43,10 @@ describe("pinned values", () => {
     expect(totalDepth(map.venues)).toBeCloseTo(2848786.14, 1);
     expect(map.venues[0].id).toBe("btcc");
     expect(map.venues[0].sellDepthUsd).toBeCloseTo(1616763.99, 1);
-    const trusted = venuesInView(map, "trusted");
-    expect(trusted).toHaveLength(28);
-    expect(totalDepth(trusted)).toBeCloseTo(586373.32, 1);
-    expect(trusted[0].id).toBe("binance");
+    const counted = venuesInView(map, "counted");
+    expect(counted).toHaveLength(28);
+    expect(totalDepth(counted)).toBeCloseTo(586373.32, 1);
+    expect(counted[0].id).toBe("binance");
     const dex = map.venues.filter((v) => v.type === "solana_pool");
     expect(totalDepth(dex)).toBeCloseTo(32152.28, 1);
   });
@@ -54,16 +54,18 @@ describe("pinned values", () => {
   it("raydium", async () => {
     const map = await mapFor("raydium");
     expect(totalDepth(map.venues)).toBeCloseTo(5308071.41, 1);
-    expect(totalDepth(venuesInView(map, "trusted"))).toBeCloseTo(1705882.71, 1);
+    expect(totalDepth(venuesInView(map, "counted"))).toBeCloseTo(1705940.03, 1);
     // Split into pools, Raydium's own pools no longer outrank the largest exchange.
-    expect(venuesInView(map, "trusted")[0].id).toBe("hotcoin_global");
+    expect(venuesInView(map, "counted")[0].id).toBe("hotcoin_global");
     expect(totalDepth(map.venues.filter((v) => v.type === "solana_pool"))).toBeCloseTo(263564.07, 1);
   });
 
-  it("BTCC on kamino fails the trust rule (depth above 24h volume)", async () => {
-    const btcc = (await mapFor("kamino")).venues.find((v) => v.id === "btcc")!;
-    expect(btcc.trust).toEqual({ trusted: false, reason: "depth_exceeds_volume" });
+  it("BTCC on kamino is idle (depth above a day of trading); pools are never idle", async () => {
+    const map = await mapFor("kamino");
+    const btcc = map.venues.find((v) => v.id === "btcc")!;
+    expect(btcc.idle).toBe(true);
     expect(btcc.depthToVolume!).toBeGreaterThan(5);
+    expect(map.venues.filter((v) => v.type === "solana_pool").every((v) => !v.idle)).toBe(true);
   });
 });
 

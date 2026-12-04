@@ -27,7 +27,7 @@ export function useLeaderboard() {
 /** The token page for an entry, with its top venue in the view knocked out. */
 export function entryHref(e: LeaderboardEntry, view: DepthView) {
   const q = new URLSearchParams();
-  if (view === "reported") q.set("view", "reported");
+  if (view === "quoted") q.set("view", "quoted");
   const top = e.views[view]?.top;
   if (top) q.set("ko", top.id);
   const s = q.toString();
@@ -37,7 +37,7 @@ export function entryHref(e: LeaderboardEntry, view: DepthView) {
 /** R9: the largest Solana tokens, most venue-dependent first. */
 export function LeaderboardPage({ search }: { search: URLSearchParams }) {
   const load = useLeaderboard();
-  const view: DepthView = search.get("view") === "reported" ? "reported" : "trusted";
+  const view: DepthView = search.get("view") === "quoted" ? "quoted" : "counted";
   const state = (children: ReactNode) => (
     <div className="sheet solo">
       <h1 className="cartouche">Leaderboard</h1>
@@ -59,12 +59,11 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
       <h1 className="cartouche">Leaderboard</h1>
       <section className="headline">
         <p className="lead">
-          {single} of the {ranked.length} largest Solana tokens hold more than 65% of their {view} ±2% sell depth on one
-          venue.
+          {single} of the {ranked.length} largest Solana tokens have more than 65% of their {view} sell depth on one venue.
         </p>
         <p className="note">
-          Computed {utc(res.takenAt)} from CoinGecko. {res.rule}; the first {ranked.length} with ±2% depth on at least one
-          venue. Each row opens the token with its largest venue knocked out.
+          Computed {utc(res.takenAt)} from CoinGecko. {res.rule}; the first {ranked.length} with sell depth within 2% of the
+          price on at least one venue. Each row opens the token with its largest venue knocked out.
         </p>
         {unread > 0 && (
           <p className="note">
@@ -78,12 +77,12 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
       </section>
 
       <div className="controls">
-        <span className="toggle" role="group" aria-label="Depth view">
-          <Link to="/leaderboard" aria-current={view === "trusted" ? "true" : undefined}>
-            Trusted
+        <span className="toggle" role="group" aria-label="Depth shown">
+          <Link to="/leaderboard" aria-current={view === "counted" ? "true" : undefined}>
+            Counted
           </Link>
-          <Link to="/leaderboard?view=reported" aria-current={view === "reported" ? "true" : undefined}>
-            Reported
+          <Link to="/leaderboard?view=quoted" aria-current={view === "quoted" ? "true" : undefined}>
+            As quoted
           </Link>
         </span>
       </div>
@@ -95,9 +94,9 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
               <th className="num">#</th>
               <th>Token</th>
               <th className="num">Market cap</th>
-              <th className="num">Score</th>
+              <th className="num">Dependence</th>
               <th>Largest venue</th>
-              <th className="num">±2% depth</th>
+              <th className="num">Sell depth</th>
               <th className="num">Left without it</th>
               <th>Venues, largest knocked out</th>
             </tr>
@@ -134,7 +133,7 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
           </div>
         </details>
       )}
-      <p className="note">Static what-if: in practice some liquidity would move to the surviving venues.</p>
+      <p className="note">Static what-if: in practice some liquidity would move to the venues left.</p>
     </div>
   );
 }
@@ -164,7 +163,7 @@ function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: Dept
         {token}
         {cap}
         <td colSpan={5} className="note wide-cell">
-          no {view} venue reports ±2% depth
+          no {view} sell depth within 2%
         </td>
       </tr>
     );
@@ -174,7 +173,7 @@ function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: Dept
       <td className="num rank">{n}</td>
       {token}
       {cap}
-      <td className="num" data-label="Score">
+      <td className="num" data-label="Dependence">
         <span className={`label ${l.label}`} title={l.label}>
           {Math.round(l.score)}
         </span>

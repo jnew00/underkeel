@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { StripVenue } from "../lib/api.ts";
 import { pct, usd } from "../lib/format.ts";
-import { costToSell, type KnockOut } from "../lib/method/knockout.ts";
+import type { KnockOut } from "../lib/method/knockout.ts";
 import { layout } from "../lib/method/strip.ts";
 import type { DepthView, Venue } from "../lib/method/venues.ts";
 import { Hazard } from "./Hazard.tsx";
 
-const SALE_SIZES = [10_000, 100_000];
 /** Width of an element in CSS pixels, so labels print only where they fit. */
 export function useWidth() {
   const ref = useRef<HTMLDivElement>(null);
@@ -26,7 +25,7 @@ const room = (share: number, width: number, pad: number) => share * width - pad;
 // Source Sans 3 at 12px semibold runs up to about 7px a character.
 const fits = (text: string, px: number) => px >= text.length * 7 + 2;
 
-/** The token's ±2% sell depth as water, venue by venue; knocked-out venues show as exposed land. */
+/** The token's sell depth within 2% as water, venue by venue; knocked-out venues show as exposed land. */
 export function DepthStrip({ venues, ko, result, view }: { venues: Venue[]; ko: Set<string>; result: KnockOut; view: DepthView }) {
   const [ref, width] = useWidth();
   const { total, all } = layout(venues, ko);
@@ -35,8 +34,8 @@ export function DepthStrip({ venues, ko, result, view }: { venues: Venue[]; ko: 
     <figure className="depth" style={{ "--land": `${landPct}%` } as CSSProperties}>
       <figcaption className="depth-head">
         <span>
-          <b>{view === "trusted" ? "Trusted" : "Reported"} ±2% sell depth</b> <span className="d">{usd(total)}</span> across{" "}
-          {venues.length} venues
+          <b>{view === "counted" ? "Counted" : "Quoted"} sell depth within 2%</b> <span className="d">{usd(total)}</span> across{" "}
+          {venues.length} {venues.length === 1 ? "venue" : "venues"}
         </span>
         <span className="legend" aria-hidden="true">
           <span>
@@ -101,58 +100,7 @@ export function DepthStrip({ venues, ko, result, view }: { venues: Venue[]; ko: 
         </span>
       </div>
 
-      {SALE_SIZES.map((size) => (
-        <Draft key={size} size={size} surviving={result.survivingUsd} water={total > 0 ? result.survivingUsd / total : 0} />
-      ))}
     </figure>
-  );
-}
-
-/**
- * One sale drawn to scale against the surviving water. A sale that clears is a keel line from the
- * shore. One larger than the depth left is drawn from the far edge back over the land, the water's
- * width once per multiple, and breaks at the chart's edge when it runs off it.
- */
-function Draft({ size, surviving, water }: { size: number; surviving: number; water: number }) {
-  const c = costToSell(size, surviving);
-  const aground = c.kind !== "estimate";
-  const offChart = c.kind === "exceeds" && c.multiple * water > 1;
-  return (
-    <div className={`draft${aground ? " aground" : ""}`}>
-      <p className="draft-key">
-        <span>
-          <b>
-            Sell <span className="d">{usd(size)}</span>
-          </b>{" "}
-          <span className="impact">
-            {c.kind === "estimate" ? (
-              `about ${c.impactPct.toFixed(2)}% price impact`
-            ) : c.kind === "exceeds" ? (
-              <>
-                <Hazard /> <span className="d">{c.multiple.toFixed(1)}×</span> the depth left, no price estimate
-              </>
-            ) : (
-              "no depth left"
-            )}
-          </span>
-        </span>
-      </p>
-      <div className="track" aria-hidden="true">
-        <span className="channel" />
-        {c.kind === "estimate" && <span className="keel" style={{ width: `calc((100% - var(--land)) * ${size / surviving})` }} />}
-        {c.kind === "exceeds" && (
-          <>
-            <span className="keel run" style={{ width: `calc((100% - var(--land)) * ${c.multiple})` }} />
-            <span className="shore-tick" />
-            {offChart && (
-              <svg className="break" viewBox="0 0 14 16">
-                <path d="M2 14 8 2M6 14 12 2" fill="none" stroke="currentColor" strokeWidth="1.6" />
-              </svg>
-            )}
-          </>
-        )}
-      </div>
-    </div>
   );
 }
 

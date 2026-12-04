@@ -7,13 +7,14 @@ import { Attribution } from "./Attribution.tsx";
 import { MiniStrip } from "./DepthStrip.tsx";
 import { entryHref, useLeaderboard } from "./LeaderboardPage.tsx";
 import { rankEntries } from "../lib/method/leaderboard.ts";
+import { Explainer } from "./Explainer.tsx";
 import { Link } from "./router.tsx";
 import { SearchBox } from "./SearchBox.tsx";
 
-// Three shapes, from the trusted view on 4 Dec 2026: spread, leaning on one exchange, held in one pool.
+// Three shapes, from counted depth on 4 Dec 2026: spread, leaning on one exchange, held in one pool.
 const EXAMPLES = [
   { id: "raydium", shape: "spread across many venues" },
-  { id: "pyth-network", shape: "about half on one exchange" },
+  { id: "pyth-network", shape: "leaning on one exchange" },
   { id: "bc-token", shape: "almost all in one Solana pool" },
 ];
 
@@ -27,12 +28,14 @@ export function Home() {
       <div className="home-grid">
         <div>
           <h1 className="cartouche">Last Venue Standing</h1>
-          <p className="lead">How much of a Solana token&apos;s ±2% sell depth survives if its biggest venue goes away?</p>
+          <p className="lead">How much of a Solana token can you actually sell?</p>
           <p className="intro">
-            Every exchange and Solana pool that quotes the token, its depth within 2% of the price, and what is left when
-            you knock venues out.
+            Exchanges and pools list more depth than you can sell into. We check each venue against Jupiter quotes and its
+            own trading, and show what you can sell before the price falls 2%, where it sits, and what is left if one venue
+            goes away.
           </p>
           <SearchBox initial="" big />
+          <Explainer open />
           <h2>Or check a wallet</h2>
           <p>
             Every holding ranked by how its exit holds up without its top venue. Paste an address on the{" "}
@@ -49,7 +52,7 @@ export function Home() {
             ))}
           </ol>
           <p className="note">
-            Trusted depth, live from CoinGecko. Each strip is one token&apos;s venues, with the largest knocked out as land.
+            Counted depth, live from CoinGecko. Each strip is one token&apos;s venues, with the largest knocked out as land.
           </p>
           <Attribution />
         </section>
@@ -58,13 +61,13 @@ export function Home() {
   );
 }
 
-/** The three most dependent tokens on the leaderboard (R9), trusted view. Hidden until the first run. */
+/** The three most dependent tokens on the leaderboard (R9), counted depth. Hidden until the first run. */
 function Teaser() {
   const load = useLeaderboard();
   if (load.state !== "done" || !load.report.ok) return null;
   const { entries } = load.report;
-  const top = rankEntries(entries, "trusted")
-    .filter((e) => e.views.trusted)
+  const top = rankEntries(entries, "counted")
+    .filter((e) => e.views.counted)
     .slice(0, 3);
   if (top.length === 0) return null;
   return (
@@ -72,16 +75,16 @@ function Teaser() {
       <h2>Most dependent today</h2>
       <ol className="teaser">
         {top.map((e) => {
-          const l = e.views.trusted!;
+          const l = e.views.counted!;
           return (
             <li key={e.coinId}>
-              <Link to={entryHref(e, "trusted")}>
+              <Link to={entryHref(e, "counted")}>
                 <span className="sym">{e.symbol.toUpperCase()}</span>
               </Link>
               <span className={`label ${l.label}`}>{Math.round(l.score)}</span>
               <span>
                 {l.venueCount === 1 ? "all" : pct(l.topShare, 0) + " of"} <span className="d">{usdShort(l.totalUsd)}</span>{" "}
-                trusted depth on {l.top.name}
+                counted depth on {l.top.name}
               </span>
             </li>
           );
@@ -111,7 +114,7 @@ function Example({ id, shape }: { id: string; shape: string }) {
   }, [id]);
 
   const res = load.state === "done" && load.report.ok ? load.report : null;
-  const h = res ? headline(res.map, "trusted") : null;
+  const h = res ? headline(res.map, "counted") : null;
   return (
     <li>
       <p className="ex-head">
@@ -119,7 +122,7 @@ function Example({ id, shape }: { id: string; shape: string }) {
       </p>
       {res && h?.top && h.dependence ? (
         <>
-          <MiniStrip venues={venuesInView(res.map, "trusted")} ko={new Set([h.top.id])} />
+          <MiniStrip venues={venuesInView(res.map, "counted")} ko={new Set([h.top.id])} />
           <p className="ex-line">
             Without {h.top.name}: <span className="d">{usdShort(h.survivingUsd)}</span> of{" "}
             <span className="d">{usdShort(h.totalUsd)}</span> left, {pct(h.dependence.topShare, 0)} lost

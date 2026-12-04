@@ -64,7 +64,7 @@ app.get("/api/history/:id", async (c) => {
 app.get("/api/card/:id", async (c) => {
   const id = c.req.param("id");
   if (!COIN_ID.test(id)) return c.text("bad coin id", 400);
-  const view = c.req.query("view") === "reported" ? "reported" : "trusted";
+  const view = c.req.query("view") === "quoted" ? "quoted" : "counted";
   const ko = (c.req.query("ko") ?? "").split(",").filter(Boolean).slice(0, 50);
   // Loaded on first use, so the image renderer's wasm stays out of every other route's start-up.
   const { shareCard } = await import("./card.ts");
@@ -90,8 +90,8 @@ app.get("/token/:id", async (c) => {
     if (v) card.searchParams.set(k, v);
   }
   const name = label ? `${label.name} (${label.symbol.toUpperCase()})` : id;
-  const title = `${name}: what is left without its biggest venue`;
-  const description = `How much of ${name}'s ±2% sell depth survives if venues go away, venue by venue. Data by Coingecko API.`;
+  const title = `${name}: how much can be sold`;
+  const description = `How much of ${name} can be sold before the price falls 2%, venue by venue, and what is left if one goes away. Data by Coingecko API.`;
   const tags = [
     ["og:type", "website"],
     ["og:site_name", "Last Venue Standing"],

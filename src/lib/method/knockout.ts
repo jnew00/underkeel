@@ -35,18 +35,12 @@ export function presetIds(venues: Venue[], preset: Preset): string[] {
   return [top.id];
 }
 
-export type CostToSell =
-  | { kind: "estimate"; sizeUsd: number; impactPct: number }
-  | { kind: "exceeds"; sizeUsd: number; multiple: number }
-  | { kind: "unavailable"; sizeUsd: number };
-
 /**
- * PRD method step 6. Surviving depth S is what it costs to push the price down
- * 2%. A sale X <= S is shown as an approximate impact of 2% × X / S; a larger
- * sale only as a multiple of S, with no price estimate.
+ * PRD method step 6: a sale of X against depth D, as X ÷ D. At most 1, the sale uses that share
+ * of the depth within 2% of the price; above 1, it is larger than the depth and no price is given.
+ * Null when there is no depth. (Until 4 Dec this gave a linear price impact, 2% × X ÷ D, a
+ * precision the single ±2% point does not have.)
  */
-export function costToSell(sizeUsd: number, survivingUsd: number): CostToSell {
-  if (!(survivingUsd > 0)) return { kind: "unavailable", sizeUsd };
-  if (sizeUsd <= survivingUsd) return { kind: "estimate", sizeUsd, impactPct: (2 * sizeUsd) / survivingUsd };
-  return { kind: "exceeds", sizeUsd, multiple: sizeUsd / survivingUsd };
+export function saleRatio(sizeUsd: number, depthUsd: number): number | null {
+  return depthUsd > 0 ? sizeUsd / depthUsd : null;
 }

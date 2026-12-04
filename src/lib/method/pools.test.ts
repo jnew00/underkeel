@@ -34,7 +34,7 @@ describe("pool venues", () => {
   });
 });
 
-describe("trusted pool depth", () => {
+describe("counted pool depth", () => {
   it("is the PRD's constant-product share of reserve", () => {
     expect(CP_DEPTH_SHARE_OF_RESERVE).toBeCloseTo(0.0051, 4);
   });
@@ -53,11 +53,11 @@ describe("trusted pool depth", () => {
     expect(checks.length).toBeGreaterThan(0);
     const map = withChecks(buildVenueMap("kamino", all.name, all.tickers, toPools(fixturePools("kamino"))), checks);
     const byId = new Map(map.venues.map((v) => [v.id, v]));
-    const trusted = venuesInView(map, "trusted");
+    const counted = venuesInView(map, "counted");
 
-    // Trust is decided on reported figures, so the same venues pass.
-    expect(trusted.map((v) => v.id).sort()).toEqual(map.venues.filter((v) => v.trust.trusted).map((v) => v.id).sort());
-    for (const v of trusted) {
+    // Idle is decided on quoted figures, so the same venues are left out.
+    expect(counted.map((v) => v.id).sort()).toEqual(map.venues.filter((v) => !v.idle).map((v) => v.id).sort());
+    for (const v of counted) {
       const r = byId.get(v.id)!;
       if (v.type === "exchange") expect(v.sellDepthUsd).toBe(r.sellDepthUsd);
       else if (r.check) {
@@ -69,10 +69,10 @@ describe("trusted pool depth", () => {
         expect(v.sellDepthUsd).toBeCloseTo(CP_DEPTH_SHARE_OF_RESERVE * reserve, 6);
       }
     }
-    expect(trusted.some((v) => v.depthSource === "measured")).toBe(true);
-    expect(trusted.some((v) => v.depthSource === "estimated")).toBe(true);
+    expect(counted.some((v) => v.depthSource === "measured")).toBe(true);
+    expect(counted.some((v) => v.depthSource === "estimated")).toBe(true);
     // Deepest first, and the map itself keeps CoinGecko's figures.
-    for (let i = 1; i < trusted.length; i++) expect(trusted[i - 1].sellDepthUsd).toBeGreaterThanOrEqual(trusted[i].sellDepthUsd);
+    for (let i = 1; i < counted.length; i++) expect(counted[i - 1].sellDepthUsd).toBeGreaterThanOrEqual(counted[i].sellDepthUsd);
     expect(totalDepth(map.venues)).toBeCloseTo(totalDepth(buildVenueMap("kamino", all.name, all.tickers).venues), 6);
   });
 });

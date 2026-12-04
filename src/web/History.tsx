@@ -1,6 +1,6 @@
 import { useEffect, useState, type PointerEvent } from "react";
 import type { HistoryReport, HistorySeries, VenueEvent } from "../lib/api.ts";
-import { usd, usdShort } from "../lib/format.ts";
+import { pct, usd, usdShort } from "../lib/format.ts";
 import { EVENT_MIN_SHARE } from "../lib/method/history.ts";
 import type { DepthView } from "../lib/method/venues.ts";
 import { useWidth } from "./DepthStrip.tsx";
@@ -38,8 +38,8 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
   } else if (load.report.views[view].length === 0) {
     body = (
       <p className="note">
-        No venue passed the trust test (depth no larger than 24h volume) in any snapshot. The reported view shows the figures
-        as CoinGecko gives them.
+        No venue passed our checks in any snapshot, so there is no counted depth to chart. As quoted shows the figures as
+        CoinGecko lists them.
       </p>
     );
   } else {
@@ -50,9 +50,10 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
         <DepthOverTime report={r} view={view} removed={removed} />
         <VenueLines report={r} view={view} removed={removed} />
         <p className="note">
-          {r.snapshots} hourly snapshots since {when(r.times[0])}
-          {r.stepHours > 1 && `, each point the mean of ${r.stepHours} hours`}. Gone: a venue holding{" "}
-          {EVENT_MIN_SHARE * 100}% or more of reported depth that is missing from two snapshots in a row.
+          {r.snapshots} hours of data since {when(r.times[0])}
+          {r.stepHours > 1 && `, each point the mean of ${r.stepHours} hours`}, so the latest point can differ from the live
+          figures above. <Thinnest report={r} view={view} /> Gone: a
+          venue holding {EVENT_MIN_SHARE * 100}% or more of quoted depth that is missing from two snapshots in a row.
         </p>
       </>
     );
@@ -86,6 +87,31 @@ function totals(series: HistorySeries[], steps: number, removed: Set<string>) {
     left.push(read ? a - out : null);
   }
   return { all, left };
+}
+
+/** Index of the lowest total read, the latest among equals; null when nothing was read. */
+function thinnestAt(all: (number | null)[]) {
+  let at: number | null = null;
+  all.forEach((x, i) => {
+    if (x !== null && (at === null || x <= all[at]!)) at = i;
+  });
+  return at;
+}
+
+/** The lowest total depth in the view over the window, against the latest hour read. */
+function Thinnest({ report, view }: { report: HistoryReport & { ok: true }; view: DepthView }) {
+  const { all } = totals(report.views[view], report.times.length, new Set());
+  const at = thinnestAt(all);
+  const now = all[lastRead(all)];
+  if (at === null || now == null) return null;
+  const unit = report.stepHours > 1 ? `${report.stepHours}-hour stretch` : "hour";
+  if (at === lastRead(all)) return <>The latest {unit} is the thinnest so far.</>;
+  return (
+    <>
+      Thinnest {unit}: <span className="d">{usd(all[at]!)}</span> at {when(report.times[at])},{" "}
+      {now > 0 ? `${pct(1 - all[at]! / now, 0)} below now` : "with nothing now"}.
+    </>
+  );
 }
 
 /** Rounds up to 1, 2, 2.5 or 5 × a power of ten, for axis ticks. */
@@ -176,10 +202,10 @@ function DepthOverTime({ report, view, removed }: { report: HistoryReport & { ok
           {all[shown] === null ? (
             "no snapshot"
           ) : all[shown] === 0 ? (
-            "no venue passed the trust test"
+            "no venue passed our checks"
           ) : (
             <>
-              {view === "trusted" ? "Trusted" : "Reported"} <span className="d">{usd(all[shown]!)}</span>, without {landLabel}{" "}
+              {view === "counted" ? "Counted" : "Quoted"} <span className="d">{usd(all[shown]!)}</span>, without {landLabel}{" "}
               <span className="d">{usd(left[shown]!)}</span>
             </>
           )}
@@ -201,7 +227,7 @@ function DepthOverTime({ report, view, removed }: { report: HistoryReport & { ok
             width={width}
             height={H}
             role="img"
-            aria-label={`${view} ±2% sell depth over ${report.snapshots} hourly snapshots, from ${usd(all[0] ?? 0)} to ${usd(all[lastRead(all)] ?? 0)}; without ${landLabel}, from ${usd(left[0] ?? 0)} to ${usd(left[lastRead(all)] ?? 0)}. ${events.length} venue(s) gone.`}
+            aria-label={`${view} sell depth within 2% over ${report.snapshots} hourly snapshots, from ${usd(all[0] ?? 0)} to ${usd(all[lastRead(all)] ?? 0)}; without ${landLabel}, from ${usd(left[0] ?? 0)} to ${usd(left[lastRead(all)] ?? 0)}. ${events.length} venue(s) gone.`}
           >
             {Array.from({ length: Math.round(top / step) + 1 }, (_, k) => k * step).map((v) => (
               <g key={v} className="grid">
@@ -245,7 +271,7 @@ function EventMark({ e, x, top, bottom, right }: { e: VenueEvent; x: number; top
   const nearEnd = x > right - label.length * 7;
   return (
     <g className="event">
-      <title>{`${e.name} gone ${when(e.at)}: ${usd(e.depthUsd)}, ${(e.share * 100).toFixed(0)}% of reported depth the hour before`}</title>
+      <title>{`${e.name} gone ${when(e.at)}: ${usd(e.depthUsd)}, ${(e.share * 100).toFixed(0)}% of quoted depth the hour before`}</title>
       <line x1={x} x2={x} y1={top} y2={bottom} />
       <foreignObject x={x - 8} y={top - 18} width={16} height={16}>
         <Hazard />

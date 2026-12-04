@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import type { PoolCheckView } from "../api.ts";
 import { buildHistory, type SnapshotRow } from "./history.ts";
 import { CP_DEPTH_SHARE_OF_RESERVE, DEX_DEPTH_SHARE_OF_RESERVE } from "./pools.ts";
-import { MAX_DEPTH_TO_VOLUME } from "./trust.ts";
+import { isIdle } from "./turnover.ts";
 
 // Real snapshot rows from the production D1 (scripts/record-history-fixtures.ts).
 const load = (coin: string): { runs: number[]; rows: SnapshotRow[]; checks: PoolCheckView[] } =>
@@ -16,26 +16,26 @@ describe("buildHistory", () => {
     const h = buildHistory(coin, runs, rows, checks);
     const current = runs.filter((t) => rows.some((r) => r.takenAt === t) && !rows.some((r) => r.takenAt === t && r.type === "solana_dex"));
     const stepOf = (t: number) => h.times.findIndex((s, i) => Date.parse(s) <= t && (h.times[i + 1] === undefined || t < Date.parse(h.times[i + 1])));
-    const sumAt = (view: "trusted" | "reported", i: number) => h.views[view].reduce((a, s) => a + (s.depth[i] ?? 0), 0);
+    const sumAt = (view: "counted" | "quoted", i: number) => h.views[view].reduce((a, s) => a + (s.depth[i] ?? 0), 0);
 
     it(`${coin}: leaves out the runs written before pools were stored one by one`, () => {
       expect(current.length).toBeGreaterThan(0);
       expect(h.snapshots).toBe(current.length);
       expect(Date.parse(h.times[0])).toBe(current[0]);
-      expect(h.views.reported.every((s) => s.type === "exchange" || s.type === "solana_pool")).toBe(true);
+      expect(h.views.quoted.every((s) => s.type === "exchange" || s.type === "solana_pool")).toBe(true);
     });
 
-    it(`${coin}: each hour's reported depth is the sum of its rows; trusted applies the trust test and the pool estimate`, () => {
+    it(`${coin}: each hour's quoted depth is the sum of its rows; counted leaves out idle exchanges and estimates pools`, () => {
       expect(h.stepHours).toBe(1);
       for (const t of current) {
         const at = rows.filter((r) => r.takenAt === t);
-        const trusted = at
-          .filter((r) => r.volumeUsd > 0 && r.sellDepthUsd <= MAX_DEPTH_TO_VOLUME * r.volumeUsd)
+        const counted = at
+          .filter((r) => r.type !== "exchange" || !isIdle(r.sellDepthUsd, r.volumeUsd))
           .reduce((a, r) => a + (r.type === "exchange" ? r.sellDepthUsd : (r.sellDepthUsd / DEX_DEPTH_SHARE_OF_RESERVE) * CP_DEPTH_SHARE_OF_RESERVE), 0);
         const measured = checks.some((c) => c.status === "ok");
         const i = stepOf(t);
-        expect(sumAt("reported", i)).toBeCloseTo(at.reduce((a, r) => a + r.sellDepthUsd, 0), -1);
-        if (!measured) expect(sumAt("trusted", i)).toBeCloseTo(trusted, -1);
+        expect(sumAt("quoted", i)).toBeCloseTo(at.reduce((a, r) => a + r.sellDepthUsd, 0), -1);
+        if (!measured) expect(sumAt("counted", i)).toBeCloseTo(counted, -1);
       }
     });
   }
