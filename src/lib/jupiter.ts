@@ -47,4 +47,5 @@ export const JUPITER_LABELS: Record<string, string[]> = {
   zerofi: ["ZeroFi"],
   hadron: ["Hadron"],
   manifest: ["Manifest"],
+  pumpswap: ["Pump.fun Amm"],
 };
