@@ -23,6 +23,8 @@ export const LEADERBOARD_SIZE = 100;
 const MAX_MARKET_PAGES = 3;
 // A coin's platform and categories rarely change: read its details again after 30 days.
 const RECLASSIFY_MS = 30 * 86_400_000;
+// Cron Triggers stop at 15 minutes of wall time: give up before that and keep the last run.
+const DEADLINE_MS = 12 * 60_000;
 // D1 allows 100 bound parameters per statement.
 const MAX_PARAMS = 100;
 
@@ -37,6 +39,7 @@ export async function buildLeaderboard(env: Env, takenAt: Date) {
   const db = drizzle(env.DB);
   const key = env.CG_API_KEY;
   let calls = 0;
+  const started = Date.now();
   const known = new Map((await db.select().from(coinClass)).map((r) => [r.coinId, r]));
   const verdicts: (typeof coinClass.$inferInsert)[] = [];
   const read: { coin: MarketRow; mint: string; map: VenueMap; partial: boolean }[] = [];
@@ -48,6 +51,7 @@ export async function buildLeaderboard(env: Env, takenAt: Date) {
     const market = await cgGet<MarketRow[]>(key, "/coins/markets", marketsQuery(page));
     for (const coin of market) {
       if (read.length >= LEADERBOARD_SIZE) break;
+      if (Date.now() - started > DEADLINE_MS) throw new Error("leaderboard: over 12 minutes, last run kept");
       const byName = excludedByName(coin.name);
       if (byName) {
         skip(coin, byName);
@@ -61,6 +65,7 @@ export async function buildLeaderboard(env: Env, takenAt: Date) {
           verdict = { coinId: coin.id, mint: c.mint, excluded: c.excluded, checkedAt: takenAt };
           verdicts.push(verdict);
         } catch (e) {
+          if (e instanceof CoinGeckoError && e.status === 429) throw new Error("leaderboard: rate limited, last run kept");
           skip(coin, `CoinGecko error ${e instanceof CoinGeckoError ? e.status : "network"}`);
           continue;
         }
@@ -71,12 +76,13 @@ export async function buildLeaderboard(env: Env, takenAt: Date) {
       }
       const r = await tokenReport(key, coin.id, verdict.mint);
       if (!r.ok) {
+        if (r.status === 429) throw new Error("leaderboard: rate limited, last run kept");
         calls++;
         skip(coin, `CoinGecko error ${r.status || "network"}`);
         continue;
       }
       calls += r.pagesRead + 1; // ticker pages and pools
-      if (r.map.venues.length === 0) {
+      if (!r.map.venues.some((v) => v.sellDepthUsd > 0)) {
         skip(coin, "no ±2% depth on any venue");
         continue;
       }

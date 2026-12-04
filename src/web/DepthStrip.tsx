@@ -65,8 +65,8 @@ export function useWidth() {
   return [ref, width] as const;
 }
 
-/** Content width of a cell: the strip's flex-grow shares out what is left after every cell's padding and border. */
-const room = (share: number, width: number, cells: number, pad: number) => share * Math.max(0, width - cells * pad);
+/** Room for a cell's label: its share of the strip, less its border and the label's padding. */
+const room = (share: number, width: number, pad: number) => share * width - pad;
 // Source Sans 3 at 12px semibold runs up to about 7px a character.
 const fits = (text: string, px: number) => px >= text.length * 7 + 2;
 
@@ -105,13 +105,13 @@ export function DepthStrip({ venues, ko, result, view }: { venues: Venue[]; ko: 
       >
         {all.map((c, i) => {
           const share = c.usd / total;
-          const px = room(share, width, all.length, 11);
+          const px = room(share, width, 11);
           const shore = !c.land && i > 0 && all[i - 1].land;
           return (
             <div
               key={c.key}
               className={`cell ${c.land ? "land" : c.type}${shore ? " shore" : ""}`}
-              style={{ flexGrow: share }}
+              style={{ flexBasis: `${share * 100}%` }}
               title={`${c.name}${c.land ? " (knocked out)" : ""}: ${usd(c.usd)}, ${pct(share)}`}
             >
               {fits(c.name, px) && px >= 44 && (
@@ -213,10 +213,10 @@ export function MiniStrip({ venues, ko }: { venues: StripVenue[]; ko: Set<string
           <div
             key={c.key}
             className={`cell ${c.land ? "land" : c.type}${shore ? " shore" : ""}`}
-            style={{ flexGrow: share }}
+            style={{ flexBasis: `${share * 100}%` }}
             title={`${c.name}: ${usd(c.usd)}, ${pct(share)}`}
           >
-            {fits(`${c.name} ${(share * 100).toFixed(0)}%`, room(share, width, all.length, 13)) && (
+            {fits(`${c.name} ${(share * 100).toFixed(0)}%`, room(share, width, 13)) && (
               <span className="n">
                 {c.name} <span className="d">{(share * 100).toFixed(0)}%</span>
               </span>

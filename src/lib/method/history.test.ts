@@ -39,4 +39,19 @@ describe("buildHistory", () => {
       }
     });
   }
+
+  it("marks a pool gone when it leaves two snapshots, not when a failed pools lookup re-keys it", () => {
+    const { runs, rows, checks } = load("bc-token");
+    const pool = rows.filter((r) => r.type === "solana_pool").at(-1)!;
+    const [, t1, t2] = runs.filter((t) => rows.some((r) => r.takenAt === t && r.type === "solana_pool")).slice(-3);
+    const later = (r: SnapshotRow) => r.venueId === pool.venueId && r.takenAt >= t1;
+
+    const gone = buildHistory("bc-token", runs, rows.filter((r) => !later(r)), checks).events;
+    expect(gone).toEqual([expect.objectContaining({ kind: "gone", venueId: pool.venueId, at: new Date(t1).toISOString() })]);
+
+    // Without pools the same ticker is keyed `dex:base/target` (venues.ts).
+    const rekeyed = rows.map((r) => (later(r) ? { ...r, venueId: `raydium-clmm:${r.venueId}` } : r));
+    expect(buildHistory("bc-token", runs, rekeyed, checks).events).toEqual([]);
+    expect(t2).toBeGreaterThan(t1);
+  });
 });

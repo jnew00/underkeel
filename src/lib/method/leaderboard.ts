@@ -18,16 +18,19 @@ export function leaderView(map: VenueMap, view: DepthView): LeaderView | null {
     top: { id: h.top.id, name: h.top.name, type: h.top.type },
     topShare: h.dependence.topShare,
     survivingUsd: h.survivingUsd,
-    strip: stripVenues(venuesInView(map, view), h.totalUsd),
+    strip: stripVenues(venuesInView(map, view), h.totalUsd, h.top.id),
   };
 }
 
-/** Venues of 2% or more one by one, deepest first, then the rest as one cell per type. Depths sum to the total. */
-export function stripVenues(venues: Venue[], totalUsd: number): StripVenue[] {
+/**
+ * Venues of 2% or more one by one, deepest first, then the rest as one cell per type. The top venue
+ * always stands alone, so the strip can knock it out. Depths sum to the total.
+ */
+export function stripVenues(venues: Venue[], totalUsd: number, topId: string): StripVenue[] {
   const out: StripVenue[] = [];
   const rest = { exchange: [] as Venue[], solana_pool: [] as Venue[] };
   for (const v of venues) {
-    if (v.sellDepthUsd / totalUsd >= GROUP_BELOW) out.push({ id: v.id, name: v.name, type: v.type, sellDepthUsd: v.sellDepthUsd });
+    if (v.id === topId || v.sellDepthUsd / totalUsd >= GROUP_BELOW) out.push({ id: v.id, name: v.name, type: v.type, sellDepthUsd: v.sellDepthUsd });
     else rest[v.type].push(v);
   }
   for (const type of ["exchange", "solana_pool"] as const) {

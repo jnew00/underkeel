@@ -3,6 +3,7 @@ import type { TokenReport } from "../lib/api.ts";
 import { pct, usdShort } from "../lib/format.ts";
 import { headline } from "../lib/method/headline.ts";
 import { venuesInView } from "../lib/method/venues.ts";
+import { Attribution } from "./Attribution.tsx";
 import { MiniStrip } from "./DepthStrip.tsx";
 import { entryHref, useLeaderboard } from "./LeaderboardPage.tsx";
 import { rankEntries } from "../lib/method/leaderboard.ts";
@@ -50,6 +51,7 @@ export function Home() {
           <p className="note">
             Trusted depth, live from CoinGecko. Each strip is one token&apos;s venues, with the largest knocked out as land.
           </p>
+          <Attribution />
         </section>
       </div>
     </div>
@@ -61,7 +63,10 @@ function Teaser() {
   const load = useLeaderboard();
   if (load.state !== "done" || !load.report.ok) return null;
   const { entries } = load.report;
-  const top = rankEntries(entries, "trusted").slice(0, 3);
+  const top = rankEntries(entries, "trusted")
+    .filter((e) => e.views.trusted)
+    .slice(0, 3);
+  if (top.length === 0) return null;
   return (
     <section aria-label="Leaderboard">
       <h2>Most dependent today</h2>
@@ -85,6 +90,7 @@ function Teaser() {
       <p>
         <Link to="/leaderboard">All {entries.length} of the largest Solana tokens, ranked</Link>
       </p>
+      <Attribution />
     </section>
   );
 }

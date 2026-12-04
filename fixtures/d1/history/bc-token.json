@@ -1,10 +1,11 @@
 {
- "recorded_at": "2026-12-04T02:47:55.847Z",
+ "recorded_at": "2026-12-04T03:17:27.481Z",
  "runs": [
   1796339115000,
   1796342715000,
   1796346315000,
-  1796349915000
+  1796349915000,
+  1796353515000
  ],
  "rows": [
   {
@@ -78,6 +79,24 @@
    "sellDepthUsd": 545.8910046873563,
    "volumeUsd": 8759.03,
    "spreadPct": 0.603136
+  },
+  {
+   "takenAt": 1796353515000,
+   "venueId": "E8TRsCYBVaB4GD4Nx3F8SGpH3KMYTADR1EkdQC2EJFGK",
+   "name": "Raydium (CLMM) $BC / SOL · E8TR",
+   "type": "solana_pool",
+   "sellDepthUsd": 49651.51184174133,
+   "volumeUsd": 369711,
+   "spreadPct": 0.602872
+  },
+  {
+   "takenAt": 1796353515000,
+   "venueId": "lbank",
+   "name": "LBank",
+   "type": "exchange",
+   "sellDepthUsd": 574.007327062543,
+   "volumeUsd": 8409.87,
+   "spreadPct": 0.608026
   }
  ],
  "checks": []

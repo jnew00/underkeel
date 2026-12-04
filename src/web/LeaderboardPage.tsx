@@ -53,6 +53,7 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
 
   const ranked = rankEntries(res.entries, view);
   const single = ranked.filter((e) => e.views[view]?.label === "single-venue").length;
+  const unread = res.skipped.filter((s) => s.reason.startsWith("CoinGecko error")).length;
   return (
     <div className="sheet solo">
       <h1 className="cartouche">Leaderboard</h1>
@@ -65,6 +66,15 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
           Computed {utc(res.takenAt)} from CoinGecko. {res.rule}; the first {ranked.length} with ±2% depth on at least one
           venue. Each row opens the token with its largest venue knocked out.
         </p>
+        {unread > 0 && (
+          <p className="note">
+            <b>
+              {unread} {unread === 1 ? "coin" : "coins"} could not be read from CoinGecko on this run and{" "}
+              {unread === 1 ? "is" : "are"} left out
+            </b>
+            ; the next coins down the list took their places. They are listed under &ldquo;Passed over&rdquo; below.
+          </p>
+        )}
       </section>
 
       <div className="controls">

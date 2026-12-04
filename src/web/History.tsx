@@ -35,6 +35,13 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
     body = <p className="note">Hourly snapshots are kept for the 50 watchlist tokens; {name} is not one of them.</p>;
   } else if (load.report.times.length < 2) {
     body = <p className="note">History starts with the next hourly snapshot.</p>;
+  } else if (load.report.views[view].length === 0) {
+    body = (
+      <p className="note">
+        No venue passed the trust test (depth no larger than 24h volume) in any snapshot. The reported view shows the figures
+        as CoinGecko gives them.
+      </p>
+    );
   } else {
     const r = load.report;
     const removed = ko.size > 0 ? ko : new Set(topId ? [topId] : []);
@@ -168,6 +175,8 @@ function DepthOverTime({ report, view, removed }: { report: HistoryReport & { ok
           <b>{when(report.times[shown])}</b>{" "}
           {all[shown] === null ? (
             "no snapshot"
+          ) : all[shown] === 0 ? (
+            "no venue passed the trust test"
           ) : (
             <>
               {view === "trusted" ? "Trusted" : "Reported"} <span className="d">{usd(all[shown]!)}</span>, without {landLabel}{" "}

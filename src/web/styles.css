@@ -237,15 +237,15 @@ p { text-wrap: pretty; }
 .strip { display: flex; height: 84px; border: 1px solid var(--ink); background: var(--deep); }
 .strip .cell {
   display: flex;
-  flex: 0 1 0;
+  flex: 0 1 auto;
   flex-direction: column;
   justify-content: flex-end;
-  min-width: 3px;
-  padding: 0 5px 6px;
+  min-width: 2px;
+  padding: 0 0 6px;
   overflow: hidden;
   border-left: 1px solid var(--rule-strong);
   white-space: nowrap;
-  transition: flex-grow 0.6s var(--ease), background-color 0.3s var(--ease);
+  transition: flex-basis 0.6s var(--ease), background-color 0.3s var(--ease);
 }
 .strip .cell:first-child { border-left: 0; }
 .cell.exchange { background: var(--water); }
@@ -253,6 +253,9 @@ p { text-wrap: pretty; }
 .cell.land { background: var(--buff); box-shadow: inset 0 0 0 2px var(--hazard); color: var(--hazard); }
 .cell.land + .cell.land { border-left-color: var(--hazard); }
 .cell.shore { border-left: 1px solid var(--ink); }
+/* Labels carry the padding, so each cell is exactly its share of the strip. */
+.strip .cell > * { padding: 0 5px; }
+.strip.mini .cell > * { padding: 0 6px; }
 .cell .n { overflow: hidden; font-size: 12px; font-weight: 600; }
 .cell .v { font-size: 22px; line-height: 1.1; }
 .cell .v small { margin-left: 1px; font-size: 12px; font-style: normal; }
@@ -380,7 +383,7 @@ summary::marker { color: var(--ink-mute); }
 .ex-head span { color: var(--ink-soft); font-size: 14px; }
 .ex-line { margin: 6px 0 0; font-size: 14px; }
 .strip.mini { height: 40px; }
-.strip.mini .cell { padding: 0 6px 5px; }
+.strip.mini .cell { padding: 0 0 5px; }
 
 /* Wallet */
 .wallet-input { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 20px 0 0; }
@@ -482,7 +485,6 @@ summary::marker { color: var(--ink-mute); }
   .stack td.wide-cell { flex-basis: 100%; }
   .stack tfoot tr { border-bottom: 0; border-top: 1.5px solid var(--ink); }
   .venue-table td.c-type { order: 1; }
-  .venue-table td.c-type .type-text { display: none; }
   .venue-table td.lead-cell { order: 2; flex: 1 1 0; min-width: 0; }
   .venue-table tr::after { content: ""; order: 4; flex-basis: 100%; height: 0; }
   .venue-lines li { grid-template-columns: minmax(0, 1fr) auto auto; }

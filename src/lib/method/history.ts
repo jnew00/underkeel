@@ -9,7 +9,7 @@ import { venuesInView, type DepthView, type Venue, type VenueMap } from "./venue
 
 export const HISTORY_DAYS = 14;
 /** At most this many steps per series; longer windows average several hours per step. */
-const MAX_STEPS = 168;
+const MAX_STEPS = HISTORY_DAYS * 24;
 const HOUR = 3_600_000;
 const CHECK_MAX_AGE_MS = 48 * HOUR;
 /**
@@ -134,11 +134,23 @@ function venueEvents(hours: number[], byRun: Map<number, (SnapshotRow & { type: 
       const before = present[i - 1].get(id);
       if (here || gone || !before || i + 1 >= hours.length || present[i + 1].has(id)) continue;
       if (before.sellDepthUsd / totals[i - 1] < EVENT_MIN_SHARE) continue;
+      if (before.type === "solana_pool" && rekeyed(before, present[i - 1], [present[i], present[i + 1]])) continue;
       events.push(event(hours[i], "gone", before, totals[i - 1]));
       gone = true;
     }
   }
   return events.sort((a, b) => a.at.localeCompare(b.at));
+}
+
+/**
+ * A pool is keyed by its address only when the pools lookup matched it, else by `dex:base/target`, so
+ * a failed lookup or a missed match moves the same pool to another key. A pool is not counted as gone
+ * when a pool key absent the hour before appears holding half its depth or more.
+ */
+function rekeyed(pool: SnapshotRow, before: Map<string, SnapshotRow>, after: Map<string, SnapshotRow>[]) {
+  return after.some((run) =>
+    [...run.values()].some((r) => r.type === "solana_pool" && !before.has(r.venueId) && r.sellDepthUsd >= pool.sellDepthUsd / 2),
+  );
 }
 
 const event = (t: number, kind: VenueEvent["kind"], r: SnapshotRow & { type: VenueType }, total: number): VenueEvent => ({
