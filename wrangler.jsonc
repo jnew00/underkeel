@@ -5,8 +5,10 @@
   "compatibility_date": "2026-11-29",
   "observability": { "enabled": true },
   "assets": {
+    "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    // /token/* runs the Worker to add link-preview tags for the share card (R11).
+    "run_worker_first": ["/api/*", "/token/*"]
   },
   "d1_databases": [
     {

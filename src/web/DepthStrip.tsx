@@ -2,55 +2,11 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { StripVenue } from "../lib/api.ts";
 import { pct, usd } from "../lib/format.ts";
 import { costToSell, type KnockOut } from "../lib/method/knockout.ts";
+import { layout } from "../lib/method/strip.ts";
 import type { DepthView, Venue } from "../lib/method/venues.ts";
 import { Hazard } from "./Hazard.tsx";
 
 const SALE_SIZES = [10_000, 100_000];
-/** Venues under this share of the total are grouped by side (land or water) and type. */
-const GROUP_BELOW = 0.02;
-
-interface Cell {
-  key: string;
-  name: string;
-  type: Venue["type"];
-  usd: number;
-  land: boolean;
-}
-
-function cells(venues: StripVenue[], land: boolean, total: number): Cell[] {
-  const out: Cell[] = [];
-  const small: Record<Venue["type"], StripVenue[]> = { exchange: [], solana_pool: [] };
-  for (const v of venues) {
-    if (v.sellDepthUsd / total >= GROUP_BELOW) out.push({ key: v.id, name: v.name, type: v.type, usd: v.sellDepthUsd, land });
-    else small[v.type].push(v);
-  }
-  for (const type of ["exchange", "solana_pool"] as const) {
-    const vs = small[type];
-    if (vs.length === 1) out.push({ key: vs[0].id, name: vs[0].name, type, usd: vs[0].sellDepthUsd, land });
-    if (vs.length > 1) {
-      out.push({
-        key: `${land ? "land" : "water"}-${type}`,
-        name: `${vs.length} more ${type === "exchange" ? "exchanges" : "Solana pools"}`,
-        type,
-        usd: vs.reduce((a, v) => a + v.sellDepthUsd, 0),
-        land,
-      });
-    }
-  }
-  return out;
-}
-
-/** Knocked-out venues first, as land, then the water that is left. */
-function layout(venues: StripVenue[], ko: Set<string>) {
-  const total = venues.reduce((a, v) => a + v.sellDepthUsd, 0);
-  const land = cells(
-    venues.filter((v) => ko.has(v.id)),
-    true,
-    total,
-  );
-  return { total, all: [...land, ...cells(venues.filter((v) => !ko.has(v.id)), false, total)] };
-}
-
 /** Width of an element in CSS pixels, so labels print only where they fit. */
 export function useWidth() {
   const ref = useRef<HTMLDivElement>(null);

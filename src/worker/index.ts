@@ -2,7 +2,7 @@ import { Hono } from "hono";
 import { COIN_ID } from "../lib/api.ts";
 import { withChecks } from "../lib/method/pools.ts";
 import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
-import { mintOf, refreshCoinMintsIfStale, search } from "./search.ts";
+import { coinLabel, mintOf, refreshCoinMintsIfStale, search } from "./search.ts";
 import { recentChecks } from "./checks.ts";
 import { runCrossChecks } from "./crosscheck.ts";
 import { historyReport } from "./history.ts";
@@ -59,6 +59,60 @@ app.get("/api/history/:id", async (c) => {
   c.header("cache-control", "public, max-age=300");
   return c.json(report);
 });
+
+// R11: the share card for a token page's state, and the tags that make link previews show it.
+app.get("/api/card/:id", async (c) => {
+  const id = c.req.param("id");
+  if (!COIN_ID.test(id)) return c.text("bad coin id", 400);
+  const view = c.req.query("view") === "reported" ? "reported" : "trusted";
+  const ko = (c.req.query("ko") ?? "").split(",").filter(Boolean).slice(0, 50);
+  // Loaded on first use, so the image renderer's wasm stays out of every other route's start-up.
+  const { shareCard } = await import("./card.ts");
+  const card = await shareCard(c.env, new URL(c.req.url).origin, id, view, ko);
+  if (!card.ok) return c.text(`CoinGecko error ${card.status || "network"}`, card.status === 404 ? 404 : 502);
+  return c.body(card.png, 200, { "content-type": "image/png", "cache-control": "public, max-age=600" });
+});
+
+app.get("/token/:id", async (c) => {
+  const url = new URL(c.req.url);
+  const page = await c.env.ASSETS.fetch(new URL("/", url.origin));
+  const id = c.req.param("id");
+  if (!COIN_ID.test(id) || !page.ok) return page;
+  let label: { name: string; symbol: string } | null = null;
+  try {
+    label = await coinLabel(c.env, id);
+  } catch {
+    // The preview falls back to the coin ID.
+  }
+  const card = new URL(`/api/card/${id}`, url.origin);
+  for (const k of ["view", "ko"]) {
+    const v = url.searchParams.get(k);
+    if (v) card.searchParams.set(k, v);
+  }
+  const name = label ? `${label.name} (${label.symbol.toUpperCase()})` : id;
+  const title = `${name}: what is left without its biggest venue`;
+  const description = `How much of ${name}'s ±2% sell depth survives if venues go away, venue by venue. Data by Coingecko API.`;
+  const tags = [
+    ["og:type", "website"],
+    ["og:site_name", "Last Venue Standing"],
+    ["og:title", title],
+    ["og:description", description],
+    ["og:url", url.href],
+    ["og:image", card.href],
+    ["og:image:width", "1200"],
+    ["og:image:height", "630"],
+    ["og:image:alt", `${name}'s ±2% sell depth by venue, with knocked-out venues as land`],
+  ]
+    .map(([p, v]) => `<meta property="${p}" content="${attr(v)}" />`)
+    .concat(`<meta name="twitter:card" content="summary_large_image" />`)
+    .join("");
+  return new HTMLRewriter()
+    .on("title", { element: (e) => void e.setInnerContent(`${title} · Last Venue Standing`) })
+    .on("head", { element: (e) => void e.append(tags, { html: true }) })
+    .transform(page);
+});
+
+const attr = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 app.get("/api/leaderboard", async (c) => {
   const report = await latestLeaderboard(c.env);

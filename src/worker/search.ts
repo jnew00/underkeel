@@ -50,6 +50,16 @@ export async function mintOf(env: Env, coinId: string): Promise<string | null> {
   return row?.mint ?? null;
 }
 
+/** The coin's name and symbol from coin_mints, without calling CoinGecko; null when not listed. */
+export async function coinLabel(env: Env, coinId: string) {
+  const row = await drizzle(env.DB)
+    .select({ name: coinMints.name, symbol: coinMints.symbol })
+    .from(coinMints)
+    .where(eq(coinMints.coinId, coinId))
+    .get();
+  return row ?? null;
+}
+
 async function listedAt(db: DrizzleD1Database) {
   const row = await db.select({ at: coinMints.listedAt }).from(coinMints).limit(1).get();
   return row ? row.at.getTime() : null;

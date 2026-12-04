@@ -102,6 +102,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           {map.name} <small>{id}</small>
         </h1>
 
+        <DocTitle text={`${map.name}: what is left without its biggest venue · Last Venue Standing`} />
         <HeadlineAnswer name={map.name} h={h} />
 
         <div className="controls">
@@ -124,6 +125,8 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           <Link className="reset" to={href({ ko: [] })} aria-disabled={ko.size === 0 ? "true" : undefined}>
             Reset
           </Link>
+          <span className="sep" aria-hidden="true" />
+          <Share id={id} view={view} ko={ko} />
         </div>
 
         {venues.length === 0 ? (
@@ -481,4 +484,37 @@ function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue
 function reserveEstimate(v?: Venue) {
   const reserve = v?.pool?.reserveUsd;
   return reserve != null ? usd(CP_DEPTH_SHARE_OF_RESERVE * reserve) : "–";
+}
+
+/** R11: copy this page's link, which previews as the share card for this view and knock-out. */
+function Share({ id, view, ko }: { id: string; view: DepthView; ko: Set<string> }) {
+  const [copied, setCopied] = useState(false);
+  const q = new URLSearchParams();
+  if (view === "reported") q.set("view", view);
+  if (ko.size) q.set("ko", [...ko].join(","));
+  const card = `/api/card/${encodeURIComponent(id)}${q.size ? `?${q}` : ""}`;
+  const copy = () =>
+    navigator.clipboard.writeText(location.href).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    });
+  return (
+    <>
+      <button type="button" className="btn" onClick={copy}>
+        {copied ? "Link copied" : "Copy link"}
+      </button>
+      <a className="reset" href={card} target="_blank" rel="noreferrer">
+        Share card
+      </a>
+    </>
+  );
+}
+
+/** The tab title the Worker gives a token page's first load, kept through in-app navigation. */
+function DocTitle({ text }: { text: string }) {
+  useEffect(() => {
+    document.title = text;
+    return () => void (document.title = "Last Venue Standing");
+  }, [text]);
+  return null;
 }

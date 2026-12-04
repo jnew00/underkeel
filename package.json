@@ -21,6 +21,7 @@
     "record:history": "node scripts/record-history-fixtures.ts"
   },
   "dependencies": {
+    "@cf-wasm/og": "^0.5.0",
     "drizzle-orm": "^0.45.4",
     "hono": "^4.13.23",
     "react": "19.3.1",
