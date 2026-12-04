@@ -67,7 +67,9 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   const result = knockOut(venues, ko);
   const volumeTotal = venues.reduce((a, v) => a + v.volumeUsd, 0);
   const untrusted = map.venues.filter((v) => !v.trust.trusted);
-  const checks = new Map((res.checks ?? []).map((c) => [c.pool, c]));
+  // Latest attempt per pool; res.checks is newest first.
+  const checks = new Map<string, PoolCheckView>();
+  for (const c of res.checks ?? []) if (!checks.has(c.pool)) checks.set(c.pool, c);
 
   const href = (next: { view?: DepthView; ko?: string[] }) => {
     const q = new URLSearchParams();

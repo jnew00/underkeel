@@ -57,7 +57,7 @@ export const coinMints = sqliteTable(
   (t) => [index("coin_mints_mint_idx").on(t.mint)],
 );
 
-/** Jupiter cross-check of a Solana pool's ±2% sell depth (R7). One row per pool per check. */
+/** Jupiter cross-check of a Solana pool's ±2% sell depth for one coin (R7). One row per coin, pool and check. */
 export const poolChecks = sqliteTable(
   "pool_checks",
   {
@@ -72,5 +72,5 @@ export const poolChecks = sqliteTable(
     status: text("status", { enum: ["ok", "other_route", "no_route", "unconverged", "no_label", "error"] }).notNull(),
     quotes: integer("quotes").notNull(),
   },
-  (t) => [primaryKey({ columns: [t.poolAddress, t.checkedAt] }), index("pool_checks_coin_idx").on(t.coinId, t.checkedAt)],
+  (t) => [primaryKey({ columns: [t.coinId, t.poolAddress, t.checkedAt] }), index("pool_checks_coin_idx").on(t.coinId, t.checkedAt)],
 );

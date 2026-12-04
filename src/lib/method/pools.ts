@@ -17,7 +17,14 @@ const MAX_RESERVE_GAP = 0.1;
 const pairKey = (a: string, b: string) => [a.toUpperCase(), b.toUpperCase()].sort().join("/");
 const gap = (a: number, b: number) => Math.abs(a - b) / Math.max(a, b);
 
-/** Each ticker gets at most one pool and each pool at most one ticker, deepest tickers first. */
+/**
+ * The onchain DEX id of a ticker's market.identifier. Most are the same; a pool on another
+ * DEX never matches, even with the same pair and a similar reserve.
+ */
+const POOL_DEX: Record<string, string> = { raydium2: "raydium" };
+const poolDexOf = (identifier: string) => POOL_DEX[identifier] ?? identifier;
+
+/** Each ticker gets at most one pool of its own DEX and each pool at most one ticker, deepest tickers first. */
 export function matchPools(tickers: ClassifiedTicker[], pools: PoolInfo[]): Map<ClassifiedTicker, PoolInfo> {
   const free = new Set(pools);
   const out = new Map<ClassifiedTicker, PoolInfo>();
@@ -25,11 +32,12 @@ export function matchPools(tickers: ClassifiedTicker[], pools: PoolInfo[]): Map<
   for (const c of ordered) {
     if (!c.sellDepthUsd) continue;
     const pair = pairKey(c.ticker.base, c.ticker.target);
+    const dex = poolDexOf(c.ticker.market.identifier);
     const reserve = c.sellDepthUsd / DEX_DEPTH_SHARE_OF_RESERVE;
     let best: PoolInfo | null = null;
     let bestScore = Infinity;
     for (const p of free) {
-      if (pairKey(...p.mints) !== pair || !p.reserveUsd) continue;
+      if (p.dexId !== dex || pairKey(...p.mints) !== pair || !p.reserveUsd) continue;
       const reserveGap = gap(reserve, p.reserveUsd);
       if (reserveGap > MAX_RESERVE_GAP) continue;
       const score = reserveGap + (p.volumeUsd !== null ? gap(c.volumeUsd, p.volumeUsd) / 2 : 0.5);
@@ -52,9 +60,15 @@ export function matchPools(tickers: ClassifiedTicker[], pools: PoolInfo[]): Map<
  */
 export const CP_DEPTH_SHARE_OF_RESERVE = (1 / Math.sqrt(0.98) - 1) / 2;
 
-/** Gives each pool venue its latest converged Jupiter check (R7). Returns a new map. */
+/**
+ * Gives each pool venue its latest converged Jupiter check (R7). `checks` is newest first and
+ * may hold failed attempts; a failed attempt does not hide an earlier measurement. Returns a new map.
+ */
 export function withChecks(map: VenueMap, checks: PoolCheckView[]): VenueMap {
-  const ok = new Map(checks.filter((c) => c.status === "ok" && c.jupiterUsd !== null && c.reportedUsd > 0).map((c) => [c.pool, c]));
+  const ok = new Map<string, PoolCheckView>();
+  for (const c of checks) {
+    if (c.status === "ok" && c.jupiterUsd !== null && c.reportedUsd > 0 && !ok.has(c.pool)) ok.set(c.pool, c);
+  }
   return {
     ...map,
     venues: map.venues.map((v) => {

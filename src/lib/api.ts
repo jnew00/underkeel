@@ -5,7 +5,7 @@ export type TokenReport =
   | { ok: true; map: VenueMap; fetchedAt: string; pagesRead: number; hitPageCap: boolean; checks?: PoolCheckView[] }
   | { ok: false; status: number };
 
-/** Latest Jupiter cross-check of one pool (R7), from the last 48 hours. */
+/** One Jupiter cross-check of a pool (R7). TokenReport.checks lists the last 48 hours, newest first. */
 export interface PoolCheckView {
   pool: string;
   checkedAt: string;

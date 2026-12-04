@@ -25,7 +25,7 @@ app.get("/api/token/:id", async (c) => {
   }
   const report = await tokenReport(c.env.CG_API_KEY, id, mint);
   if (!report.ok) return c.json(report, report.status === 404 ? 404 : 502);
-  const checks = (await latestChecks(c.env, [id])).get(id) ?? [];
+  const checks = (await recentChecks(c.env, [id])).get(id) ?? [];
   c.header("cache-control", "public, max-age=60");
   return c.json({ ...report, map: withChecks(report.map, checks), checks });
 });
@@ -44,14 +44,14 @@ app.get("/api/wallet/:address", async (c) => {
   if (!SOLANA_ADDRESS.test(address)) return c.json({ ok: false, status: 400 }, 400);
   const report = await walletReport(c.env.CG_API_KEY, address);
   if (!report.ok) return c.json(report, report.status === 400 || report.status === 404 ? report.status : 502);
-  const checks = await latestChecks(c.env, report.holdings.map((h) => h.coinId));
+  const checks = await recentChecks(c.env, report.holdings.map((h) => h.coinId));
   const holdings = report.holdings.map((h) => (h.map ? { ...h, map: withChecks(h.map, checks.get(h.coinId) ?? []) } : h));
   c.header("cache-control", "public, max-age=60");
   return c.json({ ...report, holdings });
 });
 
-/** Each pool's latest Jupiter check from the last 48 hours, by coin. */
-async function latestChecks(env: Env, coinIds: string[]): Promise<Map<string, PoolCheckView[]>> {
+/** Jupiter checks from the last 48 hours by coin, newest first. A pool selling one coin is a different check from the same pool selling the other. */
+async function recentChecks(env: Env, coinIds: string[]): Promise<Map<string, PoolCheckView[]>> {
   const out = new Map<string, PoolCheckView[]>();
   if (coinIds.length === 0) return out;
   const rows = await drizzle(env.DB)
@@ -59,10 +59,7 @@ async function latestChecks(env: Env, coinIds: string[]): Promise<Map<string, Po
     .from(poolChecks)
     .where(and(inArray(poolChecks.coinId, coinIds), gt(poolChecks.checkedAt, new Date(Date.now() - 48 * 3_600_000))))
     .orderBy(desc(poolChecks.checkedAt));
-  const seen = new Set<string>();
   for (const r of rows) {
-    if (seen.has(r.poolAddress)) continue;
-    seen.add(r.poolAddress);
     const { poolAddress: pool, checkedAt, reportedUsd, jupiterUsd, status } = r;
     const list = out.get(r.coinId) ?? [];
     list.push({ pool, checkedAt: checkedAt.toISOString(), reportedUsd, jupiterUsd, status });
@@ -77,7 +74,8 @@ export default {
     if (controller.cron === CROSS_CHECK_CRON) {
       const c = await runCrossChecks(env, new Date(controller.scheduledTime));
       const ok = c.rows.filter((r) => r.status === "ok").length;
-      console.log(`cross-check ${c.tokens.join(",")}: ${ok} of ${c.rows.length} pools measured`);
+      const failed = c.failed.length ? `; CoinGecko failed for ${c.failed.join(", ")}` : "";
+      console.log(`cross-check ${c.tokens.join(",")}: ${ok} of ${c.rows.length} pools measured${failed}`);
       return;
     }
     const r = await takeSnapshot(env, new Date(controller.scheduledTime));

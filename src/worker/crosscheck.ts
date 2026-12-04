@@ -1,6 +1,6 @@
 import { drizzle } from "drizzle-orm/d1";
 import { poolChecks } from "../db/schema.ts";
-import { cgGet } from "../lib/coingecko/client.ts";
+import { cgGet, CoinGeckoError } from "../lib/coingecko/client.ts";
 import { poolsPath, toPools } from "../lib/coingecko/pools.ts";
 import { fetchAllTickers, tickersQuery } from "../lib/coingecko/tickers.ts";
 import type { PoolsResponse, TickersPage } from "../lib/coingecko/types.ts";
@@ -19,7 +19,10 @@ interface PoolsWithTokens extends PoolsResponse {
   included?: { id: string; type: string; attributes: { address: string; decimals: number } }[];
 }
 
-/** R7: Jupiter depth for the top POOLS_PER_TOKEN matched pools of TOKENS_PER_RUN seeds, round robin by hour. */
+/**
+ * R7: Jupiter depth for the top POOLS_PER_TOKEN matched pools of TOKENS_PER_RUN seeds, round robin
+ * by hour. Each seed's rows are saved as soon as it is done; a seed whose CoinGecko data fails is skipped.
+ */
 export async function runCrossChecks(env: Env, at: Date) {
   const db = drizzle(env.DB);
   const quote = jupiterQuoter();
@@ -27,13 +30,21 @@ export async function runCrossChecks(env: Env, at: Date) {
   const batch = Array.from({ length: TOKENS_PER_RUN }, (_, i) => SEEDS[(start + i) % SEEDS.length]);
   const rows: (typeof poolChecks.$inferInsert)[] = [];
 
+  const failed: string[] = [];
+
   for (const seed of batch) {
-    const [all, poolsRes] = await Promise.all([
+    const fetched = await Promise.all([
       fetchAllTickers(seed.coinId, (id, page) =>
         cgGet<TickersPage>(env.CG_API_KEY, `/coins/${encodeURIComponent(id)}/tickers`, tickersQuery(page)),
       ),
       cgGet<PoolsWithTokens>(env.CG_API_KEY, poolsPath(seed.mint), new URLSearchParams({ include: "base_token,quote_token" })),
-    ]);
+    ]).catch((e: unknown) => {
+      failed.push(`${seed.coinId} (${e instanceof CoinGeckoError ? e.status : "network"})`);
+      return null;
+    });
+    if (!fetched) continue;
+    const [all, poolsRes] = fetched;
+    const seedRows: (typeof poolChecks.$inferInsert)[] = [];
     const map = buildVenueMap(seed.coinId, all.name, all.tickers, toPools(poolsRes));
     const decimals = poolsRes.included?.find((t) => t.attributes.address === seed.mint)?.attributes.decimals;
     const top = map.venues.filter((v) => v.pool).slice(0, POOLS_PER_TOKEN);
@@ -57,7 +68,7 @@ export async function runCrossChecks(env: Env, at: Date) {
           result = { status: "error", quotes: 0 };
         }
       }
-      rows.push({
+      seedRows.push({
         poolAddress: v.pool!.address,
         checkedAt: at,
         coinId: seed.coinId,
@@ -68,7 +79,8 @@ export async function runCrossChecks(env: Env, at: Date) {
         quotes: result.quotes,
       });
     }
+    if (seedRows.length) await db.insert(poolChecks).values(seedRows).onConflictDoNothing();
+    rows.push(...seedRows);
   }
-  if (rows.length) await db.insert(poolChecks).values(rows).onConflictDoNothing();
-  return { tokens: batch.map((s) => s.coinId), rows };
+  return { tokens: batch.map((s) => s.coinId), rows, failed };
 }

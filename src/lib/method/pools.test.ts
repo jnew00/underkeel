@@ -9,13 +9,14 @@ import { buildVenueMap, totalDepth, venuesInView } from "./venues.ts";
 const upperPair = (a: string, b: string) => [a.toUpperCase(), b.toUpperCase()].sort();
 
 describe("matchPools", () => {
-  it.each(FIXTURE_COINS)("%s: one pool per ticker, same pair, reserve within 10% of depth ÷ 2%", async (coin) => {
+  it.each(FIXTURE_COINS)("%s: one pool per ticker, same DEX and pair, reserve within 10% of depth ÷ 2%", async (coin) => {
     const all = await loadFixture(coin);
     const dex = all.tickers.map((t) => classifyTicker(t, coin)).filter((c) => c.kind === "solana_dex" && c.reasons.length === 0);
     const matched = matchPools(dex, toPools(fixturePools(coin)));
     expect(new Set(matched.values()).size).toBe(matched.size);
     for (const [c, p] of matched) {
       expect(upperPair(...p.mints)).toEqual(upperPair(c.ticker.base, c.ticker.target));
+      expect(p.dexId).toBe(c.ticker.market.identifier === "raydium2" ? "raydium" : c.ticker.market.identifier);
       const reserve = c.sellDepthUsd! / DEX_DEPTH_SHARE_OF_RESERVE;
       expect(Math.abs(reserve - p.reserveUsd!) / Math.max(reserve, p.reserveUsd!)).toBeLessThanOrEqual(0.1);
     }
