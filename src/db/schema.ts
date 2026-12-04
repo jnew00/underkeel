@@ -69,7 +69,7 @@ export const poolChecks = sqliteTable(
     reportedUsd: real("reported_usd").notNull(),
     /** Depth found from Jupiter quotes; null unless status is ok. */
     jupiterUsd: real("jupiter_usd"),
-    status: text("status", { enum: ["ok", "other_route", "no_route", "no_label", "error"] }).notNull(),
+    status: text("status", { enum: ["ok", "other_route", "no_route", "unconverged", "no_label", "error"] }).notNull(),
     quotes: integer("quotes").notNull(),
   },
   (t) => [primaryKey({ columns: [t.poolAddress, t.checkedAt] }), index("pool_checks_coin_idx").on(t.coinId, t.checkedAt)],

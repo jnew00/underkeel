@@ -11,7 +11,7 @@ export interface PoolCheckView {
   checkedAt: string;
   reportedUsd: number;
   jupiterUsd: number | null;
-  status: "ok" | "other_route" | "no_route" | "no_label" | "error";
+  status: "ok" | "other_route" | "no_route" | "unconverged" | "no_label" | "error";
 }
 
 // CoinGecko coin IDs: lowercase letters, digits, hyphens, and a few underscores (dash_eats).

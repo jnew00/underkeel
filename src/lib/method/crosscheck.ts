@@ -26,7 +26,7 @@ export interface PoolCheckInput {
 
 export type PoolCheck =
   | { status: "ok"; jupiterUsd: number; quotes: number }
-  | { status: "other_route" | "no_route"; quotes: number };
+  | { status: "other_route" | "no_route" | "unconverged"; quotes: number };
 
 /** The whole quote went through `pool` in one leg. */
 const onlyThrough = (q: JupiterQuote, pool: string) =>
@@ -51,19 +51,23 @@ export async function checkPool(input: PoolCheckInput, quote: Quoter): Promise<P
   let usd = input.reportedUsd / 4;
   let prev: { usd: number; shortfall: number } | null = null;
   let best: { usd: number; shortfall: number } | null = null;
+  let converged = false;
+  const distance = (s: number) => (s > 0 ? Math.abs(Math.log(s / TARGET_SHORTFALL)) : Infinity);
   while (quotes < MAX_QUOTES) {
     const r = await sell(usd);
     if (r.kind !== "ok") return { status: r.kind, quotes };
     const shortfall = 1 - r.rate / ref.rate;
     const point = { usd, shortfall };
-    if (!best || Math.abs(Math.log(shortfall / TARGET_SHORTFALL)) < Math.abs(Math.log(best.shortfall / TARGET_SHORTFALL))) {
-      best = point;
+    if (!best || distance(shortfall) < distance(best.shortfall)) best = point;
+    if (Math.abs(shortfall - TARGET_SHORTFALL) <= TOLERANCE * TARGET_SHORTFALL) {
+      converged = true;
+      break;
     }
-    if (shortfall > 0 && Math.abs(shortfall - TARGET_SHORTFALL) <= TOLERANCE * TARGET_SHORTFALL) break;
     usd = nextSize(prev, point);
     prev = point;
   }
-  if (!best || !(best.shortfall > 0)) return { status: "no_route", quotes };
+  // No quote landed within tolerance: give no figure rather than stretch a distant point onto the target.
+  if (!converged || !best) return { status: "unconverged", quotes };
   // Shortfall is close to proportional to size near the target; scale the nearest point onto it.
   return { status: "ok", jupiterUsd: best.usd * (TARGET_SHORTFALL / best.shortfall), quotes };
 }

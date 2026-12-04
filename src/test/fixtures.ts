@@ -42,6 +42,7 @@ export const fixturePools = (coin: string): PoolsResponse => JSON.parse(readFile
 // Jupiter quotes recorded by scripts/record-jupiter-fixtures.ts, one file per pool.
 const JUPITER = join(import.meta.dirname, "..", "..", "fixtures", "jupiter");
 export interface JupiterFixture {
+  recorded_at: string;
   coin: string;
   pool: string;
   input: PoolCheckInput;

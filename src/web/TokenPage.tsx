@@ -4,6 +4,7 @@ import { pct, usd, utc } from "../lib/format.ts";
 import { headline } from "../lib/method/headline.ts";
 import { disagrees, TARGET_SHORTFALL } from "../lib/method/crosscheck.ts";
 import { costToSell, knockOut, presetIds, type CostToSell, type Preset } from "../lib/method/knockout.ts";
+import { CP_DEPTH_SHARE_OF_RESERVE } from "../lib/method/pools.ts";
 import { MAX_DEPTH_TO_VOLUME } from "../lib/method/trust.ts";
 import { totalDepth, venuesInView, type DepthView, type Venue } from "../lib/method/venues.ts";
 import { Attribution } from "./Attribution.tsx";
@@ -59,7 +60,9 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
 
   const map = res.map;
   const reported = totalDepth(map.venues);
-  const trusted = totalDepth(venuesInView(map, "trusted"));
+  const trustedVenues = venuesInView(map, "trusted");
+  const trusted = totalDepth(trustedVenues);
+  const trustedPart = (keep: (v: Venue) => boolean) => usd(totalDepth(trustedVenues.filter(keep)));
   const venues = venuesInView(map, view);
   const result = knockOut(venues, ko);
   const volumeTotal = venues.reduce((a, v) => a + v.volumeUsd, 0);
@@ -94,6 +97,10 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           {reported > 0 ? (
             <>
               reported {usd(reported)} · trusted {usd(trusted)} · gap {usd(reported - trusted)}
+              <br />
+              trusted counts exchanges at {trustedPart((v) => v.type === "exchange")} as reported, Solana pools at{" "}
+              {trustedPart((v) => v.depthSource === "measured")} measured through Jupiter and{" "}
+              {trustedPart((v) => v.depthSource === "estimated")} estimated
             </>
           ) : (
             "depth unavailable"
@@ -191,6 +198,15 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           </tfoot>
         </table>
       )}
+      {view === "trusted" && venues.some((v) => v.type === "solana_pool") && (
+        <p className="note">
+          Trusted depth counts a Solana pool at its depth measured through Jupiter when a check from the last 48 hours
+          converged, scaled to CoinGecko&apos;s current figure. Otherwise it counts{" "}
+          {(CP_DEPTH_SHARE_OF_RESERVE * 100).toFixed(2)}% of the pool&apos;s reserve, the ±2% depth of a constant-product
+          pool. CoinGecko reports 2% of reserve for every pool type, about 4× that; the estimate understates
+          concentrated-liquidity pools. Exchange depth is as CoinGecko reports it, tested only against 24h volume.
+        </p>
+      )}
       <Attribution />
 
       {checks.size > 0 && <CrossCheck checks={[...checks.values()]} venues={map.venues} />}
@@ -277,7 +293,9 @@ function VenueName({ v }: { v: Venue }) {
 
 function flags(v: Venue, check?: PoolCheckView) {
   const out: string[] = [];
-  if (check?.jupiterUsd != null && disagrees(v.sellDepthUsd, check.jupiterUsd)) out.push(`Jupiter ${usd(check.jupiterUsd)}`);
+  if (v.depthSource === "measured") out.push(`measured through Jupiter · CoinGecko ${usd(v.reportedDepthUsd!)}`);
+  else if (v.depthSource === "estimated") out.push(`estimated from reserve · CoinGecko ${usd(v.reportedDepthUsd!)}`);
+  else if (check?.jupiterUsd != null && disagrees(v.sellDepthUsd, check.jupiterUsd)) out.push(`Jupiter ${usd(check.jupiterUsd)}`);
   if (v.type === "solana_pool" && !v.pool) out.push("pool not identified");
   if (v.pairs.length > 1) out.push(`${v.pairs.length} pairs`);
   if (!v.trust.trusted) {
@@ -296,20 +314,22 @@ function saleLine(c: CostToSell) {
 const CHECK_STATUS = {
   other_route: "Jupiter routed the sale through another pool",
   no_route: "no Jupiter route through this pool",
+  unconverged: "no quote within 5% of the target in 7 tries",
   no_label: "DEX not quoted by Jupiter",
   error: "check failed",
 } as const;
 
 /** R7: CoinGecko's pool depth beside the depth measured from Jupiter quotes through that pool alone. */
 function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue[] }) {
-  const name = new Map(venues.map((v) => [v.id, v.name]));
+  const byId = new Map(venues.map((v) => [v.id, v]));
   return (
     <details open>
       <summary>Pool depth checked against Jupiter: {checks.filter((c) => c.status === "ok").length} of {checks.length} pools</summary>
       <p className="note">
         Each pool is quoted alone on Jupiter (direct route, that DEX only). Its depth is the sale whose average rate is{" "}
         {(TARGET_SHORTFALL * 100).toFixed(2)}% below a $20 sale&apos;s, which moves a constant-product pool&apos;s price 2%.
-        Both figures are shown; rows more than 25% apart are marked.
+        Both figures are shown, with the constant-product estimate from the pool&apos;s reserve; rows where CoinGecko and
+        Jupiter are more than 25% apart are marked.
       </p>
       <table className="venues checks">
         <thead>
@@ -318,6 +338,7 @@ function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue
             <th className="num">CoinGecko</th>
             <th className="num">Jupiter</th>
             <th className="num">CoinGecko ÷ Jupiter</th>
+            <th className="num">{(CP_DEPTH_SHARE_OF_RESERVE * 100).toFixed(2)}% of reserve</th>
             <th>Checked</th>
           </tr>
         </thead>
@@ -326,7 +347,7 @@ function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue
             <tr key={c.pool} className={c.jupiterUsd !== null && disagrees(c.reportedUsd, c.jupiterUsd) ? "flagged" : undefined}>
               <td>
                 <a href={`https://www.geckoterminal.com/solana/pools/${c.pool}`} target="_blank" rel="noreferrer">
-                  {name.get(c.pool) ?? `${c.pool.slice(0, 4)}…${c.pool.slice(-4)}`}
+                  {byId.get(c.pool)?.name ?? `${c.pool.slice(0, 4)}…${c.pool.slice(-4)}`}
                 </a>
               </td>
               <td className="num">{usd(c.reportedUsd)}</td>
@@ -340,6 +361,7 @@ function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue
                   {CHECK_STATUS[c.status as keyof typeof CHECK_STATUS]}
                 </td>
               )}
+              <td className="num">{reserveEstimate(byId.get(c.pool))}</td>
               <td>{utc(c.checkedAt)}</td>
             </tr>
           ))}
@@ -348,4 +370,9 @@ function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue
       <p className="note">Quotes from Jupiter (jup.ag); pool data by CoinGecko.</p>
     </details>
   );
+}
+
+function reserveEstimate(v?: Venue) {
+  const reserve = v?.pool?.reserveUsd;
+  return reserve != null ? usd(CP_DEPTH_SHARE_OF_RESERVE * reserve) : "–";
 }

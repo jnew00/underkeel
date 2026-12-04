@@ -25,12 +25,12 @@ describe("dependence", () => {
     expect(reported.score).toBeCloseTo(56.7527, 3);
     expect(reported.topVenueId).toBe("btcc");
     expect(reported.label).toBe("concentrated");
-    expect(dependence(venuesInView(kamino, "trusted"))!.score).toBeCloseTo(29.5359, 3);
+    expect(dependence(venuesInView(kamino, "trusted"))!.score).toBeCloseTo(30.7444, 3);
 
     const p = await loadFixture("pyth-network");
     const pyth = buildVenueMap("pyth-network", p.name, p.tickers);
     const trusted = dependence(venuesInView(pyth, "trusted"))!;
-    expect(trusted.score).toBeCloseTo(53.246, 3);
+    expect(trusted.score).toBeCloseTo(53.3415, 3);
     expect(trusted.topVenueId).toBe("hotcoin_global");
   });
 

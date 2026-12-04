@@ -45,7 +45,7 @@ describe("pinned values", () => {
     expect(map.venues[0].sellDepthUsd).toBeCloseTo(1616763.99, 1);
     const trusted = venuesInView(map, "trusted");
     expect(trusted).toHaveLength(28);
-    expect(totalDepth(trusted)).toBeCloseTo(610364.91, 1);
+    expect(totalDepth(trusted)).toBeCloseTo(586373.32, 1);
     expect(trusted[0].id).toBe("binance");
     const dex = map.venues.filter((v) => v.type === "solana_pool");
     expect(totalDepth(dex)).toBeCloseTo(32152.28, 1);
@@ -54,7 +54,7 @@ describe("pinned values", () => {
   it("raydium", async () => {
     const map = await mapFor("raydium");
     expect(totalDepth(map.venues)).toBeCloseTo(5308071.41, 1);
-    expect(totalDepth(venuesInView(map, "trusted"))).toBeCloseTo(1902382.12, 1);
+    expect(totalDepth(venuesInView(map, "trusted"))).toBeCloseTo(1705882.71, 1);
     // Split into pools, Raydium's own pools no longer outrank the largest exchange.
     expect(venuesInView(map, "trusted")[0].id).toBe("hotcoin_global");
     expect(totalDepth(map.venues.filter((v) => v.type === "solana_pool"))).toBeCloseTo(263564.07, 1);

@@ -7,7 +7,7 @@ import {
   type ExcludeReason,
   type VenueType,
 } from "./classify.ts";
-import { matchPools } from "./pools.ts";
+import { matchPools, trustedDepth } from "./pools.ts";
 import { trustVerdict, type TrustVerdict } from "./trust.ts";
 
 export interface Venue {
@@ -24,6 +24,11 @@ export interface Venue {
   trust: TrustVerdict;
   /** Solana pools: the onchain pool this ticker was matched to; null when no pool matched. */
   pool?: { address: string; dexId: string; reserveUsd: number | null } | null;
+  /** Solana pools: the latest converged Jupiter check (R7), added by withChecks. */
+  check?: { reportedUsd: number; jupiterUsd: number; checkedAt: string };
+  /** Trusted view, pools only: where sellDepthUsd came from (see trustedDepth), and CoinGecko's figure. */
+  depthSource?: "measured" | "estimated";
+  reportedDepthUsd?: number;
 }
 
 export interface ExcludedTicker {
@@ -134,13 +139,26 @@ export function buildVenueMap(coinId: string, name: string, tickers: Ticker[], p
       pool: pool && { address: pool.address, dexId: pool.dexId, reserveUsd: pool.reserveUsd },
     });
   }
-  venues.sort((a, b) => b.sellDepthUsd - a.sellDepthUsd || a.id.localeCompare(b.id));
+  venues.sort(byDepth);
 
   return { coinId, name, venues, excluded, tickerCount: tickers.length, marketCapUsd, dataAsOf };
 }
 
+const byDepth = (a: Venue, b: Venue) => b.sellDepthUsd - a.sellDepthUsd || a.id.localeCompare(b.id);
+
+/**
+ * Reported: every venue as CoinGecko reports it. Trusted: venues that pass the trust test on
+ * reported figures, with Solana pools at their measured or estimated depth (trustedDepth).
+ */
 export function venuesInView(map: VenueMap, view: DepthView): Venue[] {
-  return view === "reported" ? map.venues : map.venues.filter((v) => v.trust.trusted);
+  if (view === "reported") return map.venues;
+  return map.venues
+    .filter((v) => v.trust.trusted)
+    .map((v) => {
+      const d = trustedDepth(v);
+      return d.source === "reported" ? v : { ...v, sellDepthUsd: d.usd, depthSource: d.source, reportedDepthUsd: v.sellDepthUsd };
+    })
+    .sort(byDepth);
 }
 
 export function totalDepth(venues: Venue[]): number {

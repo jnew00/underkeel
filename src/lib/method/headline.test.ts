@@ -11,10 +11,10 @@ describe("headline", () => {
 
     const trusted = headline(map, "trusted");
     expect(trusted.top!.id).toBe("binance");
-    expect(trusted.totalUsd).toBeCloseTo(610_364.91, 2);
+    expect(trusted.totalUsd).toBeCloseTo(586_373.32, 2);
     expect(trusted.survivingUsd).toBeCloseTo(trusted.totalUsd - trusted.top!.sellDepthUsd, 6);
     expect(trusted.sale).toEqual({ kind: "estimate", sizeUsd: 100_000, impactPct: 200_000 / trusted.survivingUsd });
-    expect(trusted.untrusted!.totalUsd).toBeCloseTo(2_848_786.14 - 610_364.91, 2);
+    expect(trusted.untrusted!.totalUsd).toBeCloseTo(2_238_421.23, 2);
     expect(trusted.untrusted!.fractionOfReported).toBeCloseTo(2_238_421.23 / 2_848_786.14, 6);
     expect(trusted.untrusted!.largest.id).toBe("btcc");
 

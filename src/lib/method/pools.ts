@@ -1,7 +1,9 @@
 // Matches Solana DEX tickers to pools. DEX tickers carry the pair's mints (uppercased)
 // but no pool address; the onchain pools endpoint has addresses, reserves and volume.
+import type { PoolCheckView } from "../api.ts";
 import type { PoolInfo } from "../coingecko/pools.ts";
 import type { ClassifiedTicker } from "./classify.ts";
+import type { Venue, VenueMap } from "./venues.ts";
 
 /**
  * CoinGecko's DEX ticker depth is 2% of the pool's reserve_in_usd: 2.00% ± 0.02 on every
@@ -42,4 +44,35 @@ export function matchPools(tickers: ClassifiedTicker[], pools: PoolInfo[]): Map<
     }
   }
   return out;
+}
+
+/**
+ * A constant-product pool's ±2% sell depth as a share of reserve: selling d into a token
+ * side x lowers the price by (x/(x+d))², so 2% takes d = x(1/√0.98 − 1), and x is half the reserve.
+ */
+export const CP_DEPTH_SHARE_OF_RESERVE = (1 / Math.sqrt(0.98) - 1) / 2;
+
+/** Gives each pool venue its latest converged Jupiter check (R7). Returns a new map. */
+export function withChecks(map: VenueMap, checks: PoolCheckView[]): VenueMap {
+  const ok = new Map(checks.filter((c) => c.status === "ok" && c.jupiterUsd !== null && c.reportedUsd > 0).map((c) => [c.pool, c]));
+  return {
+    ...map,
+    venues: map.venues.map((v) => {
+      const c = ok.get(v.id);
+      return c ? { ...v, check: { reportedUsd: c.reportedUsd, jupiterUsd: c.jupiterUsd!, checkedAt: c.checkedAt } } : v;
+    }),
+  };
+}
+
+/**
+ * A venue's depth in the trusted view. Exchanges count as reported. A pool with a check counts
+ * CoinGecko's current figure times the check's Jupiter ÷ CoinGecko ratio (a check can be 48 h old).
+ * A pool without one counts the constant-product estimate: 0.51% of its reserve, or of depth ÷ 2%
+ * when no pool matched. That understates concentrated-liquidity pools, the cautious direction.
+ */
+export function trustedDepth(v: Venue): { usd: number; source: "reported" | "measured" | "estimated" } {
+  if (v.type !== "solana_pool") return { usd: v.sellDepthUsd, source: "reported" };
+  if (v.check) return { usd: v.sellDepthUsd * (v.check.jupiterUsd / v.check.reportedUsd), source: "measured" };
+  const reserve = v.pool?.reserveUsd ?? v.sellDepthUsd / DEX_DEPTH_SHARE_OF_RESERVE;
+  return { usd: CP_DEPTH_SHARE_OF_RESERVE * reserve, source: "estimated" };
 }

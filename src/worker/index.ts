@@ -1,8 +1,9 @@
-import { and, desc, eq, gt } from "drizzle-orm";
+import { and, desc, gt, inArray } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/d1";
 import { Hono } from "hono";
 import { poolChecks } from "../db/schema.ts";
 import { COIN_ID, type PoolCheckView } from "../lib/api.ts";
+import { withChecks } from "../lib/method/pools.ts";
 import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
 import { mintOf, refreshCoinMintsIfStale, search } from "./search.ts";
 import { runCrossChecks } from "./crosscheck.ts";
@@ -24,8 +25,9 @@ app.get("/api/token/:id", async (c) => {
   }
   const report = await tokenReport(c.env.CG_API_KEY, id, mint);
   if (!report.ok) return c.json(report, report.status === 404 ? 404 : 502);
+  const checks = (await latestChecks(c.env, [id])).get(id) ?? [];
   c.header("cache-control", "public, max-age=60");
-  return c.json({ ...report, checks: await latestChecks(c.env, id) });
+  return c.json({ ...report, map: withChecks(report.map, checks), checks });
 });
 
 app.get("/api/search", async (c) => {
@@ -42,23 +44,31 @@ app.get("/api/wallet/:address", async (c) => {
   if (!SOLANA_ADDRESS.test(address)) return c.json({ ok: false, status: 400 }, 400);
   const report = await walletReport(c.env.CG_API_KEY, address);
   if (!report.ok) return c.json(report, report.status === 400 || report.status === 404 ? report.status : 502);
+  const checks = await latestChecks(c.env, report.holdings.map((h) => h.coinId));
+  const holdings = report.holdings.map((h) => (h.map ? { ...h, map: withChecks(h.map, checks.get(h.coinId) ?? []) } : h));
   c.header("cache-control", "public, max-age=60");
-  return c.json(report);
+  return c.json({ ...report, holdings });
 });
 
-async function latestChecks(env: Env, coinId: string): Promise<PoolCheckView[]> {
+/** Each pool's latest Jupiter check from the last 48 hours, by coin. */
+async function latestChecks(env: Env, coinIds: string[]): Promise<Map<string, PoolCheckView[]>> {
+  const out = new Map<string, PoolCheckView[]>();
+  if (coinIds.length === 0) return out;
   const rows = await drizzle(env.DB)
     .select()
     .from(poolChecks)
-    .where(and(eq(poolChecks.coinId, coinId), gt(poolChecks.checkedAt, new Date(Date.now() - 48 * 3_600_000))))
+    .where(and(inArray(poolChecks.coinId, coinIds), gt(poolChecks.checkedAt, new Date(Date.now() - 48 * 3_600_000))))
     .orderBy(desc(poolChecks.checkedAt));
   const seen = new Set<string>();
-  return rows.flatMap((r) => {
-    if (seen.has(r.poolAddress)) return [];
+  for (const r of rows) {
+    if (seen.has(r.poolAddress)) continue;
     seen.add(r.poolAddress);
     const { poolAddress: pool, checkedAt, reportedUsd, jupiterUsd, status } = r;
-    return [{ pool, checkedAt: checkedAt.toISOString(), reportedUsd, jupiterUsd, status }];
-  });
+    const list = out.get(r.coinId) ?? [];
+    list.push({ pool, checkedAt: checkedAt.toISOString(), reportedUsd, jupiterUsd, status });
+    out.set(r.coinId, list);
+  }
+  return out;
 }
 
 export default {
