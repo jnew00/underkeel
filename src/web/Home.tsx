@@ -4,6 +4,8 @@ import { pct, usdShort } from "../lib/format.ts";
 import { headline } from "../lib/method/headline.ts";
 import { venuesInView } from "../lib/method/venues.ts";
 import { MiniStrip } from "./DepthStrip.tsx";
+import { entryHref, useLeaderboard } from "./LeaderboardPage.tsx";
+import { rankEntries } from "../lib/method/leaderboard.ts";
 import { Link } from "./router.tsx";
 import { SearchBox } from "./SearchBox.tsx";
 
@@ -36,6 +38,7 @@ export function Home() {
             <Link to="/wallet">wallet page</Link>, or open{" "}
             <Link to={`/wallet/${EXAMPLE_WALLET}`}>a wallet holding about 70 Solana tokens</Link>.
           </p>
+          <Teaser />
         </div>
         <section className="examples" aria-label="Example tokens">
           <h2>Three tokens, three shapes</h2>
@@ -50,6 +53,39 @@ export function Home() {
         </section>
       </div>
     </div>
+  );
+}
+
+/** The three most dependent tokens on the leaderboard (R9), trusted view. Hidden until the first run. */
+function Teaser() {
+  const load = useLeaderboard();
+  if (load.state !== "done" || !load.report.ok) return null;
+  const { entries } = load.report;
+  const top = rankEntries(entries, "trusted").slice(0, 3);
+  return (
+    <section aria-label="Leaderboard">
+      <h2>Most dependent today</h2>
+      <ol className="teaser">
+        {top.map((e) => {
+          const l = e.views.trusted!;
+          return (
+            <li key={e.coinId}>
+              <Link to={entryHref(e, "trusted")}>
+                <span className="sym">{e.symbol.toUpperCase()}</span>
+              </Link>
+              <span className={`label ${l.label}`}>{Math.round(l.score)}</span>
+              <span>
+                {l.venueCount === 1 ? "all" : pct(l.topShare, 0) + " of"} <span className="d">{usdShort(l.totalUsd)}</span>{" "}
+                trusted depth on {l.top.name}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
+      <p>
+        <Link to="/leaderboard">All {entries.length} of the largest Solana tokens, ranked</Link>
+      </p>
+    </section>
   );
 }
 

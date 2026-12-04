@@ -1,18 +1,18 @@
-import { and, desc, gt, inArray } from "drizzle-orm";
-import { drizzle } from "drizzle-orm/d1";
 import { Hono } from "hono";
-import { poolChecks } from "../db/schema.ts";
-import { COIN_ID, type PoolCheckView } from "../lib/api.ts";
+import { COIN_ID } from "../lib/api.ts";
 import { withChecks } from "../lib/method/pools.ts";
 import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
 import { mintOf, refreshCoinMintsIfStale, search } from "./search.ts";
+import { recentChecks } from "./checks.ts";
 import { runCrossChecks } from "./crosscheck.ts";
+import { buildLeaderboard, latestLeaderboard } from "./leaderboard.ts";
 import { takeSnapshot } from "./snapshot.ts";
 import { tokenReport } from "./token.ts";
 import { walletReport } from "./wallet.ts";
 
 const app = new Hono<{ Bindings: Env }>();
 const CROSS_CHECK_CRON = "35 * * * *";
+const LEADERBOARD_CRON = "50 3 * * *";
 
 app.get("/api/token/:id", async (c) => {
   const id = c.req.param("id");
@@ -50,27 +50,21 @@ app.get("/api/wallet/:address", async (c) => {
   return c.json({ ...report, holdings });
 });
 
-/** Jupiter checks from the last 48 hours by coin, newest first. A pool selling one coin is a different check from the same pool selling the other. */
-async function recentChecks(env: Env, coinIds: string[]): Promise<Map<string, PoolCheckView[]>> {
-  const out = new Map<string, PoolCheckView[]>();
-  if (coinIds.length === 0) return out;
-  const rows = await drizzle(env.DB)
-    .select()
-    .from(poolChecks)
-    .where(and(inArray(poolChecks.coinId, coinIds), gt(poolChecks.checkedAt, new Date(Date.now() - 48 * 3_600_000))))
-    .orderBy(desc(poolChecks.checkedAt));
-  for (const r of rows) {
-    const { poolAddress: pool, checkedAt, reportedUsd, jupiterUsd, status } = r;
-    const list = out.get(r.coinId) ?? [];
-    list.push({ pool, checkedAt: checkedAt.toISOString(), reportedUsd, jupiterUsd, status });
-    out.set(r.coinId, list);
-  }
-  return out;
-}
+app.get("/api/leaderboard", async (c) => {
+  const report = await latestLeaderboard(c.env);
+  if (!report.ok) return c.json(report, report.status === 404 ? 404 : 502);
+  c.header("cache-control", "public, max-age=300");
+  return c.json(report);
+});
 
 export default {
   fetch: app.fetch,
   async scheduled(controller, env) {
+    if (controller.cron === LEADERBOARD_CRON) {
+      const r = await buildLeaderboard(env, new Date(controller.scheduledTime));
+      console.log(`leaderboard ${r.takenAt.toISOString()}: ${r.ranked} ranked, ${r.skipped} skipped, ${r.calls} calls`);
+      return;
+    }
     if (controller.cron === CROSS_CHECK_CRON) {
       const c = await runCrossChecks(env, new Date(controller.scheduledTime));
       const ok = c.rows.filter((r) => r.status === "ok").length;

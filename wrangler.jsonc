@@ -16,8 +16,8 @@
       "migrations_dir": "drizzle"
     }
   ],
-  // Hourly snapshot job (R8) at :05; Jupiter pool cross-check (R7) at :35.
-  "triggers": { "crons": ["5 * * * *", "35 * * * *"] },
+  // Hourly snapshot job (R8) at :05; Jupiter pool cross-check (R7) at :35; leaderboard (R9) daily at 03:50 UTC.
+  "triggers": { "crons": ["5 * * * *", "35 * * * *", "50 3 * * *"] },
   // Local dev reads these from the process environment (opr); production uses `wrangler secret put`.
   "secrets": { "required": ["CG_API_KEY"] }
 }

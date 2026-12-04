@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
+import type { StripVenue } from "../lib/api.ts";
 import { pct, usd } from "../lib/format.ts";
 import { costToSell, type KnockOut } from "../lib/method/knockout.ts";
 import type { DepthView, Venue } from "../lib/method/venues.ts";
@@ -16,9 +17,9 @@ interface Cell {
   land: boolean;
 }
 
-function cells(venues: Venue[], land: boolean, total: number): Cell[] {
+function cells(venues: StripVenue[], land: boolean, total: number): Cell[] {
   const out: Cell[] = [];
-  const small: Record<Venue["type"], Venue[]> = { exchange: [], solana_pool: [] };
+  const small: Record<Venue["type"], StripVenue[]> = { exchange: [], solana_pool: [] };
   for (const v of venues) {
     if (v.sellDepthUsd / total >= GROUP_BELOW) out.push({ key: v.id, name: v.name, type: v.type, usd: v.sellDepthUsd, land });
     else small[v.type].push(v);
@@ -40,7 +41,7 @@ function cells(venues: Venue[], land: boolean, total: number): Cell[] {
 }
 
 /** Knocked-out venues first, as land, then the water that is left. */
-function layout(venues: Venue[], ko: Set<string>) {
+function layout(venues: StripVenue[], ko: Set<string>) {
   const total = venues.reduce((a, v) => a + v.sellDepthUsd, 0);
   const land = cells(
     venues.filter((v) => ko.has(v.id)),
@@ -199,8 +200,8 @@ function Draft({ size, surviving, water }: { size: number; surviving: number; wa
   );
 }
 
-/** A small strip for the home page examples, with the top venue knocked out as land. */
-export function MiniStrip({ venues, ko }: { venues: Venue[]; ko: Set<string> }) {
+/** A small strip for the home page examples and leaderboard rows, with the top venue knocked out as land. */
+export function MiniStrip({ venues, ko }: { venues: StripVenue[]; ko: Set<string> }) {
   const [ref, width] = useWidth();
   const { total, all } = layout(venues, ko);
   return (

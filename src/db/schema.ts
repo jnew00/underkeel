@@ -74,3 +74,33 @@ export const poolChecks = sqliteTable(
   },
   (t) => [primaryKey({ columns: [t.coinId, t.poolAddress, t.checkedAt] }), index("pool_checks_coin_idx").on(t.coinId, t.checkedAt)],
 );
+
+/** The universe rule's verdict per coin (src/lib/universe.ts), so the daily leaderboard reads each coin's details once a month. */
+export const coinClass = sqliteTable("coin_class", {
+  coinId: text("coin_id").primaryKey(),
+  mint: text("mint"),
+  /** Why the coin is outside the universe; null when it is in. */
+  excluded: text("excluded"),
+  checkedAt: integer("checked_at", { mode: "timestamp_ms" }).notNull(),
+});
+
+/** One row per daily leaderboard run (R9). */
+export const leaderboardRuns = sqliteTable("leaderboard_runs", {
+  takenAt: integer("taken_at", { mode: "timestamp_ms" }).primaryKey(),
+  finishedAt: integer("finished_at", { mode: "timestamp_ms" }).notNull(),
+  ranked: integer("ranked").notNull(),
+  /** JSON array of { coinId, name, reason } for coins passed over. */
+  skipped: text("skipped").notNull(),
+  calls: integer("calls").notNull(),
+});
+
+/** One row per coin per run: a LeaderboardEntry (src/lib/api.ts) as JSON, scored with the Jupiter checks of the time. */
+export const leaderboardEntries = sqliteTable(
+  "leaderboard_entries",
+  {
+    takenAt: integer("taken_at", { mode: "timestamp_ms" }).notNull(),
+    coinId: text("coin_id").notNull(),
+    entry: text("entry").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.takenAt, t.coinId] })],
+);

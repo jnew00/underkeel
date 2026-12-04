@@ -1,0 +1,186 @@
+import { useEffect, useState, type ReactNode } from "react";
+import type { LeaderboardEntry, LeaderboardReport } from "../lib/api.ts";
+import { usdShort, utc } from "../lib/format.ts";
+import { rankEntries } from "../lib/method/leaderboard.ts";
+import type { DepthView } from "../lib/method/venues.ts";
+import { Attribution } from "./Attribution.tsx";
+import { MiniStrip } from "./DepthStrip.tsx";
+import { Link } from "./router.tsx";
+
+type Load = { state: "loading" } | { state: "done"; report: LeaderboardReport } | { state: "failed" };
+
+export function useLeaderboard() {
+  const [load, setLoad] = useState<Load>({ state: "loading" });
+  useEffect(() => {
+    const ctrl = new AbortController();
+    fetch("/api/leaderboard", { signal: ctrl.signal })
+      .then((r) => r.json() as Promise<LeaderboardReport>)
+      .then((report) => setLoad({ state: "done", report }))
+      .catch(() => {
+        if (!ctrl.signal.aborted) setLoad({ state: "failed" });
+      });
+    return () => ctrl.abort();
+  }, []);
+  return load;
+}
+
+/** The token page for an entry, with its top venue in the view knocked out. */
+export function entryHref(e: LeaderboardEntry, view: DepthView) {
+  const q = new URLSearchParams();
+  if (view === "reported") q.set("view", "reported");
+  const top = e.views[view]?.top;
+  if (top) q.set("ko", top.id);
+  const s = q.toString();
+  return `/token/${encodeURIComponent(e.coinId)}${s ? `?${s}` : ""}`;
+}
+
+/** R9: the largest Solana tokens, most venue-dependent first. */
+export function LeaderboardPage({ search }: { search: URLSearchParams }) {
+  const load = useLeaderboard();
+  const view: DepthView = search.get("view") === "reported" ? "reported" : "trusted";
+  const state = (children: ReactNode) => (
+    <div className="sheet solo">
+      <h1 className="cartouche">Leaderboard</h1>
+      <p className="state">{children}</p>
+    </div>
+  );
+  if (load.state === "loading") return state("Reading the leaderboard…");
+  if (load.state === "failed") return state("Could not reach the server.");
+  const res = load.report;
+  if (!res.ok) {
+    return state(res.status === 404 ? "The first leaderboard is computed at 03:50 UTC." : `The server returned an error (${res.status}).`);
+  }
+
+  const ranked = rankEntries(res.entries, view);
+  const single = ranked.filter((e) => e.views[view]?.label === "single-venue").length;
+  return (
+    <div className="sheet solo">
+      <h1 className="cartouche">Leaderboard</h1>
+      <section className="headline">
+        <p className="lead">
+          {single} of the {ranked.length} largest Solana tokens hold more than 65% of their {view} ±2% sell depth on one
+          venue.
+        </p>
+        <p className="note">
+          Computed {utc(res.takenAt)} from CoinGecko. {res.rule}; the first {ranked.length} with ±2% depth on at least one
+          venue. Each row opens the token with its largest venue knocked out.
+        </p>
+      </section>
+
+      <div className="controls">
+        <span className="toggle" role="group" aria-label="Depth view">
+          <Link to="/leaderboard" aria-current={view === "trusted" ? "true" : undefined}>
+            Trusted
+          </Link>
+          <Link to="/leaderboard?view=reported" aria-current={view === "reported" ? "true" : undefined}>
+            Reported
+          </Link>
+        </span>
+      </div>
+
+      <div className="table-wrap">
+        <table className="venues leaders stack">
+          <thead>
+            <tr>
+              <th className="num">#</th>
+              <th>Token</th>
+              <th className="num">Market cap</th>
+              <th className="num">Score</th>
+              <th>Largest venue</th>
+              <th className="num">±2% depth</th>
+              <th className="num">Left without it</th>
+              <th>Venues, largest knocked out</th>
+            </tr>
+          </thead>
+          <tbody>
+            {ranked.map((e, i) => (
+              <LeaderLine key={e.coinId} e={e} n={i + 1} view={view} />
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <Attribution />
+
+      {res.skipped.length > 0 && (
+        <details>
+          <summary>Passed over on the way down the market cap list: {res.skipped.length} coins</summary>
+          <div className="table-wrap">
+            <table className="venues">
+              <thead>
+                <tr>
+                  <th>Coin</th>
+                  <th>Reason</th>
+                </tr>
+              </thead>
+              <tbody>
+                {res.skipped.map((s) => (
+                  <tr key={s.coinId}>
+                    <td>{s.name}</td>
+                    <td>{s.reason}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </details>
+      )}
+      <p className="note">Static what-if: in practice some liquidity would move to the surviving venues.</p>
+    </div>
+  );
+}
+
+function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: DepthView }) {
+  const l = e.views[view];
+  const token = (
+    <td className="lead-cell">
+      <Link to={entryHref(e, view)}>
+        <span className="sym">{e.symbol.toUpperCase()}</span>
+      </Link>{" "}
+      <span className="note">
+        {e.name}
+        {e.partial && " (ticker limit reached, depth may be incomplete)"}
+      </span>
+    </td>
+  );
+  const cap = (
+    <td className="num" data-label="Market cap">
+      {e.marketCapUsd !== null ? usdShort(e.marketCapUsd) : "–"}
+    </td>
+  );
+  if (!l) {
+    return (
+      <tr>
+        <td className="num rank">{n}</td>
+        {token}
+        {cap}
+        <td colSpan={5} className="note wide-cell">
+          no {view} venue reports ±2% depth
+        </td>
+      </tr>
+    );
+  }
+  return (
+    <tr>
+      <td className="num rank">{n}</td>
+      {token}
+      {cap}
+      <td className="num" data-label="Score">
+        <span className={`label ${l.label}`} title={l.label}>
+          {Math.round(l.score)}
+        </span>
+      </td>
+      <td className="top-venue" data-label="Largest">
+        <i className={`sw ${l.top.type}`} aria-hidden="true" /> {l.top.name}
+      </td>
+      <td className="num dep" data-label="Depth">
+        {usdShort(l.totalUsd)}
+      </td>
+      <td className="num dep" data-label="Left">
+        {usdShort(l.survivingUsd)}
+      </td>
+      <td className="bar">
+        <MiniStrip venues={l.strip} ko={new Set([l.top.id])} />
+      </td>
+    </tr>
+  );
+}
