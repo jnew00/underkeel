@@ -38,3 +38,10 @@ worker-configuration.d.ts
 
 # local browser automation output
 /.playwright-mcp/
+
+# impeccable working files: captures, sketches, references, caches
+/.impeccable/review/
+/.impeccable/reference/
+/.impeccable/mocks/
+/.impeccable/questions/
+/.impeccable/hook.cache.json

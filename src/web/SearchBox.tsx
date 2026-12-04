@@ -2,7 +2,7 @@ import { useState, type FormEvent } from "react";
 import { MAX_QUERY } from "../lib/search.ts";
 import { navigate } from "./router.tsx";
 
-export function SearchBox({ initial }: { initial: string }) {
+export function SearchBox({ initial, big = false }: { initial: string; big?: boolean }) {
   const [q, setQ] = useState(initial);
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -10,7 +10,7 @@ export function SearchBox({ initial }: { initial: string }) {
     if (query) navigate(`/search?q=${encodeURIComponent(query)}`);
   };
   return (
-    <form className="search" role="search" onSubmit={submit}>
+    <form className={big ? "search big" : "search"} role="search" onSubmit={submit}>
       <input
         type="search"
         value={q}

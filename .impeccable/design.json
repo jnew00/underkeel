@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T02:20:39+00:00",
+  "title": "Design System: Last Venue Standing",
+  "extensions": {
+    "colorMeta": {
+      "chart-ink": {
+        "role": "primary",
+        "displayName": "Chart Ink",
+        "canonical": "oklch(27.9% 0.036 251)",
+        "tonalRamp": [
+          "#050c13",
+          "#1b2530",
+          "#34414f",
+          "#505f70",
+          "#6e7f92",
+          "#91a0b1",
+          "#b8c6d4",
+          "#e5f0fc"
+        ]
+      },
+      "hazard-magenta": {
+        "role": "tertiary",
+        "displayName": "Hazard Magenta",
+        "canonical": "oklch(50.7% 0.204 348)",
+        "tonalRamp": [
+          "#260013",
+          "#4d0030",
+          "#76004f",
+          "#a21670",
+          "#ca3d92",
+          "#e86cb2",
+          "#ff9cd5",
+          "#ffcffd"
+        ]
+      },
+      "land-buff": {
+        "role": "neutral",
+        "displayName": "Land Buff",
+        "canonical": "oklch(93.2% 0.035 89)",
+        "tonalRamp": [
+          "#0e0b03",
+          "#292417",
+          "#463f2f",
+          "#655d49",
+          "#857d67",
+          "#a69e8a",
+          "#cac4b3",
+          "#f4eee0"
+        ]
+      },
+      "buff-row": {
+        "role": "neutral",
+        "displayName": "Pale Buff",
+        "canonical": "oklch(96.5% 0.018 89)",
+        "tonalRamp": [
+          "#0d0b07",
+          "#26241d",
+          "#433f37",
+          "#615d53",
+          "#817d72",
+          "#a29e94",
+          "#c7c4bb",
+          "#f1eee7"
+        ]
+      },
+      "shallow-water": {
+        "role": "neutral",
+        "displayName": "Shallow Water",
+        "canonical": "oklch(92.9% 0.025 219)",
+        "tonalRamp": [
+          "#050d0f",
+          "#1b262a",
+          "#344247",
+          "#4f6167",
+          "#6e8187",
+          "#91a2a7",
+          "#b8c7cc",
+          "#e5f1f5"
+        ]
+      },
+      "shoal-water": {
+        "role": "neutral",
+        "displayName": "Shoal Water",
+        "canonical": "oklch(96.3% 0.013 221)",
+        "tonalRamp": [
+          "#080c0d",
+          "#202527",
+          "#3a4144",
+          "#575f62",
+          "#767f82",
+          "#98a0a3",
+          "#bec6c8",
+          "#e9f0f2"
+        ]
+      },
+      "deep-water": {
+        "role": "neutral",
+        "displayName": "Deep Water",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "oklch(41.0% 0.030 249)",
+        "tonalRamp": [
+          "#060c12",
+          "#1c252e",
+          "#36414c",
+          "#525f6d",
+          "#717f8e",
+          "#93a0ae",
+          "#bac6d1",
+          "#e6f0f9"
+        ]
+      },
+      "ink-mute": {
+        "role": "neutral",
+        "displayName": "Ink Mute",
+        "canonical": "oklch(49.3% 0.025 246)",
+        "tonalRamp": [
+          "#070c11",
+          "#1d252c",
+          "#37414a",
+          "#535f6a",
+          "#727f8b",
+          "#94a0ab",
+          "#bbc6cf",
+          "#e7f0f8"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "rgba(27, 42, 58, 0.14)"
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "canonical": "rgba(27, 42, 58, 0.34)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Cartouche",
+        "purpose": "Serif title inside the double-ruled cartouche only."
+      },
+      "headline": {
+        "displayName": "Answer",
+        "purpose": "The one-sentence answer and the home lead."
+      },
+      "title": {
+        "displayName": "Section",
+        "purpose": "Section headings in the sheet."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text and non-depth figures, tabular."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase table headers and facts panel headings."
+      },
+      "sounding": {
+        "displayName": "Sounding",
+        "purpose": "Every depth figure, share or multiple of depth: italic semibold tabular, size from context."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Wallet addresses and code."
+      }
+    },
+    "shadows": [
+      {
+        "name": "land-outline",
+        "value": "inset 0 0 0 2px #b0127a",
+        "purpose": "Outline of a knocked-out strip cell. The only box-shadow; not elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-chart",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Exponential ease-out for the strip re-flow."
+      },
+      {
+        "name": "strip-reflow",
+        "value": "0.6s",
+        "purpose": "Strip cell flex-grow and the bracket, 'left' label and keel left/width when venues are knocked out. The one motion moment."
+      },
+      {
+        "name": "cell-tint",
+        "value": "0.3s",
+        "purpose": "Strip cell colour change between water and land."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none",
+        "purpose": "All transitions off under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "single-column",
+        "value": "1040px"
+      },
+      {
+        "name": "phone",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default control: presets, connect, row-level actions. A preset that is on fills buff and carries the hazard mark.",
+      "html": "<div style=\"display:flex;gap:8px\"><button class=\"ds-btn\">All exchanges</button><button class=\"ds-btn\" aria-current=\"true\"><svg class=\"ds-hz\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"6.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"1.8 1.6\"/><path d=\"M8 4.6v6.8M4.6 8h6.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>Largest venue</button></div>",
+      "css": ":root{--ink:#1b2a3a;--ink-soft:#3e4c5a;--ink-mute:#56636f;--rule:rgba(27,42,58,.14);--rule-strong:rgba(27,42,58,.34);--buff:#f2e8cf;--buff-row:#f8f3e6;--water:#d6ecf3;--water-2:#eaf5f9;--deep:#fff;--hazard:#b0127a;--sans:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--ease:cubic-bezier(0.16,1,0.3,1);--soundings:radial-gradient(rgba(27,42,58,.28) .9px,transparent 1.3px) 0 0/7px 7px}.ds-hz{width:14px;height:14px;flex:none;vertical-align:-2px;color:var(--hazard)}.ds-btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:1px solid var(--rule-strong);border-radius:4px;background:#fff;color:var(--ink);font:600 13px var(--sans);cursor:pointer}.ds-btn:hover{border-color:var(--ink)}.ds-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}.ds-btn[aria-current=true]{background:var(--buff);border-color:var(--ink)}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Chart-ink fill for the one main action on home search and the wallet input.",
+      "html": "<button class=\"ds-btn-primary\">Look up</button>",
+      "css": ":root{--ink:#1b2a3a;--ink-soft:#3e4c5a;--ink-mute:#56636f;--rule:rgba(27,42,58,.14);--rule-strong:rgba(27,42,58,.34);--buff:#f2e8cf;--buff-row:#f8f3e6;--water:#d6ecf3;--water-2:#eaf5f9;--deep:#fff;--hazard:#b0127a;--sans:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--ease:cubic-bezier(0.16,1,0.3,1);--soundings:radial-gradient(rgba(27,42,58,.28) .9px,transparent 1.3px) 0 0/7px 7px}.ds-btn-primary{height:44px;padding:0 22px;border:0;border-radius:3px;background:var(--ink);color:#fff;font:600 15px var(--sans);cursor:pointer}.ds-btn-primary:hover{background:var(--ink-soft)}.ds-btn-primary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}"
+    },
+    {
+      "name": "View Toggle",
+      "kind": "custom",
+      "refersTo": "toggle-segment",
+      "description": "Trusted | Reported and sort order; current segment is filled ink.",
+      "html": "<div class=\"ds-toggle\"><a href=\"#\" aria-current=\"true\">Trusted</a><a href=\"#\">Reported</a></div>",
+      "css": ":root{--ink:#1b2a3a;--ink-soft:#3e4c5a;--ink-mute:#56636f;--rule:rgba(27,42,58,.14);--rule-strong:rgba(27,42,58,.34);--buff:#f2e8cf;--buff-row:#f8f3e6;--water:#d6ecf3;--water-2:#eaf5f9;--deep:#fff;--hazard:#b0127a;--sans:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--ease:cubic-bezier(0.16,1,0.3,1);--soundings:radial-gradient(rgba(27,42,58,.28) .9px,transparent 1.3px) 0 0/7px 7px}.ds-toggle{display:inline-flex;border:1px solid var(--ink);border-radius:4px;overflow:hidden;font-family:var(--sans)}.ds-toggle a{display:inline-flex;align-items:center;height:32px;padding:0 16px;background:#fff;color:var(--ink);font-size:13px;font-weight:600;text-decoration:none}.ds-toggle a+a{border-left:1px solid var(--ink)}.ds-toggle a:hover{background:var(--water-2)}.ds-toggle a:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}.ds-toggle a[aria-current=true]{background:var(--ink);color:#fff}"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Search in the ink bar: borderless white field beside a buff button.",
+      "html": "<form class=\"ds-bar\"><input class=\"ds-input\" placeholder=\"Name, ticker or Solana mint\"><button class=\"ds-bar-btn\">Search</button></form>",
+      "css": ":root{--ink:#1b2a3a;--ink-soft:#3e4c5a;--ink-mute:#56636f;--rule:rgba(27,42,58,.14);--rule-strong:rgba(27,42,58,.34);--buff:#f2e8cf;--buff-row:#f8f3e6;--water:#d6ecf3;--water-2:#eaf5f9;--deep:#fff;--hazard:#b0127a;--sans:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--ease:cubic-bezier(0.16,1,0.3,1);--soundings:radial-gradient(rgba(27,42,58,.28) .9px,transparent 1.3px) 0 0/7px 7px}.ds-bar{display:flex;gap:8px;padding:10px 24px;background:var(--ink)}.ds-input{width:340px;height:34px;padding:0 12px;border:0;border-radius:3px;background:#fff;color:var(--ink);font:400 14px var(--sans)}.ds-input::placeholder{color:var(--ink-mute)}.ds-input:focus-visible{outline:2px solid var(--buff);outline-offset:2px}.ds-bar-btn{height:34px;padding:0 18px;border:0;border-radius:3px;background:var(--buff);color:var(--ink);font:600 14px var(--sans);cursor:pointer}.ds-bar-btn:hover{background:#fff}"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Chart-ink bar; current page white with a 2px buff underline.",
+      "html": "<header class=\"ds-top\"><a class=\"ds-brand\" href=\"#\">Last Venue Standing</a><nav><a href=\"#\" aria-current=\"page\">Wallet</a><a href=\"#\">Method</a></nav></header>",
+      "css": ":root{--ink:#1b2a3a;--ink-soft:#3e4c5a;--ink-mute:#56636f;--rule:rgba(27,42,58,.14);--rule-strong:rgba(27,42,58,.34);--buff:#f2e8cf;--buff-row:#f8f3e6;--water:#d6ecf3;--water-2:#eaf5f9;--deep:#fff;--hazard:#b0127a;--sans:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--ease:cubic-bezier(0.16,1,0.3,1);--soundings:radial-gradient(rgba(27,42,58,.28) .9px,transparent 1.3px) 0 0/7px 7px}.ds-top{display:flex;align-items:center;gap:10px 44px;min-height:56px;padding:10px 24px;background:var(--ink);color:#fff;font-family:var(--sans)}.ds-brand{color:#fff;font-weight:700;font-size:18px;text-decoration:none}.ds-top nav{display:flex;gap:28px}.ds-top nav a{color:rgba(255,255,255,.78);font-weight:600;text-decoration:none}.ds-top nav a:hover{color:#fff}.ds-top a:focus-visible{outline:2px solid var(--buff);outline-offset:2px}.ds-top nav a[aria-current=page]{color:#fff;text-decoration:underline 2px var(--buff);text-underline-offset:6px}"
+    },
+    {
+      "name": "Dependence Labels",
+      "kind": "chip",
+      "refersTo": "label-spread",
+      "description": "Score label: water for spread, buff for concentrated, magenta outline only for single venue.",
+      "html": "<div style=\"display:flex;gap:8px\"><span class=\"ds-label ds-spread\">Spread</span><span class=\"ds-label ds-conc\">Concentrated</span><span class=\"ds-label ds-single\">Single venue</span></div>",
+      "css": ":root{--ink:#1b2a3a;--ink-soft:#3e4c5a;--ink-mute:#56636f;--rule:rgba(27,42,58,.14);--rule-strong:rgba(27,42,58,.34);--buff:#f2e8cf;--buff-row:#f8f3e6;--water:#d6ecf3;--water-2:#eaf5f9;--deep:#fff;--hazard:#b0127a;--sans:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--ease:cubic-bezier(0.16,1,0.3,1);--soundings:radial-gradient(rgba(27,42,58,.28) .9px,transparent 1.3px) 0 0/7px 7px}.ds-label{display:inline-block;padding:0 7px;border:1px solid transparent;border-radius:3px;color:var(--ink);font:600 13px/20px var(--sans)}.ds-spread{background:var(--water)}.ds-conc{background:var(--buff);border-color:var(--ink-mute)}.ds-single{border-color:var(--hazard);color:var(--hazard);background:#fff}"
+    },
+    {
+      "name": "Cartouche",
+      "kind": "custom",
+      "refersTo": "cartouche",
+      "description": "Page title block; the only place the serif appears.",
+      "html": "<h1 class=\"ds-cartouche\">Kamino <small>KMNO</small></h1>",
+      "css": ":root{--ink:#1b2a3a;--ink-soft:#3e4c5a;--ink-mute:#56636f;--rule:rgba(27,42,58,.14);--rule-strong:rgba(27,42,58,.34);--buff:#f2e8cf;--buff-row:#f8f3e6;--water:#d6ecf3;--water-2:#eaf5f9;--deep:#fff;--hazard:#b0127a;--sans:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--ease:cubic-bezier(0.16,1,0.3,1);--soundings:radial-gradient(rgba(27,42,58,.28) .9px,transparent 1.3px) 0 0/7px 7px}.ds-cartouche{display:inline-flex;align-items:baseline;gap:4px 12px;margin:0;padding:6px 18px 7px;border:3px double var(--ink);color:var(--ink);font:600 30px/1.1 var(--serif)}.ds-cartouche small{font:400 13px var(--sans);color:var(--ink-mute)}"
+    },
+    {
+      "name": "Depth Strip",
+      "kind": "custom",
+      "refersTo": "depth-strip",
+      "description": "Signature: venues as water by share, knocked-out venues as buff land with a magenta outline, shore line after land, soundings in italic.",
+      "html": "<div class=\"ds-strip\"><div class=\"ds-cell ds-land\" style=\"flex-grow:.46\"><span class=\"ds-n\">Orca · knocked out</span><span class=\"ds-v\">46.0<small>%</small></span></div><div class=\"ds-cell ds-ex ds-shore\" style=\"flex-grow:.32\"><span class=\"ds-n\">Gate</span><span class=\"ds-v\">32.0<small>%</small></span></div><div class=\"ds-cell ds-pool\" style=\"flex-grow:.22\"><span class=\"ds-n\">Raydium</span><span class=\"ds-v\">22.0<small>%</small></span></div></div>",
+      "css": ":root{--ink:#1b2a3a;--ink-soft:#3e4c5a;--ink-mute:#56636f;--rule:rgba(27,42,58,.14);--rule-strong:rgba(27,42,58,.34);--buff:#f2e8cf;--buff-row:#f8f3e6;--water:#d6ecf3;--water-2:#eaf5f9;--deep:#fff;--hazard:#b0127a;--sans:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--ease:cubic-bezier(0.16,1,0.3,1);--soundings:radial-gradient(rgba(27,42,58,.28) .9px,transparent 1.3px) 0 0/7px 7px}.ds-strip{display:flex;height:84px;border:1px solid var(--ink);background:#fff;font-family:var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}.ds-cell{display:flex;flex:0 1 0;flex-direction:column;justify-content:flex-end;min-width:3px;padding:0 5px 6px;overflow:hidden;border-left:1px solid var(--rule-strong);white-space:nowrap;transition:flex-grow .6s var(--ease),background-color .3s var(--ease)}.ds-cell:first-child{border-left:0}.ds-cell:hover{filter:brightness(.97)}.ds-ex{background:var(--water)}.ds-pool{background:var(--soundings),var(--water-2)}.ds-land{background:var(--buff);box-shadow:inset 0 0 0 2px var(--hazard);color:var(--hazard)}.ds-shore{border-left:1px solid var(--ink)}.ds-n{font-size:12px;font-weight:600}.ds-v{font-size:22px;line-height:1.1;font-style:italic;font-weight:600}.ds-v small{font-size:12px;font-style:normal}@media (prefers-reduced-motion:reduce){.ds-cell{transition:none}}"
+    },
+    {
+      "name": "Venue Table Row",
+      "kind": "custom",
+      "refersTo": "table",
+      "description": "Ruled table; depth cells are soundings; a knocked-out row is pale buff, struck in magenta, with the hazard mark.",
+      "html": "<table class=\"ds-venues\"><thead><tr><th>Venue</th><th class=\"ds-num\">Sell depth</th><th class=\"ds-num\">24h volume</th></tr></thead><tbody><tr class=\"ds-out\"><td><svg class=\"ds-hz\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"6.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"1.8 1.6\"/><path d=\"M8 4.6v6.8M4.6 8h6.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg> <span class=\"ds-x\">Orca SOL/KMNO</span></td><td class=\"ds-num ds-dep\">$412,300</td><td class=\"ds-num\">$1,904,000</td></tr><tr><td>Gate</td><td class=\"ds-num ds-dep\">$288,900</td><td class=\"ds-num\">$655,100</td></tr></tbody></table>",
+      "css": ":root{--ink:#1b2a3a;--ink-soft:#3e4c5a;--ink-mute:#56636f;--rule:rgba(27,42,58,.14);--rule-strong:rgba(27,42,58,.34);--buff:#f2e8cf;--buff-row:#f8f3e6;--water:#d6ecf3;--water-2:#eaf5f9;--deep:#fff;--hazard:#b0127a;--sans:'Source Sans 3',system-ui,sans-serif;--serif:'Source Serif 4',Georgia,serif;--ease:cubic-bezier(0.16,1,0.3,1);--soundings:radial-gradient(rgba(27,42,58,.28) .9px,transparent 1.3px) 0 0/7px 7px}.ds-hz{width:14px;height:14px;flex:none;vertical-align:-2px;color:var(--hazard)}.ds-venues{width:100%;border-collapse:collapse;font:400 14px var(--sans);color:var(--ink);font-variant-numeric:tabular-nums}.ds-venues th{height:32px;padding:0 8px;border-bottom:1.5px solid var(--ink);color:var(--ink-mute);font-size:12px;font-weight:600;letter-spacing:.06em;text-align:left;text-transform:uppercase}.ds-venues td{padding:7px 8px;border-bottom:1px solid var(--rule)}.ds-num{text-align:right}th.ds-num{text-align:right}.ds-dep{font-size:15px;font-style:italic;font-weight:600}.ds-venues tbody tr:hover{background:var(--water-2)}.ds-out,.ds-venues tbody tr.ds-out:hover{background:var(--buff-row)}.ds-out .ds-x{text-decoration:line-through 2px var(--hazard)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Soundings",
+    "overview": "**Creative North Star: \"Soundings\"**\n\nLiquidity is read as water depth on a nautical chart. Each venue is a sounding, a knocked-out venue becomes exposed land, and a sale is drawn as a vessel's draft that either clears the channel or runs aground. The page is a working chart: a white sheet of deep water laid on buff land, framed by a chart-ink bar, with every depth figure printed italic the way a chart prints its soundings.\n\nDensity is that of a reference chart, not a dashboard. Figures sit in ruled tables, a facts panel and a single proportional strip; there are no KPI cards, no shadows and no decorative imagery. Colour carries meaning by material (water, land, ink, hazard) and never by decoration, so a reader can tell what a tint means anywhere in the product.\n\nThe world refuses the category default of KPI cards over a bar chart. The answer is stated in one sentence, shown once as land on the strip, and then made auditable figure by figure.",
+    "keyCharacteristics": [
+      "White working sheet on buff land, under a chart-ink bar.",
+      "Water tints for venues, buff for knocked-out venues, magenta only for hazards.",
+      "Every depth figure italic semibold tabular.",
+      "Serif only inside the double-ruled cartouche.",
+      "Hairline rules and 1.5px ink rules instead of shadows or card fills.",
+      "One motion moment: the strip and its drafts re-flow when venues are knocked out."
+    ],
+    "rules": [
+      {
+        "name": "The Hazard Only Rule",
+        "body": "Magenta marks danger and nothing else: a venue knocked out, a sale aground, a figure that disagrees with itself. If an element is not a hazard, it is not magenta.",
+        "section": "colors"
+      },
+      {
+        "name": "The Material Rule",
+        "body": "A tint means a material. Water tints mean depth that is there; buff means land, either margin or a venue that is gone. Do not use a water or buff tint for decoration or grouping that does not mean water or land.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sounding Rule",
+        "body": "Every depth figure, and every share or multiple of depth, is set italic semibold tabular, as a chart prints soundings. Figures that are not depth (position value, 24h volume, spread, counts) stay roman. Units inside a sounding (the % sign on the strip) are roman.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cartouche Rule",
+        "body": "The serif appears only inside the double-ruled cartouche. Headlines, sections and figures are sans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stacked Table Rule",
+        "body": "Below 640px, wide tables do not scroll sideways. Each row wraps into lines, the header row hides, and every figure carries its own label (a muted 12px roman prefix from `data-label`). The venue name takes the first line; flags take a full line at the end.",
+        "section": "layout"
+      },
+      {
+        "name": "The Land Line Rule",
+        "body": "Everything under the depth strip aligns to the knocked-out share. The figure sets one custom property, `--land` (the knocked-out percentage), and the bracket, the \"left\" figure, the channel and each keel line start at `left: var(--land)`. Anything new drawn under the strip uses the same property rather than measuring.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Chart Rule",
+        "body": "Nothing floats. Separate with rules and materials, never with shadows or raised cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do set every depth figure, share of depth and multiple of depth italic semibold tabular (The Sounding Rule).",
+      "Do keep magenta for hazards and pair it with the hazard mark or a text label, so it never relies on colour alone.",
+      "Do align anything drawn under the depth strip to `--land`.",
+      "Do stack wide tables below 640px with a label on every figure.",
+      "Do separate with rules (hairline rows, 1.5px ink above totals and heads) rather than fills or shadows.",
+      "Do keep the facts panel on buff with no border; only the sheet is paper.",
+      "Do turn off every transition under reduced motion."
+    ],
+    "donts": [
+      "Don't use magenta for links, brand, hover or emphasis.",
+      "Don't set the serif outside the cartouche.",
+      "Don't set non-depth figures (position value, 24h volume, spread, counts) italic.",
+      "Don't add drop shadows or raised cards.",
+      "Don't use a water or buff tint where it does not mean water or land.",
+      "Don't add motion beyond the strip's re-flow.",
+      "Don't replace the strip and tables with KPI cards over a bar chart."
+    ]
+  }
+}

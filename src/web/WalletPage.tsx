@@ -1,10 +1,11 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import type { WalletReport } from "../lib/api.ts";
 import { pct, usd, usdShort, utc } from "../lib/format.ts";
 import type { DepthView } from "../lib/method/venues.ts";
 import { rankHoldings, type HoldingRow, type WalletSort } from "../lib/method/wallet.ts";
 import { SOLANA_ADDRESS } from "../lib/search.ts";
 import { Attribution } from "./Attribution.tsx";
+import { Hazard } from "./Hazard.tsx";
 import { Link, navigate } from "./router.tsx";
 import { connectAddress, useSolanaWallets } from "./wallets.ts";
 
@@ -13,16 +14,16 @@ type Load = { state: "loading" } | { state: "done"; report: WalletReport } | { s
 /** R5: holdings ranked by position ÷ the depth left after losing each token's top venue. */
 export function WalletPage({ address, search }: { address: string; search: URLSearchParams }) {
   return (
-    <>
-      <h1>Wallet</h1>
+    <div className="sheet solo">
+      <h1 className="cartouche">Wallet</h1>
       <WalletInput initial={address} />
       {address &&
         (SOLANA_ADDRESS.test(address) ? (
           <Holdings key={address} address={address} search={search} />
         ) : (
-          <p>Not a Solana address: {address}</p>
+          <p className="state whatif">Not a Solana address: {address}</p>
         ))}
-    </>
+    </div>
   );
 }
 
@@ -46,7 +47,7 @@ function WalletInput({ initial }: { initial: string }) {
     }
   };
   return (
-    <form className="search wallet-input" onSubmit={submit}>
+    <form className="wallet-input" onSubmit={submit}>
       <input
         value={value}
         onChange={(e) => setValue(e.target.value)}
@@ -54,14 +55,16 @@ function WalletInput({ initial }: { initial: string }) {
         aria-label="Solana wallet address"
         spellCheck={false}
       />
-      <button type="submit">Show holdings</button>
+      <button type="submit" className="btn primary">
+        Show holdings
+      </button>
       {wallets.map((w, i) => (
-        <button type="button" key={w.name} onClick={() => connect(i)}>
+        <button type="button" className="btn" key={w.name} onClick={() => connect(i)}>
           <img src={w.icon} alt="" width={16} height={16} /> Connect {w.name}
         </button>
       ))}
-      {wallets.length === 0 && <span className="note">No Solana wallet extension found; paste an address instead.</span>}
-      {error && <span className="note">{error}</span>}
+      {wallets.length === 0 && <p className="note">No Solana wallet extension found; paste an address instead.</p>}
+      {error && <p className="note">{error}</p>}
     </form>
   );
 }
@@ -92,15 +95,16 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
       Try again
     </button>
   );
-  if (load.state === "loading") return <p>Reading holdings and venue depth…</p>;
-  if (load.state === "failed") return <p>Could not reach the server. {retry}</p>;
+  const state = (children: ReactNode) => <p className="state whatif">{children}</p>;
+  if (load.state === "loading") return state("Reading holdings and venue depth…");
+  if (load.state === "failed") return state(<>Could not reach the server. {retry}</>);
   const res = load.report;
   if (!res.ok) {
-    if (res.status === 400 || res.status === 404) return <p>CoinGecko has no Solana holdings for {address}.</p>;
-    return (
-      <p>
+    if (res.status === 400 || res.status === 404) return state(<>CoinGecko has no Solana holdings for {address}.</>);
+    return state(
+      <>
         CoinGecko returned an error ({res.status || "network"}). {retry}
-      </p>
+      </>,
     );
   }
 
@@ -124,7 +128,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
       <section className="headline">
         <p className="lead">{summary(rows.length, assessed, flagged, view)}</p>
         {assessed > 0 && assessed < rows.length && (
-          <p>{rows.length - assessed} more could not be assessed: no venue depth for them in this view.</p>
+          <p className="sub">{rows.length - assessed} more could not be assessed: no venue depth for them in this view.</p>
         )}
         <p className="note">
           Position ÷ surviving depth: above 1 means selling the whole position would take more than everything left
@@ -132,38 +136,48 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
         </p>
       </section>
 
-      <p className="controls">
-        Depth: {view === "trusted" ? <strong>trusted</strong> : <Link to={href({ view: "trusted" })}>trusted</Link>} ·{" "}
-        {view === "reported" ? <strong>reported</strong> : <Link to={href({ view: "reported" })}>reported</Link>}
-        <br />
-        Rank by:{" "}
-        {sort === "exit" ? <strong>position ÷ surviving depth</strong> : <Link to={href({ sort: "exit" })}>position ÷ surviving depth</Link>} ·{" "}
-        {sort === "dependence" ? (
-          <strong>dependence on one venue</strong>
-        ) : (
-          <Link to={href({ sort: "dependence" })}>dependence on one venue</Link>
-        )}
-      </p>
+      <div className="controls">
+        <span className="toggle" role="group" aria-label="Depth view">
+          <Link to={href({ view: "trusted" })} aria-current={view === "trusted" ? "true" : undefined}>
+            Trusted
+          </Link>
+          <Link to={href({ view: "reported" })} aria-current={view === "reported" ? "true" : undefined}>
+            Reported
+          </Link>
+        </span>
+        <span className="sep" aria-hidden="true" />
+        <span className="k">Rank by:</span>
+        <span className="toggle" role="group" aria-label="Rank holdings by">
+          <Link to={href({ sort: "exit" })} aria-current={sort === "exit" ? "true" : undefined}>
+            Position ÷ surviving depth
+          </Link>
+          <Link to={href({ sort: "dependence" })} aria-current={sort === "dependence" ? "true" : undefined}>
+            Dependence on one venue
+          </Link>
+        </span>
+      </div>
 
       {rows.length > 0 && (
-        <table className="venues holdings">
-          <thead>
-            <tr>
-              <th>Token</th>
-              <th className="num">Value</th>
-              <th>Top venue</th>
-              <th className="num">Its share</th>
-              <th className="num">Score</th>
-              <th className="num">Surviving depth</th>
-              <th className="num">Position ÷ surviving</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((r) => (
-              <HoldingLine key={r.holding.coinId} r={r} view={view} />
-            ))}
-          </tbody>
-        </table>
+        <div className="table-wrap">
+          <table className="venues holdings stack">
+            <thead>
+              <tr>
+                <th>Token</th>
+                <th className="num">Value</th>
+                <th>Top venue</th>
+                <th className="num">Its share</th>
+                <th className="num">Score</th>
+                <th className="num">Surviving depth</th>
+                <th className="num">Position ÷ surviving</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((r) => (
+                <HoldingLine key={r.holding.coinId} r={r} view={view} />
+              ))}
+            </tbody>
+          </table>
+        </div>
       )}
       <Attribution />
 
@@ -175,30 +189,32 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
             {overLimit > 0 && `, ${overLimit} past the ${res.holdings.length} largest`}
             {res.unread > 0 && `; ${res.unread} smaller holding(s) not read`}
           </summary>
-          <table className="venues">
-            <thead>
-              <tr>
-                <th>Token</th>
-                <th>Mint</th>
-                <th className="num">Value</th>
-                <th>Reason</th>
-              </tr>
-            </thead>
-            <tbody>
-              {res.unranked.map((u) => (
-                <tr key={u.mint}>
-                  <td>{u.symbol}</td>
-                  <td>
-                    <code title={u.mint}>
-                      {u.mint.slice(0, 4)}…{u.mint.slice(-4)}
-                    </code>
-                  </td>
-                  <td className="num">{u.valueUsd !== null ? usd(u.valueUsd) : "–"}</td>
-                  <td>{u.reason === "no_coin" ? "no CoinGecko coin" : "past the ranking limit"}</td>
+          <div className="table-wrap">
+            <table className="venues">
+              <thead>
+                <tr>
+                  <th>Token</th>
+                  <th>Mint</th>
+                  <th className="num">Value</th>
+                  <th>Reason</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {res.unranked.map((u) => (
+                  <tr key={u.mint}>
+                    <td>{u.symbol}</td>
+                    <td>
+                      <code title={u.mint}>
+                        {u.mint.slice(0, 4)}…{u.mint.slice(-4)}
+                      </code>
+                    </td>
+                    <td className="num">{u.valueUsd !== null ? usd(u.valueUsd) : "–"}</td>
+                    <td>{u.reason === "no_coin" ? "no CoinGecko coin" : "past the ranking limit"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </details>
       )}
       <p className="note">Holdings under $1 and SOL itself are not read. Static what-if: in practice some liquidity would move to the surviving venues.</p>
@@ -213,9 +229,9 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
   if (h?.top) q.set("ko", h.top.id);
   const qs = q.toString();
   const token = (
-    <td>
+    <td className="lead-cell">
       <Link to={`/token/${encodeURIComponent(hd.coinId)}${qs ? `?${qs}` : ""}`}>
-        {hd.symbol.toUpperCase()}
+        <span className="sym">{hd.symbol.toUpperCase()}</span>
       </Link>{" "}
       <span className="note">
         {hd.name}
@@ -223,13 +239,17 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
       </span>
     </td>
   );
-  const value = <td className="num">{hd.valueUsd !== null ? usdShort(hd.valueUsd) : "–"}</td>;
+  const value = (
+    <td className="num" data-label="Value">
+      {hd.valueUsd !== null ? usdShort(hd.valueUsd) : "–"}
+    </td>
+  );
   if (!h || !h.top || !h.dependence) {
     return (
       <tr>
         {token}
         {value}
-        <td colSpan={5} className="note">
+        <td colSpan={5} className="note wide-cell">
           {h ? `no ${view} venue reports ±2% depth` : "venue data unavailable"}
         </td>
       </tr>
@@ -239,13 +259,18 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
     <tr className={r.flagged ? "flagged" : undefined}>
       {token}
       {value}
-      <td>{h.top.name}</td>
-      <td className="num">{pct(h.dependence.topShare, 0)}</td>
-      <td className="num">
+      <td data-label="Top venue">{h.top.name}</td>
+      <td className="num" data-label="Its share">
+        {pct(h.dependence.topShare, 0)}
+      </td>
+      <td className="num" data-label="Score">
         <span className={`label ${h.dependence.label}`}>{Math.round(h.dependence.score)}</span>
       </td>
-      <td className="num">{usdShort(h.survivingUsd)}</td>
-      <td className="num">
+      <td className="num dep" data-label="Surviving">
+        {usdShort(h.survivingUsd)}
+      </td>
+      <td className="num ratio end" data-label="Position ÷ surviving">
+        {r.flagged && <Hazard label="Larger than the depth left" />}{" "}
         {r.exitRatio === Infinity ? "nothing left" : r.exitRatio !== null ? `${ratio(r.exitRatio)}×` : "–"}
       </td>
     </tr>

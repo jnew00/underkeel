@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import type { SearchResult } from "../lib/api.ts";
 import { SOLANA_ADDRESS } from "../lib/search.ts";
 import { Attribution } from "./Attribution.tsx";
@@ -38,42 +38,60 @@ export function SearchPage({ q }: { q: string }) {
     </button>
   );
 
-  if (!q) return <p>Search by token name, ticker or Solana mint address.</p>;
-  if (load.state === "loading") return <p>Searching…</p>;
-  if (load.state === "failed") return <p>Could not reach the server. {retry}</p>;
+  const state = (children: ReactNode) => (
+    <div className="sheet solo">
+      <p className="state">{children}</p>
+    </div>
+  );
+  if (!q) return state("Search by token name, ticker or Solana mint address.");
+  if (load.state === "loading") return state("Searching…");
+  if (load.state === "failed") return state(<>Could not reach the server. {retry}</>);
   const res = load.result;
   if (!res.ok) {
-    if (res.status === 400) return <p>Search for a name, ticker or mint of up to 100 characters.</p>;
-    return (
-      <p>
+    if (res.status === 400) return state("Search for a name, ticker or mint of up to 100 characters.");
+    return state(
+      <>
         CoinGecko returned an error ({res.status || "network"}). {retry}
-      </p>
+      </>,
     );
   }
   if (res.hits.length === 0) {
-    return SOLANA_ADDRESS.test(q) ? (
-      <p>No CoinGecko coin has the Solana mint {q}.</p>
-    ) : (
-      <p>No Solana token on CoinGecko matches “{q}”.</p>
-    );
+    return state(SOLANA_ADDRESS.test(q) ? <>No CoinGecko coin has the Solana mint {q}.</> : <>No Solana token on CoinGecko matches “{q}”.</>);
   }
 
   return (
-    <>
-      <h1>Results for “{q}”</h1>
+    <div className="sheet solo">
+      <h1 className="cartouche">Results for “{q}”</h1>
       <p className="note">Solana tokens only, largest market cap first.</p>
-      <ul className="hits">
-        {res.hits.map((h) => (
-          <li key={h.id}>
-            <Link to={`/token/${encodeURIComponent(h.id)}`}>{h.name}</Link> {h.symbol.toUpperCase()}
-            {h.marketCapRank !== null && <> · rank {h.marketCapRank}</>} ·{" "}
-            <code title={h.mint}>
-              {h.mint.slice(0, 4)}…{h.mint.slice(-4)}
-            </code>
-          </li>
-        ))}
-      </ul>
+      <div className="table-wrap">
+        <table className="venues hits">
+          <thead>
+            <tr>
+              <th>Token</th>
+              <th>Ticker</th>
+              <th className="num">Market cap rank</th>
+              <th>Solana mint</th>
+            </tr>
+          </thead>
+          <tbody>
+            {res.hits.map((h) => (
+              <tr key={h.id}>
+                <td>
+                  <Link to={`/token/${encodeURIComponent(h.id)}`}>{h.name}</Link>
+                </td>
+                <td>{h.symbol.toUpperCase()}</td>
+                <td className="num">{h.marketCapRank ?? "–"}</td>
+                <td>
+                  <code title={h.mint}>
+                    {h.mint.slice(0, 4)}…{h.mint.slice(-4)}
+                  </code>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
       <Attribution />
-    </>
+    </div>
   );
 }

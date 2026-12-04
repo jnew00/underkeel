@@ -1,4 +1,11 @@
+import { useEffect, useState } from "react";
+import type { TokenReport } from "../lib/api.ts";
+import { pct, usdShort } from "../lib/format.ts";
+import { headline } from "../lib/method/headline.ts";
+import { venuesInView } from "../lib/method/venues.ts";
+import { MiniStrip } from "./DepthStrip.tsx";
 import { Link } from "./router.tsx";
+import { SearchBox } from "./SearchBox.tsx";
 
 // Three shapes, from the trusted view on 4 Dec 2026: spread, leaning on one exchange, held in one pool.
 const EXAMPLES = [
@@ -13,21 +20,75 @@ const EXAMPLE_WALLET = "2UL8hbNaoErAYNePqgQYPP9yDCDRZGWbzKW4krLqkhNL";
 
 export function Home() {
   return (
-    <>
-      <h1>Last Venue Standing</h1>
-      <p>How much of a Solana token&apos;s ±2% sell depth survives if its biggest venue disappears.</p>
-      <p>Search by token name, ticker or Solana mint address, or try one of these:</p>
-      <ul>
-        {EXAMPLES.map(({ id, shape }) => (
-          <li key={id}>
-            <Link to={`/token/${id}`}>{id}</Link>: {shape}
-          </li>
-        ))}
-      </ul>
-      <p>
-        Or <Link to="/wallet">check a wallet</Link>: every holding ranked by how its exit holds up without its top venue.
-        Example: <Link to={`/wallet/${EXAMPLE_WALLET}`}>a wallet holding about 70 Solana tokens</Link>.
+    <div className="sheet solo home">
+      <div className="home-grid">
+        <div>
+          <h1 className="cartouche">Last Venue Standing</h1>
+          <p className="lead">How much of a Solana token&apos;s ±2% sell depth survives if its biggest venue goes away?</p>
+          <p className="intro">
+            Every exchange and Solana pool that quotes the token, its depth within 2% of the price, and what is left when
+            you knock venues out.
+          </p>
+          <SearchBox initial="" big />
+          <h2>Or check a wallet</h2>
+          <p>
+            Every holding ranked by how its exit holds up without its top venue. Paste an address on the{" "}
+            <Link to="/wallet">wallet page</Link>, or open{" "}
+            <Link to={`/wallet/${EXAMPLE_WALLET}`}>a wallet holding about 70 Solana tokens</Link>.
+          </p>
+        </div>
+        <section className="examples" aria-label="Example tokens">
+          <h2>Three tokens, three shapes</h2>
+          <ol>
+            {EXAMPLES.map((e) => (
+              <Example key={e.id} {...e} />
+            ))}
+          </ol>
+          <p className="note">
+            Trusted depth, live from CoinGecko. Each strip is one token&apos;s venues, with the largest knocked out as land.
+          </p>
+        </section>
+      </div>
+    </div>
+  );
+}
+
+type Load = { state: "loading" } | { state: "done"; report: TokenReport } | { state: "failed" };
+
+function Example({ id, shape }: { id: string; shape: string }) {
+  const [load, setLoad] = useState<Load>({ state: "loading" });
+  useEffect(() => {
+    const ctrl = new AbortController();
+    fetch(`/api/token/${id}`, { signal: ctrl.signal })
+      .then((r) => r.json() as Promise<TokenReport>)
+      .then((report) => setLoad({ state: "done", report }))
+      .catch(() => {
+        if (!ctrl.signal.aborted) setLoad({ state: "failed" });
+      });
+    return () => ctrl.abort();
+  }, [id]);
+
+  const res = load.state === "done" && load.report.ok ? load.report : null;
+  const h = res ? headline(res.map, "trusted") : null;
+  return (
+    <li>
+      <p className="ex-head">
+        <Link to={`/token/${id}`}>{res?.map.name ?? id}</Link> <span>{shape}</span>
       </p>
-    </>
+      {res && h?.top && h.dependence ? (
+        <>
+          <MiniStrip venues={venuesInView(res.map, "trusted")} ko={new Set([h.top.id])} />
+          <p className="ex-line">
+            Without {h.top.name}: <span className="d">{usdShort(h.survivingUsd)}</span> of{" "}
+            <span className="d">{usdShort(h.totalUsd)}</span> left, {pct(h.dependence.topShare, 0)} lost
+          </p>
+        </>
+      ) : (
+        <>
+          <div className="strip mini" aria-hidden="true" />
+          <p className="ex-line">{load.state === "loading" ? "Reading venues…" : "Venue data unavailable."}</p>
+        </>
+      )}
+    </li>
   );
 }

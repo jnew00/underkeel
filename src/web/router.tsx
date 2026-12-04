@@ -1,5 +1,5 @@
 // Path + query routing on the History API. Every view state lives in the URL.
-import { useSyncExternalStore, type MouseEvent, type ReactNode } from "react";
+import { useSyncExternalStore, type AnchorHTMLAttributes, type MouseEvent, type ReactNode } from "react";
 
 function subscribe(onChange: () => void) {
   addEventListener("popstate", onChange);
@@ -18,14 +18,16 @@ export function navigate(to: string, { replace = false } = {}) {
   dispatchEvent(new PopStateEvent("popstate"));
 }
 
-export function Link({ to, children }: { to: string; children: ReactNode }) {
+type LinkProps = { to: string; children: ReactNode } & Omit<AnchorHTMLAttributes<HTMLAnchorElement>, "href" | "onClick">;
+
+export function Link({ to, children, ...rest }: LinkProps) {
   const onClick = (e: MouseEvent<HTMLAnchorElement>) => {
     if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     navigate(to);
   };
   return (
-    <a href={to} onClick={onClick}>
+    <a href={to} onClick={onClick} {...rest}>
       {children}
     </a>
   );

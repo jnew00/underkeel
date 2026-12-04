@@ -23,18 +23,31 @@ export function App() {
   } else if (url.pathname === "/search") page = <SearchPage key={q} q={q} />;
   else if (url.pathname === "/method") page = <MethodPage search={url.searchParams} />;
   else if (url.pathname === "/") page = <Home />;
-  else page = <p>Page not found.</p>;
+  else
+    page = (
+      <div className="sheet solo">
+        <p className="state">Page not found.</p>
+      </div>
+    );
 
   return (
     <>
-      <header>
-        <nav>
-          <Link to="/">Last Venue Standing</Link> <Link to="/wallet">Wallet</Link> <Link to="/method">Method</Link>
+      <header className="top">
+        <Link to="/" className="brand">
+          Last Venue Standing
+        </Link>
+        <nav aria-label="Main">
+          <Link to="/wallet" aria-current={wallet ? "page" : undefined}>
+            Wallet
+          </Link>
+          <Link to="/method" aria-current={url.pathname === "/method" ? "page" : undefined}>
+            Method
+          </Link>
         </nav>
-        <SearchBox key={q} initial={q} />
+        {url.pathname !== "/" && <SearchBox key={q} initial={q} />}
       </header>
       <main>{page}</main>
-      <footer>
+      <footer className="foot">
         <Attribution />
       </footer>
     </>
