@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import { COIN_ID, type TokenReport } from "../lib/api.ts";
+import { COIN_ID, type PoolCheckView, type TokenReport } from "../lib/api.ts";
 import { pct, usd, utc } from "../lib/format.ts";
 import { headline } from "../lib/method/headline.ts";
+import { disagrees, TARGET_SHORTFALL } from "../lib/method/crosscheck.ts";
 import { costToSell, knockOut, presetIds, type CostToSell, type Preset } from "../lib/method/knockout.ts";
 import { MAX_DEPTH_TO_VOLUME } from "../lib/method/trust.ts";
 import { totalDepth, venuesInView, type DepthView, type Venue } from "../lib/method/venues.ts";
@@ -63,6 +64,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   const result = knockOut(venues, ko);
   const volumeTotal = venues.reduce((a, v) => a + v.volumeUsd, 0);
   const untrusted = map.venues.filter((v) => !v.trust.trusted);
+  const checks = new Map((res.checks ?? []).map((c) => [c.pool, c]));
 
   const href = (next: { view?: DepthView; ko?: string[] }) => {
     const q = new URLSearchParams();
@@ -112,7 +114,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
         <br />
         Knock out: <Link to={preset("largest")}>largest venue</Link> ·{" "}
         <Link to={preset("exchanges")}>all exchanges</Link> ·{" "}
-        <Link to={preset("solana_dexs")}>all Solana DEXs</Link> · <Link to={href({ ko: [] })}>reset</Link>
+        <Link to={preset("solana_pools")}>all Solana pools</Link> · <Link to={href({ ko: [] })}>reset</Link>
       </p>
 
       {venues.length === 0 ? (
@@ -161,8 +163,10 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               const out = ko.has(v.id);
               return (
                 <tr key={v.id} className={out ? "out" : undefined}>
-                  <td>{v.name}</td>
-                  <td>{v.type === "exchange" ? "Exchange" : "Solana DEX"}</td>
+                  <td>
+                    <VenueName v={v} />
+                  </td>
+                  <td>{v.type === "exchange" ? "Exchange" : "Solana pool"}</td>
                   <td className="num">{usd(v.sellDepthUsd)}</td>
                   <td className="num">{pct(share)}</td>
                   <td className="bar">
@@ -170,7 +174,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
                   </td>
                   <td className="num">{v.spreadPct !== null ? `${v.spreadPct.toFixed(2)}%` : "–"}</td>
                   <td className="num">{volumeTotal > 0 ? pct(v.volumeUsd / volumeTotal) : "–"}</td>
-                  <td>{flags(v)}</td>
+                  <td>{flags(v, checks.get(v.id))}</td>
                   <td>
                     <Link to={toggle(v.id)}>{out ? "restore" : "knock out"}</Link>
                   </td>
@@ -188,6 +192,8 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
         </table>
       )}
       <Attribution />
+
+      {checks.size > 0 && <CrossCheck checks={[...checks.values()]} venues={map.venues} />}
 
       {untrusted.length > 0 && (
         <details>
@@ -259,8 +265,20 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
 
 const REASON = { stale: "stale", anomaly: "anomaly", other_chain: "other chain", no_depth: "no depth figure" } as const;
 
-function flags(v: Venue) {
+// Pools link to GeckoTerminal, CoinGecko's onchain site, by address.
+function VenueName({ v }: { v: Venue }) {
+  if (!v.pool) return <>{v.name}</>;
+  return (
+    <a href={`https://www.geckoterminal.com/solana/pools/${v.pool.address}`} target="_blank" rel="noreferrer">
+      {v.name}
+    </a>
+  );
+}
+
+function flags(v: Venue, check?: PoolCheckView) {
   const out: string[] = [];
+  if (check?.jupiterUsd != null && disagrees(v.sellDepthUsd, check.jupiterUsd)) out.push(`Jupiter ${usd(check.jupiterUsd)}`);
+  if (v.type === "solana_pool" && !v.pool) out.push("pool not identified");
   if (v.pairs.length > 1) out.push(`${v.pairs.length} pairs`);
   if (!v.trust.trusted) {
     out.push(v.trust.reason === "no_volume" ? "no 24h volume" : `depth ${v.depthToVolume!.toFixed(1)}× volume`);
@@ -273,4 +291,61 @@ function saleLine(c: CostToSell) {
   if (c.kind === "estimate") return `Selling ${size}: about ${c.impactPct.toFixed(2)}% price impact (estimate)`;
   if (c.kind === "exceeds") return `Selling ${size}: exceeds the 2% depth by ${c.multiple.toFixed(1)}×, no price estimate`;
   return `Selling ${size}: no depth left`;
+}
+
+const CHECK_STATUS = {
+  other_route: "Jupiter routed the sale through another pool",
+  no_route: "no Jupiter route through this pool",
+  no_label: "DEX not quoted by Jupiter",
+  error: "check failed",
+} as const;
+
+/** R7: CoinGecko's pool depth beside the depth measured from Jupiter quotes through that pool alone. */
+function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue[] }) {
+  const name = new Map(venues.map((v) => [v.id, v.name]));
+  return (
+    <details open>
+      <summary>Pool depth checked against Jupiter: {checks.filter((c) => c.status === "ok").length} of {checks.length} pools</summary>
+      <p className="note">
+        Each pool is quoted alone on Jupiter (direct route, that DEX only). Its depth is the sale whose average rate is{" "}
+        {(TARGET_SHORTFALL * 100).toFixed(2)}% below a $20 sale&apos;s, which moves a constant-product pool&apos;s price 2%.
+        Both figures are shown; rows more than 25% apart are marked.
+      </p>
+      <table className="venues checks">
+        <thead>
+          <tr>
+            <th>Pool</th>
+            <th className="num">CoinGecko</th>
+            <th className="num">Jupiter</th>
+            <th className="num">CoinGecko ÷ Jupiter</th>
+            <th>Checked</th>
+          </tr>
+        </thead>
+        <tbody>
+          {checks.map((c) => (
+            <tr key={c.pool} className={c.jupiterUsd !== null && disagrees(c.reportedUsd, c.jupiterUsd) ? "flagged" : undefined}>
+              <td>
+                <a href={`https://www.geckoterminal.com/solana/pools/${c.pool}`} target="_blank" rel="noreferrer">
+                  {name.get(c.pool) ?? `${c.pool.slice(0, 4)}…${c.pool.slice(-4)}`}
+                </a>
+              </td>
+              <td className="num">{usd(c.reportedUsd)}</td>
+              {c.status === "ok" && c.jupiterUsd !== null ? (
+                <>
+                  <td className="num">{usd(c.jupiterUsd)}</td>
+                  <td className="num">{(c.reportedUsd / c.jupiterUsd).toFixed(2)}×</td>
+                </>
+              ) : (
+                <td colSpan={2} className="note">
+                  {CHECK_STATUS[c.status as keyof typeof CHECK_STATUS]}
+                </td>
+              )}
+              <td>{utc(c.checkedAt)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="note">Quotes from Jupiter (jup.ag); pool data by CoinGecko.</p>
+    </details>
+  );
 }

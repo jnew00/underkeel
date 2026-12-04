@@ -30,7 +30,7 @@ export async function walletReport(key: string, address: string): Promise<Wallet
 
   const holdings: WalletHolding[] = await Promise.all(
     picked.map(async (p) => {
-      const r = await tokenReport(key, p.coinId);
+      const r = await tokenReport(key, p.coinId, p.mint);
       return { ...p, map: r.ok ? { ...r.map, excluded: [] } : null, partial: r.ok && r.hitPageCap };
     }),
   );

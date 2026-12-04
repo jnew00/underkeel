@@ -2,8 +2,17 @@ import type { VenueMap } from "./method/venues.ts";
 
 /** Body of GET /api/token/:id. The browser derives views, scores and knock-outs from `map`. */
 export type TokenReport =
-  | { ok: true; map: VenueMap; fetchedAt: string; pagesRead: number; hitPageCap: boolean }
+  | { ok: true; map: VenueMap; fetchedAt: string; pagesRead: number; hitPageCap: boolean; checks?: PoolCheckView[] }
   | { ok: false; status: number };
+
+/** Latest Jupiter cross-check of one pool (R7), from the last 48 hours. */
+export interface PoolCheckView {
+  pool: string;
+  checkedAt: string;
+  reportedUsd: number;
+  jupiterUsd: number | null;
+  status: "ok" | "other_route" | "no_route" | "no_label" | "error";
+}
 
 // CoinGecko coin IDs: lowercase letters, digits, hyphens, and a few underscores (dash_eats).
 export const COIN_ID = /^[a-z0-9_-]{1,100}$/;

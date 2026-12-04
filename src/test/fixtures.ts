@@ -2,7 +2,9 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fetchAllTickers, type AllTickers } from "../lib/coingecko/tickers.ts";
-import type { CoinListEntry, SearchResponse, TickersPage, TokenInfo, WalletBalances } from "../lib/coingecko/types.ts";
+import type { CoinListEntry, PoolsResponse, SearchResponse, TickersPage, TokenInfo, WalletBalances } from "../lib/coingecko/types.ts";
+import type { JupiterQuote } from "../lib/jupiter.ts";
+import type { PoolCheck, PoolCheckInput } from "../lib/method/crosscheck.ts";
 
 const ROOT = join(import.meta.dirname, "..", "..", "fixtures", "coingecko", "tickers");
 
@@ -33,3 +35,21 @@ export const tokenInfo = (mint: string) => readSearch<TokenInfo>("token-info", `
 // Wallet fixtures (scripts/record-wallet-fixture.ts).
 export const walletBalances = (address: string): WalletBalances =>
   JSON.parse(readFileSync(join(import.meta.dirname, "..", "..", "fixtures", "coingecko", "wallet", `${address}.json`), "utf8"));
+
+// Pools recorded beside each coin's tickers (scripts/record-fixtures.ts).
+export const fixturePools = (coin: string): PoolsResponse => JSON.parse(readFileSync(join(ROOT, coin, "pools.json"), "utf8"));
+
+// Jupiter quotes recorded by scripts/record-jupiter-fixtures.ts, one file per pool.
+const JUPITER = join(import.meta.dirname, "..", "..", "fixtures", "jupiter");
+export interface JupiterFixture {
+  coin: string;
+  pool: string;
+  input: PoolCheckInput;
+  calls: { inputMint: string; outputMint: string; amount: string; dexes: string[]; response: JupiterQuote | null }[];
+  result: PoolCheck;
+}
+export const jupiterFixtures = (): JupiterFixture[] =>
+  readdirSync(JUPITER)
+    .filter((f) => f.endsWith(".json"))
+    .sort()
+    .map((f) => JSON.parse(readFileSync(join(JUPITER, f), "utf8")));

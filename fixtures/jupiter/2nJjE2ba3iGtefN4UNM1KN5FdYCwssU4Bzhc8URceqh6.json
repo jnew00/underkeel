@@ -1,0 +1,174 @@
+{
+ "recorded_at": "2026-12-04T00:28:22.915Z",
+ "coin": "kamino",
+ "pool": "KMNO / JitoSOL",
+ "input": {
+  "pool": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+  "tokenMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+  "quoteMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+  "decimals": 6,
+  "priceUsd": 0.02200250112,
+  "reportedUsd": 2506.72914,
+  "dexes": [
+   "Whirlpool",
+   "Orca V2"
+  ]
+ },
+ "calls": [
+  {
+   "inputMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+   "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "amount": "908987569",
+   "dexes": [
+    "Whirlpool",
+    "Orca V2"
+   ],
+   "response": {
+    "inputMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+    "inAmount": "908987569",
+    "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+    "outAmount": "220045689",
+    "otherAmountThreshold": "218945461",
+    "swapMode": "ExactIn",
+    "slippageBps": 50,
+    "platformFee": null,
+    "priceImpactPct": "0.0028148788342542962083454652",
+    "routePlan": [
+     {
+      "swapInfo": {
+       "ammKey": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+       "label": "Whirlpool",
+       "inputMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+       "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+       "inAmount": "908987569",
+       "outAmount": "220045689",
+       "updateContextSlot": "477172175"
+      },
+      "percent": 100,
+      "bps": null
+     }
+    ],
+    "contextSlot": 477172194,
+    "timeTaken": 0.000025887,
+    "swapUsdValue": "19.977344056087939746351",
+    "mostReliableAmmsQuoteReport": {
+     "info": {
+      "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp": "Not used RG: FullLiquidIntermediate, contains ALT: true",
+      "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "Not used RG: FullLiquidIntermediate, contains ALT: true"
+     }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0
+   }
+  },
+  {
+   "inputMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+   "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "amount": "28482320332",
+   "dexes": [
+    "Whirlpool",
+    "Orca V2"
+   ],
+   "response": {
+    "inputMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+    "inAmount": "28482320332",
+    "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+    "outAmount": "6863388338",
+    "otherAmountThreshold": "6829071397",
+    "swapMode": "ExactIn",
+    "slippageBps": 50,
+    "platformFee": null,
+    "priceImpactPct": "0.0075180477436446634456103253",
+    "routePlan": [
+     {
+      "swapInfo": {
+       "ammKey": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+       "label": "Whirlpool",
+       "inputMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+       "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+       "inAmount": "28482320332",
+       "outAmount": "6863388338",
+       "updateContextSlot": "477172175"
+      },
+      "percent": 100,
+      "bps": null
+     }
+    ],
+    "contextSlot": 477172204,
+    "timeTaken": 0.000034892,
+    "swapUsdValue": "623.0653099998164748370008",
+    "mostReliableAmmsQuoteReport": {
+     "info": {
+      "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "Not used RG: FullLiquidIntermediate, contains ALT: true",
+      "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp": "Not used RG: FullLiquidIntermediate, contains ALT: true"
+     }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0
+   }
+  },
+  {
+   "inputMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+   "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "amount": "62562772416",
+   "dexes": [
+    "Whirlpool",
+    "Orca V2"
+   ],
+   "response": {
+    "inputMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+    "inAmount": "62562772416",
+    "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+    "outAmount": "14990979191",
+    "otherAmountThreshold": "14916024296",
+    "swapMode": "ExactIn",
+    "slippageBps": 50,
+    "platformFee": null,
+    "priceImpactPct": "0.0130993668108784712842177096",
+    "routePlan": [
+     {
+      "swapInfo": {
+       "ammKey": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+       "label": "Whirlpool",
+       "inputMint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+       "outputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+       "inAmount": "62562772416",
+       "outAmount": "14990979191",
+       "updateContextSlot": "477172175"
+      },
+      "percent": 100,
+      "bps": null
+     }
+    ],
+    "contextSlot": 477172215,
+    "timeTaken": 0.00003097,
+    "swapUsdValue": "1360.8961983292067930340756",
+    "mostReliableAmmsQuoteReport": {
+     "info": {
+      "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK": "Not used RG: FullLiquidIntermediate, contains ALT: true",
+      "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp": "Not used RG: FullLiquidIntermediate, contains ALT: true"
+     }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0
+   }
+  }
+ ],
+ "result": {
+  "status": "ok",
+  "jupiterUsd": 1359.9012046682135,
+  "quotes": 3
+ }
+}

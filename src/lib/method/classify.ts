@@ -1,7 +1,7 @@
 import type { Ticker } from "../coingecko/types.ts";
 
-export type VenueType = "exchange" | "solana_dex";
-export type TickerKind = VenueType | "other_chain_dex";
+export type VenueType = "exchange" | "solana_pool";
+export type TickerKind = "exchange" | "solana_dex" | "other_chain_dex";
 export type ExcludeReason = "stale" | "anomaly" | "no_depth" | "other_chain";
 
 // The tickers endpoint has no CEX/DEX field. Its docs say DEX tickers carry

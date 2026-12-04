@@ -1,6 +1,6 @@
 // Tables from the PRD (Architecture > Tables), on Cloudflare D1 (SQLite).
 // Written by the hourly snapshot job (R8); the token page reads the API directly.
-import { index, integer, real, sqliteTable, text } from "drizzle-orm/sqlite-core";
+import { index, integer, primaryKey, real, sqliteTable, text } from "drizzle-orm/sqlite-core";
 
 export const tokens = sqliteTable("tokens", {
   coinId: text("coin_id").primaryKey(),
@@ -55,4 +55,22 @@ export const coinMints = sqliteTable(
     listedAt: integer("listed_at", { mode: "timestamp_ms" }).notNull(),
   },
   (t) => [index("coin_mints_mint_idx").on(t.mint)],
+);
+
+/** Jupiter cross-check of a Solana pool's ±2% sell depth (R7). One row per pool per check. */
+export const poolChecks = sqliteTable(
+  "pool_checks",
+  {
+    poolAddress: text("pool_address").notNull(),
+    checkedAt: integer("checked_at", { mode: "timestamp_ms" }).notNull(),
+    coinId: text("coin_id").notNull(),
+    quoteMint: text("quote_mint").notNull(),
+    /** CoinGecko's depth for the pool when checked. */
+    reportedUsd: real("reported_usd").notNull(),
+    /** Depth found from Jupiter quotes; null unless status is ok. */
+    jupiterUsd: real("jupiter_usd"),
+    status: text("status", { enum: ["ok", "other_route", "no_route", "no_label", "error"] }).notNull(),
+    quotes: integer("quotes").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.poolAddress, t.checkedAt] }), index("pool_checks_coin_idx").on(t.coinId, t.checkedAt)],
 );

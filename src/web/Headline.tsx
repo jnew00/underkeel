@@ -54,9 +54,9 @@ export function HeadlineAnswer({ name, h }: { name: string; h: Headline }) {
   );
 }
 
-// A DEX can share the token's name (Raydium on Raydium), so DEXs read as their pools.
+// A DEX can share the token's name (Raydium on Raydium), so pools read as pools.
 function venueLabel(v: Venue) {
-  return v.type === "solana_dex" ? `the ${v.name} pools` : v.name;
+  return v.type === "solana_pool" ? `the ${v.name} pool` : v.name;
 }
 
 const ratio = (r: number) => (r >= 10 ? Math.round(r).toLocaleString("en-US") : r.toFixed(1));

@@ -86,3 +86,22 @@ export interface WalletBalance {
 export interface WalletBalances {
   data: { attributes: { wallet_address: string; total_value_usd: string; total_holdings: number; balances: WalletBalance[] } };
 }
+
+// GET /onchain/networks/{network}/tokens/{token_address}/pools
+// (https://docs.coingecko.com/reference/top-pools-contract-address), first page (20 pools).
+export interface OnchainPool {
+  attributes: {
+    address: string;
+    name: string;
+    reserve_in_usd: string | null;
+    volume_usd: { h24: string | null };
+  };
+  relationships: {
+    base_token: { data: { id: string } };
+    quote_token: { data: { id: string } };
+    dex: { data: { id: string } };
+  };
+}
+export interface PoolsResponse {
+  data: OnchainPool[];
+}

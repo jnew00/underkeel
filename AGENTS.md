@@ -22,29 +22,32 @@ npm run deploy                # vite build && wrangler deploy (Workers Paid acco
 op read "op://Dev/5nxfauanevqgm47tkivs6jxcvi/credential" | npx wrangler secret put CG_API_KEY  # once, before first deploy
 npm run db:generate           # schema change -> new SQL migration in drizzle/
 npm run db:migrate:local      # apply migrations to local D1 (.wrangler/state); db:migrate:remote for production
-curl "http://localhost:5173/cdn-cgi/handler/scheduled"  # run one snapshot locally (~59 calls)
+curl "http://localhost:5173/cdn-cgi/handler/scheduled"  # run one snapshot locally (~109 calls)
+curl "http://localhost:5173/cdn-cgi/handler/scheduled?cron=35+*+*+*+*"  # run one Jupiter cross-check locally (~12 calls, ~80 s)
 opr npm run watchlist         # re-pick src/worker/watchlist.json (~260 calls)
 npx wrangler d1 execute DB --remote --command "SELECT datetime(taken_at/1000,'unixepoch') t, tokens_ok, failed FROM snapshot_runs ORDER BY taken_at DESC LIMIT 30"  # R8 gap check
-opr npm run record:fixtures   # re-record fixtures/coingecko/tickers/* (~15 calls)
+opr npm run record:fixtures   # re-record fixtures/coingecko/tickers/* (~15 calls); `-- --pools-only <coin ids>` re-records only pools.json
+opr npm run record:jupiter    # record Jupiter quotes for 2 pools each of kamino, dogwifcoin, meteora into fixtures/jupiter/ (3 calls)
 opr npm run record:search     # re-record fixtures/coingecko/search/* for the 20 seed tokens (~61 calls)
 opr npm run record:wallet -- <address>  # record a wallet's balances into fixtures/coingecko/wallet/ (1 call)
 opr python3 lvs_trust_probe.py  # venue trust probe -> lvs_trust_results.json (~40 calls)
 opr sh -c 'git grep -qF "$CG_API_KEY" && echo LEAK || echo clean'  # before every commit
 ```
 
-Call budget: under 150,000 calls/month for this project (the key's 500k/month and 500/minute are shared with another entry). Hourly snapshots use about 59 calls a run, 42k a month. Search costs 1 call per query, plus 1 a day for the coin list. A wallet view costs 1 call plus the ticker pages of up to 20 holdings (about 30 calls cold; stablecoins hit the 10-page cap), shared with the 60 s token cache.
+Call budget: under 150,000 calls/month for this project (the key's 500k/month and 500/minute are shared with another entry). Hourly snapshots use about 109 calls a run (ticker pages plus one pools call per token), 78k a month. The cross-check uses about 12 a run, 9k a month. Search costs 1 call per query, plus 1 a day for the coin list. A wallet view costs 1 call plus the ticker pages of up to 20 holdings (about 30 calls cold; stablecoins hit the 10-page cap), shared with the 60 s token cache.
 
 ## Method notes not in the PRD
 
 - `trust_score` is null on every ticker (1,005 of 1,005 recorded), so "trusted depth" uses only the volume test: a venue counts when its sell depth is no larger than its 24h volume (`src/lib/method/trust.ts` has the evidence).
-- DEX tickers return base/target addresses uppercased; Solana DEX tickers are recognised by uppercased-base58 shape. They carry no pool address, so DEXs are grouped by `market.identifier` like exchanges, for now.
+- DEX tickers return base/target addresses uppercased; Solana DEX tickers are recognised by uppercased-base58 shape. They carry no pool address, so each is matched to `/onchain/networks/solana/tokens/{mint}/pools` (page 1, 20 pools) by pair, reserve within 10% of depth ÷ 0.02, and volume (`src/lib/method/pools.ts`). Each Solana DEX ticker is its own venue (`solana_pool`), keyed by pool address when matched, else `identifier:base/target` and flagged "pool not identified". Matched pools cover 92-100% of DEX depth on the fixture coins.
 - When the coin is the quote asset of a pair, its sell depth is `cost_to_move_up_usd`.
 - Watchlist rule (`scripts/pick-watchlist.ts`): Solana Ecosystem coins by market cap whose home platform is Solana, excluding stablecoins and USD tokens, staking and LP tokens, bridged, wrapped and tokenized assets, and anything with depth on fewer than two venues. `watchlist.json` lists every skipped coin and why.
 - Seed tokens (R1, R7) are the first 20 of `watchlist.json`, frozen in `fixtures/coingecko/search/seeds.json`.
 - Search opens a token directly when the query is a mint or equals a coin's ticker or name (case ignored); among several, the largest market cap wins (`/search` order). Otherwise it lists the Solana matches.
 - Wallet view (R5): `/onchain/wallets/{address}/balances` (Analyst plan; Solana since 1 Dec 2026), SPL tokens worth $1 or more; SOL itself is left out. Balances are read largest first, up to 3 pages, until 20 holdings have a CoinGecko coin; those are ranked by position value ÷ depth left after losing the top venue, the rest listed as not ranked, and any holdings past the pages read are counted. Each row links to the token page with its top venue knocked out (PRD wallet page). Wallet connect speaks the Wallet Standard events directly (`src/web/wallets.ts`), no wallet-adapter dependency.
 - Snapshots store raw per-venue figures (`method = reported`); trust is recomputed when read, so changing the threshold does not invalidate history.
-- CoinGecko's DEX ticker depth is about 2% of pool reserve, roughly 3.9× the constant-product estimate (0.51% of reserve). To be settled by the Jupiter cross-check (R7).
+- CoinGecko's Solana DEX ticker depth is exactly 2% of the pool's `reserve_in_usd`, for every pool type. The constant-product ±2% depth is 0.51% of reserve, so it overstates those pools about 4×.
+- Jupiter cross-check (R7, `src/lib/method/crosscheck.ts`): V1 `/swap/v1/quote` keyless (0.5 RPS, calls spaced 2.1 s) with `onlyDirectRoutes` and `dexes` set to the pool's DEX labels (`JUPITER_LABELS`). A $20 sale gives the reference rate; the search finds the sale size whose average rate is 1 − √0.98 below it (the size that moves a constant-product pool 2%), ±5%, at most 7 quotes. A quote not routed 100% through the pool is `other_route`. Both figures are shown when more than 25% apart. First runs: Jupiter depth 1.3-3.9× below CoinGecko's on most pools, higher on some concentrated-liquidity pools.
 
 ## P0 requirements
 
@@ -63,11 +66,12 @@ Call budget: under 150,000 calls/month for this project (the key's 500k/month an
 
 One Cloudflare Worker: Hono serves `/api/*` and static assets serve the React SPA (Vite + `@cloudflare/vite-plugin`, config in `wrangler.jsonc`).
 
-- `src/worker/`: Hono app. `GET /api/token/:id` returns the venue map; `GET /api/wallet/:address` returns ranked holdings with their venue maps (`wallet.ts`, R5); `GET /api/search?q=` resolves a name, ticker or mint (`search.ts`, R1) using `coin_mints`, a D1 copy of every CoinGecko coin with a Solana address that the cron replaces daily (and search fills if empty); `token.ts` keeps reports 60 s per isolate (the Cache API does nothing on `*.workers.dev`). `snapshot.ts` is the hourly cron (R8) over `watchlist.json`, writing to D1 one token per batch.
+- `src/worker/`: Hono app. `GET /api/token/:id` returns the venue map; `GET /api/wallet/:address` returns ranked holdings with their venue maps (`wallet.ts`, R5); `GET /api/search?q=` resolves a name, ticker or mint (`search.ts`, R1) using `coin_mints`, a D1 copy of every CoinGecko coin with a Solana address that the cron replaces daily (and search fills if empty); `token.ts` keeps reports 60 s per isolate (the Cache API does nothing on `*.workers.dev`). `snapshot.ts` is the hourly cron (R8, :05) over `watchlist.json`, writing to D1 one token per batch. `crosscheck.ts` is the :35 cron (R7): 4 seed tokens a run, round robin, top 3 matched pools each, into `pool_checks`; the token route returns each pool's latest check from the last 48 h.
 - `src/web/`: React SPA. `router.tsx` is a small History API router; all view state (`?view=`, `?ko=`) lives in the URL. Views, scores and knock-outs are computed in the browser from the venue map.
 - `src/lib/coingecko/`: API client (rate-limited, key passed in), ticker paging, response types. Never imported by `src/web/`.
 - `src/lib/method/`: pure functions for the method (classify, venues, trust, dependence, knock-out) with tests beside them. Shared by Worker and browser.
 - `src/lib/api.ts`: the API response types. `src/lib/search.ts`: search ranking and mint helpers.
 - `src/db/schema.ts`: Drizzle tables on Cloudflare D1 (binding `DB`); migrations in `drizzle/`. Local dev gets its own D1 under `.wrangler/state`, so no database setup or connection string is needed.
-- `scripts/record-fixtures.ts`, `scripts/record-search-fixtures.ts`, `scripts/record-wallet-fixture.ts`: record real responses into `fixtures/`. The wallet fixture is an exchange hot wallet (the largest labelled holder of KMNO, JTO, ORCA and MET). `scripts/pick-watchlist.ts`: picks the 50-token watchlist.
+- `src/lib/jupiter.ts`: Jupiter quote client and DEX label map. Worker and scripts only.
+- `scripts/record-fixtures.ts`, `scripts/record-search-fixtures.ts`, `scripts/record-wallet-fixture.ts`, `scripts/record-jupiter-fixtures.ts`: record real responses into `fixtures/`. The wallet fixture is an exchange hot wallet (the largest labelled holder of KMNO, JTO, ORCA and MET). `scripts/pick-watchlist.ts`: picks the 50-token watchlist.
 - `worker-configuration.d.ts` is generated by `wrangler types` and gitignored.

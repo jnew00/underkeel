@@ -20,10 +20,10 @@ describe("knockOut", () => {
     expect(ko.removedIds).toEqual(["btcc"]);
   });
 
-  it("knocking out all exchanges leaves only the Solana DEXs", async () => {
+  it("knocking out all exchanges leaves only the Solana pools", async () => {
     const vs = (await kamino()).venues;
     const ko = knockOut(vs, presetIds(vs, "exchanges"));
-    expect(ko.survivingUsd).toBeCloseTo(totalDepth(vs.filter((v) => v.type === "solana_dex")), 6);
+    expect(ko.survivingUsd).toBeCloseTo(totalDepth(vs.filter((v) => v.type === "solana_pool")), 6);
     expect(ko.survivingUsd).toBeCloseTo(32152.28, 1);
   });
 

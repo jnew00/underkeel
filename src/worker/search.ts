@@ -42,6 +42,14 @@ async function byMint(env: Env, db: DrizzleD1Database, mint: string): Promise<Se
   }
 }
 
+/** The coin's Solana mint from coin_mints (filled on first use), or null. */
+export async function mintOf(env: Env, coinId: string): Promise<string | null> {
+  const db = drizzle(env.DB);
+  if ((await listedAt(db)) === null) await refreshCoinMints(env);
+  const row = await db.select({ mint: coinMints.mint }).from(coinMints).where(eq(coinMints.coinId, coinId)).get();
+  return row?.mint ?? null;
+}
+
 async function listedAt(db: DrizzleD1Database) {
   const row = await db.select({ at: coinMints.listedAt }).from(coinMints).limit(1).get();
   return row ? row.at.getTime() : null;

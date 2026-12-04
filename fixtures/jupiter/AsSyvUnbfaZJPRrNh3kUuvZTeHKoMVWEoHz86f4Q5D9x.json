@@ -1,0 +1,73 @@
+{
+ "recorded_at": "2026-12-04T00:28:41.823Z",
+ "coin": "meteora",
+ "pool": "MET / SOL",
+ "input": {
+  "pool": "AsSyvUnbfaZJPRrNh3kUuvZTeHKoMVWEoHz86f4Q5D9x",
+  "tokenMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+  "quoteMint": "So11111111111111111111111111111111111111112",
+  "decimals": 6,
+  "priceUsd": 0.1624268071,
+  "reportedUsd": 10437.607352,
+  "dexes": [
+   "Meteora DLMM",
+   "Meteora DLMM Pro"
+  ]
+ },
+ "calls": [
+  {
+   "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "outputMint": "So11111111111111111111111111111111111111112",
+   "amount": "123132384",
+   "dexes": [
+    "Meteora DLMM",
+    "Meteora DLMM Pro"
+   ],
+   "response": {
+    "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+    "inAmount": "123132384",
+    "outputMint": "So11111111111111111111111111111111111111112",
+    "outAmount": "287345144",
+    "otherAmountThreshold": "285908419",
+    "swapMode": "ExactIn",
+    "slippageBps": 50,
+    "platformFee": null,
+    "priceImpactPct": "0",
+    "routePlan": [
+     {
+      "swapInfo": {
+       "ammKey": "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y",
+       "label": "Meteora DLMM",
+       "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+       "outputMint": "So11111111111111111111111111111111111111112",
+       "inAmount": "123132384",
+       "outAmount": "287345144",
+       "updateContextSlot": "477172293"
+      },
+      "percent": 100,
+      "bps": null
+     }
+    ],
+    "contextSlot": 477172303,
+    "timeTaken": 0.000273214,
+    "swapUsdValue": "19.9042342537770066594032",
+    "mostReliableAmmsQuoteReport": {
+     "info": {
+      "D8YtN2CJXodE17hhh7zARVKEKbNkPuK4hu31ZjCeNmpL": "Not used RG: FullLiquidIntermediate, contains ALT: true",
+      "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "Not used RG: FullLiquidIntermediate, contains ALT: true"
+     }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0
+   }
+  }
+ ],
+ "result": {
+  "status": "other_route",
+  "quotes": 1
+ }
+}

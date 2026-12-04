@@ -1,3 +1,4 @@
+import type { PoolInfo } from "../coingecko/pools.ts";
 import type { Ticker } from "../coingecko/types.ts";
 import {
   classifyTicker,
@@ -6,6 +7,7 @@ import {
   type ExcludeReason,
   type VenueType,
 } from "./classify.ts";
+import { matchPools } from "./pools.ts";
 import { trustVerdict, type TrustVerdict } from "./trust.ts";
 
 export interface Venue {
@@ -20,6 +22,8 @@ export interface Venue {
   spreadPct: number | null;
   depthToVolume: number | null;
   trust: TrustVerdict;
+  /** Solana pools: the onchain pool this ticker was matched to; null when no pool matched. */
+  pool?: { address: string; dexId: string; reserveUsd: number | null } | null;
 }
 
 export interface ExcludedTicker {
@@ -46,13 +50,15 @@ export interface VenueMap {
 export type DepthView = "reported" | "trusted";
 
 /**
- * Groups tickers into venues. Exchanges and Solana DEXs are both grouped by
- * market.identifier: DEX tickers carry no pool address (trade_url is a swap
- * link), so pools cannot yet be listed one by one. Stale, anomalous,
- * other-chain and depthless tickers are left out and returned in `excluded`.
+ * Builds the venues. Exchanges are grouped by market.identifier. Each Solana DEX
+ * ticker is one pool (a DEX lists one ticker per pool, e.g. four ORCA/USDC
+ * Whirlpools): its id is the pool address when it matches one of `pools`,
+ * otherwise the DEX, pair and rank. Stale, anomalous, other-chain and depthless
+ * tickers are left out and returned in `excluded`.
  */
-export function buildVenueMap(coinId: string, name: string, tickers: Ticker[]): VenueMap {
+export function buildVenueMap(coinId: string, name: string, tickers: Ticker[], pools: PoolInfo[] = []): VenueMap {
   const groups = new Map<string, ClassifiedTicker[]>();
+  const dex: ClassifiedTicker[] = [];
   const excluded: ExcludedTicker[] = [];
   let marketCapUsd: number | null = null;
   let dataAsOf: string | null = null;
@@ -73,6 +79,10 @@ export function buildVenueMap(coinId: string, name: string, tickers: Ticker[]): 
       });
       continue;
     }
+    if (c.kind === "solana_dex") {
+      dex.push(c);
+      continue;
+    }
     const list = groups.get(t.market.identifier) ?? [];
     list.push(c);
     groups.set(t.market.identifier, list);
@@ -85,13 +95,43 @@ export function buildVenueMap(coinId: string, name: string, tickers: Ticker[]): 
     venues.push({
       id,
       name: list[0].ticker.market.name,
-      type: list[0].kind === "solana_dex" ? "solana_dex" : "exchange",
+      type: "exchange",
       pairs: list.map(pairLabel),
       sellDepthUsd,
       volumeUsd,
       spreadPct: median(list.map((c) => c.spreadPct).filter((s): s is number => s !== null)),
       depthToVolume: volumeUsd > 0 ? sellDepthUsd / volumeUsd : null,
       trust: trustVerdict(sellDepthUsd, volumeUsd),
+    });
+  }
+
+  const matched = matchPools(dex, pools);
+  const unmatchedIds = new Map<string, number>();
+  for (const c of [...dex].sort((a, b) => b.volumeUsd - a.volumeUsd)) {
+    const t = c.ticker;
+    const pool = matched.get(c) ?? null;
+    let id: string;
+    if (pool) id = pool.address;
+    else {
+      // No pool address: DEX and pair, numbered by volume when a DEX has several pools of the pair.
+      const key = `${t.market.identifier}:${t.base}/${t.target}`;
+      const n = (unmatchedIds.get(key) ?? 0) + 1;
+      unmatchedIds.set(key, n);
+      id = n === 1 ? key : `${key}#${n}`;
+    }
+    const sellDepthUsd = c.sellDepthUsd ?? 0;
+    venues.push({
+      id,
+      // A DEX can have several pools of one pair (fee tiers), so pool names carry the address start.
+      name: pool ? `${t.market.name} ${pool.name} · ${pool.address.slice(0, 4)}` : `${t.market.name} ${pairLabel(c)}`,
+      type: "solana_pool",
+      pairs: [pairLabel(c)],
+      sellDepthUsd,
+      volumeUsd: c.volumeUsd,
+      spreadPct: c.spreadPct,
+      depthToVolume: c.volumeUsd > 0 ? sellDepthUsd / c.volumeUsd : null,
+      trust: trustVerdict(sellDepthUsd, c.volumeUsd),
+      pool: pool && { address: pool.address, dexId: pool.dexId, reserveUsd: pool.reserveUsd },
     });
   }
   venues.sort((a, b) => b.sellDepthUsd - a.sellDepthUsd || a.id.localeCompare(b.id));

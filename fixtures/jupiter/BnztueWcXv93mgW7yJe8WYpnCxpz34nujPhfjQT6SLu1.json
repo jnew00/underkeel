@@ -1,0 +1,179 @@
+{
+ "recorded_at": "2026-12-04T00:28:39.716Z",
+ "coin": "meteora",
+ "pool": "MET / USDC",
+ "input": {
+  "pool": "BnztueWcXv93mgW7yJe8WYpnCxpz34nujPhfjQT6SLu1",
+  "tokenMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+  "quoteMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "decimals": 6,
+  "priceUsd": 0.1621073112,
+  "reportedUsd": 41288.014532,
+  "dexes": [
+   "Meteora DAMM v2"
+  ]
+ },
+ "calls": [
+  {
+   "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "amount": "123375065",
+   "dexes": [
+    "Meteora DAMM v2"
+   ],
+   "response": {
+    "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+    "inAmount": "123375065",
+    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outAmount": "19766229",
+    "otherAmountThreshold": "19667398",
+    "swapMode": "ExactIn",
+    "slippageBps": 50,
+    "platformFee": null,
+    "priceImpactPct": "0.0078747404125851472268976504",
+    "routePlan": [
+     {
+      "swapInfo": {
+       "ammKey": "BnztueWcXv93mgW7yJe8WYpnCxpz34nujPhfjQT6SLu1",
+       "label": "Meteora DAMM v2",
+       "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+       "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "inAmount": "123375065",
+       "outAmount": "19766229",
+       "updateContextSlot": "477169908"
+      },
+      "percent": 100,
+      "bps": null
+     }
+    ],
+    "contextSlot": 477172272,
+    "timeTaken": 0.000239634,
+    "swapUsdValue": "19.749409024832104929591",
+    "mostReliableAmmsQuoteReport": {
+     "info": {
+      "D8YtN2CJXodE17hhh7zARVKEKbNkPuK4hu31ZjCeNmpL": "Amm is excluded from request's dexes_selection.",
+      "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU": "Not used RG: FullLiquidIntermediate, contains ALT: true"
+     }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0,
+    "additionalIntermediateTokens": [
+     "icehuuTatbRoRQat6RoxGqBqqGnSvzMuEPz5zAm8ice"
+    ]
+   }
+  },
+  {
+   "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "amount": "63673893278",
+   "dexes": [
+    "Meteora DAMM v2"
+   ],
+   "response": {
+    "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+    "inAmount": "63673893278",
+    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outAmount": "10126192349",
+    "otherAmountThreshold": "10075561388",
+    "swapMode": "ExactIn",
+    "slippageBps": 50,
+    "platformFee": null,
+    "priceImpactPct": "0.0151845657435678055466697236",
+    "routePlan": [
+     {
+      "swapInfo": {
+       "ammKey": "BnztueWcXv93mgW7yJe8WYpnCxpz34nujPhfjQT6SLu1",
+       "label": "Meteora DAMM v2",
+       "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+       "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "inAmount": "63673893278",
+       "outAmount": "10126192349",
+       "updateContextSlot": "477169908"
+      },
+      "percent": 100,
+      "bps": null
+     }
+    ],
+    "contextSlot": 477172282,
+    "timeTaken": 0.000252797,
+    "swapUsdValue": "10117.575515518231218893071",
+    "mostReliableAmmsQuoteReport": {
+     "info": {
+      "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU": "Not used RG: FullLiquidIntermediate, contains ALT: true",
+      "D8YtN2CJXodE17hhh7zARVKEKbNkPuK4hu31ZjCeNmpL": "Amm is excluded from request's dexes_selection."
+     }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0,
+    "additionalIntermediateTokens": [
+     "icehuuTatbRoRQat6RoxGqBqqGnSvzMuEPz5zAm8ice"
+    ]
+   }
+  },
+  {
+   "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "amount": "86857805871",
+   "dexes": [
+    "Meteora DAMM v2"
+   ],
+   "response": {
+    "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+    "inAmount": "86857805871",
+    "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "outAmount": "13776149758",
+    "otherAmountThreshold": "13707269010",
+    "swapMode": "ExactIn",
+    "slippageBps": 50,
+    "platformFee": null,
+    "priceImpactPct": "0.0178245380797890621331483955",
+    "routePlan": [
+     {
+      "swapInfo": {
+       "ammKey": "BnztueWcXv93mgW7yJe8WYpnCxpz34nujPhfjQT6SLu1",
+       "label": "Meteora DAMM v2",
+       "inputMint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+       "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+       "inAmount": "86857805871",
+       "outAmount": "13776149758",
+       "updateContextSlot": "477169908"
+      },
+      "percent": 100,
+      "bps": null
+     }
+    ],
+    "contextSlot": 477172293,
+    "timeTaken": 0.000255491,
+    "swapUsdValue": "13764.427011246496148375882",
+    "mostReliableAmmsQuoteReport": {
+     "info": {
+      "D8YtN2CJXodE17hhh7zARVKEKbNkPuK4hu31ZjCeNmpL": "Amm is excluded from request's dexes_selection.",
+      "BZtgQEyS6eXUXicYPHecYQ7PybqodXQMvkjUbP4R8mUU": "Not used RG: FullLiquidIntermediate, contains ALT: true"
+     }
+    },
+    "longtailMarketQuoteReport": null,
+    "useIncurredSlippageForQuoting": null,
+    "useRewards": null,
+    "loadedLongtailToken": false,
+    "instructionVersion": null,
+    "transactionVersion": 0,
+    "additionalIntermediateTokens": [
+     "icehuuTatbRoRQat6RoxGqBqqGnSvzMuEPz5zAm8ice"
+    ]
+   }
+  }
+ ],
+ "result": {
+  "status": "ok",
+  "jupiterUsd": 14110.80064451288,
+  "quotes": 3
+ }
+}

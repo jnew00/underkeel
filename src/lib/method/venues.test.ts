@@ -38,24 +38,26 @@ describe("pinned values", () => {
     const map = await mapFor("kamino");
     expect(map.tickerCount).toBe(56);
     expect(map.excluded).toHaveLength(15);
-    expect(map.venues).toHaveLength(30);
+    // 27 exchanges and 10 Solana pools (each DEX ticker is its own pool).
+    expect(map.venues).toHaveLength(37);
     expect(totalDepth(map.venues)).toBeCloseTo(2848786.14, 1);
     expect(map.venues[0].id).toBe("btcc");
     expect(map.venues[0].sellDepthUsd).toBeCloseTo(1616763.99, 1);
     const trusted = venuesInView(map, "trusted");
-    expect(trusted).toHaveLength(21);
+    expect(trusted).toHaveLength(28);
     expect(totalDepth(trusted)).toBeCloseTo(610364.91, 1);
     expect(trusted[0].id).toBe("binance");
-    const dex = map.venues.filter((v) => v.type === "solana_dex");
+    const dex = map.venues.filter((v) => v.type === "solana_pool");
     expect(totalDepth(dex)).toBeCloseTo(32152.28, 1);
   });
 
   it("raydium", async () => {
     const map = await mapFor("raydium");
     expect(totalDepth(map.venues)).toBeCloseTo(5308071.41, 1);
-    expect(totalDepth(venuesInView(map, "trusted"))).toBeCloseTo(1902607.95, 1);
-    expect(venuesInView(map, "trusted")[0].id).toBe("raydium2");
-    expect(totalDepth(map.venues.filter((v) => v.type === "solana_dex"))).toBeCloseTo(263564.07, 1);
+    expect(totalDepth(venuesInView(map, "trusted"))).toBeCloseTo(1902382.12, 1);
+    // Split into pools, Raydium's own pools no longer outrank the largest exchange.
+    expect(venuesInView(map, "trusted")[0].id).toBe("hotcoin_global");
+    expect(totalDepth(map.venues.filter((v) => v.type === "solana_pool"))).toBeCloseTo(263564.07, 1);
   });
 
   it("BTCC on kamino fails the trust rule (depth above 24h volume)", async () => {

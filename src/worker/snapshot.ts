@@ -5,6 +5,7 @@ import { cgGet, CoinGeckoError } from "../lib/coingecko/client.ts";
 import { fetchAllTickers, tickersQuery } from "../lib/coingecko/tickers.ts";
 import type { TickersPage } from "../lib/coingecko/types.ts";
 import { buildVenueMap, type VenueMap } from "../lib/method/venues.ts";
+import { fetchPools } from "./token.ts";
 import watchlist from "./watchlist.json";
 
 // D1 allows 100 bound parameters per statement.
@@ -25,11 +26,15 @@ export async function takeSnapshot(env: Env, takenAt: Date) {
   for (const w of watchlist.tokens) {
     let map: VenueMap;
     try {
-      const all = await fetchAllTickers(w.coinId, (id, page) => {
-        calls++;
-        return cgGet<TickersPage>(env.CG_API_KEY, `/coins/${encodeURIComponent(id)}/tickers`, tickersQuery(page));
-      });
-      map = buildVenueMap(w.coinId, all.name, all.tickers);
+      calls++; // pools
+      const [all, pools] = await Promise.all([
+        fetchAllTickers(w.coinId, (id, page) => {
+          calls++;
+          return cgGet<TickersPage>(env.CG_API_KEY, `/coins/${encodeURIComponent(id)}/tickers`, tickersQuery(page));
+        }),
+        fetchPools(env.CG_API_KEY, w.mint),
+      ]);
+      map = buildVenueMap(w.coinId, all.name, all.tickers, pools);
     } catch (e) {
       failed.push({ coinId: w.coinId, status: e instanceof CoinGeckoError ? e.status : 0 });
       continue;

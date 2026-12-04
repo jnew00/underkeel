@@ -30,7 +30,7 @@ describe("dependence", () => {
     const p = await loadFixture("pyth-network");
     const pyth = buildVenueMap("pyth-network", p.name, p.tickers);
     const trusted = dependence(venuesInView(pyth, "trusted"))!;
-    expect(trusted.score).toBeCloseTo(53.2398, 3);
+    expect(trusted.score).toBeCloseTo(53.246, 3);
     expect(trusted.topVenueId).toBe("hotcoin_global");
   });
 
