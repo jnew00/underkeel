@@ -29,6 +29,7 @@ yarn-error.log*
 
 # env files: secrets come from 1Password (env.op)
 .env*
+!.env.example
 .dev.vars*
 
 # typescript
