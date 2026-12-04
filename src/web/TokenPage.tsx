@@ -204,7 +204,8 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           converged, scaled to CoinGecko&apos;s current figure. Otherwise it counts{" "}
           {(CP_DEPTH_SHARE_OF_RESERVE * 100).toFixed(2)}% of the pool&apos;s reserve, the ±2% depth of a constant-product
           pool. CoinGecko reports 2% of reserve for every pool type, about 4× that; the estimate understates
-          concentrated-liquidity pools. Exchange depth is as CoinGecko reports it, tested only against 24h volume.
+          concentrated-liquidity pools. Exchange depth is as CoinGecko reports it, tested only against 24h volume.{" "}
+          <Link to={`/method?token=${id}`}>Method</Link>
         </p>
       )}
       <Attribution />

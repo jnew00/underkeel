@@ -30,6 +30,7 @@ opr npm run record:fixtures   # re-record fixtures/coingecko/tickers/* (~15 call
 opr npm run record:jupiter    # record Jupiter quotes for 2 pools each of kamino, dogwifcoin, meteora into fixtures/jupiter/ (3 calls)
 opr npm run record:search     # re-record fixtures/coingecko/search/* for the 20 seed tokens (~61 calls)
 opr npm run record:wallet -- <address>  # record a wallet's balances into fixtures/coingecko/wallet/ (1 call)
+python3 scripts/hand-check.py  # R3/R4 hand calculation for 5 fixture tokens, apart from the TypeScript; pinned in handcheck.test.ts
 opr python3 lvs_trust_probe.py  # venue trust probe -> lvs_trust_results.json (~40 calls)
 opr sh -c 'git grep -qF "$CG_API_KEY" && echo LEAK || echo clean'  # before every commit
 ```
@@ -68,7 +69,7 @@ Call budget: under 150,000 calls/month for this project (the key's 500k/month an
 One Cloudflare Worker: Hono serves `/api/*` and static assets serve the React SPA (Vite + `@cloudflare/vite-plugin`, config in `wrangler.jsonc`).
 
 - `src/worker/`: Hono app. `GET /api/token/:id` returns the venue map; `GET /api/wallet/:address` returns ranked holdings with their venue maps (`wallet.ts`, R5); `GET /api/search?q=` resolves a name, ticker or mint (`search.ts`, R1) using `coin_mints`, a D1 copy of every CoinGecko coin with a Solana address that the cron replaces daily (and search fills if empty); `token.ts` keeps reports 60 s per isolate (the Cache API does nothing on `*.workers.dev`). `snapshot.ts` is the hourly cron (R8, :05) over `watchlist.json`, writing to D1 one token per batch. `crosscheck.ts` is the :35 cron (R7): 4 seed tokens a run, round robin, top 3 matched pools each, into `pool_checks`; the token route returns each pool's latest check from the last 48 h.
-- `src/web/`: React SPA. `router.tsx` is a small History API router; all view state (`?view=`, `?ko=`) lives in the URL. Views, scores and knock-outs are computed in the browser from the venue map.
+- `src/web/`: React SPA. `MethodPage.tsx` (`/method`, R6) explains the method and works it through on live data for any `?token=`. `router.tsx` is a small History API router; all view state (`?view=`, `?ko=`) lives in the URL. Views, scores and knock-outs are computed in the browser from the venue map.
 - `src/lib/coingecko/`: API client (rate-limited, key passed in), ticker paging, response types. Never imported by `src/web/`.
 - `src/lib/method/`: pure functions for the method (classify, venues, trust, dependence, knock-out) with tests beside them. Shared by Worker and browser.
 - `src/lib/api.ts`: the API response types. `src/lib/search.ts`: search ranking and mint helpers.
