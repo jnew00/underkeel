@@ -1,0 +1,84 @@
+{
+ "recorded_at": "2026-12-04T02:47:55.847Z",
+ "runs": [
+  1796339115000,
+  1796342715000,
+  1796346315000,
+  1796349915000
+ ],
+ "rows": [
+  {
+   "takenAt": 1796339115000,
+   "venueId": "raydium-clmm",
+   "name": "Raydium (CLMM)",
+   "type": "solana_dex",
+   "sellDepthUsd": 51008.41461845284,
+   "volumeUsd": 398808,
+   "spreadPct": 0.602867
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "lbank",
+   "name": "LBank",
+   "type": "exchange",
+   "sellDepthUsd": 584.0160563906097,
+   "volumeUsd": 7755.77,
+   "spreadPct": 0.600721
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "raydium-clmm",
+   "name": "Raydium (CLMM)",
+   "type": "solana_dex",
+   "sellDepthUsd": 50223.878333614986,
+   "volumeUsd": 391177,
+   "spreadPct": 0.60287
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "lbank",
+   "name": "LBank",
+   "type": "exchange",
+   "sellDepthUsd": 538.0142157880965,
+   "volumeUsd": 8193.9,
+   "spreadPct": 0.600721
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "E8TRsCYBVaB4GD4Nx3F8SGpH3KMYTADR1EkdQC2EJFGK",
+   "name": "Raydium (CLMM) $BC / SOL · E8TR",
+   "type": "solana_pool",
+   "sellDepthUsd": 50414.963583770324,
+   "volumeUsd": 392064,
+   "spreadPct": 0.602869
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "lbank",
+   "name": "LBank",
+   "type": "exchange",
+   "sellDepthUsd": 551.7119252239092,
+   "volumeUsd": 8327.11,
+   "spreadPct": 0.600721
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "E8TRsCYBVaB4GD4Nx3F8SGpH3KMYTADR1EkdQC2EJFGK",
+   "name": "Raydium (CLMM) $BC / SOL · E8TR",
+   "type": "solana_pool",
+   "sellDepthUsd": 50207.87327912239,
+   "volumeUsd": 371778,
+   "spreadPct": 0.60287
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "lbank",
+   "name": "LBank",
+   "type": "exchange",
+   "sellDepthUsd": 545.8910046873563,
+   "volumeUsd": 8759.03,
+   "spreadPct": 0.603136
+  }
+ ],
+ "checks": []
+}

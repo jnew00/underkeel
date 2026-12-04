@@ -102,3 +102,38 @@ export type LeaderboardReport =
       skipped: { coinId: string; name: string; reason: string }[];
     }
   | { ok: false; status: number };
+
+/** One venue's depth over time in one view: the mean of the hourly snapshots in each step; null where no snapshot was read. */
+export interface HistorySeries {
+  id: string;
+  name: string;
+  type: VenueType;
+  depth: (number | null)[];
+}
+
+/** A venue that vanished from the reported venues (gone) or came back (back), at the first snapshot it changed. */
+export interface VenueEvent {
+  at: string;
+  kind: "gone" | "back";
+  venueId: string;
+  name: string;
+  type: VenueType;
+  /** Reported depth at the snapshot before it went, or when it came back, and its share of that snapshot's total. */
+  depthUsd: number;
+  share: number;
+}
+
+/** GET /api/history/:id (R12): the watchlist's hourly snapshots (R8), scored per hour as on the token page. */
+export type HistoryReport =
+  | {
+      ok: true;
+      coinId: string;
+      /** Hourly snapshots in the window, and how many hours each step covers. */
+      snapshots: number;
+      stepHours: number;
+      /** Start of each step. */
+      times: string[];
+      views: Record<DepthView, HistorySeries[]>;
+      events: VenueEvent[];
+    }
+  | { ok: false; status: number };

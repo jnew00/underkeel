@@ -1,0 +1,1290 @@
+{
+ "recorded_at": "2026-12-04T02:47:53.586Z",
+ "runs": [
+  1796339115000,
+  1796342715000,
+  1796346315000,
+  1796349915000
+ ],
+ "rows": [
+  {
+   "takenAt": 1796339115000,
+   "venueId": "btcc",
+   "name": "BTCC",
+   "type": "exchange",
+   "sellDepthUsd": 1178896.4774466944,
+   "volumeUsd": 294544,
+   "spreadPct": 0.090293
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "binance",
+   "name": "Binance",
+   "type": "exchange",
+   "sellDepthUsd": 304590.4944764231,
+   "volumeUsd": 711017,
+   "spreadPct": 0.11320450000000001
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "gdax",
+   "name": "Coinbase Exchange",
+   "type": "exchange",
+   "sellDepthUsd": 158848.251792,
+   "volumeUsd": 88700,
+   "spreadPct": 0.09058
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "bingx",
+   "name": "BingX",
+   "type": "exchange",
+   "sellDepthUsd": 157445.79244907707,
+   "volumeUsd": 34734,
+   "spreadPct": 0.226142
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "xbo_com",
+   "name": "XBO.com",
+   "type": "exchange",
+   "sellDepthUsd": 154509.2457649231,
+   "volumeUsd": 11659.98,
+   "spreadPct": 0.22604
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "gate",
+   "name": "Gate",
+   "type": "exchange",
+   "sellDepthUsd": 143189.9264326167,
+   "volumeUsd": 34789,
+   "spreadPct": 0.135685
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "ourbit",
+   "name": "Ourbit",
+   "type": "exchange",
+   "sellDepthUsd": 138158.05353804244,
+   "volumeUsd": 57810,
+   "spreadPct": 0.135747
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "okex",
+   "name": "OKX",
+   "type": "exchange",
+   "sellDepthUsd": 137141.29692885606,
+   "volumeUsd": 108837.02,
+   "spreadPct": 0.2709435
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "bybit_spot",
+   "name": "Bybit",
+   "type": "exchange",
+   "sellDepthUsd": 134243.74471802235,
+   "volumeUsd": 144940,
+   "spreadPct": 0.135685
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "blofin_spot",
+   "name": "BloFin",
+   "type": "exchange",
+   "sellDepthUsd": 120438.73048352895,
+   "volumeUsd": 140951,
+   "spreadPct": 0.314042
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "bitunix",
+   "name": "Bitunix",
+   "type": "exchange",
+   "sellDepthUsd": 109683.66283690599,
+   "volumeUsd": 74746,
+   "spreadPct": 0.045249
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "toobit",
+   "name": "Toobit",
+   "type": "exchange",
+   "sellDepthUsd": 108232.27755991032,
+   "volumeUsd": 141434,
+   "spreadPct": 0.135747
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "kucoin",
+   "name": "KuCoin",
+   "type": "exchange",
+   "sellDepthUsd": 98169.7579083207,
+   "volumeUsd": 132842,
+   "spreadPct": 0.081496
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "kraken",
+   "name": "Kraken",
+   "type": "exchange",
+   "sellDepthUsd": 95117.61862406,
+   "volumeUsd": 37390,
+   "spreadPct": 0.13587
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "kcex",
+   "name": "KCEX",
+   "type": "exchange",
+   "sellDepthUsd": 92931.4216747131,
+   "volumeUsd": 32887,
+   "spreadPct": 0.179695
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "whitebit",
+   "name": "WhiteBIT",
+   "type": "exchange",
+   "sellDepthUsd": 64159.18067317023,
+   "volumeUsd": 856457,
+   "spreadPct": 0.226142
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "bitvavo",
+   "name": "Bitvavo",
+   "type": "exchange",
+   "sellDepthUsd": 47544.14299081302,
+   "volumeUsd": 179467,
+   "spreadPct": 0.088248
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "bitkan",
+   "name": "BitKan",
+   "type": "exchange",
+   "sellDepthUsd": 42327.25925702069,
+   "volumeUsd": 50270,
+   "spreadPct": 0.135747
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "orca",
+   "name": "Orca",
+   "type": "solana_dex",
+   "sellDepthUsd": 31351.143285574493,
+   "volumeUsd": 4863630.579999999,
+   "spreadPct": 0.639825
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "bitget",
+   "name": "Bitget",
+   "type": "exchange",
+   "sellDepthUsd": 27085.603164048403,
+   "volumeUsd": 16468.17,
+   "spreadPct": 0.271003
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "levex",
+   "name": "LeveX",
+   "type": "exchange",
+   "sellDepthUsd": 18677.845104757867,
+   "volumeUsd": 11857.54,
+   "spreadPct": 0.090539
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "bitrue",
+   "name": "Bitrue",
+   "type": "exchange",
+   "sellDepthUsd": 5668.356490001985,
+   "volumeUsd": 11535.89,
+   "spreadPct": 0.451671
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "pointpay",
+   "name": "PointPay",
+   "type": "exchange",
+   "sellDepthUsd": 4681.670428433139,
+   "volumeUsd": 70514,
+   "spreadPct": 0.406688
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "bittime",
+   "name": "Bittime",
+   "type": "exchange",
+   "sellDepthUsd": 3461.6028918542165,
+   "volumeUsd": 27349,
+   "spreadPct": 0.364187
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "weex",
+   "name": "WEEX",
+   "type": "exchange",
+   "sellDepthUsd": 3433.9796754813237,
+   "volumeUsd": 18589.2,
+   "spreadPct": 0.27137
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "hibt",
+   "name": "Hibt",
+   "type": "exchange",
+   "sellDepthUsd": 3155.407259191739,
+   "volumeUsd": 10436.63,
+   "spreadPct": 0.180832
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "biconomy",
+   "name": "Biconomy.com",
+   "type": "exchange",
+   "sellDepthUsd": 1480.9160921929342,
+   "volumeUsd": 191755,
+   "spreadPct": 0.11320450000000001
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "meteora",
+   "name": "Meteora",
+   "type": "solana_dex",
+   "sellDepthUsd": 1191.118795907432,
+   "volumeUsd": 123209.68000000001,
+   "spreadPct": 0.6844885
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "mxc",
+   "name": "MEXC",
+   "type": "exchange",
+   "sellDepthUsd": 398.48029675186035,
+   "volumeUsd": 112563,
+   "spreadPct": 0.70009
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "raydium-clmm",
+   "name": "Raydium (CLMM)",
+   "type": "solana_dex",
+   "sellDepthUsd": 327.8162285280988,
+   "volumeUsd": 862.09,
+   "spreadPct": 0.615286
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "coinup",
+   "name": "CoinUp.io",
+   "type": "exchange",
+   "sellDepthUsd": 217.45200816856885,
+   "volumeUsd": 6522.04,
+   "spreadPct": 0.986547
+  },
+  {
+   "takenAt": 1796339115000,
+   "venueId": "poloniex",
+   "name": "Poloniex",
+   "type": "exchange",
+   "sellDepthUsd": 10.327789277620692,
+   "volumeUsd": 149980,
+   "spreadPct": 0.369004
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "btcc",
+   "name": "BTCC",
+   "type": "exchange",
+   "sellDepthUsd": 1354497.0869710022,
+   "volumeUsd": 285034,
+   "spreadPct": 0.091116
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "binance",
+   "name": "Binance",
+   "type": "exchange",
+   "sellDepthUsd": 258714.34547254976,
+   "volumeUsd": 693579,
+   "spreadPct": 0.114041
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "bingx",
+   "name": "BingX",
+   "type": "exchange",
+   "sellDepthUsd": 146184.69865272514,
+   "volumeUsd": 34452,
+   "spreadPct": 0.364133
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "gdax",
+   "name": "Coinbase Exchange",
+   "type": "exchange",
+   "sellDepthUsd": 135089.38014,
+   "volumeUsd": 88483,
+   "spreadPct": 0.136799
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "okex",
+   "name": "OKX",
+   "type": "exchange",
+   "sellDepthUsd": 133787.84078096692,
+   "volumeUsd": 107992.27,
+   "spreadPct": 0.2505695
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "xbo_com",
+   "name": "XBO.com",
+   "type": "exchange",
+   "sellDepthUsd": 128773.20737680045,
+   "volumeUsd": 11349,
+   "spreadPct": 0.182232
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "gate",
+   "name": "Gate",
+   "type": "exchange",
+   "sellDepthUsd": 128314.97698999575,
+   "volumeUsd": 34562,
+   "spreadPct": 0.136612
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "blofin_spot",
+   "name": "BloFin",
+   "type": "exchange",
+   "sellDepthUsd": 110012.88136338734,
+   "volumeUsd": 138881,
+   "spreadPct": 0.272727
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "bybit_spot",
+   "name": "Bybit",
+   "type": "exchange",
+   "sellDepthUsd": 106897.86290532463,
+   "volumeUsd": 140590,
+   "spreadPct": 0.136612
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "ourbit",
+   "name": "Ourbit",
+   "type": "exchange",
+   "sellDepthUsd": 105970.10401322691,
+   "volumeUsd": 56549,
+   "spreadPct": 0.091158
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "kcex",
+   "name": "KCEX",
+   "type": "exchange",
+   "sellDepthUsd": 96331.1912401718,
+   "volumeUsd": 32466,
+   "spreadPct": 0.136674
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "bitunix",
+   "name": "Bitunix",
+   "type": "exchange",
+   "sellDepthUsd": 95465.45974187236,
+   "volumeUsd": 74591,
+   "spreadPct": 0.045558
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "toobit",
+   "name": "Toobit",
+   "type": "exchange",
+   "sellDepthUsd": 85773.06461558129,
+   "volumeUsd": 138880,
+   "spreadPct": 0.091158
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "kucoin",
+   "name": "KuCoin",
+   "type": "exchange",
+   "sellDepthUsd": 63597.15571358677,
+   "volumeUsd": 134386,
+   "spreadPct": 0.386944
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "whitebit",
+   "name": "WhiteBIT",
+   "type": "exchange",
+   "sellDepthUsd": 42345.0548537432,
+   "volumeUsd": 844176,
+   "spreadPct": 0.318761
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "bitvavo",
+   "name": "Bitvavo",
+   "type": "exchange",
+   "sellDepthUsd": 38431.459228329026,
+   "volumeUsd": 180826,
+   "spreadPct": 0.08881
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "bitkan",
+   "name": "BitKan",
+   "type": "exchange",
+   "sellDepthUsd": 36426.943798547414,
+   "volumeUsd": 49412,
+   "spreadPct": 0.091158
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "orca",
+   "name": "Orca",
+   "type": "solana_dex",
+   "sellDepthUsd": 31084.074604895723,
+   "volumeUsd": 4797805.72,
+   "spreadPct": 0.6238859999999999
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "pointpay",
+   "name": "PointPay",
+   "type": "exchange",
+   "sellDepthUsd": 30041.577221454525,
+   "volumeUsd": 70152,
+   "spreadPct": 0.363967
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "levex",
+   "name": "LeveX",
+   "type": "exchange",
+   "sellDepthUsd": 15904.61813287585,
+   "volumeUsd": 11750.53,
+   "spreadPct": 0.091158
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "bitrue",
+   "name": "Bitrue",
+   "type": "exchange",
+   "sellDepthUsd": 5754.801056763388,
+   "volumeUsd": 11297.85,
+   "spreadPct": 0.454959
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "weex",
+   "name": "WEEX",
+   "type": "exchange",
+   "sellDepthUsd": 4207.348434655867,
+   "volumeUsd": 18324.42,
+   "spreadPct": 0.273473
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "meteora",
+   "name": "Meteora",
+   "type": "solana_dex",
+   "sellDepthUsd": 2755.221400917144,
+   "volumeUsd": 151347.29,
+   "spreadPct": 0.667868
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "bittime",
+   "name": "Bittime",
+   "type": "exchange",
+   "sellDepthUsd": 1908.3993123206922,
+   "volumeUsd": 27201,
+   "spreadPct": 0.354706
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "hibt",
+   "name": "Hibt",
+   "type": "exchange",
+   "sellDepthUsd": 1871.3777806677667,
+   "volumeUsd": 10373.36,
+   "spreadPct": 0.273224
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "biconomy",
+   "name": "Biconomy.com",
+   "type": "exchange",
+   "sellDepthUsd": 1703.0216951726202,
+   "volumeUsd": 190164,
+   "spreadPct": 0.091075
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "mxc",
+   "name": "MEXC",
+   "type": "exchange",
+   "sellDepthUsd": 602.8923988204248,
+   "volumeUsd": 112324,
+   "spreadPct": 0.865251
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "raydium-clmm",
+   "name": "Raydium (CLMM)",
+   "type": "solana_dex",
+   "sellDepthUsd": 324.728010027553,
+   "volumeUsd": 867,
+   "spreadPct": 0.615386
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "coinup",
+   "name": "CoinUp.io",
+   "type": "exchange",
+   "sellDepthUsd": 186.70533542094108,
+   "volumeUsd": 6652.94,
+   "spreadPct": 0.953246
+  },
+  {
+   "takenAt": 1796342715000,
+   "venueId": "poloniex",
+   "name": "Poloniex",
+   "type": "exchange",
+   "sellDepthUsd": 10.327789277620692,
+   "volumeUsd": 137733,
+   "spreadPct": 0.369004
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "btcc",
+   "name": "BTCC",
+   "type": "exchange",
+   "sellDepthUsd": 2953952.0878461623,
+   "volumeUsd": 283723,
+   "spreadPct": 0.091158
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "binance",
+   "name": "Binance",
+   "type": "exchange",
+   "sellDepthUsd": 267915.8087459932,
+   "volumeUsd": 689915,
+   "spreadPct": 0.113678
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "bingx",
+   "name": "BingX",
+   "type": "exchange",
+   "sellDepthUsd": 149852.36285271478,
+   "volumeUsd": 34227,
+   "spreadPct": 0.272356
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "gate",
+   "name": "Gate",
+   "type": "exchange",
+   "sellDepthUsd": 142460.55969779103,
+   "volumeUsd": 34678,
+   "spreadPct": 0.13624
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "gdax",
+   "name": "Coinbase Exchange",
+   "type": "exchange",
+   "sellDepthUsd": 141072.092832,
+   "volumeUsd": 89208,
+   "spreadPct": 0.136426
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "xbo_com",
+   "name": "XBO.com",
+   "type": "exchange",
+   "sellDepthUsd": 134181.01075264247,
+   "volumeUsd": 11669.08,
+   "spreadPct": 0.227169
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "okex",
+   "name": "OKX",
+   "type": "exchange",
+   "sellDepthUsd": 133787.84078096692,
+   "volumeUsd": 109099.69,
+   "spreadPct": 0.2505695
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "ourbit",
+   "name": "Ourbit",
+   "type": "exchange",
+   "sellDepthUsd": 117247.88538457778,
+   "volumeUsd": 55929,
+   "spreadPct": 0.090868
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "bybit_spot",
+   "name": "Bybit",
+   "type": "exchange",
+   "sellDepthUsd": 114871.77372990244,
+   "volumeUsd": 144565,
+   "spreadPct": 0.136178
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "blofin_spot",
+   "name": "BloFin",
+   "type": "exchange",
+   "sellDepthUsd": 107823.13416741439,
+   "volumeUsd": 139395,
+   "spreadPct": 0.316885
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "bitunix",
+   "name": "Bitunix",
+   "type": "exchange",
+   "sellDepthUsd": 100164.62270597655,
+   "volumeUsd": 74978,
+   "spreadPct": 0.045434
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "kraken",
+   "name": "Kraken",
+   "type": "exchange",
+   "sellDepthUsd": 95413.5043541,
+   "volumeUsd": 34203,
+   "spreadPct": 0.090992
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "kcex",
+   "name": "KCEX",
+   "type": "exchange",
+   "sellDepthUsd": 82968.27356978136,
+   "volumeUsd": 32362,
+   "spreadPct": 0.136364
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "toobit",
+   "name": "Toobit",
+   "type": "exchange",
+   "sellDepthUsd": 71866.23246266496,
+   "volumeUsd": 139058,
+   "spreadPct": 0.090868
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "kucoin",
+   "name": "KuCoin",
+   "type": "exchange",
+   "sellDepthUsd": 63094.06544432747,
+   "volumeUsd": 135299,
+   "spreadPct": 0.040755
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "bitvavo",
+   "name": "Bitvavo",
+   "type": "exchange",
+   "sellDepthUsd": 49412.30998864965,
+   "volumeUsd": 186144,
+   "spreadPct": 0.054113
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "whitebit",
+   "name": "WhiteBIT",
+   "type": "exchange",
+   "sellDepthUsd": 33315.760737008175,
+   "volumeUsd": 848593,
+   "spreadPct": 0.227376
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+   "name": "Orca KMNO / USDC · 3ndj",
+   "type": "solana_pool",
+   "sellDepthUsd": 27328.86276481183,
+   "volumeUsd": 4673768,
+   "spreadPct": 0.602887
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "bitget",
+   "name": "Bitget",
+   "type": "exchange",
+   "sellDepthUsd": 26954.194423184807,
+   "volumeUsd": 15555.03,
+   "spreadPct": 0.136116
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "bitkan",
+   "name": "BitKan",
+   "type": "exchange",
+   "sellDepthUsd": 15524.746675039563,
+   "volumeUsd": 48244,
+   "spreadPct": 0.090868
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "levex",
+   "name": "LeveX",
+   "type": "exchange",
+   "sellDepthUsd": 14390.712234347053,
+   "volumeUsd": 11853.09,
+   "spreadPct": 0.090909
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "pointpay",
+   "name": "PointPay",
+   "type": "exchange",
+   "sellDepthUsd": 13831.58736099073,
+   "volumeUsd": 71795,
+   "spreadPct": 0.362976
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "bitrue",
+   "name": "Bitrue",
+   "type": "exchange",
+   "sellDepthUsd": 6135.976696464029,
+   "volumeUsd": 11237.27,
+   "spreadPct": 0.317749
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "weex",
+   "name": "WEEX",
+   "type": "exchange",
+   "sellDepthUsd": 4535.552299690875,
+   "volumeUsd": 18533.68,
+   "spreadPct": 0.272356
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "hibt",
+   "name": "Hibt",
+   "type": "exchange",
+   "sellDepthUsd": 3289.670504978464,
+   "volumeUsd": 10403.5,
+   "spreadPct": 0.227066
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+   "name": "Orca KMNO / JitoSOL · 2nJj",
+   "type": "solana_pool",
+   "sellDepthUsd": 2500.898446029053,
+   "volumeUsd": 121040,
+   "spreadPct": 0.605042
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "biconomy",
+   "name": "Biconomy.com",
+   "type": "exchange",
+   "sellDepthUsd": 1621.1003498931918,
+   "volumeUsd": 191626,
+   "spreadPct": 0.113678
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "7E2VdM6xYRYsUxMsTcofCcwT3JMMfCnBoHaRnZ8z3mZW",
+   "name": "Meteora KMNO / JupSOL · 7E2V",
+   "type": "solana_pool",
+   "sellDepthUsd": 1586.0283873030548,
+   "volumeUsd": 34688,
+   "spreadPct": 0.607014
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "5E2cHo3DQnRjB3zWHKUs86RPqCeLboMgKV9WjxFwUjhV",
+   "name": "Orca KMNO / SOL · 5E2c",
+   "type": "solana_pool",
+   "sellDepthUsd": 1091.9377818063751,
+   "volumeUsd": 42521,
+   "spreadPct": 0.607367
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "mxc",
+   "name": "MEXC",
+   "type": "exchange",
+   "sellDepthUsd": 849.1984664120076,
+   "volumeUsd": 112537,
+   "spreadPct": 0.47727300000000006
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "5LziHU8Z1iKadAmPFWQi2Rn2MvTvXYKVFt1ZDevbvKFx",
+   "name": "Meteora KMNO / SOL · 5Lzi",
+   "type": "solana_pool",
+   "sellDepthUsd": 575.0257347431199,
+   "volumeUsd": 4485.25,
+   "spreadPct": 0.615669
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "4UopaeYzxPyHtSYcvb1Cj9U3Z8uUf3yngsrTExqi2JAh",
+   "name": "Meteora KMNO / SOL · 4Uop",
+   "type": "solana_pool",
+   "sellDepthUsd": 499.95571738143855,
+   "volumeUsd": 121954,
+   "spreadPct": 0.706481
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "6tpEjdVoV7spGbE4RdXNxmRXbw4wb5ouLupDWpLYZyNH",
+   "name": "Raydium (CLMM) KMNO / SOL · 6tpE",
+   "type": "solana_pool",
+   "sellDepthUsd": 324.2814425251926,
+   "volumeUsd": 871.58,
+   "spreadPct": 0.61537
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "coinup",
+   "name": "CoinUp.io",
+   "type": "exchange",
+   "sellDepthUsd": 199.83997906873066,
+   "volumeUsd": 6534.81,
+   "spreadPct": 1.039783
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "JDELdNKDVFQqAodu79QcgnYbZJA8H3HXKxLQ7MzxByZb",
+   "name": "Orca KMNO / PYUSD · JDEL",
+   "type": "solana_pool",
+   "sellDepthUsd": 107.29249093656142,
+   "volumeUsd": 7.8,
+   "spreadPct": 0.640355
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "8Cn9qjjhyzA5GxtbD2HUkuDio6CmpXRV7vFUAYDtyP1X",
+   "name": "Meteora KMNO / USDC · 8Cn9",
+   "type": "solana_pool",
+   "sellDepthUsd": 63.623325752098005,
+   "volumeUsd": 74.47,
+   "spreadPct": 0.667915
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "HRMCMdMfo1VPP4PCL6jRndEEYCUmRGVsZVkgCHD8eo6U",
+   "name": "Orca KMNO / SOL · HRMC",
+   "type": "solana_pool",
+   "sellDepthUsd": 52.64295374594926,
+   "volumeUsd": 1016.2,
+   "spreadPct": 0.710509
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "C6CPvrwyhsN5MR5931r4cuoNhnsfV3mVqQT9as1vNcRX",
+   "name": "Meteora KMNO / SOL · C6CP",
+   "type": "solana_pool",
+   "sellDepthUsd": 44.69459826201918,
+   "volumeUsd": 508.41,
+   "spreadPct": 0.702603
+  },
+  {
+   "takenAt": 1796346315000,
+   "venueId": "3JAM9qgRCcAmECiXGekojjBgkZfTQFi9eRUtUf5GyH5f",
+   "name": "Orca KMNO / SOL · 3JAM",
+   "type": "solana_pool",
+   "sellDepthUsd": 28.478145282502986,
+   "volumeUsd": 76.84,
+   "spreadPct": 0.861958
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "btcc",
+   "name": "BTCC",
+   "type": "exchange",
+   "sellDepthUsd": 2655525.4495800943,
+   "volumeUsd": 286444,
+   "spreadPct": 0.137049
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "binance",
+   "name": "Binance",
+   "type": "exchange",
+   "sellDepthUsd": 305420.40561710845,
+   "volumeUsd": 695680,
+   "spreadPct": 0.091533
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "blofin_spot",
+   "name": "BloFin",
+   "type": "exchange",
+   "sellDepthUsd": 203080.39644502723,
+   "volumeUsd": 139851,
+   "spreadPct": 0.272975
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "gdax",
+   "name": "Coinbase Exchange",
+   "type": "exchange",
+   "sellDepthUsd": 159688.27279,
+   "volumeUsd": 88736,
+   "spreadPct": 0.1373
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "okex",
+   "name": "OKX",
+   "type": "exchange",
+   "sellDepthUsd": 155730.906605383,
+   "volumeUsd": 109848.98,
+   "spreadPct": 0.227687
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "xbo_com",
+   "name": "XBO.com",
+   "type": "exchange",
+   "sellDepthUsd": 153572.1265582885,
+   "volumeUsd": 11598.17,
+   "spreadPct": 0.228415
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "bingx",
+   "name": "BingX",
+   "type": "exchange",
+   "sellDepthUsd": 149838.2020993584,
+   "volumeUsd": 34125,
+   "spreadPct": 0.365297
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "gate",
+   "name": "Gate",
+   "type": "exchange",
+   "sellDepthUsd": 149005.58411873673,
+   "volumeUsd": 34501,
+   "spreadPct": 0.137112
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "ourbit",
+   "name": "Ourbit",
+   "type": "exchange",
+   "sellDepthUsd": 138065.64242720883,
+   "volumeUsd": 56152,
+   "spreadPct": 0.091449
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "bybit_spot",
+   "name": "Bybit",
+   "type": "exchange",
+   "sellDepthUsd": 133515.38617261252,
+   "volumeUsd": 146302,
+   "spreadPct": 0.091408
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "bitunix",
+   "name": "Bitunix",
+   "type": "exchange",
+   "sellDepthUsd": 110474.8341999598,
+   "volumeUsd": 74292,
+   "spreadPct": 0.045725
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "toobit",
+   "name": "Toobit",
+   "type": "exchange",
+   "sellDepthUsd": 105949.92354583021,
+   "volumeUsd": 139575,
+   "spreadPct": 0.091449
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "kcex",
+   "name": "KCEX",
+   "type": "exchange",
+   "sellDepthUsd": 93074.86656111217,
+   "volumeUsd": 32308,
+   "spreadPct": 0.137049
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "kraken",
+   "name": "Kraken",
+   "type": "exchange",
+   "sellDepthUsd": 82964.61284110999,
+   "volumeUsd": 34084,
+   "spreadPct": 0.091575
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "kucoin",
+   "name": "KuCoin",
+   "type": "exchange",
+   "sellDepthUsd": 80839.06021851469,
+   "volumeUsd": 134668,
+   "spreadPct": 0.228321
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "whitebit",
+   "name": "WhiteBIT",
+   "type": "exchange",
+   "sellDepthUsd": 71925.76915289203,
+   "volumeUsd": 841354,
+   "spreadPct": 0.228415
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "pointpay",
+   "name": "PointPay",
+   "type": "exchange",
+   "sellDepthUsd": 61107.923222013604,
+   "volumeUsd": 72845,
+   "spreadPct": 0.36513
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "bitkan",
+   "name": "BitKan",
+   "type": "exchange",
+   "sellDepthUsd": 45693.85546379545,
+   "volumeUsd": 49194,
+   "spreadPct": 0.091449
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "bitvavo",
+   "name": "Bitvavo",
+   "type": "exchange",
+   "sellDepthUsd": 44966.328460574936,
+   "volumeUsd": 185997,
+   "spreadPct": 0.044572
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+   "name": "Orca KMNO / USDC · 3ndj",
+   "type": "solana_pool",
+   "sellDepthUsd": 27257.51344122847,
+   "volumeUsd": 4701828,
+   "spreadPct": 0.602887
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "bitget",
+   "name": "Bitget",
+   "type": "exchange",
+   "sellDepthUsd": 26772.592345563393,
+   "volumeUsd": 15555.02,
+   "spreadPct": 0.136986
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "levex",
+   "name": "LeveX",
+   "type": "exchange",
+   "sellDepthUsd": 15385.760109116003,
+   "volumeUsd": 11917.51,
+   "spreadPct": 0.091449
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "bitrue",
+   "name": "Bitrue",
+   "type": "exchange",
+   "sellDepthUsd": 5263.94905252023,
+   "volumeUsd": 11214.99,
+   "spreadPct": 0.319781
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "weex",
+   "name": "WEEX",
+   "type": "exchange",
+   "sellDepthUsd": 3946.8780565765187,
+   "volumeUsd": 18804.58,
+   "spreadPct": 0.274098
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "hibt",
+   "name": "Hibt",
+   "type": "exchange",
+   "sellDepthUsd": 3433.7369415211297,
+   "volumeUsd": 10342.35,
+   "spreadPct": 0.228624
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+   "name": "Orca KMNO / JitoSOL · 2nJj",
+   "type": "solana_pool",
+   "sellDepthUsd": 2495.7025533306005,
+   "volumeUsd": 121545,
+   "spreadPct": 0.605052
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "biconomy",
+   "name": "Biconomy.com",
+   "type": "exchange",
+   "sellDepthUsd": 1719.8918505822417,
+   "volumeUsd": 191386,
+   "spreadPct": 0.068629
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "7E2VdM6xYRYsUxMsTcofCcwT3JMMfCnBoHaRnZ8z3mZW",
+   "name": "Meteora KMNO / JupSOL · 7E2V",
+   "type": "solana_pool",
+   "sellDepthUsd": 1574.5565970236712,
+   "volumeUsd": 39052,
+   "spreadPct": 0.60703
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "5E2cHo3DQnRjB3zWHKUs86RPqCeLboMgKV9WjxFwUjhV",
+   "name": "Orca KMNO / SOL · 5E2c",
+   "type": "solana_pool",
+   "sellDepthUsd": 1087.6046688836911,
+   "volumeUsd": 42135,
+   "spreadPct": 0.607384
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "mxc",
+   "name": "MEXC",
+   "type": "exchange",
+   "sellDepthUsd": 616.2510826338149,
+   "volumeUsd": 111088,
+   "spreadPct": 0.6344945
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "5LziHU8Z1iKadAmPFWQi2Rn2MvTvXYKVFt1ZDevbvKFx",
+   "name": "Meteora KMNO / SOL · 5Lzi",
+   "type": "solana_pool",
+   "sellDepthUsd": 571.6811209692489,
+   "volumeUsd": 4460.78,
+   "spreadPct": 0.615669
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "4UopaeYzxPyHtSYcvb1Cj9U3Z8uUf3yngsrTExqi2JAh",
+   "name": "Meteora KMNO / SOL · 4Uop",
+   "type": "solana_pool",
+   "sellDepthUsd": 496.3374124944463,
+   "volumeUsd": 133630,
+   "spreadPct": 0.707096
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "6tpEjdVoV7spGbE4RdXNxmRXbw4wb5ouLupDWpLYZyNH",
+   "name": "Raydium (CLMM) KMNO / SOL · 6tpE",
+   "type": "solana_pool",
+   "sellDepthUsd": 324.3338881039433,
+   "volumeUsd": 869.85,
+   "spreadPct": 0.615406
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "coinup",
+   "name": "CoinUp.io",
+   "type": "exchange",
+   "sellDepthUsd": 162.23015067435685,
+   "volumeUsd": 6526.26,
+   "spreadPct": 1.090413
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "JDELdNKDVFQqAodu79QcgnYbZJA8H3HXKxLQ7MzxByZb",
+   "name": "Orca KMNO / PYUSD · JDEL",
+   "type": "solana_pool",
+   "sellDepthUsd": 107.16916781841203,
+   "volumeUsd": 7.95,
+   "spreadPct": 0.640471
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "8Cn9qjjhyzA5GxtbD2HUkuDio6CmpXRV7vFUAYDtyP1X",
+   "name": "Meteora KMNO / USDC · 8Cn9",
+   "type": "solana_pool",
+   "sellDepthUsd": 63.396223594745585,
+   "volumeUsd": 75.38,
+   "spreadPct": 0.668047
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "HRMCMdMfo1VPP4PCL6jRndEEYCUmRGVsZVkgCHD8eo6U",
+   "name": "Orca KMNO / SOL · HRMC",
+   "type": "solana_pool",
+   "sellDepthUsd": 52.405178453272136,
+   "volumeUsd": 1003.6,
+   "spreadPct": 0.71092
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "C6CPvrwyhsN5MR5931r4cuoNhnsfV3mVqQT9as1vNcRX",
+   "name": "Meteora KMNO / SOL · C6CP",
+   "type": "solana_pool",
+   "sellDepthUsd": 44.63661409411662,
+   "volumeUsd": 505.07,
+   "spreadPct": 0.703158
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "4VGetbiGroMGmFsqedF6t6PyYXXk9mzwxV8b7BSb3s9T",
+   "name": "Orca KMNO / USDC · 4VGe",
+   "type": "solana_pool",
+   "sellDepthUsd": 37.53504868509598,
+   "volumeUsd": 34.24,
+   "spreadPct": 0.723121
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "3JAM9qgRCcAmECiXGekojjBgkZfTQFi9eRUtUf5GyH5f",
+   "name": "Orca KMNO / SOL · 3JAM",
+   "type": "solana_pool",
+   "sellDepthUsd": 28.31250166262942,
+   "volumeUsd": 76.42,
+   "spreadPct": 0.861958
+  },
+  {
+   "takenAt": 1796349915000,
+   "venueId": "poloniex",
+   "name": "Poloniex",
+   "type": "exchange",
+   "sellDepthUsd": 10.327789277620692,
+   "volumeUsd": 105954,
+   "spreadPct": 0.369004
+  }
+ ],
+ "checks": []
+}

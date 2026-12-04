@@ -17,7 +17,8 @@
     "db:migrate:remote": "wrangler d1 migrations apply DB --remote",
     "record:search": "node scripts/record-search-fixtures.ts",
     "record:wallet": "node scripts/record-wallet-fixture.ts",
-    "record:jupiter": "node scripts/record-jupiter-fixtures.ts"
+    "record:jupiter": "node scripts/record-jupiter-fixtures.ts",
+    "record:history": "node scripts/record-history-fixtures.ts"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",

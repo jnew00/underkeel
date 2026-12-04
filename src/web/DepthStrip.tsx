@@ -52,7 +52,7 @@ function layout(venues: StripVenue[], ko: Set<string>) {
 }
 
 /** Width of an element in CSS pixels, so labels print only where they fit. */
-function useWidth() {
+export function useWidth() {
   const ref = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(0);
   useEffect(() => {

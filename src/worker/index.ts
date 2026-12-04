@@ -5,6 +5,7 @@ import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
 import { mintOf, refreshCoinMintsIfStale, search } from "./search.ts";
 import { recentChecks } from "./checks.ts";
 import { runCrossChecks } from "./crosscheck.ts";
+import { historyReport } from "./history.ts";
 import { buildLeaderboard, latestLeaderboard } from "./leaderboard.ts";
 import { takeSnapshot } from "./snapshot.ts";
 import { tokenReport } from "./token.ts";
@@ -48,6 +49,15 @@ app.get("/api/wallet/:address", async (c) => {
   const holdings = report.holdings.map((h) => (h.map ? { ...h, map: withChecks(h.map, checks.get(h.coinId) ?? []) } : h));
   c.header("cache-control", "public, max-age=60");
   return c.json({ ...report, holdings });
+});
+
+app.get("/api/history/:id", async (c) => {
+  const id = c.req.param("id");
+  if (!COIN_ID.test(id)) return c.json({ ok: false, status: 400 }, 400);
+  const report = await historyReport(c.env, id);
+  if (!report.ok) return c.json(report, 404);
+  c.header("cache-control", "public, max-age=300");
+  return c.json(report);
 });
 
 app.get("/api/leaderboard", async (c) => {

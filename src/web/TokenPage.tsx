@@ -9,6 +9,7 @@ import { MAX_DEPTH_TO_VOLUME } from "../lib/method/trust.ts";
 import { totalDepth, venuesInView, type DepthView, type Venue } from "../lib/method/venues.ts";
 import { Attribution } from "./Attribution.tsx";
 import { DepthStrip } from "./DepthStrip.tsx";
+import { History } from "./History.tsx";
 import { Hazard } from "./Hazard.tsx";
 import { HeadlineAnswer, UntrustedFlag } from "./Headline.tsx";
 import { Link } from "./router.tsx";
@@ -222,6 +223,8 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
             <Link to={`/method?token=${id}`}>Method</Link>
           </p>
         )}
+
+        <History id={id} name={map.name} view={view} ko={ko} topId={h.top?.id ?? null} />
 
         {checks.size > 0 && <CrossCheck checks={[...checks.values()]} venues={map.venues} />}
 
