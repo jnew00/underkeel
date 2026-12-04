@@ -183,7 +183,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
                   </td>
                   <td className="num">{v.spreadPct !== null ? `${v.spreadPct.toFixed(2)}%` : "–"}</td>
                   <td className="num">{volumeTotal > 0 ? pct(v.volumeUsd / volumeTotal) : "–"}</td>
-                  <td>{flags(v, checks.get(v.id))}</td>
+                  <td className="flags">{flags(v, checks.get(v.id))}</td>
                   <td>
                     <Link to={toggle(v.id)}>{out ? "restore" : "knock out"}</Link>
                   </td>
