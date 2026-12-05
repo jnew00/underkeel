@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://blofin.com/spot/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/BONK_USDC",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -135,8 +129,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.huobi.com/en-us/exchange/bonk_usdt",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -170,8 +162,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/BONK/USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -205,8 +195,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.btcc.com/en-US/spot/BONKUSDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -240,8 +228,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/bonk-usdt",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -275,8 +261,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/BONK_TRY",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -309,8 +293,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.weex.com/spot/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -344,8 +326,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinw.com/spot/bonkusdc",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -379,8 +359,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.bitazza.com/gl/exchange",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -413,8 +391,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -448,8 +424,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.btcturk.com/pro/al-sat/BONK_TRY",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -482,8 +456,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.pionex.com/en/trade/BONK_USDT/Bot",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -517,8 +489,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/bonk_tl",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -551,8 +521,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinbase.com/advanced-trade/spot/BONK-USD",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -585,8 +553,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -620,8 +586,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kucoin.com/trade/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -655,8 +619,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orangex.com/spot/BONK-USDT-SPOT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -690,8 +652,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bydfi.com/exchange/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -725,8 +685,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.cointr.com/en/spot/BONKTRY?type=spot",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -759,8 +717,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -794,8 +750,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -829,8 +783,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=bonk_usdt",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -864,8 +816,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/BONK_USDC",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -899,8 +849,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.deepcoin.com/en/Spot?currentId=BONK",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -934,8 +882,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitvenus.me/exchange/BONK/USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -969,8 +915,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1004,8 +948,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.lbank.com/trade/bonk_usdt",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1039,8 +981,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.zoomex.com/trade/spot/BONK/USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1074,8 +1014,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://exchange.pointpay.io/trade-classic/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1109,8 +1047,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.ourbit.com/exchange/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1144,8 +1080,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/BONK_USDC",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -1179,8 +1113,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 ",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 179453807.95462325
@@ -1214,8 +1146,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinw.com/spot/bonkusdt",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1249,8 +1179,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.toobit.com/en-US/spot/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1284,8 +1212,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1319,8 +1245,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xt.com/en/trade/bonk_usdt",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1354,8 +1278,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bitkan.com/trade/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1389,8 +1311,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitstamp.net/markets/bonk/usd/",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -1423,8 +1343,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.bitazza.com/gl/exchange",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1458,8 +1376,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.aivora.com/en-us/spot/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1493,8 +1409,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/BONK-USD",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -1527,8 +1441,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://account.bitvavo.com/markets/BONK-EUR",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -1561,8 +1473,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://hibt.com/trade/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1596,8 +1506,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitget.com/spot/BONKUSDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1631,8 +1539,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitbaby.com/en-us/spot/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1666,8 +1572,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://niza.io/en/trade/bonk-usd",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -1700,8 +1604,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/bonk_usdc",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -1735,8 +1637,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://crypto.com/exchange/trade/spot/BONK_USD",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -1769,8 +1669,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/bonk_xrp",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "ripple",
    "coin_mcap_usd": 179453807.95462325
@@ -1804,8 +1702,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/BONK_USD",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -1838,8 +1734,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.cointr.com/en/spot/BONKUSDT?type=spot",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1873,8 +1767,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bingx.com/en/spot/BONKUSDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1908,8 +1800,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kcex.com/exchange/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -1943,8 +1833,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/BONK_USDC",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -1978,8 +1866,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://tothemoon.com/trading/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2013,8 +1899,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bexc.io/exchange/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2048,8 +1932,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.btcturk.com/pro/al-sat/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2083,8 +1965,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/BONK-EUR",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -2117,8 +1997,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.bit2me.com/exchange/BONK-EUR",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -2151,8 +2029,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://crypto.com/exchange/trade/spot/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2186,8 +2062,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -2221,8 +2095,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://big.one/trade/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2256,8 +2128,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://niza.io/en/trade/bonk-eur",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -2290,8 +2160,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.coins.ph/en-ph/trade/BONK/PHP/",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -2324,8 +2192,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.eu/en-EU/trade/spot/BONK/USDC",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -2359,8 +2225,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.fameex.com/en-US/trade/bonk-usdt",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2394,8 +2258,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 179453807.95462325
@@ -2429,8 +2291,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bexc.io/exchange/BONK-USDC",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -2464,8 +2324,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://levex.com/en/spot/trade/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2499,8 +2357,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xbo.com/platform/spot/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2534,8 +2390,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/bonk-usdc",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -2569,8 +2423,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/BONK_TRY",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -2603,8 +2455,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.tokocrypto.com/trade/BONKUSDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2638,8 +2488,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/BONK/USDC",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -2673,8 +2521,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.webot.com/us/en/trade/BONK_USD",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -2707,8 +2553,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitkub.com/th/market/BONK_THB",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -2741,8 +2585,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=dezxaz8z7pnrnrjjz3wxborgixca6xjnb7yab1ppb263&outputCurrency=so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 179453807.95462325
@@ -2776,8 +2618,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 ",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 179453807.95462325
@@ -2811,8 +2651,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/BONK-USDC",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -2846,8 +2684,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.coins.ph/en-ph/trade/BONK/USDT/",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2881,8 +2717,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2916,8 +2750,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/bonk_usdt",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -2951,8 +2783,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/BONK-oPLN",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -2985,8 +2815,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.btse.com/en/trading/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -3020,8 +2848,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pancakeswap.finance/swap?inputCurrency=0xa697e272a73744b343528c3bc4702f2565b2f422&outputCurrency=0x55d398326f99059ff775485246999027b3197955",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "binance-bridged-usdt-bnb-smart-chain",
    "coin_mcap_usd": 179453807.95462325
@@ -3055,8 +2881,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -3090,8 +2914,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/BONK_USDC",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -3125,8 +2947,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitlo.com/kolay-alis-satis/BONK-USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -3160,8 +2980,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 179453807.95462325
@@ -3195,8 +3013,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -3229,8 +3045,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.icrypex.com/en/trade/spot/BONKUSDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -3264,8 +3078,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=527PdUTGwcFxVEMXt8tyRJA1nYbVedgSiSfh4s2LWTWz",
-   "token_info_url": null,
    "coin_id": "bop",
    "target_coin_id": "bonk",
    "coin_mcap_usd": 23053.66501576284
@@ -3299,8 +3111,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 ",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 179453807.95462325
@@ -3334,8 +3144,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitlo.com/kolay-alis-satis/BONK-TRY",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -3368,8 +3176,6 @@
    "last_fetch_at": "2026-11-28T16:33:20+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://www.grovex.io/en_US/trade/BONK_USDT",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "tether",
    "coin_mcap_usd": 179453807.95462325
@@ -3403,8 +3209,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://indodax.com/market/bonkidr",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   },
@@ -3437,8 +3241,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 179453807.95462325
@@ -3472,8 +3274,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/bonk-try",
-   "token_info_url": null,
    "coin_id": "bonk",
    "coin_mcap_usd": 179453807.95462325
   }

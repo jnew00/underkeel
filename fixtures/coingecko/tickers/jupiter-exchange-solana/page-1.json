@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bitdelta.com/en/trade/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://blofin.com/spot/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -135,8 +129,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 750193643.433274
@@ -170,8 +162,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.huobi.com/en-us/exchange/jup_usdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -205,8 +195,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/jup-usdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -240,8 +228,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 750193643.433274
@@ -275,8 +261,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.btcc.com/en-US/spot/JUPUSDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -310,8 +294,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=jup_usdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -345,8 +327,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.toobit.com/en-US/spot/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -380,8 +360,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/JUP/USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -415,8 +393,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xt.com/en/trade/jup_usdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -450,8 +426,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -485,8 +459,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-JUP",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -519,8 +491,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -554,8 +524,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orangex.com/spot/JUP-USDT-SPOT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -589,8 +557,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -624,8 +590,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.deepcoin.com/en/Spot?currentId=JUP",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -659,8 +623,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitvenus.me/exchange/JUP/USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -694,8 +656,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/JUP-USD",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -728,8 +688,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://hibt.com/trade/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -763,8 +721,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.ourbit.com/exchange/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -798,8 +754,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kucoin.com/trade/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -833,8 +787,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinw.com/spot/jupusdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -868,8 +820,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/JUP_USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -903,8 +853,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.fameex.com/en-US/trade/jup-usdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -938,8 +886,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -973,8 +919,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitget.com/spot/JUPUSDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1008,8 +952,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/JUP_USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -1043,8 +985,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.pionex.com/en/trade/JUP_USDT/Bot",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1078,8 +1018,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bydfi.com/exchange/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1113,8 +1051,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinbase.com/advanced-trade/spot/JUPITER-USD",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -1147,8 +1083,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://phemex.com/trade/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1182,8 +1116,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.zoomex.com/trade/spot/JUP/USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1217,8 +1149,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -1252,8 +1182,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://account.bitvavo.com/markets/JUP-EUR",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -1286,8 +1214,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/JUP_USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -1321,8 +1247,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1356,8 +1280,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -1391,8 +1313,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/jup-usdc",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -1426,8 +1346,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/JUP-EUR",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -1460,8 +1378,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.bit2me.com/exchange/JUP-EUR",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -1494,8 +1410,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/JUP_TRY",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -1528,8 +1442,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/JUP_USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -1563,8 +1475,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.grovex.io/en_US/trade/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1598,8 +1508,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bitkan.com/trade/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1633,8 +1541,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/JUP_EUR",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -1667,8 +1573,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitunix.com/spot-trade/JUPUSDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1702,8 +1606,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinup.io/en_US/trade/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1737,8 +1639,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/JUP_TRY",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -1771,8 +1671,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitbaby.com/en-us/spot/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1806,8 +1704,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bingx.com/en/spot/JUPUSDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1841,8 +1737,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.lbank.com/trade/jup_usdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1876,8 +1770,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 750193643.433274
@@ -1911,8 +1803,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/jup_usdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -1946,8 +1836,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "jito-staked-sol",
    "coin_mcap_usd": 750193643.433274
@@ -1981,8 +1869,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/jup_usdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2016,8 +1902,6 @@
    "last_fetch_at": "2026-12-03T11:31:30+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": "https://www.cointr.com/en/spot/JUPUSDT?type=spot",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2051,8 +1935,6 @@
    "last_fetch_at": "2026-12-03T11:31:30+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": "https://www.cointr.com/en/spot/JUPTRY?type=spot",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -2085,8 +1967,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2120,8 +2000,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kcex.com/exchange/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2155,8 +2033,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 750193643.433274
@@ -2190,8 +2066,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn&outputCurrency=so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 750193643.433274
@@ -2225,8 +2099,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.icrypex.com/en/trade/spot/JUPUSDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2260,8 +2132,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/jup_tl",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -2294,8 +2164,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/JUP_USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -2329,8 +2197,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bitcastle.io/en/exchange/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2364,8 +2230,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.eu/en-EU/trade/spot/JUP/USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -2399,8 +2263,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.weex.com/spot/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2434,8 +2296,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "blazestake-staked-sol",
    "coin_mcap_usd": 750193643.433274
@@ -2469,8 +2329,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/jup_usdc",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -2504,8 +2362,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bittime.com/en/trade/jup-idr",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -2538,8 +2394,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bittime.com/en/trade/jup-usdt",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2573,8 +2427,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.koinbazar.com/trade/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2608,8 +2460,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "meteora",
    "target_coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 91026985.77696942
@@ -2643,8 +2493,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://exchange.pointpay.io/trade-classic/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2678,8 +2526,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://levex.com/en/spot/trade/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -2713,8 +2559,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "meteora",
    "target_coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 91026985.77696942
@@ -2748,8 +2592,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://crypto.com/exchange/trade/spot/JUP_USD",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -2782,8 +2624,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 750193643.433274
@@ -2817,8 +2657,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.koinbazar.com/trade/JUP-INR",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -2851,8 +2689,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "usd-coin",
    "target_coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 68433628587.48962
@@ -2886,8 +2722,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://pro.btcturk.com/pro/al-sat/JUP_TRY",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -2920,8 +2754,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 750193643.433274
@@ -2955,8 +2787,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/JUP-USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -2990,8 +2820,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/jup-eur",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -3024,8 +2852,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -3058,8 +2884,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.btcturk.com/pro/al-sat/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -3093,8 +2917,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -3128,8 +2950,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.btse.com/en/trading/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -3163,8 +2983,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=AaEhFTX4naHSWSXz9TVe5QgLbtSLT8ZqYJGZzDDcoroh",
-   "token_info_url": null,
    "coin_id": "jupiter-cat",
    "target_coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 89784.18550118494
@@ -3198,8 +3016,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.weex.com/spot/JUP-USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -3233,8 +3049,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitstamp.net/markets/jup/usd/",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -3267,8 +3081,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://backpack.exchange/trade/JUP_USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -3302,8 +3114,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274
@@ -3337,8 +3147,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xbo.com/platform/spot/JUP-USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -3372,8 +3180,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://indodax.com/market/jupidr",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -3406,8 +3212,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitlo.com/kolay-alis-satis/JUP-TRY",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "coin_mcap_usd": 750193643.433274
   },
@@ -3440,8 +3244,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://crypto.com/exchange/trade/spot/JUP_USDT",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "tether",
    "coin_mcap_usd": 750193643.433274
@@ -3475,8 +3277,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/JUP/USDC",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 750193643.433274

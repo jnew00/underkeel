@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=9nEqaUcb16sQ3Tn1psbkWqyhPdLmfHWjKGymREjsAgTE",
-   "token_info_url": null,
    "coin_id": "woof-token",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 158717.44158342967
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "ethereum-wormhole",
    "coin_mcap_usd": 346911716.95107836
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=CRWNYkqdgvhGGae9CKfNka58j6QQkaD5bLhKXvUYqnc1",
-   "token_info_url": null,
    "coin_id": "crowny-token",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 112476.43378588097
@@ -135,8 +129,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r&outputCurrency=3nz9jmvbmgaqocybic2c7lqcjscmgsaz6vqqtdzcqmjh",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-btc-wormhole",
    "coin_mcap_usd": 346911716.95107836
@@ -170,8 +162,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=GENEtH5amGSi8kHAtQoezp1XEXwZJ8vcuePYnXdKrMYz",
-   "token_info_url": null,
    "coin_id": "genopets",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 168914.10013477734
@@ -205,8 +195,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=Lrxqnh6ZHKbGy3dcrCED43nsoLkM1LTzU2jRfWe8qUC",
-   "token_info_url": null,
    "coin_id": "larix",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 0
@@ -240,8 +228,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=EchesyfXePKdLtoiZSL8pBe8Myagyy8ZRqsACNCFGnvp",
-   "token_info_url": null,
    "coin_id": "bonfida",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 12420813.960498733
@@ -275,8 +261,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=BLwTnYKqf7u4qjgZrrsKeNs2EzWkMLqVCu6j8iHyrNA3",
-   "token_info_url": null,
    "coin_id": "boring-protocol",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 2564.598718476561
@@ -310,8 +294,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -345,8 +327,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -380,8 +360,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=metvsvvrapdj9cflzq4tr43xk4tajqfwx76z3n6mwql&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
-   "token_info_url": null,
    "coin_id": "meteora",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 91026985.77696942
@@ -415,8 +393,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
-   "token_info_url": null,
    "coin_id": "orca",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 73196422.53372726
@@ -450,8 +426,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-btc-wormhole",
    "coin_mcap_usd": 346911716.95107836
@@ -485,8 +459,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://lightning.korbit.co.kr/trade/?market=ray-krw",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -519,8 +491,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
-   "token_info_url": null,
    "coin_id": "orca",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 73196422.53372726
@@ -554,8 +524,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -589,8 +557,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=z3dn17yLaGMKffVogeFHQ9zWVcXgqgf3PQnDsNs2g6M",
-   "token_info_url": null,
    "coin_id": "oxygen",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 76964.46112810228
@@ -624,8 +590,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "meteora",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 91026985.77696942
@@ -659,8 +623,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=pumpcmxqmfrsakq5r49wcjnrayyrqmxz6ae8h7h9dfn&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
-   "token_info_url": null,
    "coin_id": "pump-fun",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 907964168.3408881
@@ -694,8 +656,6 @@
    "last_fetch_at": "2026-12-03T11:52:10+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=FnKE9n6aGjQoNWRBZXy4RW6LZVao7qwBonUbiD7edUmZ",
-   "token_info_url": null,
    "coin_id": "sypool",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 0
@@ -729,8 +689,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=MAPS41MDahZ9QdKXhVa4dWB9RuyfV4XqhyAZ8XcYepb",
-   "token_info_url": null,
    "coin_id": "maps",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 153033.0872588158
@@ -764,8 +722,6 @@
    "last_fetch_at": "2026-11-27T17:37:20+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -799,8 +755,6 @@
    "last_fetch_at": "2026-11-28T03:42:00+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -834,8 +788,6 @@
    "last_fetch_at": "2026-12-03T02:54:30+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   }

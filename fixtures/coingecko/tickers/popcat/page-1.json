@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.lbank.com/trade/popcat_usdt",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinup.io/en_US/trade/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/POPCAT/USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -135,8 +129,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orangex.com/spot/POPCAT-USDT-SPOT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -170,8 +162,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=popcat_usdt",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -205,8 +195,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 27294718.835417137
@@ -240,8 +228,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.ourbit.com/exchange/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -275,8 +261,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://blofin.com/spot/POPCAT-USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -310,8 +294,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinbase.com/advanced-trade/spot/POPCAT-USD",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -344,8 +326,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://account.bitvavo.com/markets/POPCAT-EUR",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -378,8 +358,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 27294718.835417137
@@ -413,8 +391,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/POPCAT-USD",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -447,8 +423,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitstamp.net/markets/popcat/usd/",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -481,8 +455,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/POPCAT-EUR",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -515,8 +487,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.bit2me.com/exchange/POPCAT-EUR",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -549,8 +519,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitunix.com/spot-trade/POPCATUSDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -584,8 +552,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.toobit.com/en-US/spot/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -619,8 +585,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -654,8 +618,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/POPCAT_USDC",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 27294718.835417137
@@ -689,8 +651,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bingx.com/en/spot/POPCATUSDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -724,8 +684,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bydfi.com/exchange/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -759,8 +717,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bittime.com/en/trade/popcat-idr",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -793,8 +749,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://niza.io/en/trade/popcat-usdt",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -828,8 +782,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://niza.io/en/trade/popcat-usdc",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 27294718.835417137
@@ -863,8 +815,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kucoin.com/trade/POPCAT-USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -898,8 +848,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kcex.com/exchange/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -933,8 +881,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/popcat_usdt",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -968,8 +914,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinw.com/spot/popcatusdt",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1003,8 +947,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1038,8 +980,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1073,8 +1013,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://levex.com/en/spot/trade/POPCAT-USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1108,8 +1046,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.weex.com/spot/POPCAT-USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1143,8 +1079,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/POPCAT-USDC",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 27294718.835417137
@@ -1178,8 +1112,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xt.com/en/trade/popcat_usdt",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1213,8 +1145,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://hibt.com/trade/POPCAT-USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1248,8 +1178,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.btse.com/en/trading/POPCAT-USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1283,8 +1211,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitstamp.net/markets/popcat/eur/",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -1317,8 +1243,6 @@
    "last_fetch_at": "2026-12-03T19:42:20+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": "https://crypto.com/exchange/trade/spot/POPCAT_USD",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -1351,8 +1275,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://indodax.com/market/popcatidr",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -1385,8 +1307,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.eu/en-EU/trade/spot/POPCAT/USDC",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 27294718.835417137
@@ -1420,8 +1340,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitkub.com/th/market/POPCAT_THB",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -1454,8 +1372,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "fwog",
    "target_coin_id": "popcat",
    "coin_mcap_usd": 2715923.244519822
@@ -1489,8 +1405,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr ",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 27294718.835417137
@@ -1524,8 +1438,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.huobi.com/en-us/exchange/popcat_usdt",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1559,8 +1471,6 @@
    "last_fetch_at": "2026-12-03T05:28:50+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": "https://www.binance.us/trade/pro/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1594,8 +1504,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "spx6900",
    "coin_mcap_usd": 27294718.835417137
@@ -1629,8 +1537,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://mudrex.com/trading-volume-mudrex",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1664,8 +1570,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 27294718.835417137
@@ -1699,8 +1603,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr ",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 27294718.835417137
@@ -1734,8 +1636,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 27294718.835417137
@@ -1769,8 +1669,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.cex.io/spot/POPCAT-USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1804,8 +1702,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.cex.io/spot/POPCAT-USD",
-   "token_info_url": null,
    "coin_id": "popcat",
    "coin_mcap_usd": 27294718.835417137
   },
@@ -1838,8 +1734,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://woox.io/en/trade/POPCAT_USDT",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "tether",
    "coin_mcap_usd": 27294718.835417137
@@ -1873,8 +1767,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&tokenOut=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr ",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "dogwifcoin",
    "coin_mcap_usd": 27294718.835417137
@@ -1908,8 +1800,6 @@
    "last_fetch_at": "2026-11-30T09:31:10+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 27294718.835417137

@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T22:26:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/BNSOL_SOL",
-   "token_info_url": null,
    "coin_id": "binance-staked-sol",
    "target_coin_id": "solana",
    "coin_mcap_usd": 663443094.5993221
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T22:26:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/BNSOL_USDT",
-   "token_info_url": null,
    "coin_id": "binance-staked-sol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 663443094.5993221

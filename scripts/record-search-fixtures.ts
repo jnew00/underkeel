@@ -2,7 +2,7 @@
 //   opr node scripts/record-search-fixtures.ts
 // Seeds are the first 20 tokens of src/worker/watchlist.json, frozen into seeds.json.
 // For each seed: /search by name and by ticker, and the onchain token info for its mint.
-// /coins/list?include_platform=true is stored filtered to coins with a Solana address.
+// /coins/list?include_platform=true is stored filtered to coins with a Solana address, with that address alone.
 // About 61 calls.
 
 import { mkdir, rm, writeFile } from "node:fs/promises";
@@ -24,7 +24,8 @@ let calls = 0;
 
 const list = await cgGet<CoinListEntry[]>(key, "/coins/list", new URLSearchParams({ include_platform: "true" }));
 calls++;
-const solana = list.filter((c) => c.platforms?.solana);
+// Only the Solana address is kept; nothing reads the others, and secret scanners flag them.
+const solana = list.filter((c) => c.platforms?.solana).map((c) => ({ ...c, platforms: { solana: c.platforms.solana } }));
 await write("coins-list-solana.json", solana);
 
 for (const s of seeds) {

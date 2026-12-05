@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=hz1jovnivvgrgniiyveozevgz58xau3rkwx8eacqbct3&outputCurrency=so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 352591520.6851604
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=hz1jovnivvgrgniiyveozevgz58xau3rkwx8eacqbct3&outputCurrency=so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 352591520.6851604
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 352591520.6851604
@@ -135,8 +129,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx ",
-   "token_info_url": null,
    "coin_id": "stonk-3",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 45128464.30263953
@@ -170,8 +162,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 ",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 352591520.6851604
@@ -205,8 +195,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "blazestake-staked-sol",
    "coin_mcap_usd": 352591520.6851604
@@ -240,8 +228,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://mudrex.com/trading-volume-mudrex",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "tether",
    "coin_mcap_usd": 352591520.6851604
@@ -275,8 +261,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://indodax.com/market/pythidr",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "coin_mcap_usd": 352591520.6851604
   },
@@ -309,8 +293,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v ",
-   "token_info_url": null,
    "coin_id": "usd-coin",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 68433628587.48962
@@ -344,8 +326,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 352591520.6851604
@@ -379,8 +359,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=poliswxnnrwc6obu1vhiukqzfjgl4xdsu4g9qjz9qvk&outputCurrency=hz1jovnivvgrgniiyveozevgz58xau3rkwx8eacqbct3",
-   "token_info_url": null,
    "coin_id": "star-atlas-dao",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 1960773.2991540632
@@ -414,8 +392,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 352591520.6851604
@@ -449,8 +425,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 ",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 352591520.6851604
@@ -484,8 +458,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 115469809.98775335
@@ -519,8 +491,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1 ",
-   "token_info_url": null,
    "coin_id": "blazestake-staked-sol",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 59632106.4455463
@@ -554,8 +524,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 352591520.6851604
@@ -589,8 +557,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://lightning.korbit.co.kr/trade/?market=pyth-krw",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "coin_mcap_usd": 352591520.6851604
   },
@@ -623,8 +589,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 ",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 352591520.6851604
@@ -658,8 +622,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=BqVHWpwUDgMik5gbTciFfozadpE2oZth5bxCDrgbDt52 ",
-   "token_info_url": null,
    "coin_id": "only-possible-on-solana",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 88301.5611054341
@@ -693,8 +655,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN ",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 750193643.433274
@@ -728,8 +688,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 352591520.6851604
@@ -763,8 +721,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 115469809.98775335
@@ -798,8 +754,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://woox.io/en/trade/PYTH_USDT",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "tether",
    "coin_mcap_usd": 352591520.6851604
@@ -833,8 +787,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.cex.io/spot/PYTH-USDT",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "tether",
    "coin_mcap_usd": 352591520.6851604
@@ -868,8 +820,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.cex.io/spot/PYTH-USDC",
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 352591520.6851604
@@ -903,8 +853,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "pyth-network",
    "target_coin_id": "tether",
    "coin_mcap_usd": 352591520.6851604

@@ -53,7 +53,9 @@ for (const coin of coins) {
   const recordedAt = new Date().toISOString();
   const result = await fetchAllTickers(coin, async (id, page) => {
     const body = await cgGet<TickersPage>(key, `/coins/${id}/tickers`, tickersQuery(page));
-    await writeFile(join(dir, `page-${page}.json`), JSON.stringify(body, null, 1));
+    // Trade links are left out: nothing reads them, and secret scanners read their `tokenIn=<mint>` as a key.
+    const tickers = body.tickers.map(({ trade_url, token_info_url, ...t }) => t);
+    await writeFile(join(dir, `page-${page}.json`), JSON.stringify({ ...body, tickers }, null, 1));
     return body;
   });
   const meta = {

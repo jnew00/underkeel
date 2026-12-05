@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 133338444.77796784
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -135,8 +129,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.btcc.com/en-US/spot/KMNOUSDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -170,8 +162,6 @@
    "last_fetch_at": "2026-12-01T07:27:00+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://raydium.io/swap?inputCurrency=kmno3njsbxfcpjtvhzcxlw7rmtwtt4gvfe7suubo9ss&outputCurrency=epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 133338444.77796784
@@ -205,8 +195,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://poloniex.com/trade/KMNO_USDT/?type=spot",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -240,8 +228,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://account.bitvavo.com/markets/KMNO-EUR",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -274,8 +260,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://blofin.com/spot/KMNO-USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -309,8 +293,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.toobit.com/en-US/spot/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -344,8 +326,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/KMNO/USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -379,8 +359,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kucoin.com/trade/KMNO-USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -414,8 +392,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/KMNO_USDC",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 133338444.77796784
@@ -449,8 +425,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -484,8 +458,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "jito-staked-sol",
    "coin_mcap_usd": 133338444.77796784
@@ -519,8 +491,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 133338444.77796784
@@ -554,8 +524,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/kmno-usdt",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -589,8 +557,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinbase.com/advanced-trade/spot/KMNO-USD",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -623,8 +589,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitunix.com/spot-trade/KMNOUSDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -658,8 +622,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/KMNO_USDC",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 133338444.77796784
@@ -693,8 +655,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://exchange.pointpay.io/trade-classic/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -728,8 +688,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -763,8 +721,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.ourbit.com/exchange/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -798,8 +754,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/KMNO_USDC",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 133338444.77796784
@@ -833,8 +787,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-KMNO",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -867,8 +819,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/KMNO-USD",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -901,8 +851,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bitkan.com/trade/KMNO-USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -936,8 +884,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 133338444.77796784
@@ -971,8 +917,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bingx.com/en/spot/KMNOUSDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1006,8 +950,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kcex.com/exchange/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1041,8 +983,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1076,8 +1016,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "jupiter-staked-sol",
    "coin_mcap_usd": 133338444.77796784
@@ -1111,8 +1049,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bittime.com/en/trade/kmno-idr",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -1145,8 +1081,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.weex.com/spot/KMNO-USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1180,8 +1114,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitget.com/spot/KMNOUSDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1215,8 +1147,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://levex.com/en/spot/trade/KMNO-USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1250,8 +1180,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/kmno_usdt",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1285,8 +1213,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xbo.com/platform/spot/KMNO-USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1320,8 +1246,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://hibt.com/trade/KMNO-USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1355,8 +1279,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/KMNO-EUR",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -1389,8 +1311,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/kmno-usdc",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 133338444.77796784
@@ -1424,8 +1344,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinup.io/en_US/trade/KMNO_USDT",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1459,8 +1377,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 133338444.77796784
@@ -1494,8 +1410,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 133338444.77796784
@@ -1529,8 +1443,6 @@
    "last_fetch_at": "2026-12-03T19:26:50+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": "https://www.okx.com/trade-spot/kmno-eur",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -1563,8 +1475,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=kmno3njsbxfcpjtvhzcxlw7rmtwtt4gvfe7suubo9ss&outputCurrency=so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 133338444.77796784
@@ -1598,8 +1508,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 133338444.77796784
@@ -1633,8 +1541,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://indodax.com/market/kmnoidr",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -1667,8 +1573,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://mudrex.com/trading-volume-mudrex",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "tether",
    "coin_mcap_usd": 133338444.77796784
@@ -1702,8 +1606,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://crypto.com/exchange/trade/spot/KMNO_USD",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -1736,8 +1638,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 133338444.77796784
@@ -1771,8 +1671,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 133338444.77796784
@@ -1806,8 +1704,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://exchange.gemini.com/trade/KMNOUSD",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   },
@@ -1840,8 +1736,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 133338444.77796784
@@ -1875,8 +1769,6 @@
    "last_fetch_at": "2026-12-03T20:16:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo&tokenOut=KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS ",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "paypal-usd",
    "coin_mcap_usd": 133338444.77796784
@@ -1910,8 +1802,6 @@
    "last_fetch_at": "2026-12-03T19:30:20+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.BTC-KMNO",
-   "token_info_url": null,
    "coin_id": "kamino",
    "target_coin_id": "bitcoin",
    "coin_mcap_usd": 133338444.77796784
@@ -1945,8 +1835,6 @@
    "last_fetch_at": "2026-12-03T19:16:30+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://www.bitkub.com/th/market/KMNO_THB",
-   "token_info_url": null,
    "coin_id": "kamino",
    "coin_mcap_usd": 133338444.77796784
   }

@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r&outputCurrency=so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.bitazza.com/gl/exchange",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -134,8 +128,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://blofin.com/spot/RAY-USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -169,8 +161,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.huobi.com/en-us/exchange/ray_usdt",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -204,8 +194,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.btcc.com/en-US/spot/RAYUSDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -239,8 +227,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -274,8 +260,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.deepcoin.com/en/Spot?currentId=RAY",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -309,8 +293,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitvenus.me/exchange/RAY/USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -344,8 +326,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=ray_usdt",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -379,8 +359,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://hibt.com/trade/RAY-USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -414,8 +392,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.weex.com/spot/RAY-USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -449,8 +425,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xt.com/en/trade/ray_usdt",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -484,8 +458,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orangex.com/spot/RAY-USDT-SPOT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -519,8 +491,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/ray-usdt",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -554,8 +524,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://phemex.com/trade/RAY-USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -589,8 +557,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.lbank.com/trade/ray_usdt",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -624,8 +590,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitget.com/spot/RAYUSDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -659,8 +623,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.toobit.com/en-US/spot/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -694,8 +656,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.icrypex.com/en/trade/spot/RAYUSDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -729,8 +689,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/RAY-USD",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -763,8 +721,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -798,8 +754,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-RAY",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -832,8 +786,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinw.com/spot/rayusdt",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -867,8 +819,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bydfi.com/exchange/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -902,8 +852,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://account.bitvavo.com/markets/RAY-EUR",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -936,8 +884,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.bitazza.com/gl/exchange",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -971,8 +917,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1006,8 +950,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/RAY_USDC",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -1041,8 +983,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/RAY_USDC",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -1076,8 +1016,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinbase.com/advanced-trade/spot/RAY-USD",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -1110,8 +1048,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -1145,8 +1081,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kucoin.com/trade/RAY-USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1180,8 +1114,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1215,8 +1147,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/RAY_TRY",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -1249,8 +1179,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/ray_tl",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -1283,8 +1211,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.ourbit.com/exchange/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1318,8 +1244,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitunix.com/spot-trade/RAYUSDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1353,8 +1277,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r&outputCurrency=epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -1388,8 +1310,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1423,8 +1343,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/ray_usdt",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1458,8 +1376,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/ray-usdc",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -1493,8 +1409,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.cointr.com/en/spot/RAYTRY?type=spot",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -1527,8 +1441,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitbaby.com/en-us/spot/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1562,8 +1474,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinup.io/en_US/trade/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1597,8 +1507,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bingx.com/en/spot/RAYUSDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1632,8 +1540,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kcex.com/exchange/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1667,8 +1573,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/RAY-EUR",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -1701,8 +1605,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://pro.bit2me.com/exchange/RAY-EUR",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -1735,8 +1637,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.pionex.com/en/trade/RAY_USDT/Bot",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1770,8 +1670,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xbo.com/platform/spot/RAY-USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1805,8 +1703,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bitcastle.io/en/exchange/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1840,8 +1736,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/ray_usdt",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -1875,8 +1769,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r&outputCurrency=epjfwdd5aufqssqem2qn1xzybapc8g4weggkzwytdt1v",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -1910,8 +1802,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r&outputCurrency=so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -1945,8 +1835,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=cfnrdaxfcvrwrsnna5chrccr6ahhk9dnkhwprujnupfl&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
-   "token_info_url": null,
    "coin_id": "raydium-cat",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 202885.81491212398
@@ -1980,8 +1868,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -2015,8 +1901,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://azbit.com/exchange/RAY_USDT?referralCode=OH5QDS1",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2050,8 +1934,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bittime.com/en/trade/ray-idr",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -2084,8 +1966,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/RAY-USDC",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -2119,8 +1999,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.cointr.com/en/spot/RAYUSDT?type=spot",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2154,8 +2032,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/RAY-USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2189,8 +2065,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/RAY_USDC",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -2224,8 +2098,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=ATLASXmbPQxBUYbxPsV97usA3fPQYEqzQBUHgiFCUsXx",
-   "token_info_url": null,
    "coin_id": "star-atlas",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 2326766.8206240903
@@ -2259,8 +2131,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://crypto.com/exchange/trade/spot/RAY_USD",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -2293,8 +2163,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bexc.io/exchange/RAY-USDC",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -2328,8 +2196,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://levex.com/en/spot/trade/RAY-USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2363,8 +2229,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=jupyiwryjfskupiha7hker8vutaefosybkedznsdvcn&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
-   "token_info_url": null,
    "coin_id": "jupiter-exchange-solana",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 750193643.433274
@@ -2398,8 +2262,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.btcturk.com/pro/al-sat/RAY_TRY",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -2432,8 +2294,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bexc.io/exchange/RAY-USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2467,8 +2327,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r&outputCurrency=es9vmfrzacermjfrf4h2fyd4kconky11mcce8benwnyb",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2502,8 +2360,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=orcaektdk7lkz57vaayr9qensvepfiu6qemu1kektze&outputCurrency=4k3dyjzvzp8emzwuxbbcjevwskkk59s5icnly3qrkx6r",
-   "token_info_url": null,
    "coin_id": "orca",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 73196422.53372726
@@ -2537,8 +2393,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/ray-eur",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -2571,8 +2425,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://pro.btcturk.com/pro/al-sat/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2606,8 +2458,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -2641,8 +2491,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk",
-   "token_info_url": null,
    "coin_id": "star-atlas-dao",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 1960773.2991540632
@@ -2676,8 +2524,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-ethereum-sollet",
    "coin_mcap_usd": 346911716.95107836
@@ -2711,8 +2557,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.grovex.io/en_US/trade/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2746,8 +2590,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
-   "token_info_url": null,
    "coin_id": "msol",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 150630719.74321055
@@ -2781,8 +2623,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.webot.com/us/en/trade/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2816,8 +2656,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/ray_usdc",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -2851,8 +2689,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.tokocrypto.com/trade/RAYUSDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -2886,8 +2722,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitlo.com/kolay-alis-satis/RAY-TRY",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -2920,8 +2754,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-   "token_info_url": null,
    "coin_id": "samoyedcoin",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 1412575.038226146
@@ -2955,8 +2787,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://backpack.exchange/trade/RAY_USDC",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -2990,8 +2820,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "serum",
    "coin_mcap_usd": 346911716.95107836
@@ -3025,8 +2853,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -3060,8 +2886,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R&tokenOut=orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE ",
-   "token_info_url": null,
    "coin_id": "orca",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 73196422.53372726
@@ -3095,8 +2919,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -3130,8 +2952,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://nonkyc.io/market/RAY_USDT",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836
@@ -3165,8 +2985,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=kinXdEcpDQeHPEuQnqmUgtYykqKGVFq6CeVX5iAHJq6",
-   "token_info_url": null,
    "coin_id": "kin",
    "target_coin_id": "raydium",
    "coin_mcap_usd": 1707615.3418759739
@@ -3200,8 +3018,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitkub.com/th/market/RAY_THB",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -3234,8 +3050,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://indodax.com/market/rayidr",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -3268,8 +3082,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd1-wlfi",
    "coin_mcap_usd": 346911716.95107836
@@ -3303,8 +3115,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 346911716.95107836
@@ -3338,8 +3148,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.webot.com/us/en/trade/RAY_USD",
-   "token_info_url": null,
    "coin_id": "raydium",
    "coin_mcap_usd": 346911716.95107836
   },
@@ -3372,8 +3180,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -3407,8 +3213,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap/?outputCurrency=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "nyxia-ai",
    "coin_mcap_usd": 346911716.95107836
@@ -3442,8 +3246,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R ",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 346911716.95107836
@@ -3477,8 +3279,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://mudrex.com/trading-volume-mudrex",
-   "token_info_url": null,
    "coin_id": "raydium",
    "target_coin_id": "tether",
    "coin_mcap_usd": 346911716.95107836

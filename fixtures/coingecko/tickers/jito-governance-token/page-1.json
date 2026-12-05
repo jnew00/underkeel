@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/jto-usdt",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.lbank.com/trade/jto_usdt",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -135,8 +129,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://blofin.com/spot/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -170,8 +162,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.hotcoin.com/en_US/trade/exchange/?tradeCode=jto_usdt",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -205,8 +195,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -240,8 +228,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.btcc.com/en-US/spot/JTOUSDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -275,8 +261,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.KRW-JTO",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -309,8 +293,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.deepcoin.com/en/Spot?currentId=JTO",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -344,8 +326,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitvenus.me/exchange/JTO/USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -379,8 +359,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/JTO/USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -414,8 +392,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orangex.com/spot/JTO-USDT-SPOT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -449,8 +425,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinbase.com/advanced-trade/spot/JTO-USD",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -483,8 +457,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://phemex.com/trade/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -518,8 +490,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -553,8 +523,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "jito-staked-sol",
    "coin_mcap_usd": 115469809.98775335
@@ -588,8 +556,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 115469809.98775335
@@ -623,8 +589,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/jto_tl",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -657,8 +621,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.safebit.com.tr/en/exchange/advanced/BTC_TRYJTO_TRY",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -691,8 +653,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.ourbit.com/exchange/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -726,8 +686,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitget.com/spot/JTOUSDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -761,8 +719,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.toobit.com/en-US/spot/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -796,8 +752,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/JTO_TRY",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -830,8 +784,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xt.com/en/trade/jto_usdt",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -865,8 +817,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/JTO_EUR",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -899,8 +849,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinw.com/spot/jtousdt",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -934,8 +882,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -969,8 +915,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.zoomex.com/trade/spot/JTO/USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1004,8 +948,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.pionex.com/en/trade/JTO_USDT/Bot",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1039,8 +981,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://whitebit.com/trade/JTO_USDC",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -1074,8 +1014,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/JTO_USDC",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -1109,8 +1047,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinstore.com/#/spot/JTOUSDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1144,8 +1080,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/JTO_USDC",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -1179,8 +1113,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.biconomy.com/exchange/JTO_USDC",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -1214,8 +1146,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bitkan.com/trade/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1249,8 +1179,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bitdelta.com/en/trade/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1284,8 +1212,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/jto_usdt",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1319,8 +1245,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitunix.com/spot-trade/JTOUSDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1354,8 +1278,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinup.io/en_US/trade/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1389,8 +1311,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/JTO-USD",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -1423,8 +1343,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://pro.btcturk.com/pro/al-sat/JTO_TRY",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -1457,8 +1375,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://account.bitvavo.com/markets/JTO-EUR",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -1491,8 +1407,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.grovex.io/en_US/trade/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1526,8 +1440,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bingx.com/en/spot/JTOUSDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1561,8 +1473,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -1596,8 +1506,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1631,8 +1539,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.weex.com/spot/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1666,8 +1572,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/JTO_USDC",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -1701,8 +1605,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kcex.com/exchange/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1736,8 +1638,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://backpack.exchange/trade/JTO_USDC",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -1771,8 +1671,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/JTO-EUR",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -1805,8 +1703,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://hibt.com/trade/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1840,8 +1736,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bittime.com/en/trade/jto-idr",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -1874,8 +1768,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.digifinex.com/en-ww/trade/usdt/jto",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1909,8 +1801,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://niza.io/en/trade/jto-usdt",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1944,8 +1834,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://azbit.com/exchange/JTO_USDT?referralCode=OH5QDS1",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -1979,8 +1867,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xbo.com/platform/spot/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2014,8 +1900,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kucoin.com/trade/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2049,8 +1933,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://exchange.pointpay.io/trade-classic/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2084,8 +1966,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://levex.com/en/spot/trade/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2119,8 +1999,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/jto-usdc",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -2154,8 +2032,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://pro.btcturk.com/pro/al-sat/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2189,8 +2065,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.weex.com/spot/JTO-USDC",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -2224,8 +2098,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.koinpark.com/trade/JTO-INR",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -2258,8 +2130,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/jto-eur",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -2292,8 +2162,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitlo.com/kolay-alis-satis/JTO-TRY",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -2326,8 +2194,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=jtojtomepa8bep8auqc6ext5frijwffmwqx2v2f9mcl&outputCurrency=so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 115469809.98775335
@@ -2361,8 +2227,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.webot.com/us/en/trade/JTO_USD",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -2395,8 +2259,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://crypto.com/exchange/trade/spot/JTO_USD",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -2429,8 +2291,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "jito-staked-sol",
    "coin_mcap_usd": 115469809.98775335
@@ -2464,8 +2324,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/JTO/USDC",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -2499,8 +2357,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2534,8 +2390,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.tokocrypto.com/trade/JTOUSDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2569,8 +2423,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.kanga.global/market/JTO-USDC",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -2604,8 +2456,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/jto_usdt",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2639,8 +2489,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -2674,8 +2522,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.btse.com/en/trading/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2709,8 +2555,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 115469809.98775335
@@ -2744,8 +2588,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 115469809.98775335
@@ -2779,8 +2621,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -2814,8 +2654,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 115469809.98775335
@@ -2849,8 +2687,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://indodax.com/market/jtoidr",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -2883,8 +2719,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://mudrex.com/trading-volume-mudrex",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -2918,8 +2752,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -2952,8 +2784,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://lightning.korbit.co.kr/trade/?market=jto-krw",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -2986,8 +2816,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.huobi.com/en-us/exchange/jto_usdt",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -3021,8 +2849,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.bitkub.com/th/market/JTO_THB",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -3055,8 +2881,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 115469809.98775335
@@ -3090,8 +2914,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://exchange.gemini.com/trade/JTOUSD",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "coin_mcap_usd": 115469809.98775335
   },
@@ -3124,8 +2946,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "jito-staked-sol",
    "coin_mcap_usd": 115469809.98775335
@@ -3159,8 +2979,6 @@
    "last_fetch_at": "2026-12-03T15:27:20+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://www.binance.us/trade/pro/JTO_USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -3194,8 +3012,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://app.manifest.trade/market/5FX9gQ3dUBB95ZXMEDjmCjcqEPjqxtrydbrXUkmcvK19",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 115469809.98775335
@@ -3229,8 +3045,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "pyth-network",
    "coin_mcap_usd": 115469809.98775335
@@ -3264,8 +3078,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL ",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 115469809.98775335
@@ -3299,8 +3111,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.cex.io/spot/JTO-USDT",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -3334,8 +3144,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.omnipair.fi/",
-   "token_info_url": null,
    "coin_id": "wrapped-solana",
    "target_coin_id": "jito-governance-token",
    "coin_mcap_usd": 943282146.141222
@@ -3369,8 +3177,6 @@
    "last_fetch_at": "2026-12-03T08:06:30+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.BTC-JTO",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "bitcoin",
    "coin_mcap_usd": 115469809.98775335
@@ -3404,8 +3210,6 @@
    "last_fetch_at": "2026-12-03T08:07:10+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://id.upbit.com/exchange?code=CRIX.UPBIT.BTC-JTO",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "bitcoin",
    "coin_mcap_usd": 115469809.98775335
@@ -3439,8 +3243,6 @@
    "last_fetch_at": "2026-12-03T17:05:10+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://upbit.com/exchange?code=CRIX.UPBIT.USDT-JTO",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335
@@ -3474,8 +3276,6 @@
    "last_fetch_at": "2026-12-03T17:05:10+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://id.upbit.com/exchange?code=CRIX.UPBIT.USDT-JTO",
-   "token_info_url": null,
    "coin_id": "jito-governance-token",
    "target_coin_id": "tether",
    "coin_mcap_usd": 115469809.98775335

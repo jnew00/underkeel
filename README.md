@@ -86,6 +86,18 @@ The details, with the evidence for each rule, are on `/method` and in `docs/PRD.
 - **Wallets.** Paste any Solana address, or connect a wallet through the Wallet Standard (`src/web/wallets.ts`). Connecting reads the address only and asks for no signature. Each holding links to a Jupiter swap for that token.
 - **Any mint.** A token with no CoinGecko coin page (most memecoins) is read from its Solana pools against SOL, USDC or USDT.
 
+## Development
+
+The repo keeps a gitleaks pre-commit hook in `.githooks/`. After cloning, turn it on once:
+
+```bash
+git config core.hooksPath .githooks
+```
+
 ## Layout
 
 One Cloudflare Worker: Hono serves `/api/*` and the React SPA is served as static assets. D1 (via Drizzle) stores snapshots, pool checks, the leaderboard and the coin list. The method is pure functions in `src/lib/method/`, shared by the Worker and the browser and tested on fixtures. `AGENTS.md` has the full layout and the method notes.
+
+## License
+
+AGPL-3.0. See `LICENSE`.

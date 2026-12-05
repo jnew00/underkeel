@@ -49,3 +49,10 @@ worker-configuration.d.ts
 
 # audit reports (internal)
 /docs/scans/
+
+# Internal docs (kept local by repo-tidy)
+/DESIGN.md
+/PRODUCT.md
+/.impeccable/
+/docs/probe_results.json
+/lvs_trust_results.json

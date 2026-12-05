@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.lbank.com/trade/drift_usdt",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/DRIFT/USDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/drift_tl",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "coin_mcap_usd": 7105823.201062056
   },
@@ -134,8 +128,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.paribu.com/en/markets/drift_usdt",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -169,8 +161,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinbase.com/advanced-trade/spot/DRIFT-USD",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "coin_mcap_usd": 7105823.201062056
   },
@@ -203,8 +193,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.toobit.com/en-US/spot/DRIFT_USDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -238,8 +226,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.huobi.com/en-us/exchange/drift_usdt",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -273,8 +259,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitunix.com/spot-trade/DRIFTUSDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -308,8 +292,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.ourbit.com/exchange/DRIFT_USDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -343,8 +325,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://account.bitvavo.com/markets/DRIFT-EUR",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "coin_mcap_usd": 7105823.201062056
   },
@@ -377,8 +357,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.mexc.com/exchange/DRIFT_USDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -412,8 +390,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://bitcastle.io/en/exchange/DRIFT_USDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -447,8 +423,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.kucoin.com/trade/DRIFT-USDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -482,8 +456,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.gate.com/trade/DRIFT_USDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -517,8 +489,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bittime.com/en/trade/drift-idr",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "coin_mcap_usd": 7105823.201062056
   },
@@ -551,8 +521,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.coinw.com/spot/driftusdt",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -586,8 +554,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bitrue.com/trade/drift_usdt",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -621,8 +587,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/DRIFT-EUR",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "coin_mcap_usd": 7105823.201062056
   },
@@ -655,8 +619,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.bit2me.com/exchange/DRIFT-EUR",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "coin_mcap_usd": 7105823.201062056
   },
@@ -689,8 +651,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://pro.kraken.com/app/trade/DRIFT-USD",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "coin_mcap_usd": 7105823.201062056
   },
@@ -723,8 +683,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7 ",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 7105823.201062056
@@ -758,8 +716,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xt.com/en/trade/drift_usdt",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -793,8 +749,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.xbo.com/platform/spot/DRIFT-USDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -828,8 +782,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 7105823.201062056
@@ -863,8 +815,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://jup.ag/swap/driftupjyltosbwon8kombeysx54afavlddwsbksjwg7-so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 7105823.201062056
@@ -898,8 +848,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://exchange.gemini.com/trade/DRIFTUSD",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "coin_mcap_usd": 7105823.201062056
   },
@@ -932,8 +880,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://crypto.com/exchange/trade/spot/DRIFT_USD",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "coin_mcap_usd": 7105823.201062056
   },
@@ -966,8 +912,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": true,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7&tokenOut=74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump ",
-   "token_info_url": null,
    "coin_id": "swarms",
    "target_coin_id": "drift-protocol",
    "coin_mcap_usd": 7491937.801517618
@@ -1001,8 +945,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://mudrex.com/trading-volume-mudrex",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056
@@ -1036,8 +978,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.cex.io/spot/DRIFT-USDT",
-   "token_info_url": null,
    "coin_id": "drift-protocol",
    "target_coin_id": "tether",
    "coin_mcap_usd": 7105823.201062056

@@ -30,8 +30,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://backpack.exchange/trade/WIF_USDC",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 134078305.61423156
@@ -65,8 +63,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.icrypex.com/en/trade/spot/WIFUSDT",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "tether",
    "coin_mcap_usd": 134078305.61423156
@@ -100,8 +96,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://raydium.io/swap?inputCurrency=ekpqgsjtjmfqkz9kqansqyxrcf8fbopzlhyxdm65zcjm&outputCurrency=so11111111111111111111111111111111111111112",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 134078305.61423156
@@ -135,8 +129,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&tokenOut=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm ",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 134078305.61423156
@@ -170,8 +162,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://mudrex.com/trading-volume-mudrex",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "tether",
    "coin_mcap_usd": 134078305.61423156
@@ -205,8 +195,6 @@
    "last_fetch_at": "2026-12-03T14:35:00+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": "https://exchange.coinjar.com/trade",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "coin_mcap_usd": 134078305.61423156
   },
@@ -239,8 +227,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 134078305.61423156
@@ -274,8 +260,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm ",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 134078305.61423156
@@ -309,8 +293,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=So11111111111111111111111111111111111111112&tokenOut=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm ",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 134078305.61423156
@@ -344,8 +326,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.tokocrypto.com/trade/WIFIDR",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "coin_mcap_usd": 134078305.61423156
   },
@@ -378,8 +358,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.com/en/trade/WIF_IDR",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "coin_mcap_usd": 134078305.61423156
   },
@@ -412,8 +390,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.binance.us/trade/pro/WIF_USDT",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "tether",
    "coin_mcap_usd": 134078305.61423156
@@ -447,8 +423,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 134078305.61423156
@@ -482,8 +456,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.bybit.com/trade/spot/WIF/USDC",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 134078305.61423156
@@ -517,8 +489,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&tokenOut=DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 ",
-   "token_info_url": null,
    "coin_id": "bonk",
    "target_coin_id": "dogwifcoin",
    "coin_mcap_usd": 179453807.95462325
@@ -552,8 +522,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.webot.com/us/en/trade/WIF_USD",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "coin_mcap_usd": 134078305.61423156
   },
@@ -586,8 +554,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 134078305.61423156
@@ -621,8 +587,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 134078305.61423156
@@ -656,8 +620,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://foxbit.com.br/grafico-bitcoin/",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "coin_mcap_usd": 134078305.61423156
   },
@@ -690,8 +652,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 134078305.61423156
@@ -725,8 +685,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&tokenOut=6D7NaB2xsLd7cauWu1wKk6KBsJohJmP2qZH9GEfVi5Ui ",
-   "token_info_url": null,
    "coin_id": "shark-cat",
    "target_coin_id": "dogwifcoin",
    "coin_mcap_usd": 563150.8604161001
@@ -760,8 +718,6 @@
    "last_fetch_at": "2026-12-03T19:25:40+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://coinone.co.kr/exchange/trade/wif/krw",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "coin_mcap_usd": 134078305.61423156
   },
@@ -794,8 +750,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.cex.io/spot/WIF-USDC",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 134078305.61423156
@@ -829,8 +783,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://trade.cex.io/spot/WIF-USDT",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "tether",
    "coin_mcap_usd": 134078305.61423156
@@ -864,8 +816,6 @@
    "last_fetch_at": "2026-12-03T13:19:20+00:00",
    "is_anomaly": true,
    "is_stale": true,
-   "trade_url": "https://www.orca.so/?tokenIn=3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh&tokenOut=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm ",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "wrapped-btc-wormhole",
    "coin_mcap_usd": 134078305.61423156
@@ -899,8 +849,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.okx.com/trade-spot/wif-try",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "coin_mcap_usd": 134078305.61423156
   },
@@ -933,8 +881,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "wrapped-solana",
    "coin_mcap_usd": 134078305.61423156
@@ -968,8 +914,6 @@
    "last_fetch_at": "2026-12-03T18:13:00+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": "https://brasilbitcoin.com.br/negociacao-avancada/wif/",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "coin_mcap_usd": 134078305.61423156
   },
@@ -1002,8 +946,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": "https://www.orca.so/?tokenIn=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&tokenOut=7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr ",
-   "token_info_url": null,
    "coin_id": "popcat",
    "target_coin_id": "dogwifcoin",
    "coin_mcap_usd": 27294718.835417137
@@ -1037,8 +979,6 @@
    "last_fetch_at": "2026-11-30T06:26:20+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "flowmatic",
    "coin_mcap_usd": 134078305.61423156
@@ -1072,8 +1012,6 @@
    "last_fetch_at": "2026-12-03T20:17:50+00:00",
    "is_anomaly": false,
    "is_stale": false,
-   "trade_url": null,
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "coin_mcap_usd": 134078305.61423156
   },
@@ -1106,8 +1044,6 @@
    "last_fetch_at": "2026-12-01T01:25:10+00:00",
    "is_anomaly": false,
    "is_stale": true,
-   "trade_url": "https://exmo.com/en/trade/WIF_USDC",
-   "token_info_url": null,
    "coin_id": "dogwifcoin",
    "target_coin_id": "usd-coin",
    "coin_mcap_usd": 134078305.61423156
