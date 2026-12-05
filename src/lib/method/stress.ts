@@ -1,21 +1,24 @@
-// R10: the token page's figures for one failed venue and one sale, for the MCP tool (src/worker/mcp.ts).
-import type { TokenReport } from "../api.ts";
+// R10: the token page's figures for one failed venue and one sale, and the wallet page's ranking,
+// for the MCP tools (src/worker/mcp.ts).
+import type { TokenReport, WalletReport } from "../api.ts";
 import { days, pct, times, usdShort } from "../format.ts";
 import { daysToExit, exitRoutes, type ExitRoute } from "./exit.ts";
 import { headline } from "./headline.ts";
 import { knockOut, presetIds, saleRatio } from "./knockout.ts";
 import { poolDexOf } from "./pools.ts";
 import { venuesInView, type Venue } from "./venues.ts";
+import { rankHoldings, type HoldingRow } from "./wallet.ts";
 
 const VENUES_LISTED = 10;
 
 type Picked = { ok: true; ids: string[] } | { ok: false; message: string };
 
-/** The venues `asked` names in the counted view: a preset, an ID, a name, a DEX (all its pools), or one name containing it. */
+/** The venues `asked` names in the counted view: none, a preset, an ID, a name, a DEX (all its pools), or one name containing it. */
 export function pickVenues(all: Venue[], venues: Venue[], asked: string): Picked {
   const q = asked.trim();
   const l = q.toLowerCase();
-  if (l === "" || l === "largest") return { ok: true, ids: presetIds(venues, "largest") };
+  if (l === "" || l === "none") return { ok: true, ids: [] };
+  if (l === "largest") return { ok: true, ids: presetIds(venues, "largest") };
   if (l === "all_exchanges" || l === "exchanges") return { ok: true, ids: presetIds(venues, "exchanges") };
   if (l === "all_pools" || l === "solana_pools" || l === "pools") return { ok: true, ids: presetIds(venues, "solana_pools") };
   const tries = [
@@ -86,7 +89,13 @@ export function stress(report: TokenReport & { ok: true }, asked: string, sellUs
       venueCount: venues.length,
     },
     dependence: h.dependence && h.top
-      ? { score: Math.round(h.dependence.score), label: h.dependence.label, largestVenue: { id: h.top.id, name: h.top.name, type: h.top.type, share: share(h.dependence.topShare) } }
+      ? {
+          score: Math.round(h.dependence.score),
+          label: h.dependence.label,
+          largestVenue: { id: h.top.id, name: h.top.name, type: h.top.type, share: share(h.dependence.topShare) },
+          // As the page's headline gives it, whatever is knocked out below.
+          depthLeftWithoutLargestUsd: round(h.survivingUsd),
+        }
       : null,
     failed: {
       asked,
@@ -120,18 +129,165 @@ export function stress(report: TokenReport & { ok: true }, asked: string, sellUs
   if (gone.length > 0) {
     const who = gone.length === 1 ? gone[0].name : `${gone.length} venues`;
     lines.push(`Without ${who}, ${usdShort(result.survivingUsd)} is left (${pct(result.fractionLost ?? 0, 0)} lost).`);
-  } else lines.push("Nothing to knock out.");
+  } else {
+    const l = asked.trim().toLowerCase();
+    lines.push(l === "" || l === "none" ? "No venue is removed." : `"${asked}" matches no venue with counted depth, so none is removed.`);
+    if (h.top) lines.push(`If ${h.top.name}, the largest, went, ${usdShort(h.survivingUsd)} would be left.`);
+  }
   if (sellUsd) {
+    const after = gone.length > 0 ? " left" : "";
     const r = saleRatio(sellUsd, pools.depthUsd);
     const w = saleRatio(sellUsd, left.depthUsd);
     const of = (x: number | null, what: string) => (x === null ? `more than ${what} ($0)` : x <= 1 ? `${pct(x, x < 0.1 ? 1 : 0)} of ${what}` : `${times(x)} ${what}`);
-    const d = daysToExit(sellUsd, pools.volumeUsd);
+    const at = (d: number | null) => (d === null ? " (no trading in 24 h)" : ` (${days(d)} at 10% of their trading)`);
     lines.push(
-      `A ${usdShort(sellUsd)} sale is ${of(r, "the depth of the Solana pools left")}` +
-        (d === null ? " (no trading in them in 24 h)" : ` (${days(d)} at 10% of their trading)`) +
-        `, and ${of(w, "the depth left counting exchanges")}.`,
+      `A ${usdShort(sellUsd)} sale is ${of(r, `the depth of the Solana pools${after}`)}${at(daysToExit(sellUsd, pools.volumeUsd))}` +
+        `, and ${of(w, `the depth of every venue${after}, exchanges included`)}${at(daysToExit(sellUsd, left.volumeUsd))}.`,
     );
   }
   lines.push(...notes, `Page: ${url}`, "Data by Coingecko API.");
   return { ok: true as const, summary: lines.join(" "), result: structured };
+}
+
+/** A ratio for JSON: two decimals; Infinity (no depth there at all) and null become null. */
+const ratio = (x: number | null) => (x === null || !Number.isFinite(x) ? null : Math.round(x * 100) / 100);
+/** "45% of", "187×", "over 1,000×": a position against a depth, ready to precede "its pool depth". */
+const against = (x: number) => (x >= 1000 ? "over 1,000×" : x <= 1 ? `${pct(x, 0)} of` : times(x));
+
+/**
+ * The wallet page's figures, without its Jupiter quotes: each holding against its token's Solana
+ * pools on counted depth, ranked as the page ranks them (least room to exit first).
+ */
+export function stressWallet(report: WalletReport & { ok: true }, origin: string) {
+  const rows = rankHoldings(report.holdings, "counted", "exit");
+  const listed = rows.filter((r) => !r.holding.unlisted);
+  const assessed = listed.filter((r) => r.exitRatio !== null);
+  const over = assessed.filter((r) => r.nowRatio !== null && r.nowRatio > 1);
+  const more = assessed.filter((r) => r.flagged && !over.includes(r));
+  // Counted pool depth measured through Jupiter (a converged check in the last 48 h); the rest is the reserve estimate.
+  const measuredUsd = (r: HoldingRow) =>
+    r.holding.map ? venuesInView(r.holding.map, "counted").reduce((n, v) => n + (v.type === "solana_pool" && v.depthSource === "measured" ? v.sellDepthUsd : 0), 0) : 0;
+  // Counted by holding, not by dollar of depth, so a stablecoin's deep pools do not decide it.
+  const withPools = rows.filter((r) => r.exitRatio !== null && r.poolsUsd > 0);
+  const mostlyMeasured = withPools.filter((r) => measuredUsd(r) / r.poolsUsd > 0.5).length;
+  const group = (rs: HoldingRow[]) => {
+    const a = rs.filter((r) => r.exitRatio !== null);
+    return {
+      holdings: rs.length,
+      assessed: a.length,
+      venuesNotRead: rs.filter((r) => !r.read).length,
+      largerThanPoolDepth: a.filter((r) => r.nowRatio !== null && r.nowRatio > 1).length,
+      largerThanDepthWithoutLargestPool: a.filter((r) => r.flagged).length,
+    };
+  };
+  const page = `${origin}/wallet/${report.address}`;
+  const tokenPage = (r: HoldingRow) => {
+    const v = r.holding.valueUsd;
+    const q = v !== null && v >= 1 ? `?sell=${Math.round(v)}&held=${Math.round(v)}` : "";
+    return `${origin}/token/${encodeURIComponent(r.holding.coinId)}${q}`;
+  };
+  // The page lists holdings with a coin page first and those without in a table of their own.
+  const holdings = [...listed, ...rows.filter((r) => r.holding.unlisted)].map((r) => ({
+    coinId: r.holding.coinId,
+    symbol: r.holding.symbol.toUpperCase(),
+    name: r.holding.name,
+    mint: r.holding.mint,
+    noCoinPage: r.holding.unlisted ?? false,
+    valueUsd: r.holding.valueUsd === null ? null : round(r.holding.valueUsd),
+    // False when CoinGecko failed on its venues: the depth and fit fields are then null, not zero.
+    read: r.read,
+    poolDepthUsd: r.read ? round(r.poolsUsd) : null,
+    poolDepthWithoutLargestUsd: r.read ? round(r.poolsUsd - (r.top?.sellDepthUsd ?? 0)) : null,
+    poolDepthMeasuredShare: r.poolsUsd > 0 ? share(measuredUsd(r) / r.poolsUsd) : null,
+    largestPool: r.top && r.dependence ? { name: r.top.name, share: share(r.dependence.topShare) } : null,
+    positionToPoolDepth: ratio(r.nowRatio),
+    positionToPoolDepthWithoutLargest: ratio(r.exitRatio),
+    daysToSell: r.exitDays,
+    exchangeDepthUsd: r.read ? round(r.exchangesUsd) : null,
+    largerThanPoolDepth: r.nowRatio === null ? null : r.nowRatio > 1,
+    largerThanDepthWithoutLargestPool: r.exitRatio === null ? null : r.flagged,
+    partial: r.holding.partial,
+    page: tokenPage(r),
+  }));
+  const n = withPools.length;
+  const estimate = "estimated from pool reserves, which can be several times off either way";
+  const measured =
+    n === 0
+      ? ""
+      : mostlyMeasured === n
+        ? ` The pool depth of ${n === 1 ? "the one holding with pools is" : `all ${n} holdings with pools is`} mostly measured through Jupiter.`
+        : mostlyMeasured === 0
+          ? ` The pool depth of ${n === 1 ? "the one holding with pools" : `all ${n} holdings with pools`} is mostly ${estimate}.`
+          : ` The pool depth of ${mostlyMeasured} of ${n} holdings with pools is mostly measured through Jupiter; for the rest it is mostly ${estimate}.`;
+  const notes = [
+    `No Jupiter quotes for the sales. Pool depth is CoinGecko's and misses pools it does not list.${measured} The wallet page quotes each holding's sale on Jupiter, which can show a holding larger than its pool depth selling within 2% anyway.`,
+  ];
+  const capped = rows.filter((r) => r.read && r.holding.partial).map((r) => r.holding.symbol.toUpperCase());
+  if (capped.length > 0) notes.push(`The ticker page cap was reached for ${capped.join(", ")}: ${capped.length === 1 ? "its" : "their"} totals may be incomplete.`);
+  const failed = rows.filter((r) => !r.read).length;
+  if (failed > 0) notes.push(`CoinGecko returned an error for the venues of ${failed} holding${failed === 1 ? "" : "s"}; ${failed === 1 ? "it is" : "they are"} listed without figures.`);
+  if (report.unranked.length > 0)
+    notes.push(`${report.unranked.length} more holding${report.unranked.length === 1 ? " is" : "s are"} not assessed; notAssessed lists each with its reason.`);
+  if (report.unread > 0) notes.push(`${report.unread} smaller holding${report.unread === 1 ? " was" : "s were"} not read.`);
+  const structured = {
+    wallet: { address: report.address, page },
+    counts: {
+      coinPage: group(listed),
+      noCoinPage: group(rows.filter((r) => r.holding.unlisted)),
+      notAssessed: report.unranked.length,
+      smallerNotRead: report.unread,
+      withPoolDepth: n,
+      poolDepthMostlyMeasured: mostlyMeasured,
+    },
+    holdings,
+    notAssessed: report.unranked.map((u) => ({
+      symbol: u.symbol.toUpperCase(),
+      name: u.name,
+      mint: u.mint,
+      valueUsd: u.valueUsd === null ? null : round(u.valueUsd),
+      reason:
+        u.reason === "limit"
+          ? "past the 20 largest holdings with a coin page, which are the ones ranked"
+          : "no CoinGecko coin page, and not assessed from its pools: none against SOL, USDC or USDT, the lookup failed, or past the 20 read",
+    })),
+    notes,
+    attribution: "Data by Coingecko API",
+  };
+
+  const lines: string[] = [];
+  if (rows.length === 0) lines.push("No holding worth $1 or more in this wallet could be assessed.");
+  else {
+    lines.push(
+      assessed.length === 0
+        ? `None of the ${listed.length} holdings with a CoinGecko coin has counted sell depth to assess.`
+        : `${over.length} of ${assessed.length} assessed holdings ${over.length === 1 ? "is" : "are"} larger than the counted depth of ${over.length === 1 ? "its" : "their"} token's Solana pools within 2% of the price.` +
+            (more.length > 0 ? ` ${more.length} more would be if ${more.length === 1 ? "its" : "their"} largest pool went.` : ""),
+    );
+    const unlisted = rows.filter((r) => r.holding.unlisted && r.exitRatio !== null);
+    if (unlisted.length > 0) {
+      const big = unlisted.filter((r) => r.nowRatio !== null && r.nowRatio > 1).length;
+      lines.push(
+        `${unlisted.length} more holding${unlisted.length === 1 ? " has" : "s have"} no CoinGecko coin page and ${unlisted.length === 1 ? "is" : "are"} assessed from ${unlisted.length === 1 ? "its" : "their"} pools against SOL, USDC or USDT; ${big} of them ${big === 1 ? "is" : "are"} larger than that depth.`,
+      );
+    }
+    const worst = assessed.slice(0, 5);
+    if (worst.length > 0)
+      lines.push(
+        "Least room first: " +
+          worst
+            .map((r) => {
+              const v = r.holding.valueUsd === null ? "" : ` ${usdShort(r.holding.valueUsd)}`;
+              const name = `${r.holding.symbol.toUpperCase()}${v}`;
+              if (r.nowRatio === Infinity) return `${name}: no Solana pool depth (${usdShort(r.exchangesUsd)} on exchanges)`;
+              const now = `${against(r.nowRatio!)} its pool depth (${usdShort(r.poolsUsd)})`;
+              const ko = r.exitRatio === Infinity ? "nothing left without its only pool" : `${against(r.exitRatio!)} the depth left without its largest pool`;
+              const d = r.exitDays === null ? "" : `, ${days(r.exitDays)} at 10% of the pools' trading`;
+              return `${name}: ${now}, ${ko}${d}`;
+            })
+            .join("; ") +
+          ".",
+      );
+  }
+  lines.push(...notes, `Page: ${page}`, "Data by Coingecko API.");
+  return { summary: lines.join(" "), result: structured };
 }

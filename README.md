@@ -1,3 +1,5 @@
+<p align="center"><img src="public/logo.svg" alt="Underkeel" width="140"></p>
+
 # Underkeel
 
 Exit liquidity for what you hold.
@@ -17,7 +19,7 @@ Data by Coingecko API.
 - **Wallet** (`/wallet/<address>`, or connect a wallet): SPL holdings worth $1 or more, each against the depth of its Solana pools, the days it takes to sell, and a Jupiter quote for the whole balance.
 - **Leaderboard** (`/leaderboard`): the 100 largest Solana tokens with depth, ranked by depth against market cap.
 - **Method** (`/method`): the method in plain words, worked through on live data for any token.
-- **For agents** (`/mcp`): an MCP server with one tool, `stress_token`. See [Use it from an agent](#use-it-from-an-agent).
+- **For agents** (`/mcp`): an MCP server with two tools, `stress_token` and `stress_wallet`. See [Use it from an agent](#use-it-from-an-agent).
 
 | Home | Token |
 | --- | --- |
@@ -33,17 +35,31 @@ The live app is also an MCP server, at `https://last-venue-standing.jnew008538.w
 claude mcp add --transport http underkeel https://last-venue-standing.jnew008538.workers.dev/mcp
 ```
 
-Any other MCP client that takes a remote server URL works the same way. Then ask, for example: "Stress JUP: what is left without Binance, and can I sell $50K?"
+Any other MCP client that takes a remote server URL works the same way. Then ask, for example:
 
-It has one tool, `stress_token`:
+- "Can I sell $1M of RAY within 2% of the price, and how many days would it take?"
+- "Stress JUP: what is left without Binance, and can I sell $50K?"
+- "How much of WIF is left if Orca goes down?" (a DEX name takes out all its pools)
+- "Could I sell $250K of JTO if every exchange froze withdrawals?"
+- "Which is easier to exit, $100K of JUP or $100K of PYTH?" (the agent calls the tool once for each)
+- "Roughly what is the largest KMNO sale its Solana pools take within 2%?"
+- "Stress `<mint>` with a $5K sale" (a token with no CoinGecko coin page is read from its Solana pools)
+- "Check the exit risk of wallet `<address>`: which holdings could I not sell within 2%?"
+- "In wallet `<address>`, which holding depends most on a single pool?"
+
+It has two tools. `stress_token` stresses one token:
 
 | Argument | What it takes |
 | --- | --- |
 | `token` | A CoinGecko coin ID, a ticker, a name or a Solana mint (`kamino`, `JUP`, `Bonk`) |
-| `failed_venue` | The venue that goes away: an exchange or a pool from the venue list, a DEX (`orca` takes out all its pools), or `largest` (default), `all_exchanges`, `all_pools` |
+| `failed_venue` | Optional: the venue that goes away: an exchange or a pool from the venue list, a DEX (`orca` takes out all its pools), or `largest`, `all_exchanges`, `all_pools`. Left out, nothing is removed and the result still gives the depth left without the largest venue |
 | `sell_usd` | Optional: a sale in dollars to set against the depth left |
 
-It returns the token page's figures on counted depth: the total and its split between pools and exchanges, the venues holding it, the dependence score, the depth left without the failed venue, and the sale against it in share of depth and days at 10% of a day's trading, with a link to the same state on the page. It makes no Jupiter quote; the page does that for a sale. Calls count against the same per-address limit as the pages (30 a minute). Locally, with `npm run dev` up, the server is at `http://localhost:5173/mcp`.
+It returns the token page's figures on counted depth: the total and its split between pools and exchanges, the venues holding it, the dependence score, the depth left without the failed venue, and the sale against it in share of depth and days at 10% of a day's trading, with a link to the same state on the page.
+
+`stress_wallet` takes a Solana `address` and returns the wallet page's figures: each SPL holding worth $1 or more against the depth of its token's Solana pools (position ÷ depth, the same without the largest pool, days to sell at 10% of the pools' trading), with exchange depth beside it, ranked least room to exit first, and a link to each token page set to that position.
+
+Neither tool makes a Jupiter quote; the pages do, for a sale and for each holding. Calls count against the same per-address limits as the pages: 30 token lookups and 3 wallets a minute. Locally, with `npm run dev` up, the server is at `http://localhost:5173/mcp`.
 
 ## Run it locally
 

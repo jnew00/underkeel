@@ -1,9 +1,10 @@
-import { COIN_ID, type TokenReport } from "../lib/api.ts";
+import { COIN_ID, type TokenReport, type WalletReport } from "../lib/api.ts";
 import { withChecks } from "../lib/method/pools.ts";
 import { SOLANA_ADDRESS } from "../lib/search.ts";
 import { recentChecks } from "./checks.ts";
 import { coinLabel, coinOfMint, mintOf } from "./search.ts";
 import { tokenReport, unlistedReport } from "./token.ts";
+import { walletReport } from "./wallet.ts";
 
 export type PageReport = { ok: true; report: TokenReport & { ok: true }; cacheable: boolean } | { ok: false; status: number };
 
@@ -42,4 +43,13 @@ export async function pageReport(env: Env, input: string): Promise<PageReport> {
     report: { ...report, map: withChecks(report.map, checks), checks, ...(label ? { symbol: label.symbol } : {}) },
     cacheable: report.poolsFailed === undefined,
   };
+}
+
+/** What the wallet page reads (GET /api/wallet/:address): its holdings, each venue map with its Jupiter checks. The MCP tool reads the same. */
+export async function walletPageReport(env: Env, address: string): Promise<WalletReport> {
+  if (!SOLANA_ADDRESS.test(address)) return { ok: false, status: 400 };
+  const report = await walletReport(env.CG_API_KEY, address);
+  if (!report.ok) return report;
+  const checks = await recentChecks(env, report.holdings.map((h) => h.coinId));
+  return { ...report, holdings: report.holdings.map((h) => (h.map ? { ...h, map: withChecks(h.map, checks.get(h.coinId) ?? []) } : h)) };
 }

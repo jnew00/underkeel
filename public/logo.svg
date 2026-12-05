@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 1120">
+  <title>Underkeel</title>
+  <rect width="1120" height="1120" rx="210" fill="#f2e8cf"/>
+  <g transform="translate(-66.5 -117.5)">
+    <path d="M208.5 340V605A418.25 437 0 0 0 1045 605V340Z" fill="#d6ecf3"/>
+    <path d="M327.5 408V605A299.5 312 0 0 0 926.5 605V408Z" fill="#b3dfee"/>
+    <path d="M442.5 565V605A184.5 184 0 0 0 811.5 605V565Z" fill="#92d0e6"/>
+    <g fill="none" stroke="#1b2a3a" stroke-width="46">
+      <path d="M208.5 290V605A418.25 437 0 0 0 1045 605V290"/>
+      <path d="M327.5 340V605A299.5 312 0 0 0 926.5 605V340"/>
+      <path d="M442.5 408V605A184.5 184 0 0 0 811.5 605V408"/>
+    </g>
+    <circle cx="627" cy="655" r="44" fill="#b0127a"/>
+  </g>
+</svg>

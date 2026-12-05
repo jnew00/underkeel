@@ -1,16 +1,13 @@
 import { Hono, type MiddlewareHandler } from "hono";
 import { COIN_ID } from "../lib/api.ts";
-import { withChecks } from "../lib/method/pools.ts";
-import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
+import { MAX_QUERY } from "../lib/search.ts";
 import { coinLabel, refreshCoinMintsIfStale, search } from "./search.ts";
-import { recentChecks } from "./checks.ts";
 import { runCrossChecks } from "./crosscheck.ts";
 import { historyReport, thinnestReport } from "./history.ts";
 import { buildLeaderboard, latestLeaderboard } from "./leaderboard.ts";
 import { takeSnapshot } from "./snapshot.ts";
 import { mcp } from "./mcp.ts";
-import { pageReport } from "./page.ts";
-import { walletReport } from "./wallet.ts";
+import { pageReport, walletPageReport } from "./page.ts";
 
 const app = new Hono<{ Bindings: Env }>();
 const CROSS_CHECK_CRON = "35 * * * *";
@@ -51,14 +48,10 @@ app.get("/api/search", async (c) => {
 });
 
 app.get("/api/wallet/:address", async (c) => {
-  const address = c.req.param("address");
-  if (!SOLANA_ADDRESS.test(address)) return c.json({ ok: false, status: 400 }, 400);
-  const report = await walletReport(c.env.CG_API_KEY, address);
+  const report = await walletPageReport(c.env, c.req.param("address"));
   if (!report.ok) return c.json(report, report.status === 400 || report.status === 404 ? report.status : 502);
-  const checks = await recentChecks(c.env, report.holdings.map((h) => h.coinId));
-  const holdings = report.holdings.map((h) => (h.map ? { ...h, map: withChecks(h.map, checks.get(h.coinId) ?? []) } : h));
   c.header("cache-control", "public, max-age=60");
-  return c.json({ ...report, holdings });
+  return c.json(report);
 });
 
 app.get("/api/history/:id", async (c) => {

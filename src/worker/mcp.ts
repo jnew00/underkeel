@@ -1,10 +1,10 @@
-// R10: the MCP server's HTTP end and its one tool, stress_token. It reads what the token page reads
-// (pageReport) and computes with the page's own functions (stress.ts), so the numbers match.
+// R10: the MCP server's HTTP end and its tools, stress_token and stress_wallet. They read what the token
+// and wallet pages read (page.ts) and compute with the pages' own functions (stress.ts), so the numbers match.
 import type { Context } from "hono";
 import { failure, rpc, VERSIONS, type ToolResult } from "../lib/mcp.ts";
-import { stress } from "../lib/method/stress.ts";
+import { stress, stressWallet } from "../lib/method/stress.ts";
 import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
-import { pageReport } from "./page.ts";
+import { pageReport, walletPageReport } from "./page.ts";
 import { mintOf, search } from "./search.ts";
 
 const MAX_SALE_USD = 1e10;
@@ -23,9 +23,14 @@ export async function mcp(c: Context<{ Bindings: Env }>) {
   } catch {
     return c.json({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }, 400);
   }
-  const out = await rpc(msg, async (args) => {
-    // A call costs what a token page view does (and a search), so it counts against the same per-IP limit.
-    const { success } = await c.env.LOOKUP_LIMIT.limit({ key: c.req.header("cf-connecting-ip") ?? "local" });
+  const out = await rpc(msg, async (name, args) => {
+    // A call costs what a page view does, so it counts against that page's per-IP limit.
+    const ip = c.req.header("cf-connecting-ip") ?? "local";
+    if (name === "stress_wallet") {
+      const { success } = await c.env.WALLET_LIMIT.limit({ key: ip });
+      return success ? stressWalletTool(c.env, origin, args) : failure("Rate limited: 3 wallets a minute per address. Try again in a minute.");
+    }
+    const { success } = await c.env.LOOKUP_LIMIT.limit({ key: ip });
     return success ? stressToken(c.env, origin, args) : failure("Rate limited: 30 lookups a minute per address. Try again in a minute.");
   });
   return out.body === null ? c.body(null, 202) : c.json(out.body, out.status as 200);
@@ -34,8 +39,8 @@ export async function mcp(c: Context<{ Bindings: Env }>) {
 async function stressToken(env: Env, origin: string, args: Record<string, unknown>): Promise<ToolResult> {
   const token = typeof args.token === "string" ? args.token.trim() : "";
   if (!token || token.length > MAX_QUERY) return failure("token is required: a CoinGecko coin ID, a ticker, a name or a Solana mint address.");
-  const failed = args.failed_venue === undefined ? "largest" : args.failed_venue;
-  if (typeof failed !== "string" || failed.length > 200) return failure("failed_venue must be a venue ID or name, largest, all_exchanges or all_pools.");
+  const failed = args.failed_venue === undefined ? "none" : args.failed_venue;
+  if (typeof failed !== "string" || failed.length > 200) return failure("failed_venue must be a venue ID or name, none, largest, all_exchanges or all_pools.");
   const sell = args.sell_usd;
   // Whole dollars from $1, as the page's sale is, so the result and its link agree.
   if (sell !== undefined && (typeof sell !== "number" || !(Math.round(sell) >= 1) || sell > MAX_SALE_USD))
@@ -49,6 +54,21 @@ async function stressToken(env: Env, origin: string, args: Record<string, unknow
   }
   const s = stress(page.report, failed, sell === undefined ? undefined : Math.round(sell as number), origin);
   if (!s.ok) return failure(s.message);
+  return { content: [{ type: "text", text: s.summary }, { type: "text", text: JSON.stringify(s.result) }], structuredContent: s.result };
+}
+
+async function stressWalletTool(env: Env, origin: string, args: Record<string, unknown>): Promise<ToolResult> {
+  const address = typeof args.address === "string" ? args.address.trim() : "";
+  if (!SOLANA_ADDRESS.test(address)) return failure("address must be a Solana wallet address (base58).");
+  const report = await walletPageReport(env, address);
+  if (!report.ok) {
+    return failure(
+      report.status === 400 || report.status === 404
+        ? `CoinGecko has no balances for ${address}; check it is a Solana wallet address.`
+        : `CoinGecko error ${report.status || "network"} reading the wallet; try again.`,
+    );
+  }
+  const s = stressWallet(report, origin);
   return { content: [{ type: "text", text: s.summary }, { type: "text", text: JSON.stringify(s.result) }], structuredContent: s.result };
 }
 
