@@ -3,33 +3,55 @@ import { COIN_ID } from "../lib/api.ts";
 import { MAX_QUERY } from "../lib/search.ts";
 import { coinLabel, refreshCoinMintsIfStale, search } from "./search.ts";
 import { runCrossChecks } from "./crosscheck.ts";
-import { historyReport, thinnestReport } from "./history.ts";
-import { buildLeaderboard, latestLeaderboard } from "./leaderboard.ts";
+import { historyReport, storeThinnest, thinnestReport } from "./history.ts";
+import { buildLeaderboard, latestLeaderboard, slimLeaderboard } from "./leaderboard.ts";
 import { takeSnapshot } from "./snapshot.ts";
 import { mcp } from "./mcp.ts";
 import { pageReport, walletPageReport } from "./page.ts";
+import { recordCalls } from "./budget.ts";
+import { gate } from "./limits.ts";
 
 const app = new Hono<{ Bindings: Env }>();
 const CROSS_CHECK_CRON = "35 * * * *";
 const LEADERBOARD_CRON = "50 3 * * *";
 
+// Sent on every Worker response; public/_headers sends the same on the static files. The browser
+// calls only this origin and Jupiter (quotes); wallet icons are data: URLs; React sets inline styles.
+const SECURITY_HEADERS = {
+  "content-security-policy":
+    "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; " +
+    "connect-src 'self' https://api.jup.ag; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'",
+  "x-content-type-options": "nosniff",
+  "x-frame-options": "DENY",
+  "referrer-policy": "strict-origin-when-cross-origin",
+};
+app.use(async (c, next) => {
+  await next();
+  // Not the policy on localhost: Vite's dev server puts an inline script in the page.
+  const dev = new URL(c.req.url).hostname === "localhost";
+  for (const [k, v] of Object.entries(SECURITY_HEADERS)) if (!dev || k !== "content-security-policy") c.header(k, v);
+  // The CoinGecko calls this request sent go on the hour's count (budget.ts).
+  c.executionCtx.waitUntil(recordCalls(c.env));
+});
+
 /**
- * Per-IP limits on the routes that call CoinGecko: the key's monthly quota and per-minute limit are
- * shared, and nothing else stops one client from spending them. Cached answers count too. A token
- * page, a search or a share card is one lookup (30 a minute); a wallet is several hundred calls at
- * worst (3 a minute). The D1-only routes (history, leaderboard, thinnest) are not limited.
+ * The routes that call CoinGecko are limited per client and for all clients together, and stop
+ * when the Worker's call budget is spent (limits.ts): the key's monthly quota and per-minute limit
+ * are shared. Cached answers count too. A token page, a search or a share card is one lookup; a
+ * wallet is a hundred calls or more. The D1-only routes (history, leaderboard, thinnest) are not limited.
  */
-const perIp =
-  (limit: (env: Env) => RateLimit): MiddlewareHandler<{ Bindings: Env }> =>
+const limited =
+  (kind: "lookup" | "wallet"): MiddlewareHandler<{ Bindings: Env }> =>
   async (c, next) => {
-    const { success } = await limit(c.env).limit({ key: c.req.header("cf-connecting-ip") ?? "local" });
-    if (!success) return c.json({ ok: false, status: 429 }, 429, { "retry-after": "60" });
+    const g = await gate(c.env, c.req.header("cf-connecting-ip"), kind);
+    if (g === "rate") return c.json({ ok: false, status: 429 }, 429, { "retry-after": "60" });
+    if (g === "budget") return c.json({ ok: false, status: 503, budget: true }, 503, { "retry-after": "3600" });
     await next();
   };
-app.use("/api/token/*", perIp((env) => env.LOOKUP_LIMIT));
-app.use("/api/search", perIp((env) => env.LOOKUP_LIMIT));
-app.use("/api/card/*", perIp((env) => env.LOOKUP_LIMIT));
-app.use("/api/wallet/*", perIp((env) => env.WALLET_LIMIT));
+app.use("/api/token/*", limited("lookup"));
+app.use("/api/search", limited("lookup"));
+app.use("/api/card/*", limited("lookup"));
+app.use("/api/wallet/*", limited("wallet"));
 
 app.get("/api/token/:id", async (c) => {
   const r = await pageReport(c.env, c.req.param("id"));
@@ -84,15 +106,13 @@ app.get("/api/card/:id", async (c) => {
 
 app.get("/token/:id", async (c) => {
   const url = new URL(c.req.url);
-  const page = await c.env.ASSETS.fetch(new URL("/", url.origin));
   const id = c.req.param("id");
+  // The name is read while the page is fetched (kept per isolate, search.ts); without one the preview shows the coin ID.
+  const [page, label] = await Promise.all([
+    c.env.ASSETS.fetch(new URL("/", url.origin)),
+    COIN_ID.test(id) ? coinLabel(c.env, id).catch(() => null) : null,
+  ]);
   if (!COIN_ID.test(id) || !page.ok) return page;
-  let label: { name: string; symbol: string } | null = null;
-  try {
-    label = await coinLabel(c.env, id);
-  } catch {
-    // The preview falls back to the coin ID.
-  }
   const card = new URL(`/api/card/${id}`, url.origin);
   for (const k of ["view", "ko"]) {
     const v = url.searchParams.get(k);
@@ -127,37 +147,52 @@ const attr = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").rep
 app.post("/mcp", mcp);
 app.on(["GET", "DELETE"], "/mcp", (c) => c.text("Method Not Allowed", 405, { allow: "POST" }));
 
+// `?slim=1` is the home page's chart: the entries without their depth strips or the skipped list.
 app.get("/api/leaderboard", async (c) => {
   const report = await latestLeaderboard(c.env);
   if (!report.ok) return c.json(report, report.status === 404 ? 404 : 502);
   c.header("cache-control", "public, max-age=300");
-  return c.json(report);
+  return c.json(c.req.query("slim") ? slimLeaderboard(report) : report);
 });
 
 export default {
   fetch: app.fetch,
   async scheduled(controller, env) {
-    if (controller.cron === LEADERBOARD_CRON) {
-      const r = await buildLeaderboard(env, new Date(controller.scheduledTime));
-      console.log(`leaderboard ${r.takenAt.toISOString()}: ${r.ranked} ranked, ${r.skipped} skipped, ${r.calls} calls`);
-      return;
-    }
-    if (controller.cron === CROSS_CHECK_CRON) {
-      const c = await runCrossChecks(env, new Date(controller.scheduledTime));
-      const ok = c.rows.filter((r) => r.status === "ok").length;
-      const failed = c.failed.length ? `; CoinGecko failed for ${c.failed.join(", ")}` : "";
-      console.log(`cross-check ${c.tokens.join(",")}: ${ok} of ${c.rows.length} pools measured${failed}`);
-      return;
-    }
-    const r = await takeSnapshot(env, new Date(controller.scheduledTime));
-    console.log(
-      `snapshot ${r.takenAt.toISOString()}: ${r.tokensOk} tokens ok, ${r.failed.length} failed, ${r.calls} calls, ${r.rows} rows`,
-    );
     try {
-      const n = await refreshCoinMintsIfStale(env);
-      if (n !== null) console.log(`coin_mints refreshed: ${n} Solana coins`);
-    } catch (e) {
-      console.log(`coin_mints refresh failed: ${e instanceof Error ? e.message : e}`);
+      await job(controller, env);
+    } finally {
+      // The job's CoinGecko calls go on the hour's count; hours past two days are dropped.
+      await recordCalls(env, true);
     }
   },
 } satisfies ExportedHandler<Env>;
+
+async function job(controller: ScheduledController, env: Env) {
+  if (controller.cron === LEADERBOARD_CRON) {
+    const r = await buildLeaderboard(env, new Date(controller.scheduledTime));
+    console.log(`leaderboard ${r.takenAt.toISOString()}: ${r.ranked} ranked, ${r.skipped} skipped, ${r.calls} calls`);
+    return;
+  }
+  if (controller.cron === CROSS_CHECK_CRON) {
+    const c = await runCrossChecks(env, new Date(controller.scheduledTime));
+    const ok = c.rows.filter((r) => r.status === "ok").length;
+    const failed = c.failed.length ? `; CoinGecko failed for ${c.failed.join(", ")}` : "";
+    console.log(`cross-check ${c.tokens.join(",")}: ${ok} of ${c.rows.length} pools measured${failed}`);
+    return;
+  }
+  const r = await takeSnapshot(env, new Date(controller.scheduledTime));
+  console.log(
+    `snapshot ${r.takenAt.toISOString()}: ${r.tokensOk} tokens ok, ${r.failed.length} failed, ${r.calls} calls, ${r.rows} rows`,
+  );
+  try {
+    const n = await refreshCoinMintsIfStale(env);
+    if (n !== null) console.log(`coin_mints refreshed: ${n} Solana coins`);
+  } catch (e) {
+    console.log(`coin_mints refresh failed: ${e instanceof Error ? e.message : e}`);
+  }
+  try {
+    if (!(await storeThinnest(env))) console.log("thinnest report not stored: a coin's history could not be read");
+  } catch (e) {
+    console.log(`thinnest report failed: ${e instanceof Error ? e.message : e}`);
+  }
+}

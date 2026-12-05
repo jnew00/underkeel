@@ -11,6 +11,20 @@ type Load = { state: "loading" } | { state: "done"; report: HistoryReport } | { 
 const HOUR = 3_600_000;
 const PER_VENUE = 8;
 
+// One request per coin a minute, shared: the token page asks for the history as it asks for the
+// token, and this section, which mounts once the token has loaded, takes the same answer.
+const HISTORY_TTL_MS = 60_000;
+const asked = new Map<string, { at: number; report: Promise<HistoryReport> }>();
+
+export function historyOnce(id: string): Promise<HistoryReport> {
+  const hit = asked.get(id);
+  if (hit && Date.now() - hit.at < HISTORY_TTL_MS) return hit.report;
+  const report = fetch(`/api/history/${encodeURIComponent(id)}`).then((r) => r.json() as Promise<HistoryReport>);
+  asked.set(id, { at: Date.now(), report });
+  report.catch(() => asked.delete(id));
+  return report;
+}
+
 /**
  * R12: the token's depth over time from the hourly snapshots, with the knocked-out venues (or,
  * with none knocked out, the largest) as land, and one line per venue below.
@@ -18,14 +32,13 @@ const PER_VENUE = 8;
 export function History({ id, name, view, ko, topId }: { id: string; name: string; view: DepthView; ko: Set<string>; topId: string | null }) {
   const [load, setLoad] = useState<Load>({ state: "loading" });
   useEffect(() => {
-    const ctrl = new AbortController();
-    fetch(`/api/history/${encodeURIComponent(id)}`, { signal: ctrl.signal })
-      .then((r) => r.json() as Promise<HistoryReport>)
-      .then((report) => setLoad({ state: "done", report }))
-      .catch(() => {
-        if (!ctrl.signal.aborted) setLoad({ state: "failed" });
-      });
-    return () => ctrl.abort();
+    let live = true;
+    historyOnce(id)
+      .then((report) => live && setLoad({ state: "done", report }))
+      .catch(() => live && setLoad({ state: "failed" }));
+    return () => {
+      live = false;
+    };
   }, [id]);
 
   let body;

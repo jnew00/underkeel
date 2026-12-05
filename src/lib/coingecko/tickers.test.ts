@@ -24,4 +24,12 @@ describe("fetchAllTickers", () => {
     expect(all.pagesRead).toBe(MAX_TICKER_PAGES);
     expect(all.hitPageCap).toBe(true);
   });
+
+  it("stops at a lower cap when given one, as the wallet does", async () => {
+    const full = fixturePage("jupiter-exchange-solana", 1);
+    const all = await fetchAllTickers("jupiter-exchange-solana", async () => full, 3);
+    expect(all.pagesRead).toBe(3);
+    expect(all.tickers).toHaveLength(300);
+    expect(all.hitPageCap).toBe(true);
+  });
 });

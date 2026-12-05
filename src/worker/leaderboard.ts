@@ -174,6 +174,12 @@ export async function latestLeaderboard(env: Env): Promise<LeaderboardReport> {
   return report;
 }
 
+/** The report as the home page's chart needs it: no depth strips, no skipped list (about a fifth of the size). */
+export function slimLeaderboard(report: LeaderboardReport & { ok: true }): LeaderboardReport {
+  const slim = (v: LeaderView | null) => (v ? { ...v, strip: [] } : null);
+  return { ...report, skipped: [], entries: report.entries.map((e) => ({ ...e, views: { counted: slim(e.views.counted), quoted: slim(e.views.quoted) } })) };
+}
+
 function chunks<T>(xs: T[], paramsPerRow: number): T[][] {
   const size = Math.floor(MAX_PARAMS / paramsPerRow);
   const out: T[][] = [];

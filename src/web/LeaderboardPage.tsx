@@ -9,18 +9,19 @@ import { Link } from "./router.tsx";
 
 type Load = { state: "loading" } | { state: "done"; report: LeaderboardReport } | { state: "failed" };
 
-export function useLeaderboard() {
+/** The latest run. `slim` is for the home page's chart: entries without their depth strips. */
+export function useLeaderboard(slim = false) {
   const [load, setLoad] = useState<Load>({ state: "loading" });
   useEffect(() => {
     const ctrl = new AbortController();
-    fetch("/api/leaderboard", { signal: ctrl.signal })
+    fetch(`/api/leaderboard${slim ? "?slim=1" : ""}`, { signal: ctrl.signal })
       .then((r) => r.json() as Promise<LeaderboardReport>)
       .then((report) => setLoad({ state: "done", report }))
       .catch(() => {
         if (!ctrl.signal.aborted) setLoad({ state: "failed" });
       });
     return () => ctrl.abort();
-  }, []);
+  }, [slim]);
   return load;
 }
 

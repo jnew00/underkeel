@@ -4,10 +4,12 @@ import type { Context } from "hono";
 import { failure, rpc, VERSIONS, type ToolResult } from "../lib/mcp.ts";
 import { stress, stressWallet } from "../lib/method/stress.ts";
 import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
+import { gate } from "./limits.ts";
 import { pageReport, walletPageReport } from "./page.ts";
 import { mintOf, search } from "./search.ts";
 
 const MAX_SALE_USD = 1e10;
+const MAX_BODY = 16_384;
 
 export async function mcp(c: Context<{ Bindings: Env }>) {
   // Browsers may not drive it from another site (the transport's DNS-rebinding rule); agents send no Origin.
@@ -17,23 +19,45 @@ export async function mcp(c: Context<{ Bindings: Env }>) {
   // After the handshake a client names the version agreed; one this server does not speak is refused.
   const version = c.req.header("mcp-protocol-version");
   if (version !== undefined && !VERSIONS.includes(version)) return c.json({ jsonrpc: "2.0", id: null, error: { code: -32600, message: `Unsupported protocol version ${version}` } }, 400);
+  // A tool call is a few hundred bytes: a larger body is refused, by its declared length or as it is read.
+  const tooLarge = () => c.json({ jsonrpc: "2.0", id: null, error: { code: -32600, message: "Request too large" } }, 413);
+  if (Number(c.req.header("content-length") ?? 0) > MAX_BODY) return tooLarge();
   let msg: unknown;
   try {
-    msg = await c.req.json();
+    const text = await readBody(c.req.raw, MAX_BODY);
+    if (text === null) return tooLarge();
+    msg = JSON.parse(text);
   } catch {
     return c.json({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }, 400);
   }
   const out = await rpc(msg, async (name, args) => {
-    // A call costs what a page view does, so it counts against that page's per-IP limit.
-    const ip = c.req.header("cf-connecting-ip") ?? "local";
-    if (name === "stress_wallet") {
-      const { success } = await c.env.WALLET_LIMIT.limit({ key: ip });
-      return success ? stressWalletTool(c.env, origin, args) : failure("Rate limited: 3 wallets a minute per address. Try again in a minute.");
-    }
-    const { success } = await c.env.LOOKUP_LIMIT.limit({ key: ip });
-    return success ? stressToken(c.env, origin, args) : failure("Rate limited: 30 lookups a minute per address. Try again in a minute.");
+    // A call costs what a page view does, so it passes that page's limits (limits.ts).
+    const wallet = name === "stress_wallet";
+    const g = await gate(c.env, c.req.header("cf-connecting-ip"), wallet ? "wallet" : "lookup");
+    if (g === "rate") return failure(`Rate limited: ${wallet ? "3 wallets" : "30 lookups"} a minute per address, and a limit for all callers together. Try again in a minute.`);
+    if (g === "budget") return failure("Underkeel has used its CoinGecko call allowance for now. Try again within the hour.");
+    return wallet ? stressWalletTool(c.env, origin, args) : stressToken(c.env, origin, args);
   });
   return out.body === null ? c.body(null, 202) : c.json(out.body, out.status as 200);
+}
+
+/** The body as text, or null once it passes `max` bytes (the rest is not read). */
+async function readBody(req: Request, max: number): Promise<string | null> {
+  const reader = req.body?.getReader();
+  if (!reader) return "";
+  const decoder = new TextDecoder();
+  let text = "";
+  let bytes = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) return text + decoder.decode();
+    bytes += value.byteLength;
+    if (bytes > max) {
+      await reader.cancel();
+      return null;
+    }
+    text += decoder.decode(value, { stream: true });
+  }
 }
 
 async function stressToken(env: Env, origin: string, args: Record<string, unknown>): Promise<ToolResult> {

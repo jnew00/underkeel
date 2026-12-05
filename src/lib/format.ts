@@ -27,3 +27,14 @@ export const usdShort = (n: number) => (n > 0 && n < 1 ? "<$1" : usdCompact.form
 
 /** Days to sell, rounded up: "under a day", "3 days", "over a year". */
 export const days = (d: number) => (d < 1 ? "under a day" : d > 365 ? "over a year" : `${Math.ceil(d).toLocaleString("en-US")} day${Math.ceil(d) === 1 ? "" : "s"}`);
+
+/**
+ * A token, pool or DEX name as on-chain metadata gives it, which anyone can set: control and
+ * invisible characters out, whitespace collapsed, cut to `max` characters. It is shown on pages
+ * and sent to agents (MCP), where a long name with line breaks could pass for instructions.
+ */
+export function cleanLabel(s: string | null | undefined, max = 60): string {
+  const flat = (s ?? "").replace(/[\p{Cc}\p{Cf}\p{Zl}\p{Zp}]/gu, " ").replace(/\s+/g, " ").trim();
+  const chars = [...flat];
+  return chars.length > max ? `${chars.slice(0, max - 1).join("")}…` : flat;
+}

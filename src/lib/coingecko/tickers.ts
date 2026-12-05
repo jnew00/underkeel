@@ -15,15 +15,16 @@ export interface AllTickers {
   hitPageCap: boolean;
 }
 
-/** Reads every page of /coins/{id}/tickers. A page shorter than 100 is the last one. */
+/** Reads every page of /coins/{id}/tickers, up to `maxPages`. A page shorter than 100 is the last one. */
 export async function fetchAllTickers(
   coinId: string,
   fetchPage: FetchTickersPage,
+  maxPages = MAX_TICKER_PAGES,
 ): Promise<AllTickers> {
   const tickers: Ticker[] = [];
   let name = "";
   let page = 1;
-  for (; page <= MAX_TICKER_PAGES; page++) {
+  for (; page <= maxPages; page++) {
     const body = await fetchPage(coinId, page);
     if (page === 1) name = body.name;
     tickers.push(...body.tickers);
@@ -31,7 +32,7 @@ export async function fetchAllTickers(
       return { coinId, name, tickers, pagesRead: page, hitPageCap: false };
     }
   }
-  return { coinId, name, tickers, pagesRead: MAX_TICKER_PAGES, hitPageCap: true };
+  return { coinId, name, tickers, pagesRead: maxPages, hitPageCap: true };
 }
 
 export const tickersQuery = (page: number) =>

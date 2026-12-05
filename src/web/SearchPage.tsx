@@ -50,6 +50,7 @@ export function SearchPage({ q }: { q: string }) {
   if (!res.ok) {
     if (res.status === 400) return state("Search for a name, ticker or mint of up to 100 characters.");
     if (res.status === 429) return state(<>Too many lookups in the last minute. Wait a minute, then {retry}</>);
+    if (res.budget) return state(<>Underkeel has used its CoinGecko call allowance for now. Try again within the hour.</>);
     return state(
       <>
         CoinGecko returned an error ({res.status || "network"}). {retry}

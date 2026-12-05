@@ -9,7 +9,7 @@ import { SOLANA_ADDRESS } from "../lib/search.ts";
 import { totalDepth, venuesInView, type DepthView, type Venue } from "../lib/method/venues.ts";
 import { Attribution } from "./Attribution.tsx";
 import { DepthStrip } from "./DepthStrip.tsx";
-import { History } from "./History.tsx";
+import { History, historyOnce } from "./History.tsx";
 import { Hazard } from "./Hazard.tsx";
 import { ExplainerSteps } from "./Explainer.tsx";
 import { HeadlineAnswer } from "./Headline.tsx";
@@ -29,6 +29,8 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   useEffect(() => {
     if (!valid) return;
     const ctrl = new AbortController();
+    // The history section opens with the token: ask for both at once (a mint has none until it moves to its coin ID).
+    if (COIN_ID.test(id)) void historyOnce(id).catch(() => {});
     fetch(`/api/token/${encodeURIComponent(id)}`, { signal: ctrl.signal })
       .then((r) => r.json() as Promise<TokenReport>)
       .then((report) => {
@@ -73,6 +75,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
       );
     }
     if (res.status === 429) return state(<>Too many lookups in the last minute. Wait a minute, then {retry}</>);
+    if (res.budget) return state(<>Underkeel has used its CoinGecko call allowance for now. Try again within the hour.</>);
     return state(
       <>
         CoinGecko returned an error ({res.status || "network"}). {retry}

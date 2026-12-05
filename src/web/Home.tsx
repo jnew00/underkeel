@@ -51,7 +51,7 @@ const noneCounted = (e: LeaderboardEntry) => !e.views.counted && !!e.views.quote
  * all of them on market cap against counted depth.
  */
 function Market() {
-  const load = useLeaderboard();
+  const load = useLeaderboard(true);
   const report = load.state === "done" && load.report.ok ? load.report : null;
   if (!report) {
     return (

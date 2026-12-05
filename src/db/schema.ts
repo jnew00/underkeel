@@ -104,3 +104,16 @@ export const leaderboardEntries = sqliteTable(
   },
   (t) => [primaryKey({ columns: [t.takenAt, t.coinId] })],
 );
+
+/** CoinGecko calls sent by the Worker in each clock hour (hours since 1970), crons included, for the call budget (src/worker/budget.ts). */
+export const callBudget = sqliteTable("call_budget", {
+  hour: integer("hour").primaryKey(),
+  calls: integer("calls").notNull(),
+});
+
+/** The latest thinnest-hour report (GET /api/thinnest) as JSON, computed after each hourly snapshot. One row, id 1. */
+export const thinnestReports = sqliteTable("thinnest_reports", {
+  id: integer("id").primaryKey(),
+  computedAt: integer("computed_at", { mode: "timestamp_ms" }).notNull(),
+  report: text("report").notNull(),
+});

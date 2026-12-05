@@ -17,7 +17,8 @@ export type TokenReport =
       /** CoinGecko's pools lookup failed (its HTTP status, 0 for network): pools are listed by pair, without addresses or checks. */
       poolsFailed?: number;
     }
-  | { ok: false; status: number };
+  /** `budget`: refused because the site's CoinGecko call budget is spent (HTTP 503), not an error from CoinGecko. */
+  | { ok: false; status: number; budget?: true };
 
 /** One Jupiter cross-check of a pool (R7). TokenReport.checks lists the last 48 hours, newest first. */
 export interface PoolCheckView {
@@ -42,7 +43,7 @@ export interface SearchHit {
 /** GET /api/search?q=. best is the coin to open directly, when the query names one. */
 export type SearchResult =
   | { ok: true; query: string; hits: SearchHit[]; best: string | null }
-  | { ok: false; status: number };
+  | { ok: false; status: number; budget?: true };
 
 export interface WalletHolding {
   /** The CoinGecko coin ID, or the mint when `unlisted`. Either opens /token/:id. */
@@ -73,7 +74,7 @@ export type WalletReport =
       /** Smaller holdings worth $1 or more that were not read (past the pages fetched). */
       unread: number;
     }
-  | { ok: false; status: number };
+  | { ok: false; status: number; budget?: true };
 
 /** A venue as the strip draws it. The leaderboard groups venues under 2% of depth into one per type. */
 export interface StripVenue {

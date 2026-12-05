@@ -80,7 +80,7 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
   } catch {
     // No mint means no pool addresses; the venue map still works.
   }
-  const report = await tokenReport(env.CG_API_KEY, id, mint);
+  const report = await tokenReport(env.CG_API_KEY, id, mint, { quick: true });
   if (!report.ok) return { ok: false, status: report.status };
   const map = withChecks(report.map, (await recentChecks(env, [id])).get(id) ?? []);
   const venues = venuesInView(map, view);

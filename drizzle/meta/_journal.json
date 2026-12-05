@@ -36,6 +36,13 @@
       "when": 1796351714289,
       "tag": "0004_leaderboard",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796495371698,
+      "tag": "0005_call_budget_thinnest",
+      "breakpoints": true
     }
   ]
 }

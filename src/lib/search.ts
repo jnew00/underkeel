@@ -1,6 +1,7 @@
 // Token search (R1): pure helpers shared by the Worker, the browser and tests.
 import type { SearchHit } from "./api.ts";
 import type { CoinListEntry, SearchCoin, TokenInfo } from "./coingecko/types.ts";
+import { cleanLabel } from "./format.ts";
 
 /** Base58, 32 to 44 characters: the shape of a Solana address (mint or wallet). */
 export const SOLANA_ADDRESS = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
@@ -37,5 +38,5 @@ export function rankSearch(query: string, coins: SearchCoin[], mintOf: Map<strin
 /** The coin behind a mint, from the onchain token info. A token with no CoinGecko coin page opens by its mint. */
 export function hitFromTokenInfo(info: TokenInfo): SearchHit {
   const a = info.data.attributes;
-  return { id: a.coingecko_coin_id ?? a.address, name: a.name, symbol: a.symbol, marketCapRank: null, mint: a.address };
+  return { id: a.coingecko_coin_id ?? a.address, name: cleanLabel(a.name), symbol: cleanLabel(a.symbol, 20), marketCapRank: null, mint: a.address };
 }

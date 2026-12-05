@@ -3,6 +3,7 @@
 // are flagged.
 import type { WalletHolding, WalletReport } from "../api.ts";
 import type { WalletBalance } from "../coingecko/types.ts";
+import { cleanLabel } from "../format.ts";
 import { TARGET_SHORTFALL } from "./crosscheck.ts";
 import { dependence, type Dependence } from "./dependence.ts";
 import { daysToExit } from "./exit.ts";
@@ -18,8 +19,8 @@ export function pickHoldings(balances: WalletBalance[], max: number) {
   for (const b of balances) {
     const row = {
       mint: b.address,
-      name: b.name,
-      symbol: b.symbol,
+      name: cleanLabel(b.name),
+      symbol: cleanLabel(b.symbol, 20),
       valueUsd: b.value_usd === null ? null : Number(b.value_usd),
       balanceRaw: b.balance_raw,
     };
