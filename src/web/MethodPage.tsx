@@ -33,6 +33,7 @@ const GLOSSARY: [string, string][] = [
   ["Exit plan", "A sale set against counted depth, Solana pools alone, and what is left without the largest venue: the share of depth it uses and the days it takes."],
   ["Days at 10% of trading", "Sale ÷ (10% × the route's last 24 hours of trading): how long the sale takes if it is a tenth of each day's trading."],
   ["Sell now", "On the wallet page, a live Jupiter quote for selling a whole holding, in USDC, beside its value at CoinGecko's price."],
+  ["Write-off", "A holding whose Jupiter quote is under 10% of its value, or that has no route even for 1% of it."],
   ["No coin page", "A token CoinGecko does not list as a coin. It has no exchange data, so its depth is estimated from its Solana pools alone."],
   ["Thinnest hour", "The lowest counted depth in any hour of the depth history."],
   ["Gone", "In the depth history, a venue holding 1% or more of quoted depth that is missing from two hourly snapshots in a row."],
@@ -47,8 +48,9 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
       <div className="method-grid">
         <div className="method-text">
           <p>
-            Last Venue Standing shows how much of a Solana token you can actually sell before the price falls 2%, where that
-            depth sits, and what is left if one venue goes away. Every figure comes from CoinGecko&apos;s API, except the pool
+            Soundings shows how much of a Solana token you can actually sell before the price falls 2%, how long a position
+            takes to sell, where that depth sits, and what is left if one venue goes away. A sounding is a depth measured
+            before a ship commits to a channel. Every figure comes from CoinGecko&apos;s API, except the pool
             check, which uses Jupiter quotes.
           </p>
 
@@ -152,7 +154,9 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
             Sell now is one live Jupiter quote for the whole holding, routed any way Jupiter chooses, in USDC. It is the one
             price figure on the site, and it is a quote, not an estimate: what the sale would return at that moment, before
             network fees. It is asked from your browser, one holding about every two seconds. A quote more than 25%
-            under the holding&apos;s value is marked, and so is a holding Jupiter has no route for at that size. Value is
+            under the holding&apos;s value is marked. When the whole holding has no route, a tenth and then a hundredth of it are
+            quoted, to tell a position too large for the pools from a token nobody buys. A write-off returns under 10% of its
+            value, or has no route even for 1% of it. Value is
             the balance at CoinGecko&apos;s price, so small differences either way are the two price sources disagreeing.
           </p>
 

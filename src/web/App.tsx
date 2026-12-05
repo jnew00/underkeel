@@ -37,7 +37,7 @@ export function App() {
     <>
       <header className="top">
         <Link to="/" className="brand">
-          Last Venue Standing
+          Soundings
         </Link>
         <nav aria-label="Main">
           <Link to="/leaderboard" aria-current={url.pathname === "/leaderboard" ? "page" : undefined}>

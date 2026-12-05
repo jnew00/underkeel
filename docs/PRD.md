@@ -1,10 +1,10 @@
-# PRD: Last Venue Standing
+# PRD: Soundings (first named Last Venue Standing)
 
 Updated 4 Dec 2026 · Jason. Reframed on 4 Dec; see "Why the framing changed".
 
 ## Summary
 
-Last Venue Standing answers one question for someone holding a Solana token: can I sell this, and how long would it take? It counts the sell depth that is really there within 2% of the price, in Solana pools and on exchanges, sets a position against it and against a day's trading, and shows what is left if the venue the holder relies on most goes away. It is the entry for the Trading & Financial Markets track of the Long Tail hackathon, due 15 Dec 2026 at 23:59 UTC, with a target submission of 14 Dec. The repo and working directory are named last-venue-standing.
+Soundings (public name from 5 Dec; line: "exit liquidity for what you hold") answers one question for someone holding a Solana token: can I sell this, and how long would it take? It counts the sell depth that is really there within 2% of the price, in Solana pools and on exchanges, sets a position against it and against a day's trading, and shows what is left if the venue the holder relies on most goes away. It is the entry for the Trading & Financial Markets track of the Long Tail hackathon, due 15 Dec 2026 at 23:59 UTC, with a target submission of 14 Dec. The repo and working directory are named last-venue-standing.
 
 **The problem.** A token's liquidity is usually quoted as one number, and for smaller tokens that number is mostly not where the trading happens. CoinGecko's ±2% depth for Kamino adds up order books on exchanges that trade a fraction of their book in a day, and reports every Solana pool at 2% of its reserve, about 4× what a constant-product pool holds within 2%. Meanwhile the pools that carry most of the volume hold a sliver of the quoted depth. A holder sizing an exit cannot tell from the quoted number how much they could sell, or on which venue it depends. When that venue delists the token, pauses withdrawals or loses its liquidity providers, they find out how little was anywhere else.
 
@@ -49,6 +49,7 @@ One method gap closed with it: only the 20 seed tokens had Jupiter-measured pool
 **Reaching retail holders (5 Dec).** Two additions, both on the wallet:
 
 - **Sell now.** One live Jupiter quote per holding for the whole balance, to USDC, beside its value at CoinGecko's price: "17 holdings are worth $3.37M; sold now through Jupiter they return about $2.73M". This is a measured quote at any size, so it is the one price figure the product shows; the rule against price-impact estimates stands. Quotes are asked from the browser (Jupiter is public and keyless), one about every 2 seconds, so each visitor uses their own allowance. More than 25% under value, or no route, is marked.
+- **Write-offs.** Once the quotes are in, the wallet names the holdings that return under 10% of their value, or have no route even for 1% of the balance, with their paper value against what Jupiter returns. No tax language: cost basis and tax rules are out of scope. When the whole holding has no route, a tenth and then a hundredth are quoted, so a position too large for the pools is told apart from a token nobody buys.
 - **Any Solana mint.** Most memecoins are not CoinGecko coins. A token with no coin page is read from its Solana pools alone (`/onchain/networks/solana/tokens/{mint}/pools`, 1 call): pools against SOL, USDC or USDT with a reserve, quoted at 2% of reserve and counted at the 0.51% estimate. The wallet assesses up to 20 of these in their own table; search and `/token/{mint}` open one. Tokens sent to wallets unasked often show a value nobody will pay, which the sell-now quote exposes.
 
 **How it answers the judging criteria.**
@@ -297,7 +298,7 @@ The depth data exists, but reported depth cannot be taken at face value. These f
 
 ### Decisions for you
 
-- [x] Keep "Last Venue Standing" as the public name. Kept (4 Dec).
+- [x] Keep "Last Venue Standing" as the public name. Kept (4 Dec); renamed Soundings on 5 Dec, once the knock-out became the stress test and no longer the product. The repo, Worker and database keep the first name.
 - [x] Next.js default, or another stack? Cloudflare Workers with Hono, React SPA and D1 (3 Dec).
 - [x] Which P1 item: the MCP tool or the share card? Share card (R11, 4 Dec).
 

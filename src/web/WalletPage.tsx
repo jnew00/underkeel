@@ -13,6 +13,9 @@ import { connectAddress, useSolanaWallets } from "./wallets.ts";
 
 /** A sell-now quote this far under the holding's value is marked, as a cross-check that far apart is (R7). */
 const SELL_NOW_GAP = 0.25;
+/** A holding is a write-off when Jupiter returns under this share of its value, or has no route for any part of it. */
+const WRITE_OFF_BELOW = 0.1;
+const isWriteOff = (valueUsd: number, q: SellNow) => q.state === "none" || (q.state === "ok" && q.usd < WRITE_OFF_BELOW * valueUsd);
 
 type Load = { state: "loading" } | { state: "done"; report: WalletReport } | { state: "failed" };
 
@@ -140,7 +143,8 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
         )}
         <SellNowLine rows={rows} quotes={quotes} />
         <p className="note">
-          Sell now is a live Jupiter quote for the whole holding, in USDC, beside its value at CoinGecko&apos;s price.
+          Sell now is a live Jupiter quote for the whole holding, in USDC, beside its value at CoinGecko&apos;s price. A
+          write-off returns under {WRITE_OFF_BELOW * 100}% of its value, or has no route even for 1% of it.
           Position ÷ depth is the value over the sell depth within 2% of the price; above 1× the whole position does not
           fit. Days are at {PARTICIPATION * 100}% of the last 24 hours of trading. Position ÷ left repeats the ratio
           without the token&apos;s largest venue. Fetched {utc(res.fetchedAt)}.
@@ -273,16 +277,41 @@ function SellNowLine({ rows, quotes }: { rows: HoldingRow[]; quotes: Map<string,
     now += q.usd;
     n++;
   }
-  const none = valued.filter((r) => quotes.get(r.holding.mint)!.state === "none").length;
-  const noRoute = none > 0 ? ` Jupiter has no route for ${none === valued.length ? "any of them" : `${none} more`}.` : "";
-  if (n === 0) return <p className="sub sell-now">{noRoute.trim() || "The Jupiter quotes could not be read."}</p>;
+  const state = (s: SellNow["state"]) => valued.filter((r) => quotes.get(r.holding.mint)!.state === s).length;
+  const whole = state("part") + state("none");
+  const noRoute = whole > 0 ? ` Jupiter has no route for ${whole === valued.length ? "any of them" : `${whole} more`} sold whole.` : "";
+  const dead = valued.filter((r) => isWriteOff(r.holding.valueUsd!, quotes.get(r.holding.mint)!));
+  const deadPaper = dead.reduce((a, r) => a + r.holding.valueUsd!, 0);
+  const deadNow = dead.reduce((a, r) => {
+    const q = quotes.get(r.holding.mint)!;
+    return a + (q.state === "ok" ? q.usd : 0);
+  }, 0);
   const diff = now / paper - 1;
   return (
-    <p className="sub sell-now">
-      At CoinGecko&apos;s prices {n === 1 ? "1 holding is" : `${n} holdings are`} worth <b>{usdShort(paper)}</b>. Sold now through
-      Jupiter {n === 1 ? "it returns" : "they return"} about <b>{usdShort(now)}</b>, {pct(Math.abs(diff), diff > -0.1 && diff < 0.1 ? 1 : 0)}{" "}
-      {diff < 0 ? "less" : "more"}.{noRoute}
-    </p>
+    <>
+      <p className="sub sell-now">
+        {n === 0 ? (
+          noRoute.trim() || "The Jupiter quotes could not be read."
+        ) : (
+          <>
+            At CoinGecko&apos;s prices {n === 1 ? "1 holding is" : `${n} holdings are`} worth <b>{usdShort(paper)}</b>. Sold now
+            through Jupiter {n === 1 ? "it returns" : "they return"} about <b>{usdShort(now)}</b>,{" "}
+            {pct(Math.abs(diff), diff > -0.1 && diff < 0.1 ? 1 : 0)} {diff < 0 ? "less" : "more"}.{noRoute}
+          </>
+        )}
+      </p>
+      {dead.length > 0 && (
+        <p className="sub write-offs">
+          <Hazard /> Write-offs: {dead.length === 1 ? "1 holding shows" : `${dead.length} holdings show`} <b>{usdShort(deadPaper)}</b>{" "}
+          on paper and {dead.length === 1 ? "returns" : "return"} <b>{deadNow > 0 ? usdShort(deadNow) : "nothing"}</b> on Jupiter (
+          {dead
+            .slice(0, 4)
+            .map((r) => r.holding.symbol.toUpperCase())
+            .join(", ")}
+          {dead.length > 4 && ` and ${dead.length - 4} more`}).
+        </p>
+      )}
+    </>
   );
 }
 
@@ -317,9 +346,13 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
           <span className="note">quoting…</span>
         ) : quote.state === "ok" ? (
           usdShort(quote.usd)
+        ) : quote.state === "part" ? (
+          <span className="over" title="Jupiter has no route for the whole holding">
+            <Hazard /> {pct(quote.fraction, 0)} of it returns {usdShort(quote.usd)}
+          </span>
         ) : quote.state === "none" ? (
           <span className="over">
-            <Hazard /> no route at this size
+            <Hazard /> no route
           </span>
         ) : (
           <span className="note">no quote</span>

@@ -1,6 +1,6 @@
-# Last Venue Standing
+# Soundings
 
-Shows how much of a Solana token a holder can sell within 2% of the price, how long a position takes to exit, and what is left if its biggest venue goes away. Entry for the Trading & Financial Markets track of the Long Tail hackathon (CoinGecko API × Superteam). Submit 14 Dec 2026; hard deadline 15 Dec 2026 23:59 UTC. `docs/PRD.md` is the source of truth for scope and method.
+The public name since 5 Dec, with the line "exit liquidity for what you hold". The repo, Worker, D1 database and package keep the first name, last-venue-standing. Shows how much of a Solana token a holder can sell within 2% of the price, how long a position takes to exit, and what is left if its biggest venue goes away. Entry for the Trading & Financial Markets track of the Long Tail hackathon (CoinGecko API × Superteam). Submit 14 Dec 2026; hard deadline 15 Dec 2026 23:59 UTC. `docs/PRD.md` is the source of truth for scope and method.
 
 ## Rules
 

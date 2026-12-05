@@ -36,7 +36,7 @@ It joins CoinGecko's exchange and DEX tickers (±2% depth per market), Solana po
 
 ## Brand Commitments
 
-Name: Last Venue Standing. No logo, colours or other brand assets exist yet.
+Name: Soundings, with the line "exit liquidity for what you hold" (renamed from Last Venue Standing on 5 Dec). No logo, colours or other brand assets exist yet.
 
 Rejected by the user for this product: the generic crypto dashboard look (dark mode, neon accents, glowing charts), hype or meme energy, numbers hidden behind charts or flourish, and safe corporate-fintech blandness.
 

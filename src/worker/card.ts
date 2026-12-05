@@ -139,7 +139,7 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
           h(
             "div",
             { padding: "4px 16px", border: `1px solid ${INK}`, fontFamily: "Source Serif 4", fontWeight: 600, fontSize: 26 },
-            "Last Venue Standing",
+            "Soundings",
           ),
         ),
         h("div", { fontSize: 20, color: INK_MUTE }, `Read ${utc(report.fetchedAt)}`),

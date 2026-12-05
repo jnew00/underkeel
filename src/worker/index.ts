@@ -110,7 +110,7 @@ app.get("/token/:id", async (c) => {
   const description = `How much of ${name} can be sold before the price falls 2%, venue by venue, and what is left if one goes away. Data by Coingecko API.`;
   const tags = [
     ["og:type", "website"],
-    ["og:site_name", "Last Venue Standing"],
+    ["og:site_name", "Soundings"],
     ["og:title", title],
     ["og:description", description],
     ["og:url", url.href],
@@ -123,7 +123,7 @@ app.get("/token/:id", async (c) => {
     .concat(`<meta name="twitter:card" content="summary_large_image" />`)
     .join("");
   return new HTMLRewriter()
-    .on("title", { element: (e) => void e.setInnerContent(`${title} · Last Venue Standing`) })
+    .on("title", { element: (e) => void e.setInnerContent(`${title} · Soundings`) })
     .on("head", { element: (e) => void e.append(tags, { html: true }) })
     .transform(page);
 });

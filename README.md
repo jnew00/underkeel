@@ -1,6 +1,6 @@
-# Last Venue Standing
+# Soundings
 
-How much of a Solana token's sellable depth survives if its biggest venue disappears.
+Exit liquidity for what you hold: how much of a Solana token can be sold within 2% of the price, how long a position takes to exit, and what a wallet returns if sold now.
 
 Setup and judge instructions come later. For now see `AGENTS.md`.
 

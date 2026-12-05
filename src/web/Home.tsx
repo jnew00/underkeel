@@ -15,7 +15,9 @@ export function Home() {
     <div className="sheet solo home">
       <div className="home-grid">
         <div className="home-intro">
-          <h1 className="cartouche">Last Venue Standing</h1>
+          <h1 className="cartouche">
+            Soundings <small>exit liquidity for what you hold</small>
+          </h1>
           <p className="lead">How much of what you hold can you actually sell?</p>
           <p className="intro">
             A token&apos;s market cap and its quoted liquidity both overstate what a holder can sell. We count the depth that

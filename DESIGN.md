@@ -1,5 +1,5 @@
 ---
-name: Last Venue Standing
+name: Soundings
 description: How much of a Solana token's ±2% sell depth survives if its biggest venue goes away.
 colors:
   chart-ink: "#1b2a3a"
@@ -171,7 +171,7 @@ components:
     height: "56px"
 ---
 
-# Design System: Last Venue Standing
+# Design System: Soundings
 
 ## Overview
 

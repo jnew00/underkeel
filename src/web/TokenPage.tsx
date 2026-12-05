@@ -145,7 +145,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           </span>
         </div>
 
-        <DocTitle text={`${map.name}${symbol ? ` (${symbol})` : ""}: how much can be sold · Last Venue Standing`} />
+        <DocTitle text={`${map.name}${symbol ? ` (${symbol})` : ""}: how much can be sold · Soundings`} />
         <HeadlineAnswer name={map.name} h={h} knocked={knocked} unlisted={map.unlisted} />
 
         <div className="controls">
@@ -664,7 +664,7 @@ function Share({ id, view, ko, card: hasCard }: { id: string; view: DepthView; k
 function DocTitle({ text }: { text: string }) {
   useEffect(() => {
     document.title = text;
-    return () => void (document.title = "Last Venue Standing");
+    return () => void (document.title = "Soundings: exit liquidity for what you hold");
   }, [text]);
   return null;
 }
