@@ -80,7 +80,8 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
   };
   const ranked = sort === "exit" ? rankByExit(res.entries, view) : rankEntries(res.entries, view);
   const single = ranked.filter((e) => e.views[view]?.label === "single-venue").length;
-  const thin = ranked.filter((e) => e.views[view] && e.views[view].totalUsd < THIN_USD).length;
+  // A coin read with quoted depth but nothing in the view has $0 there, so it counts as thin.
+  const thin = ranked.filter((e) => (e.views[view] ? e.views[view].totalUsd < THIN_USD : !!e.views.quoted)).length;
   const unread = res.skipped.filter((s) => s.reason.startsWith("CoinGecko error")).length;
   return (
     <div className="sheet solo">
