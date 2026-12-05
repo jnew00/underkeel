@@ -1,4 +1,3 @@
-import { Attribution } from "./Attribution.tsx";
 import { Home } from "./Home.tsx";
 import { LeaderboardPage } from "./LeaderboardPage.tsx";
 import { MethodPage } from "./MethodPage.tsx";
@@ -13,6 +12,8 @@ export function App() {
   const token = url.pathname.match(/^\/token\/([^/]+)\/?$/);
   const wallet = url.pathname.match(/^\/wallet(?:\/([^/]+))?\/?$/);
   const q = url.pathname === "/search" ? (url.searchParams.get("q") ?? "").trim() : "";
+  // /method was the page's first address; links already shared still open it.
+  const help = url.pathname === "/help" || url.pathname === "/method";
 
   let page;
   if (token) {
@@ -22,7 +23,7 @@ export function App() {
     const address = wallet[1] ? decodeURIComponent(wallet[1]) : "";
     page = <WalletPage key={address} address={address} search={url.searchParams} />;
   } else if (url.pathname === "/search") page = <SearchPage key={q} q={q} />;
-  else if (url.pathname === "/method") page = <MethodPage search={url.searchParams} />;
+  else if (help) page = <MethodPage search={url.searchParams} />;
   else if (url.pathname === "/leaderboard") page = <LeaderboardPage search={url.searchParams} />;
   else if (url.pathname === "/") page = <Home />;
   else
@@ -45,16 +46,14 @@ export function App() {
           <Link to="/wallet" aria-current={wallet ? "page" : undefined}>
             Wallet
           </Link>
-          <Link to="/method" aria-current={url.pathname === "/method" ? "page" : undefined}>
+          <Link to="/help" aria-current={help ? "page" : undefined}>
             Help
           </Link>
         </nav>
         {url.pathname !== "/" && <SearchBox key={q} initial={q} />}
       </header>
+      {/* Each page shows "Data by Coingecko API" beside its own data. */}
       <main>{page}</main>
-      <footer className="foot">
-        <Attribution />
-      </footer>
     </>
   );
 }

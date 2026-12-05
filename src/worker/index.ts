@@ -26,9 +26,9 @@ app.get("/api/token/:id", async (c) => {
   }
   const report = await tokenReport(c.env.CG_API_KEY, id, mint);
   if (!report.ok) return c.json(report, report.status === 404 ? 404 : 502);
-  const checks = (await recentChecks(c.env, [id])).get(id) ?? [];
+  const [checks, label] = await Promise.all([recentChecks(c.env, [id]).then((m) => m.get(id) ?? []), coinLabel(c.env, id).catch(() => null)]);
   c.header("cache-control", "public, max-age=60");
-  return c.json({ ...report, map: withChecks(report.map, checks), checks });
+  return c.json({ ...report, map: withChecks(report.map, checks), checks, ...(label ? { symbol: label.symbol } : {}) });
 });
 
 app.get("/api/search", async (c) => {

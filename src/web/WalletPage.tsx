@@ -143,7 +143,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
             Counted
           </Link>
           <Link to={href({ view: "quoted" })} aria-current={view === "quoted" ? "true" : undefined}>
-            As quoted
+            Quoted
           </Link>
         </span>
         <span className="sep" aria-hidden="true" />

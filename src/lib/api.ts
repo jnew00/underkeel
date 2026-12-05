@@ -4,7 +4,7 @@ import type { DepthView, VenueMap } from "./method/venues.ts";
 
 /** Body of GET /api/token/:id. The browser derives views, scores and knock-outs from `map`. */
 export type TokenReport =
-  | { ok: true; map: VenueMap; fetchedAt: string; pagesRead: number; hitPageCap: boolean; checks?: PoolCheckView[] }
+  | { ok: true; map: VenueMap; fetchedAt: string; pagesRead: number; hitPageCap: boolean; checks?: PoolCheckView[]; symbol?: string }
   | { ok: false; status: number };
 
 /** One Jupiter cross-check of a pool (R7). TokenReport.checks lists the last 48 hours, newest first. */

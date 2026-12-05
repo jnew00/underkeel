@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import type { TokenReport } from "../lib/api.ts";
 import { pct, usdShort } from "../lib/format.ts";
-import { headline } from "../lib/method/headline.ts";
+import { headline, type Headline } from "../lib/method/headline.ts";
 import { venuesInView } from "../lib/method/venues.ts";
 import { Attribution } from "./Attribution.tsx";
 import { MiniStrip } from "./DepthStrip.tsx";
@@ -11,12 +11,17 @@ import { Explainer } from "./Explainer.tsx";
 import { Link } from "./router.tsx";
 import { SearchBox } from "./SearchBox.tsx";
 
-// Three shapes, from counted depth on 4 Dec 2026: spread, leaning on one exchange, held in one pool.
-const EXAMPLES = [
-  { id: "raydium", shape: "spread across many venues" },
-  { id: "pyth-network", shape: "leaning on one exchange" },
-  { id: "bc-token", shape: "almost all in one Solana pool" },
-];
+// Three shapes on 4 Dec 2026: spread, leaning on one exchange, held in one pool. Each label is read
+// from the live dependence band, so it cannot disagree with the strip beside it.
+const EXAMPLES = ["raydium", "pyth-network", "bc-token"];
+
+function shapeOf(h: Headline) {
+  if (!h.top || !h.dependence) return "";
+  const where = h.top.type === "exchange" ? "one exchange" : "one Solana pool";
+  if (h.dependence.label === "single-venue") return `almost all on ${where}`;
+  if (h.dependence.label === "concentrated") return `leaning on ${where}`;
+  return "spread across many venues";
+}
 
 // An unlabelled wallet with ~$7M over ~70 tokens in similar-sized positions (4 Dec 2026): a few
 // holdings are larger than the depth left without their top venue, most are not.
@@ -26,16 +31,27 @@ export function Home() {
   return (
     <div className="sheet solo home">
       <div className="home-grid">
-        <div>
+        <div className="home-intro">
           <h1 className="cartouche">Last Venue Standing</h1>
           <p className="lead">How much of a Solana token can you actually sell?</p>
           <p className="intro">
-            Exchanges and pools list more depth than you can sell into. We check each venue against Jupiter quotes and its
-            own trading, and show what you can sell before the price falls 2%, where it sits, and what is left if one venue
-            goes away.
+            Quoted depth overstates what you can sell. We check each venue and show what you can sell before the price falls
+            2%, and what is left if one venue goes.
           </p>
           <SearchBox initial="" big />
-          <Explainer open />
+          <Explainer />
+        </div>
+        <section className="examples" aria-labelledby="examples-h">
+          <h2 id="examples-h">Three tokens, three shapes</h2>
+          <ol>
+            {EXAMPLES.map((id) => (
+              <Example key={id} id={id} />
+            ))}
+          </ol>
+          <p className="note">Counted depth, live. Each strip is one token&apos;s venues, the largest knocked out as land.</p>
+          <Attribution />
+        </section>
+        <div className="home-more">
           <h2>Or check a wallet</h2>
           <p>
             Every holding ranked by how its exit holds up without its top venue. Paste an address on the{" "}
@@ -44,18 +60,6 @@ export function Home() {
           </p>
           <Teaser />
         </div>
-        <section className="examples" aria-label="Example tokens">
-          <h2>Three tokens, three shapes</h2>
-          <ol>
-            {EXAMPLES.map((e) => (
-              <Example key={e.id} {...e} />
-            ))}
-          </ol>
-          <p className="note">
-            Counted depth, live from CoinGecko. Each strip is one token&apos;s venues, with the largest knocked out as land.
-          </p>
-          <Attribution />
-        </section>
       </div>
     </div>
   );
@@ -100,7 +104,7 @@ function Teaser() {
 
 type Load = { state: "loading" } | { state: "done"; report: TokenReport } | { state: "failed" };
 
-function Example({ id, shape }: { id: string; shape: string }) {
+function Example({ id }: { id: string }) {
   const [load, setLoad] = useState<Load>({ state: "loading" });
   useEffect(() => {
     const ctrl = new AbortController();
@@ -118,7 +122,7 @@ function Example({ id, shape }: { id: string; shape: string }) {
   return (
     <li>
       <p className="ex-head">
-        <Link to={`/token/${id}`}>{res?.map.name ?? id}</Link> <span>{shape}</span>
+        <Link to={`/token/${id}`}>{res?.map.name ?? id}</Link> <span>{h ? shapeOf(h) : ""}</span>
       </p>
       {res && h?.top && h.dependence ? (
         <>

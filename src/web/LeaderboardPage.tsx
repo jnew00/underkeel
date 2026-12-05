@@ -82,7 +82,7 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
             Counted
           </Link>
           <Link to="/leaderboard?view=quoted" aria-current={view === "quoted" ? "true" : undefined}>
-            As quoted
+            Quoted
           </Link>
         </span>
       </div>

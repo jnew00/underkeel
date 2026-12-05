@@ -1,7 +1,6 @@
 import { useEffect, useState, type PointerEvent } from "react";
 import type { HistoryReport, HistorySeries, VenueEvent } from "../lib/api.ts";
 import { pct, usd, usdShort } from "../lib/format.ts";
-import { EVENT_MIN_SHARE } from "../lib/method/history.ts";
 import type { DepthView } from "../lib/method/venues.ts";
 import { useWidth } from "./DepthStrip.tsx";
 import { Hazard } from "./Hazard.tsx";
@@ -38,22 +37,23 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
   } else if (load.report.views[view].length === 0) {
     body = (
       <p className="note">
-        No venue passed our checks in any snapshot, so there is no counted depth to chart. As quoted shows the figures as
-        CoinGecko lists them.
+        No venue passed our checks in any snapshot, so there is no counted depth to chart. Quoted shows the figures as
+        CoinGecko quotes them.
       </p>
     );
   } else {
     const r = load.report;
-    const removed = ko.size > 0 ? ko : new Set(topId ? [topId] : []);
+    // With nothing knocked out, the chart stays water and draws the top venue's absence as a line.
+    const knocked = ko.size > 0;
+    const removed = knocked ? ko : new Set(topId ? [topId] : []);
     body = (
       <>
-        <DepthOverTime report={r} view={view} removed={removed} />
-        <VenueLines report={r} view={view} removed={removed} />
+        <DepthOverTime report={r} view={view} removed={removed} knocked={knocked} />
+        <VenueLines report={r} view={view} removed={knocked ? ko : new Set()} />
         <p className="note">
           {r.snapshots} hours of data since {when(r.times[0])}
-          {r.stepHours > 1 && `, each point the mean of ${r.stepHours} hours`}, so the latest point can differ from the live
-          figures above. <Thinnest report={r} view={view} /> Gone: a
-          venue holding {EVENT_MIN_SHARE * 100}% or more of quoted depth that is missing from two snapshots in a row.
+          {r.stepHours > 1 && `, each point the mean of ${r.stepHours} hours`}. Hourly, so the latest point can differ from
+          the live figures above.
         </p>
       </>
     );
@@ -98,19 +98,18 @@ function thinnestAt(all: (number | null)[]) {
   return at;
 }
 
-/** The lowest total depth in the view over the window, against the latest hour read. */
-function Thinnest({ report, view }: { report: HistoryReport & { ok: true }; view: DepthView }) {
-  const { all } = totals(report.views[view], report.times.length, new Set());
+/** R12: the lowest total depth in the view over the window, against the latest hour read. */
+function Thinnest({ all, times, stepHours }: { all: (number | null)[]; times: string[]; stepHours: number }) {
   const at = thinnestAt(all);
   const now = all[lastRead(all)];
   if (at === null || now == null) return null;
-  const unit = report.stepHours > 1 ? `${report.stepHours}-hour stretch` : "hour";
-  if (at === lastRead(all)) return <>The latest {unit} is the thinnest so far.</>;
+  const unit = stepHours > 1 ? `${stepHours}-hour stretch` : "hour";
+  if (at === lastRead(all)) return <p className="thinnest">The latest {unit} is the thinnest so far.</p>;
   return (
-    <>
-      Thinnest {unit}: <span className="d">{usd(all[at]!)}</span> at {when(report.times[at])},{" "}
+    <p className="thinnest">
+      Thinnest {unit}: <span className="d">{usd(all[at]!)}</span> at {when(times[at])},{" "}
       {now > 0 ? `${pct(1 - all[at]! / now, 0)} below now` : "with nothing now"}.
-    </>
+    </p>
   );
 }
 
@@ -135,7 +134,17 @@ function runs(xs: (number | null)[]) {
   return out;
 }
 
-function DepthOverTime({ report, view, removed }: { report: HistoryReport & { ok: true }; view: DepthView; removed: Set<string> }) {
+function DepthOverTime({
+  report,
+  view,
+  removed,
+  knocked,
+}: {
+  report: HistoryReport & { ok: true };
+  view: DepthView;
+  removed: Set<string>;
+  knocked: boolean;
+}) {
   const [ref, width] = useWidth();
   const [hover, setHover] = useState<number | null>(null);
   const series = report.views[view];
@@ -188,6 +197,7 @@ function DepthOverTime({ report, view, removed }: { report: HistoryReport & { ok
   const events = report.events.filter((e) => e.kind === "gone");
 
   const shown = hover ?? lastRead(all);
+  const thin = thinnestAt(all) === lastRead(all) ? null : thinnestAt(all);
   const onMove = (e: PointerEvent<SVGRectElement>) => {
     const box = e.currentTarget.getBoundingClientRect();
     const i = Math.round(((e.clientX - box.left) / box.width) * (n - 1));
@@ -213,12 +223,19 @@ function DepthOverTime({ report, view, removed }: { report: HistoryReport & { ok
         <span className="legend" aria-hidden="true">
           <span>
             <i className="sw exchange" />
-            Depth left
+            {knocked ? "Depth left" : "Depth"}
           </span>
-          <span>
-            <i className="sw land" />
-            {landLabel}
-          </span>
+          {knocked ? (
+            <span>
+              <i className="sw land" />
+              {landLabel}
+            </span>
+          ) : (
+            <span>
+              <i className="sw dash" />
+              Without {landLabel}
+            </span>
+          )}
         </span>
       </figcaption>
       <div ref={ref} className="plot">
@@ -242,10 +259,27 @@ function DepthOverTime({ report, view, removed }: { report: HistoryReport & { ok
                 {t.label}
               </text>
             ))}
-            <path className="water" d={area(left, null)} />
-            <path className="land" d={area(all, left)} />
-            <path className="shore" d={line(left)} />
+            {knocked ? (
+              <>
+                <path className="water" d={area(left, null)} />
+                <path className="land" d={area(all, left)} />
+                <path className="shore" d={line(left)} />
+              </>
+            ) : (
+              <>
+                <path className="water" d={area(all, null)} />
+                <path className="without" d={line(left)} />
+              </>
+            )}
             <path className="total" d={line(all)} />
+            {thin !== null && (
+              <g className="thin-mark">
+                <circle cx={x(thin)} cy={y(all[thin]!)} r={4} />
+                <text x={x(thin)} y={y(all[thin]!) - 9} textAnchor={x(thin) > m.l + w - 60 ? "end" : x(thin) < m.l + 60 ? "start" : "middle"}>
+                  thinnest
+                </text>
+              </g>
+            )}
             {events.map((e) => (
               <EventMark key={`${e.venueId}-${e.at}`} e={e} x={xAt(e.at)} top={m.t} bottom={m.t + h} right={m.l + w} />
             ))}
@@ -262,6 +296,7 @@ function DepthOverTime({ report, view, removed }: { report: HistoryReport & { ok
           </svg>
         )}
       </div>
+      <Thinnest all={all} times={report.times} stepHours={report.stepHours} />
     </figure>
   );
 }

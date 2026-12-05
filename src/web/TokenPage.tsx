@@ -1,16 +1,16 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { COIN_ID, type PoolCheckView, type TokenReport } from "../lib/api.ts";
-import { pct, usd, usdShort, utc } from "../lib/format.ts";
+import { pct, usd, utc } from "../lib/format.ts";
 import { headline, type Headline } from "../lib/method/headline.ts";
-import { disagrees, TARGET_SHORTFALL } from "../lib/method/crosscheck.ts";
+import { disagrees } from "../lib/method/crosscheck.ts";
 import { knockOut, presetIds, type Preset } from "../lib/method/knockout.ts";
 import { CP_DEPTH_SHARE_OF_RESERVE } from "../lib/method/pools.ts";
-import { venuesInView, type DepthView, type Venue } from "../lib/method/venues.ts";
+import { totalDepth, venuesInView, type DepthView, type Venue } from "../lib/method/venues.ts";
 import { Attribution } from "./Attribution.tsx";
 import { DepthStrip } from "./DepthStrip.tsx";
 import { History } from "./History.tsx";
 import { Hazard } from "./Hazard.tsx";
-import { Explainer } from "./Explainer.tsx";
+import { ExplainerSteps } from "./Explainer.tsx";
 import { HeadlineAnswer } from "./Headline.tsx";
 import { PositionCheck } from "./PositionCheck.tsx";
 import { Link, navigate } from "./router.tsx";
@@ -68,18 +68,23 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   const sell = Number.isFinite(sellParam) && sellParam > 0 ? sellParam : null;
 
   const map = res.map;
+  const symbol = res.symbol?.toUpperCase() ?? null;
   // The answer is always on counted depth; the toggle switches the chart, table and knock-out.
   const h = headline(map, "counted");
   const venues = venuesInView(map, view);
   const counted = new Map(venuesInView(map, "counted").map((v) => [v.id, v]));
   const inView = new Set(venues.map((v) => v.id));
   const result = knockOut(venues, ko);
+  const knocked = result.removedIds.length > 0;
   const volumeTotal = map.venues.reduce((a, v) => a + v.volumeUsd, 0);
   const depthIn = (v: Venue) => (view === "counted" ? counted.get(v.id)?.sellDepthUsd : v.sellDepthUsd) ?? 0;
-  // Venues in the view, deepest first, then the idle exchanges the counted view leaves out.
-  const rows = [...map.venues].sort((a, b) => Number(!inView.has(a.id)) - Number(!inView.has(b.id)) || depthIn(b) - depthIn(a) || b.sellDepthUsd - a.sellDepthUsd);
   // Share bars are scaled to the deepest venue, so the column compares venues; the % beside it is the share.
   const maxDepth = Math.max(...venues.map((v) => v.sellDepthUsd), 1);
+  const byDepth = (a: Venue, b: Venue) => depthIn(b) - depthIn(a) || b.sellDepthUsd - a.sellDepthUsd;
+  // Venues at 0.5% of the view or more, and any knocked out, show; the rest and the idle exchanges fold.
+  const shown = map.venues.filter((v) => inView.has(v.id) && (ko.has(v.id) || depthIn(v) >= SMALL * result.totalUsd)).sort(byDepth);
+  const small = map.venues.filter((v) => inView.has(v.id) && !shown.includes(v)).sort(byDepth);
+  const idle = map.venues.filter((v) => !inView.has(v.id)).sort(byDepth);
   // Latest attempt per pool; res.checks is newest first.
   const checks = new Map<string, PoolCheckView>();
   for (const c of res.checks ?? []) if (!checks.has(c.pool)) checks.set(c.pool, c);
@@ -96,55 +101,75 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
     return `/token/${id}${s ? `?${s}` : ""}`;
   };
   const toggle = (vid: string) => href({ ko: ko.has(vid) ? [...ko].filter((x) => x !== vid) : [...ko, vid] });
+  // Switching view keeps the knock-outs that exist in the other view.
+  const switchTo = (v: DepthView) => {
+    const there = new Set(venuesInView(map, v).map((x) => x.id));
+    return href({ view: v, ko: [...ko].filter((x) => there.has(x)) });
+  };
   const presetOn = (p: Preset) => {
     const ids = presetIds(venues, p);
     return ids.length > 0 && ids.length === ko.size && ids.every((x) => ko.has(x));
   };
+  const presetLabel = (p: Preset, label: string) => (p === "largest" && venues[0] ? `${label}: ${venues[0].name}` : label);
+  const audit = h.quotedUsd > 0 ? <Audit h={h} /> : <p>No market quotes a depth figure.</p>;
+  const row = (v: Venue) => (
+    <VenueRow key={v.id} v={v} c={counted.get(v.id)} shown={inView.has(v.id)} out={ko.has(v.id)} depth={depthIn(v)} total={result.totalUsd} maxDepth={maxDepth} volumeTotal={volumeTotal} check={checks.get(v.id)} toggle={toggle(v.id)} view={view} />
+  );
 
   return (
     <div className="chart">
       <section className="sheet">
-        <h1 className="cartouche">
-          {map.name} <small>{id}</small>
-        </h1>
+        <div className="title-row">
+          <h1 className="cartouche">
+            {map.name} {symbol && <small>{symbol}</small>}
+          </h1>
+          <span className="share">
+            <Share id={id} view={view} ko={ko} />
+          </span>
+        </div>
 
-        <DocTitle text={`${map.name}: how much can be sold · Last Venue Standing`} />
-        <HeadlineAnswer name={map.name} h={h} />
-        <Explainer name={map.name} h={h} />
+        <DocTitle text={`${map.name}${symbol ? ` (${symbol})` : ""}: how much can be sold · Last Venue Standing`} />
+        <HeadlineAnswer name={map.name} h={h} knocked={knocked} />
 
         <div className="controls">
           <span className="toggle" role="group" aria-label="Depth shown">
-            <Link to={href({ view: "counted", ko: [] })} aria-current={view === "counted" ? "true" : undefined}>
+            <Link to={switchTo("counted")} aria-current={view === "counted" ? "true" : undefined}>
               Counted
             </Link>
-            <Link to={href({ view: "quoted", ko: [] })} aria-current={view === "quoted" ? "true" : undefined}>
-              As quoted
+            <Link to={switchTo("quoted")} aria-current={view === "quoted" ? "true" : undefined}>
+              Quoted
             </Link>
           </span>
           <span className="sep" aria-hidden="true" />
           <span className="k">Knock out:</span>
           {PRESETS.map(([p, label]) => (
-            <Link key={p} className="btn" to={href({ ko: presetIds(venues, p) })} aria-current={presetOn(p) ? "true" : undefined}>
+            <Link key={p} className={`btn${p === "largest" ? " primary-preset" : ""}`} to={href({ ko: presetIds(venues, p) })} aria-current={presetOn(p) ? "true" : undefined}>
               {presetOn(p) && <Hazard />}
-              {label}
+              {presetLabel(p, label)}
             </Link>
           ))}
           <Link className="reset" to={href({ ko: [] })} aria-disabled={ko.size === 0 ? "true" : undefined}>
             Reset
           </Link>
-          <span className="sep" aria-hidden="true" />
-          <Share id={id} view={view} ko={ko} />
         </div>
 
         {venues.length === 0 ? (
           <p className="state whatif">
             {view === "counted"
-              ? "No venue passes our checks, so there is no counted depth. Switch to As quoted to see CoinGecko's figures."
-              : "No market reports a sell depth within 2% of the price. See the markets left out below."}
+              ? "No venue passes our checks, so there is no counted depth. Switch to Quoted to see CoinGecko's figures."
+              : "No market quotes a sell depth within 2% of the price. See the markets left out below."}
           </p>
         ) : (
           <>
-            <DepthStrip venues={venues} ko={ko} result={result} view={view} />
+            <DepthStrip
+              venues={venues}
+              ko={ko}
+              result={result}
+              view={view}
+              toggle={toggle}
+              sale={sell ?? 100_000}
+              help={<ExplainerSteps name={map.name} h={h} />}
+            />
             <PositionCheck
               venues={venues}
               result={result}
@@ -156,91 +181,79 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           </>
         )}
 
-        <div className="table-wrap">
-          <table className="venues stack venue-table">
-            <thead>
-              <tr>
-                <th>Venue</th>
-                <th>What we checked</th>
-                <th className="num">Quoted</th>
-                <th className="num">Counted</th>
-                <th className="num">Share of {view}</th>
-                <th>
-                  <span className="sr">Share bar</span>
-                </th>
-                <th className="num">Share of 24h trading</th>
-                <th className="num">Spread</th>
-                <th></th>
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map((v) => {
-                const c = counted.get(v.id);
-                const shown = inView.has(v.id);
-                const out = ko.has(v.id);
-                const depth = depthIn(v);
-                return (
-                  <tr key={v.id} className={out ? "out" : shown ? undefined : "idle"}>
-                    <td className="lead-cell">
-                      {out && <Hazard label="Knocked out" />}
-                      <span className="x">
-                        <VenueName v={v} />
-                      </span>
-                    </td>
-                    <td className="c-type">
-                      <Checked v={v} c={c} check={checks.get(v.id)} />
-                    </td>
-                    <td className="num c-quoted" data-label="Quoted">
-                      {usd(v.sellDepthUsd)}
-                    </td>
-                    <td className="num dep c-dep" data-label="Counted">
-                      {c ? <span className="x">{usd(c.sellDepthUsd)}</span> : <span className="none">not counted</span>}
-                    </td>
-                    <td className="num c-share" data-label={`Share of ${view}`}>
-                      {shown ? pct(depth / result.totalUsd) : "–"}
-                    </td>
-                    <td className="bar" aria-hidden="true">
-                      {shown && <span className={`share-bar ${v.type}`} style={{ width: `${(depth / maxDepth) * 100}%` }} />}
-                    </td>
-                    <td className="num c-vol" data-label="Share of 24h trading">
-                      {volumeTotal > 0 ? pct(v.volumeUsd / volumeTotal) : "–"}
-                    </td>
-                    <td className="num c-spread" data-label="Spread">
-                      {v.spreadPct !== null ? `${v.spreadPct.toFixed(2)}%` : "–"}
-                    </td>
-                    <td className="num end">
-                      {shown && (
-                        <Link className="act" to={toggle(v.id)} aria-label={`${out ? "Restore" : "Knock out"} ${v.name}`}>
-                          {out ? "Restore" : "Knock out"}
-                        </Link>
-                      )}
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-            <tfoot>
-              <tr>
-                <td colSpan={2} className="lead-cell">
-                  Total ({map.venues.length} {map.venues.length === 1 ? "venue" : "venues"})
-                </td>
-                <td className="num c-quoted" data-label="Quoted">
-                  {usd(h.quotedUsd)}
-                </td>
-                <td className="num dep c-dep" data-label="Counted">
-                  {usd(h.parts.countedUsd)}
-                </td>
-                <td colSpan={5}></td>
-              </tr>
-            </tfoot>
-          </table>
-        </div>
-        <p className="note method-note">
-          Counted depth takes a Solana pool at the depth we measured through Jupiter in the last 48 hours, or else at{" "}
-          {(CP_DEPTH_SHARE_OF_RESERVE * 100).toFixed(2)}% of the funds in the pool, the depth of a constant-product pool;
-          CoinGecko lists 2% for every pool, about 4× that. It takes an exchange at the depth CoinGecko lists when the
-          exchange trades at least that much in a day, and leaves out idle exchanges. <Link to={`/method?token=${id}`}>Help and method</Link>
-        </p>
+        {/* Below 1040px the panel drops to the foot of the page; the ladder shows here instead. */}
+        <section className="audit-inline" aria-label="Quoted to counted depth">
+          <h2>Sell depth within 2%</h2>
+          {audit}
+        </section>
+
+        <section className="venues-section" aria-labelledby="venues-h">
+          <h2 id="venues-h">Venues</h2>
+          {h.pools.quotedShare !== null && h.pools.volumeShare !== null && h.pools.quotedShare > 0 && (
+            <p className="venues-cap">
+              Solana pools: <span className="d">{pct(h.pools.quotedShare, h.pools.quotedShare < 0.1 ? 1 : 0)}</span> of quoted
+              depth, <strong>{pct(h.pools.volumeShare, 0)}</strong> of 24h trading.
+            </p>
+          )}
+          <div className="table-wrap">
+            <table className="venues stack venue-table">
+              <thead>
+                <tr>
+                  <th>
+                    <span className="sr">Knock out</span>
+                  </th>
+                  <th>Venue</th>
+                  <th>Checked</th>
+                  <th className="num">Quoted</th>
+                  <th className="num">Counted</th>
+                  <th className="num">Share</th>
+                  <th>
+                    <span className="sr">Share bar</span>
+                  </th>
+                  <th className="num">24h trading</th>
+                  <th className="num">Spread</th>
+                </tr>
+              </thead>
+              <tbody>
+                {shown.map(row)}
+                {small.length > 0 && (
+                  <Fold
+                    label={`${small.length} ${small.length === 1 ? "venue" : "venues"} under ${SMALL * 100}%`}
+                    figure={`${usd(totalDepth(small.map((v) => ({ ...v, sellDepthUsd: depthIn(v) }))))} ${view}`}
+                  >
+                    {small.map(row)}
+                  </Fold>
+                )}
+                {idle.length > 0 && (
+                  <Fold
+                    label={`${idle.length} idle ${idle.length === 1 ? "exchange" : "exchanges"}`}
+                    figure={`${usd(totalDepth(idle))} quoted, not counted`}
+                  >
+                    {idle.map(row)}
+                  </Fold>
+                )}
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td></td>
+                  <td colSpan={2} className="lead-cell">
+                    Total ({map.venues.length} {map.venues.length === 1 ? "venue" : "venues"})
+                  </td>
+                  <td className="num c-quoted" data-label="Quoted">
+                    {usd(h.quotedUsd)}
+                  </td>
+                  <td className="num dep c-dep" data-label="Counted">
+                    {usd(h.parts.countedUsd)}
+                  </td>
+                  <td colSpan={4}></td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+          <p className="note">
+            <Link to={`/help?token=${id}`}>How counted depth is worked out</Link>
+          </p>
+        </section>
 
         <History id={id} name={map.name} view={view} ko={ko} topId={h.top?.id ?? null} />
 
@@ -278,13 +291,26 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
       </section>
 
       <aside className="panel" aria-label="Totals and data">
-        <section>
+        <section className="audit-panel">
           <h2>Sell depth within 2%</h2>
-          {h.quotedUsd > 0 ? <Audit h={h} marketCapUsd={map.marketCapUsd} /> : <p>No market reports a depth figure.</p>}
+          {audit}
         </section>
         <dl className="facts">
+          {h.dependence && (
+            <>
+              <dt>Dependence</dt>
+              <dd>
+                {h.dependence.score.toFixed(1)} of 100, {h.dependence.label}: the top venue&apos;s share
+              </dd>
+            </>
+          )}
           <dt>Market cap</dt>
-          <dd>{map.marketCapUsd !== null ? usd(map.marketCapUsd) : "not reported"}</dd>
+          <dd>
+            {map.marketCapUsd !== null ? usd(map.marketCapUsd) : "not reported"}
+            {map.marketCapUsd !== null && map.marketCapUsd > 0 && h.parts.countedUsd > 0 && (
+              <>, {pct(h.parts.countedUsd / map.marketCapUsd, 2)} of it counted</>
+            )}
+          </dd>
           <dt>Read by CoinGecko</dt>
           <dd>{map.dataAsOf ? utc(map.dataAsOf) : "unknown"}</dd>
           <dt>Fetched</dt>
@@ -301,11 +327,97 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           </dd>
         </dl>
         <p>
-          <Link to={`/method?token=${id}`}>Help: how each figure is worked out</Link>
+          <Link to={`/help?token=${id}`}>Help: how each figure is worked out</Link>
         </p>
         <Attribution />
       </aside>
     </div>
+  );
+}
+
+/** Venues under this share of the view fold into one row. */
+const SMALL = 0.005;
+
+function VenueRow({
+  v,
+  c,
+  shown,
+  out,
+  depth,
+  total,
+  maxDepth,
+  volumeTotal,
+  check,
+  toggle,
+  view,
+}: {
+  v: Venue;
+  c?: Venue;
+  shown: boolean;
+  out: boolean;
+  depth: number;
+  total: number;
+  maxDepth: number;
+  volumeTotal: number;
+  check?: PoolCheckView;
+  toggle: string;
+  view: DepthView;
+}) {
+  return (
+    <tr className={out ? "out" : shown ? undefined : "idle"}>
+      <td className="act-cell">
+        {shown && (
+          <Link className="act" to={toggle} aria-label={`${out ? "Restore" : "Knock out"} ${v.name}`}>
+            {out ? "Restore" : "Knock out"}
+          </Link>
+        )}
+      </td>
+      <td className="lead-cell">
+        {out && <Hazard label="Knocked out" />}
+        <span className="x">
+          <VenueName v={v} />
+        </span>
+      </td>
+      <td className="c-type">
+        <Checked v={v} c={c} check={check} />
+      </td>
+      <td className="num c-quoted" data-label="Quoted">
+        {usd(v.sellDepthUsd)}
+      </td>
+      <td className="num dep c-dep" data-label="Counted">
+        {c ? <span className="x">{usd(c.sellDepthUsd)}</span> : <span className="none">not counted</span>}
+      </td>
+      <td className="num c-share" data-label={`Share of ${view}`}>
+        {shown ? <span className="d">{pct(depth / total)}</span> : "–"}
+      </td>
+      <td className="bar" aria-hidden="true">
+        {shown && <span className={`share-bar ${v.type}`} style={{ width: `${(depth / maxDepth) * 100}%` }} />}
+      </td>
+      <td className="num c-vol" data-label="24h trading">
+        {volumeTotal > 0 ? pct(v.volumeUsd / volumeTotal) : "–"}
+      </td>
+      <td className="num c-spread" data-label="Spread">
+        {v.spreadPct !== null ? `${v.spreadPct.toFixed(2)}%` : "–"}
+      </td>
+    </tr>
+  );
+}
+
+/** A folded group of venue rows behind one summary row, so the table's total still adds up. */
+function Fold({ label, figure, children }: { label: string; figure: string; children: ReactNode }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <tr className="fold">
+        <td colSpan={9}>
+          <button type="button" className="linkish" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
+            {open ? "Hide" : "Show"} {label}
+          </button>{" "}
+          <span className="fold-fig">{figure}</span>
+        </td>
+      </tr>
+      {open && children}
+    </>
   );
 }
 
@@ -315,64 +427,51 @@ const PRESETS: [Preset, string][] = [
   ["solana_pools", "All Solana pools"],
 ];
 
-/** Quoted depth less idle exchanges and the pool recheck, which leaves counted depth; then what counted depth is made of. */
-function Audit({ h, marketCapUsd }: { h: Headline; marketCapUsd: number | null }) {
+/** Quoted depth less idle exchanges and the pool recheck leaves counted depth, then what counted depth is made of. */
+function Audit({ h }: { h: Headline }) {
   const p = h.parts;
-  const fig = (n: number) => <span className="d">{usd(n)}</span>;
   return (
-    <>
-      <dl className="totals audit">
-        <div>
-          <dt>Listed by CoinGecko</dt>
-          <dd className="d">{usd(h.quotedUsd)}</dd>
+    <dl className="totals audit">
+      <div className="quoted">
+        <dt>Quoted by CoinGecko</dt>
+        <dd className="d">{usd(h.quotedUsd)}</dd>
+      </div>
+      {p.idleCount > 0 && (
+        <div className="step">
+          <dt>Idle exchanges ({p.idleCount})</dt>
+          <dd className="d">−{usd(p.idleUsd)}</dd>
         </div>
-        {p.idleCount > 0 && (
-          <div className="step">
-            <dt>
-              Idle exchanges ({p.idleCount})
-            </dt>
-            <dd className="d">−{usd(p.idleUsd)}</dd>
-          </div>
-        )}
-        {Math.round(p.poolCutUsd) !== 0 && (
-          <div className="step">
-            <dt>Solana pools, rechecked</dt>
-            <dd className="d">
-              {p.poolCutUsd > 0 ? "−" : "+"}
-              {usd(Math.abs(p.poolCutUsd))}
-            </dd>
-          </div>
-        )}
-        <div className="on">
-          <dt>Counted</dt>
-          <dd className="d">{usd(p.countedUsd)}</dd>
+      )}
+      {Math.round(p.poolCutUsd) !== 0 && (
+        <div className="step">
+          <dt>Solana pools, rechecked</dt>
+          <dd className="d">
+            {p.poolCutUsd > 0 ? "−" : "+"}
+            {usd(Math.abs(p.poolCutUsd))}
+          </dd>
         </div>
-      </dl>
-      <p>
-        Counted: {p.poolsUsd > 0 ? <>Solana pools {fig(p.poolsUsd)}</> : "no Solana pool depth"}
-        {p.measuredUsd > 0 && p.estimatedUsd > 0 && (
-          <>
-            {" "}
-            ({fig(p.measuredUsd)} measured through Jupiter, {fig(p.estimatedUsd)} estimated)
-          </>
-        )}
-        {p.measuredUsd > 0 && p.estimatedUsd === 0 && <> (measured through Jupiter)</>}
-        {p.measuredUsd === 0 && p.estimatedUsd > 0 && <> (estimated; none measured through Jupiter)</>}
-        {p.activeCount > 0 ? (
-          <>
-            , and {fig(p.activeUsd)} on {p.activeCount} active {p.activeCount === 1 ? "exchange" : "exchanges"}.
-          </>
-        ) : (
-          <>, and no active exchange.</>
-        )}
-        {marketCapUsd !== null && marketCapUsd > 0 && (
-          <>
-            {" "}
-            That is {pct(p.countedUsd / marketCapUsd, 2)} of the {usdShort(marketCapUsd)} market cap.
-          </>
-        )}
-      </p>
-    </>
+      )}
+      <div className="on">
+        <dt>Counted</dt>
+        <dd className="d">{usd(p.countedUsd)}</dd>
+      </div>
+      {p.measuredUsd > 0 && (
+        <div className="part">
+          <dt>Solana pools, measured through Jupiter</dt>
+          <dd className="d">{usd(p.measuredUsd)}</dd>
+        </div>
+      )}
+      {p.estimatedUsd > 0 && (
+        <div className="part">
+          <dt>Solana pools, estimated</dt>
+          <dd className="d">{usd(p.estimatedUsd)}</dd>
+        </div>
+      )}
+      <div className="part">
+        <dt>Active exchanges ({p.activeCount})</dt>
+        <dd className="d">{usd(p.activeUsd)}</dd>
+      </div>
+    </dl>
   );
 }
 
@@ -432,8 +531,8 @@ const daysOf = (r: number) => `${r >= 10 ? Math.round(r).toLocaleString("en-US")
 const LABEL_HELP = {
   measured: "We asked Jupiter for a sale quote through this pool and used it.",
   estimated: "No Jupiter quote yet, so depth is worked out from the funds in the pool.",
-  active: "The exchange trades at least its listed depth in a day, so we count it.",
-  idle: "Its listed orders are more than a day of its own trading, so we leave them out.",
+  active: "The exchange trades at least its quoted depth in a day, so we count it.",
+  idle: "Its quoted orders are more than a day of its own trading, so we leave them out.",
 } as const;
 
 const CHECK_STATUS = {
@@ -452,12 +551,7 @@ function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue
       <summary>
         Pool depth checked against Jupiter: {checks.filter((c) => c.status === "ok").length} of {checks.length} pools
       </summary>
-      <p className="note">
-        Each pool is quoted alone on Jupiter (direct route, that DEX only). Its depth is the sale whose average rate is{" "}
-        {(TARGET_SHORTFALL * 100).toFixed(2)}% below a $20 sale&apos;s, which moves a constant-product pool&apos;s price 2%.
-        Both figures are shown, with the constant-product estimate from the pool&apos;s reserve; rows where CoinGecko and
-        Jupiter are more than 25% apart are marked.
-      </p>
+      <p className="note">Each pool quoted alone on Jupiter; rows more than 25% apart are marked.</p>
       <div className="table-wrap">
         <table className="venues checks stack">
           <thead>
@@ -466,7 +560,7 @@ function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue
               <th className="num">CoinGecko</th>
               <th className="num">Jupiter</th>
               <th className="num">CoinGecko ÷ Jupiter</th>
-              <th className="num">{(CP_DEPTH_SHARE_OF_RESERVE * 100).toFixed(2)}% of reserve</th>
+              <th className="num">Estimate</th>
               <th>Checked</th>
             </tr>
           </thead>
@@ -495,7 +589,7 @@ function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue
                     {CHECK_STATUS[c.status as keyof typeof CHECK_STATUS]}
                   </td>
                 )}
-                <td className="num dep" data-label={`${(CP_DEPTH_SHARE_OF_RESERVE * 100).toFixed(2)}% of reserve`}>
+                <td className="num dep" data-label="Estimate">
                   {reserveEstimate(byId.get(c.pool))}
                 </td>
                 <td data-label="Checked">{utc(c.checkedAt)}</td>
