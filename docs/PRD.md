@@ -130,7 +130,7 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
 4. [x] **Wallet: fold holdings under $10 into a closed disclosure, and fix the `242,755,865×` cell** on bullwifhat (a near-zero depth left). Ten rows of $2 to $8 tokens marked "nothing left" crowd the second table.
 5. [x] **Home: lead with the worst row of the leaderboard** ("$52M market cap, $46 of sell depth" on 5 Dec, read live) and a log-log scatter of market cap against counted depth for the 100.
 6. [ ] **Example wallet that matches the contributor persona,** in place of the exchange hot wallet with $150K to $430K positions. Run the R5 check on it (10 tokens, under 10 s).
-7. [ ] **Verify the 20 seed tokens by hand** against CoinGecko's markets tab and Jupiter, and fix what disagrees.
+7. [x] **Verify the 20 seed tokens by hand** against CoinGecko's markets tab and Jupiter, and fix what disagrees. Done 5 Dec, against CoinGecko's public API and Jupiter: market caps within 0.4% for all 20 and the same top venue in every row (fartcoin's Coinstore is idle, so counted depth drops it anyway). Seven quoted totals were 11% to 96% off in the first pass because the two reads were minutes apart and exchange depth moves that much (Coinstore on FARTCOIN went from $1.74M to $0.27M); read seconds apart, all seven matched within 0.6%. Selling the counted pool depth on Jupiter fell short by 0.5% to 2% for 13 seeds (1% is the target). For six it fell short by less than 0.5%: the pool figure is low, because Jupiter routes through pools the CoinGecko pool list does not carry (BisonFi, Deriverse, Scorch, GoonFi). SOON's $701 fell short by 2.5%, so its one measured pool is slightly high. Nothing to fix in the method; the low side is the one the quote override covers.
 8. [x] **Share card: lead with depth against market cap,** not "Without Binance, $602K of $732K left".
 9. [x] **Wallet: a "Sell on Jupiter" link on each row** (a link, not the R15 Blink).
 10. [x] **Token page: one line in place of the routes table** when all three routes say "under a day", and drop the right rail's repeat of the headline figure.
@@ -138,7 +138,7 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
 12. [x] **Leaderboard: a "thinnest hour this week" column** for watchlist coins. Shown as a "7-day low" line under the sell depth, since the 50 watchlist coins are mostly the larger ones lower in the table; a column would be blank for most of the first rows.
 13. [x] **Token page: name depth drops as events** ("depth fell 71% for an hour on 4 Dec").
 14. [ ] **R10 MCP tool** (P1). The entry is complete without it; skip it and go to 15.
-15. [ ] **README:** setup steps a judge can follow, "How Coingecko API is used", "How Solana is used", and the statement that all work is from 1 Dec.
+15. [x] **README:** setup steps a judge can follow, "How Coingecko API is used", "How Solana is used", and the statement that all work is from 1 Dec.
 16. [ ] **Public GitHub repo,** after the leak check over the whole history. Search GitHub for similar hackathon entries.
 17. [ ] **Screenshots (2 to 4) and the demo video** (3 minutes or less), from the demo script.
 18. [ ] **Submit on Superteam Earn,** in the Trading & Financial Markets track only.
@@ -278,13 +278,13 @@ The hard deadline is 15 Dec 2026 at 23:59 UTC, which is 6:59 PM ET. The order of
 - [x] Live app link that works without login
 - [ ] Public GitHub repo, with no key in the history
 - [ ] Demo video of 3 minutes or less
-- [ ] README with setup steps a judge can follow
+- [x] README with setup steps a judge can follow
 - [x] `.env.example`
-- [ ] README section "How Coingecko API is used"
-- [ ] README section "How Solana is used"
+- [x] README section "How Coingecko API is used"
+- [x] README section "How Solana is used"
 - [ ] 2 to 4 screenshots
 - [x] "Data by Coingecko API" visible wherever data appears
-- [ ] Statement that all work was built from 1 Dec
+- [x] Statement that all work was built from 1 Dec
 - [ ] Entered in the Trading & Financial Markets track only
 
 ## Risks, probes and demo script

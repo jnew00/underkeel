@@ -1,7 +1,85 @@
 # Soundings
 
-Exit liquidity for what you hold: how much of a Solana token can be sold within 2% of the price, how long a position takes to exit, and what a wallet returns if sold now.
+Exit liquidity for what you hold.
 
-Setup and judge instructions come later. For now see `AGENTS.md`.
+Soundings shows how much of a Solana token can be sold within 2% of the price, how long a position takes to sell at 10% of a day's trading, and what is left if the venue a holder relies on most goes away. Paste a wallet and every holding is set against the depth of its Solana pools and quoted on Jupiter for what it would return now.
+
+Live: https://last-venue-standing.jnew008538.workers.dev (no login)
+
+Entry for the Trading & Financial Markets track of the Long Tail hackathon (CoinGecko API × Superteam). All code in this repository was written for the hackathon, starting 1 Dec 2026.
 
 Data by Coingecko API.
+
+## Pages
+
+- **Home:** a wallet box, token search, and the latest leaderboard run as a scatter of market cap against sell depth for the 100 largest Solana tokens with any.
+- **Token** (`/token/kamino`): sell depth within 2% of the price on every venue (exchanges grouped, Solana pools one by one), the sale you plan against it by three routes, a Jupiter quote for that sale, knock-out of any venue, 14 days of hourly depth for the 50 watchlist tokens, and the Jupiter checks of the top pools. Every state is in the URL and has a share card.
+- **Wallet** (`/wallet/<address>`, or connect a wallet): SPL holdings worth $1 or more, each against the depth of its Solana pools, the days it takes to sell, and a Jupiter quote for the whole balance.
+- **Leaderboard** (`/leaderboard`): the 100 largest Solana tokens with depth, ranked by depth against market cap.
+- **Method** (`/method`): the method in plain words, worked through on live data for any token.
+
+## Run it locally
+
+You need Node 22.18 or later and a CoinGecko API key on a paid plan (the wallet balances endpoint needs Analyst or above).
+
+```bash
+npm install
+npm run db:migrate:local                 # creates the local D1 database under .wrangler/state
+CG_API_KEY=<your key> npm run dev        # http://localhost:5173/token/kamino
+```
+
+The key is read from the process environment and stays in the Worker; the browser never sees it. Do not put it in a file in the repo.
+
+Tests need no key and make no network calls; they run on recorded API responses in `fixtures/`:
+
+```bash
+npm test
+npm run typecheck
+```
+
+The hourly snapshots, the Jupiter pool checks and the daily leaderboard are cron jobs. To run one locally while `npm run dev` is up:
+
+```bash
+curl "http://localhost:5173/cdn-cgi/handler/scheduled"                          # one depth snapshot of the 50 watchlist tokens
+curl "http://localhost:5173/cdn-cgi/handler/scheduled?cron=35+*+*+*+*"          # one Jupiter pool check run (3 to 6 minutes)
+curl "http://localhost:5173/cdn-cgi/handler/scheduled?cron=50+3+*+*+*"          # one leaderboard run
+```
+
+Until the leaderboard has run once, Home shows no scatter and the leaderboard page says when the first run is due. Depth history needs a few hourly snapshots.
+
+To deploy your own copy: create a D1 database, put its ID in `wrangler.jsonc`, then `npm run db:migrate:remote`, `npx wrangler secret put CG_API_KEY` and `npm run deploy`. Cron Triggers need the Workers Paid plan.
+
+## How Coingecko API is used
+
+Every figure on screen comes from these endpoints, called from the Worker (`src/lib/coingecko/`, `src/worker/`).
+
+| Endpoint | What it gives | Where |
+| --- | --- | --- |
+| `/coins/{id}/tickers` with `depth=true` | ±2% depth (`cost_to_move_down_usd`, `cost_to_move_up_usd`), 24h volume, spread and staleness for every exchange and DEX market of a coin | Token page, wallet, snapshots, leaderboard |
+| `/onchain/networks/solana/tokens/{mint}/pools` | Each Solana pool's address, DEX, pair, `reserve_in_usd` and 24h volume. DEX tickers carry no pool address, so each is matched to its pool here | Token page, wallet; the whole venue map for tokens with no coin page |
+| `/onchain/wallets/{address}/balances` | A wallet's token balances with USD value and CoinGecko coin ID | Wallet page |
+| `/onchain/networks/solana/tokens/{mint}/info` | Name and coin ID of a mint that is not in the coin list | Search |
+| `/search` | Coins matching a name or ticker | Search |
+| `/coins/list?include_platform=true` | Every coin's Solana mint, copied daily into D1 | Search by mint, coin to mint |
+| `/coins/markets` | Solana Ecosystem coins by market cap | Leaderboard universe, watchlist |
+| `/coins/{id}` | Platforms and categories, to leave out stablecoins, wrapped, bridged, staked and LP tokens | Leaderboard universe, watchlist |
+
+What the method does with them:
+
+- **Counted depth.** An exchange's book is counted only when it is no larger than that exchange's own 24h volume (`trust_score` was null on all 1,005 recorded tickers, so trading is the test). A Solana pool is counted at what Jupiter quotes show it can absorb where it has been checked, else at an estimate from its reserve. The token page itemises quoted − idle − pool recheck = counted.
+- **Knock-out.** Remove any venue, every exchange or every pool, and read what is left and the sale against it.
+- **History.** An hourly cron stores each watchlist token's depth per venue in D1. The token page names the hours depth fell by half or more and the venue that lost most; the leaderboard shows each token's 7-day low.
+
+The details, with the evidence for each rule, are on `/method` and in `docs/PRD.md`.
+
+## How Solana is used
+
+- **Solana pools are the depth a wallet can reach.** Whether a sale fits is judged on the token's Solana pools, since a wallet sells there. Exchange depth is shown beside it for holders with an account.
+- **Jupiter quotes measure the pools.** A cron quotes the top three pools of each token through Jupiter (`/swap/v1/quote`, routed through that pool alone) and finds the sale that moves the price 2%. Where that differs from CoinGecko's figure by more than 25%, both are shown, and the measured figure is the one counted.
+- **Jupiter quotes the sale.** The token page quotes the sale you set, and the wallet quotes every holding's whole balance to USDC, from the browser. That is the only price figure shown, and it is a quote.
+- **Wallets.** Paste any Solana address, or connect a wallet through the Wallet Standard (`src/web/wallets.ts`). Connecting reads the address only and asks for no signature. Each holding links to a Jupiter swap for that token.
+- **Any mint.** A token with no CoinGecko coin page (most memecoins) is read from its Solana pools against SOL, USDC or USDT.
+
+## Layout
+
+One Cloudflare Worker: Hono serves `/api/*` and the React SPA is served as static assets. D1 (via Drizzle) stores snapshots, pool checks, the leaderboard and the coin list. The method is pure functions in `src/lib/method/`, shared by the Worker and the browser and tested on fixtures. `AGENTS.md` has the full layout and the method notes.
