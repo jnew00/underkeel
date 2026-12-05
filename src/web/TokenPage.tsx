@@ -12,7 +12,7 @@ import { History } from "./History.tsx";
 import { Hazard } from "./Hazard.tsx";
 import { ExplainerSteps } from "./Explainer.tsx";
 import { HeadlineAnswer } from "./Headline.tsx";
-import { PositionCheck } from "./PositionCheck.tsx";
+import { DEFAULT_SALE, ExitPlan } from "./ExitPlan.tsx";
 import { Link, navigate } from "./router.tsx";
 
 type Load = { state: "loading" } | { state: "done"; report: TokenReport } | { state: "failed" };
@@ -167,12 +167,12 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               result={result}
               view={view}
               toggle={toggle}
-              sale={sell ?? 100_000}
+              sale={sell ?? DEFAULT_SALE}
               help={<ExplainerSteps name={map.name} h={h} />}
             />
-            <PositionCheck
+            <ExitPlan
+              name={map.name}
               venues={venues}
-              result={result}
               ko={ko}
               view={view}
               sell={sell}

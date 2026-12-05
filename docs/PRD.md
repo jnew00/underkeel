@@ -4,7 +4,7 @@ Updated 4 Dec 2026 · Jason. Reframed on 4 Dec; see "Why the framing changed".
 
 ## Summary
 
-Last Venue Standing shows how much of a Solana token's quoted sell depth a holder can count on, in Solana pools and on exchanges, and what is left if the venue they rely on most goes away. It is the entry for the Trading & Financial Markets track of the Long Tail hackathon, due 15 Dec 2026 at 23:59 UTC, with a target submission of 14 Dec. The repo and working directory are named last-venue-standing.
+Last Venue Standing answers one question for someone holding a Solana token: can I sell this, and how long would it take? It counts the sell depth that is really there within 2% of the price, in Solana pools and on exchanges, sets a position against it and against a day's trading, and shows what is left if the venue the holder relies on most goes away. It is the entry for the Trading & Financial Markets track of the Long Tail hackathon, due 15 Dec 2026 at 23:59 UTC, with a target submission of 14 Dec. The repo and working directory are named last-venue-standing.
 
 **The problem.** A token's liquidity is usually quoted as one number, and for smaller tokens that number is mostly not where the trading happens. CoinGecko's ±2% depth for Kamino adds up order books on exchanges that trade a fraction of their book in a day, and reports every Solana pool at 2% of its reserve, about 4× what a constant-product pool holds within 2%. Meanwhile the pools that carry most of the volume hold a sliver of the quoted depth. A holder sizing an exit cannot tell from the quoted number how much they could sell, or on which venue it depends. When that venue delists the token, pauses withdrawals or loses its liquidity providers, they find out how little was anywhere else.
 
@@ -27,15 +27,34 @@ The first framing asked what survives if the biggest venue disappears. A debate 
 
 So the product leads with counted depth (what a holder can rely on, with Solana pools measured through Jupiter), shows quoted depth beside it with the difference itemised, and keeps the knock-out as the stress test: "if the pool you rely on most lost its liquidity". The trusted/reported pass/fail is retired; no venue gets a verdict word.
 
+### Why the framing changed again (5 Dec)
+
+A review of the built app on 5 Dec found the data sound and the question wrong. "What if your biggest venue disappears" is a rare what-if, and the knock-out, the dependence score and the name all centred on it. The question a holder has every day is whether they can get out, and the app answered it only on a secondary page.
+
+The 4 Dec leaderboard run (the 100 largest Solana tokens under the universe rule, $8M to $915M market cap) carries the finding:
+
+- 28 of 100 had under $10,000 of counted sell depth within 2% of the price, and 5 more had none; 60 had under $100,000.
+- The median token's counted depth was 0.26% of its market cap.
+- Counted depth was a median 52% of quoted depth.
+
+So the order of the product changes, and nothing in the method does:
+
+1. **The wallet is the front door.** Home leads with "how much of what you hold can you sell", the wallet box, and the 100-token finding computed from the latest leaderboard run. Token search comes second.
+2. **The position check becomes an exit plan.** One sale, three routes out (every counted venue, Solana pools alone, without the largest venue), each with the share of depth the sale uses and the days it takes at 10% of a day's trading. Days to sell at a share of daily volume is a standard measure of fund liquidity risk.
+3. **The leaderboard ranks by counted depth ÷ market cap,** thinnest first, with dependence as a second sort. Not built yet.
+4. **The knock-out stays as the stress test:** the third route of the exit plan, and the strip interaction.
+
+One method gap closed with it: only the 20 seed tokens had Jupiter-measured pool depth, so the other 80 leaderboard coins were scored on the constant-product estimate, which understates concentrated-liquidity pools 2-8×. The cross-check now rotates through the seeds and every leaderboard coin.
+
 **How it answers the judging criteria.**
 
 | Criterion | How this entry answers it |
 | --- | --- |
-| Usefulness | One question, answered in one click: how much can I sell, and where. The wallet view gives a reason to come back weekly. |
+| Usefulness | One question, answered from a pasted wallet: which of my holdings can I sell, how fast, and through where. The wallet view gives a reason to come back weekly. |
 | CoinGecko data at work | Exchange and DEX tickers with ±2% depth, Solana pool reserves and wallet balances, joined per token. It cannot be built from a Solana RPC alone. |
 | Execution | Live web app, no login. A judge runs it locally from the README with one environment variable. |
 | Solana integration | Solana pools are the depth we measure ourselves, through Jupiter quotes, and for most long-tail tokens the whole market. Wallet connect drives the holdings view. |
-| Design and demo | Quoted depth, then what counts, then the pool you rely on knocked out. A first-visit explainer and help make the terms plain. |
+| Design and demo | A wallet, the holding that does not fit, its exit plan, then the venue it relies on knocked out. A first-visit explainer and help make the terms plain. |
 | Track lens: are the numbers right, is risk handled | A method page, bounded estimates only, and a visible cross-check against live quotes. The product is itself a risk tool. |
 
 **Done means:** every P0 requirement below passes its check, and 20 seed tokens have been verified by hand against CoinGecko's markets tab and Jupiter.
@@ -48,13 +67,13 @@ P0 is what gets submitted. P1 items are picked up only once every P0 check passe
 | --- | --- | --- | --- |
 | R1 | Token search by name, ticker or Solana mint address, resolved to a CoinGecko coin ID | P0 | All 20 seed tokens resolve from each of the three inputs |
 | R2 | Venue map: every venue with its ±2% sell depth, share of total, spread, volume share and data flags. Exchanges are grouped by exchange; Solana pools are listed individually. Two totals: quoted depth (CoinGecko's figures) and counted depth (see Method), with the difference itemised. Each venue is labelled measured, estimated or reported; exchanges show depth ÷ 24h volume | P0 | Row depths sum to the displayed total. Stale and anomalous tickers are excluded from the total and listed separately. The itemised difference sums to quoted minus counted |
-| R3 | Knock-out: click one or more venues to remove them. Shows surviving depth, percent lost, and a sale of $10,000 and $100,000 as a share of the depth left (no price-impact estimate). Presets: largest venue, all exchanges, all Solana pools | P0 | Result matches a hand calculation for 5 tokens. The URL encodes the knocked-out venues |
+| R3 | Knock-out and exit plan: click one or more venues to remove them; shows surviving depth and percent lost. A sale of $10,000, $100,000, $1,000,000 or any size, by three routes (all venues in the view, Solana pools alone, without the knocked-out or largest venue): the share of depth it uses and the days it takes at 10% of 24h trading (no price-impact estimate). Presets: largest venue, all exchanges, all Solana pools | P0 | Result matches a hand calculation for 5 tokens. The URL encodes the knocked-out venues and the sale size |
 | R4 | Dependence score from 0 to 100 with a plain label, computed on counted depth by default | P0 | Formula on the method page reproduces the score for 5 tokens |
-| R5 | Wallet view: paste or connect a Solana wallet. Holdings ranked by dependence on one venue and by position size against surviving depth | P0 | A test wallet with 10 tokens renders in under 10 seconds |
+| R5 | Wallet view: paste or connect a Solana wallet. Each holding against its sell depth and a day's trading (position ÷ depth, days at 10%), ranked by dependence on one venue and by position size against surviving depth | P0 | A test wallet with 10 tokens renders in under 10 seconds |
 | R6 | Method page, and "Data by Coingecko API" wherever data appears | P0 | Attribution visible on token, wallet and leaderboard views |
-| R7 | Pool-depth cross-check against Jupiter quotes for each token's top pools. Both numbers shown when they differ by more than 25% | P0 | Cross-check runs for the 20 seed tokens |
+| R7 | Pool-depth cross-check against Jupiter quotes for each token's top pools. Both numbers shown when they differ by more than 25% | P0 | Cross-check runs for the 20 seed tokens (from 5 Dec, also every leaderboard coin) |
 | R8 | Snapshot job: per-venue depth saved hourly for a 50-token watchlist, starting day 1 | P0 | 24 hours of snapshots with no gaps longer than 2 hours |
-| R9 | Leaderboard of the most venue-dependent Solana tokens among the largest by market cap | P1 | Top 100 computed daily |
+| R9 | Leaderboard of the largest Solana tokens by market cap: hardest to exit first (counted depth ÷ market cap), with dependence on one venue as a second sort (5 Dec; built so far with dependence only) | P1 | Top 100 computed daily |
 | R10 | Agent tool: an MCP server exposing `stress_token(token, failed_venue)` | P1 | Callable from Claude Code; returns the same numbers as the page |
 | R11 | Share card image per token and knock-out state | P1 | Card renders for a shared URL |
 | R12 | Depth history per venue from the snapshots, with venue-disappeared events and the thinnest hour (lowest same-hour total) in the window | P1 | Chart shows at least 7 days by submission |
@@ -78,24 +97,24 @@ Four screens and one tool. Information layout comes first; visual styling is a l
 
 ### Home
 
-- A one-line answer to what the site does, a first-visit explainer, and a search box that accepts a name, ticker or mint address.
-- Three example tokens chosen to show different shapes: spread across venues, exchange-dependent, single-pool.
-- A teaser of the leaderboard once R9 exists.
+- The question ("How much of what you hold can you actually sell?"), then the wallet box (paste or connect) and an example wallet.
+- Token search by name, ticker or mint address second, and the first-visit explainer closed.
+- The finding, from the latest leaderboard run: how many of the 100 largest Solana tokens have under $10,000 of counted sell depth, the 100 in bands of depth with the largest tokens of each band linked, and the median depth ÷ market cap.
 
 ### Token page
 
 1. **Header.** Token name, market cap, counted ±2% sell depth with its parts (measured in Solana pools, estimated in pools, exchanges that turn their book over daily) beside quoted depth, dependence score with its label, and data age. Where trading happens: the Solana pools' share of depth and of 24h volume.
 2. **Venue bars.** One horizontal bar per venue, sorted by sell depth. Each row shows venue name, type (exchange or Solana pool, as a text label as well as a colour), depth in USD, share of total and spread.
 3. **Knock-out.** Clicking a bar strikes it through and removes it from the total. Preset buttons remove the largest venue, all exchanges or all pools. A reset button restores everything.
-4. **Result panel.** Surviving depth, percent lost, and $10,000 and $100,000 sales as a share or multiple of the depth left, against all counted depth, Solana pools only, and without the largest venue.
+4. **Exit plan.** Surviving depth and percent lost under the strip. Then one sale ($10,000, $100,000, $1,000,000 or typed) in a sentence and by three routes (all counted venues, Solana pools only, without the largest or knocked-out venue): depth, sale ÷ depth, 24h trading, and days at 10% of trading.
 5. **Cross-check strip.** For Solana pools, the Jupiter-derived depth beside the CoinGecko-derived figure.
 6. **Excluded data.** A collapsed list of stale or anomalous tickers that were left out, so the total can be audited.
 
 ### Wallet page
 
 - Input: paste an address, or connect a wallet.
-- Output: a table of holdings with value, top venue and its share, surviving depth after losing that venue, and position size divided by surviving depth. Rows where the position exceeds surviving depth are flagged.
-- Each row links to the token page with the top venue already knocked out.
+- Output: a table of holdings with value, sell depth, position ÷ depth, days to sell at 10% of trading, top venue and its share, surviving depth after losing that venue, and position size divided by surviving depth. Positions larger than the depth, and rows where the position exceeds surviving depth, are flagged.
+- Each row links to the token page with the position as the sale in its exit plan.
 
 ### Method page
 
@@ -134,8 +153,8 @@ One CoinGecko endpoint carries most of the product: coin tickers with depth, whi
 3. **Total and shares.** Total depth is the sum over venues. A venue's share is its depth divided by the total.
 4. **Knock-out.** Surviving depth is the total minus the removed venues. Percent lost is one minus surviving over total.
 5. **Dependence score.** 100 times the largest venue's share. Labels: under 35 is spread, 35 to 65 is concentrated, over 65 is single-venue. Also report the sum of squared shares for readers who want a concentration index.
-6. **Sale against depth.** For a sale of size X against surviving depth S, show X ÷ S: "uses N% of the depth within 2%" when X is at most S, "N× the depth within 2%" when it is larger. No price-impact estimate (changed 4 Dec; the linear 2% × X ÷ S figure implied a precision the ±2% point does not have).
-7. **Wallet ranking.** For each holding, divide position value by the depth that survives losing its top venue. Flag ratios above 1.
+6. **Exit plan.** For a sale of size X against a route's depth D, show X ÷ D: "uses N% of the depth within 2%" when X is at most D, "N× the depth within 2%" when it is larger. No price-impact estimate (changed 4 Dec; the linear 2% × X ÷ D figure implied a precision the ±2% point does not have). Beside it, days to sell: X ÷ (10% × V), with V the route's last 24 hours of trading (added 5 Dec). The routes are all venues in the view, Solana pools alone, and the venues left after the knock-out (or without the largest).
+7. **Wallet ranking.** For each holding, position value ÷ depth and days to sell as in step 6, and position value divided by the depth that survives losing its top venue. Flag ratios above 1.
 
 **Counted depth (4 Dec, replaces trusted depth).** Steps 3 to 7 run twice, once on quoted depth (as CoinGecko reports it) and once on counted depth. trust_score is null on every ticker, so it plays no part. Counted depth is the sum of:
 
@@ -161,7 +180,7 @@ The constant-product figure comes from this relation, where `x` is the token res
 
 ### Call budget
 
-The Analyst key allows 500,000 calls a month at 500 a minute, shared with the other entry. Keep this project under 150,000: about 2,400 a day for the hourly 50-token watchlist, the rest for on-demand lookups behind a 60-second cache.
+The Analyst key allows 500,000 calls a month at 500 a minute, shared with the other entry. Keep this project under 150,000: about 2,400 a day for the hourly 50-token watchlist, about 580 a day for the Jupiter cross-check's ticker and pool reads (8 tokens an hour from 5 Dec), about 250 a day for the leaderboard, the rest for on-demand lookups behind a 60-second cache.
 
 ## Architecture, stack and Solana integration
 
@@ -280,10 +299,10 @@ The depth data exists, but reported depth cannot be taken at face value. These f
 
 Every figure is read live on the day and timestamped on screen.
 
-1. **0:00 to 0:20.** The hook: "This token shows $X of sell depth within 2%. Here is how much of it you can count on, and where." Use Kamino or the day's clearest case.
-2. **0:20 to 0:55.** The token page: quoted depth, the itemised difference (idle exchange books, pool depth measured through Jupiter), the counted total. Solana pools' share of depth beside their share of volume.
-3. **0:55 to 1:25.** Knock out the pool or venue the holder relies on most. Read the depth left and the $100,000 sale as a multiple of it.
-4. **1:25 to 1:55.** The persona: a contributor paid in a small Solana token pastes their wallet. The holding larger than its depth left is flagged.
-5. **1:55 to 2:20.** Depth over time: the thinnest hour in the window, and a venue that went.
+1. **0:00 to 0:20.** The hook, on home: "N of the 100 largest Solana tokens have under $10,000 of sell depth within 2% of the price." Read N live.
+2. **0:20 to 0:50.** The persona: a contributor paid in a small Solana token pastes their wallet. Read the holdings larger than their sell depth and the days each takes to sell.
+3. **0:50 to 1:25.** Open the worst holding. The answer line, then quoted depth and the itemised difference (idle exchange books, pool depth measured through Jupiter).
+4. **1:25 to 1:55.** The exit plan for the holding's size: the share of depth it uses, the days at 10% of trading, and Solana pools alone against needing an exchange account.
+5. **1:55 to 2:20.** The stress test: knock out the venue the holder relies on most and read what is left. Depth over time: the thinnest hour.
 6. **2:20 to 2:45.** Method and help: the Jupiter cross-check, what counts and why. The CoinGecko endpoints and the Solana pieces.
-7. **2:45 to 3:00.** Close on the leaderboard: the largest Solana tokens that depend most on one venue today.
+7. **2:45 to 3:00.** Close on the leaderboard: the largest Solana tokens that are hardest to exit today.

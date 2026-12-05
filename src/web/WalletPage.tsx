@@ -1,6 +1,7 @@
-import { useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode, type SubmitEvent } from "react";
 import type { WalletReport } from "../lib/api.ts";
-import { pct, usd, usdShort, utc } from "../lib/format.ts";
+import { days, pct, usd, usdShort, utc } from "../lib/format.ts";
+import { PARTICIPATION } from "../lib/method/exit.ts";
 import type { DepthView } from "../lib/method/venues.ts";
 import { rankHoldings, type HoldingRow, type WalletSort } from "../lib/method/wallet.ts";
 import { SOLANA_ADDRESS } from "../lib/search.ts";
@@ -11,7 +12,7 @@ import { connectAddress, useSolanaWallets } from "./wallets.ts";
 
 type Load = { state: "loading" } | { state: "done"; report: WalletReport } | { state: "failed" };
 
-/** R5: holdings ranked by position ÷ the depth left after losing each token's top venue. */
+/** R5: holdings against their sell depth and a day's trading, ranked by position ÷ the depth left after losing each token's top venue. */
 export function WalletPage({ address, search }: { address: string; search: URLSearchParams }) {
   return (
     <div className="sheet solo">
@@ -27,11 +28,11 @@ export function WalletPage({ address, search }: { address: string; search: URLSe
   );
 }
 
-function WalletInput({ initial }: { initial: string }) {
+export function WalletInput({ initial }: { initial: string }) {
   const [value, setValue] = useState(initial);
   const [error, setError] = useState<string | null>(null);
   const wallets = useSolanaWallets();
-  const submit = (e: FormEvent) => {
+  const submit = (e: SubmitEvent) => {
     e.preventDefault();
     const a = value.trim();
     if (a) navigate(`/wallet/${encodeURIComponent(a)}`);
@@ -119,6 +120,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
   };
   const rows = rankHoldings(res.holdings, view, sort);
   const flagged = rows.filter((r) => r.flagged).length;
+  const over = rows.filter((r) => r.nowRatio !== null && r.nowRatio > 1).length;
   const assessed = rows.filter((r) => r.exitRatio !== null).length;
   const noCoin = res.unranked.filter((u) => u.reason === "no_coin").length;
   const overLimit = res.unranked.length - noCoin;
@@ -126,14 +128,14 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
   return (
     <>
       <section className="headline">
-        <p className="lead">{summary(rows.length, assessed, flagged, view)}</p>
+        <p className="lead">{summary(rows.length, assessed, over, flagged, view)}</p>
         {assessed > 0 && assessed < rows.length && (
           <p className="sub">{rows.length - assessed} more could not be assessed: no venue depth for them in this view.</p>
         )}
         <p className="note">
-          Position ÷ depth left: the holding's value divided by the sell depth within 2% of the price that is left without
-          its largest venue. Above 1×, selling the whole position would take more than all of it. Fetched{" "}
-          {utc(res.fetchedAt)}.
+          Position ÷ depth is the holding&apos;s value over the sell depth within 2% of the price; above 1× the whole
+          position does not fit. Days are at {PARTICIPATION * 100}% of the last 24 hours of trading. Position ÷ left
+          repeats the first figure without the token&apos;s largest venue. Fetched {utc(res.fetchedAt)}.
         </p>
       </section>
 
@@ -165,9 +167,10 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
               <tr>
                 <th>Token</th>
                 <th className="num">Value</th>
-                <th>Top venue</th>
-                <th className="num">Its share</th>
                 <th className="num">Sell depth</th>
+                <th className="num">Position ÷ depth</th>
+                <th className="num">Days at {PARTICIPATION * 100}%</th>
+                <th>Top venue</th>
                 <th className="num">Left without it</th>
                 <th className="num">Position ÷ left</th>
               </tr>
@@ -227,7 +230,8 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
   const { holding: hd, h } = r;
   const q = new URLSearchParams();
   if (view === "quoted") q.set("view", "quoted");
-  if (h?.top) q.set("ko", h.top.id);
+  // The token page opens on the exit plan for this position.
+  if (hd.valueUsd !== null && hd.valueUsd >= 1) q.set("sell", String(Math.round(hd.valueUsd)));
   const qs = q.toString();
   const token = (
     <td className="lead-cell">
@@ -250,7 +254,7 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
       <tr>
         {token}
         {value}
-        <td colSpan={5} className="note wide-cell">
+        <td colSpan={6} className="note wide-cell">
           {h ? `no ${view} sell depth within 2%` : "venue data unavailable"}
         </td>
       </tr>
@@ -260,12 +264,18 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
     <tr className={r.flagged ? "flagged" : undefined}>
       {token}
       {value}
-      <td data-label="Top venue">{h.top.name}</td>
-      <td className="num" data-label="Its share">
-        {pct(h.dependence.topShare, 0)}
-      </td>
       <td className="num dep" data-label="Sell depth">
         {usdShort(h.totalUsd)}
+      </td>
+      <td className="num ratio" data-label="Position ÷ depth">
+        {r.nowRatio !== null && r.nowRatio > 1 && <Hazard label="Larger than the depth" />}{" "}
+        {r.nowRatio !== null ? `${ratio(r.nowRatio)}×` : "–"}
+      </td>
+      <td className="num" data-label={`Days at ${PARTICIPATION * 100}%`}>
+        {r.exitDays !== null ? days(r.exitDays) : hd.valueUsd === null ? "–" : "no trading"}
+      </td>
+      <td data-label="Top venue">
+        {h.top.name}, {pct(h.dependence.topShare, 0)}
       </td>
       <td className="num dep" data-label="Left without it">
         {usdShort(h.survivingUsd)}
@@ -278,11 +288,13 @@ function HoldingLine({ r, view }: { r: HoldingRow; view: DepthView }) {
   );
 }
 
-function summary(ranked: number, assessed: number, flagged: number, view: DepthView) {
+function summary(ranked: number, assessed: number, over: number, flagged: number, view: DepthView) {
   if (ranked === 0) return "No holding worth $1 or more in this wallet has a CoinGecko coin page.";
   if (assessed === 0) return `None of the ${ranked} ranked holdings has ${view} sell depth to assess.`;
-  if (flagged === 0) return `All ${assessed} assessed holdings are smaller than the ${view} sell depth left if their top venue went away.`;
-  return `${flagged} of ${assessed} assessed holdings are larger than the ${view} sell depth left if their top venue went away.`;
+  const more = flagged - over;
+  const stress = more > 0 ? ` ${more} more would be if ${more === 1 ? "its" : "their"} top venue stopped trading.` : "";
+  if (over === 0) return `All ${assessed} assessed holdings fit within the ${view} sell depth, 2% from the price.${stress}`;
+  return `${over} of ${assessed} assessed holdings are larger than the ${view} sell depth within 2% of the price.${stress}`;
 }
 
 const ratio = (x: number) => (x >= 10 ? Math.round(x).toLocaleString("en-US") : x >= 0.01 ? x.toFixed(2) : "<0.01");

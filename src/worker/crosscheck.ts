@@ -7,11 +7,12 @@ import type { PoolsResponse, TickersPage } from "../lib/coingecko/types.ts";
 import { JUPITER_LABELS, jupiterQuoter } from "../lib/jupiter.ts";
 import { checkPool, type PoolCheck } from "../lib/method/crosscheck.ts";
 import { buildVenueMap } from "../lib/method/venues.ts";
+import { latestLeaderboard } from "./leaderboard.ts";
 import watchlist from "./watchlist.json";
 
 /** Seed tokens (R1, R7): the first 20 of the watchlist. */
 export const SEEDS = watchlist.tokens.slice(0, 20);
-const TOKENS_PER_RUN = 4; // every seed every 5 hours
+const TOKENS_PER_RUN = 8; // about 105 tokens, so each about every 13 hours; a check counts for 48
 const POOLS_PER_TOKEN = 3;
 
 interface PoolsWithTokens extends PoolsResponse {
@@ -19,15 +20,23 @@ interface PoolsWithTokens extends PoolsResponse {
   included?: { id: string; type: string; attributes: { address: string; decimals: number } }[];
 }
 
+/** The seeds, then the coins of the latest leaderboard run (R9), so its depth figures are measured too. */
+async function targets(env: Env): Promise<{ coinId: string; mint: string }[]> {
+  const board = await latestLeaderboard(env).catch(() => null);
+  const seeds = new Set(SEEDS.map((s) => s.coinId));
+  return [...SEEDS, ...(board?.ok ? board.entries.filter((e) => !seeds.has(e.coinId)) : [])];
+}
+
 /**
- * R7: Jupiter depth for the top POOLS_PER_TOKEN matched pools of TOKENS_PER_RUN seeds, round robin
- * by hour. Each seed's rows are saved as soon as it is done; a seed whose CoinGecko data fails is skipped.
+ * R7: Jupiter depth for the top POOLS_PER_TOKEN matched pools of TOKENS_PER_RUN tokens, round robin
+ * by hour. Each token's rows are saved as soon as it is done; one whose CoinGecko data fails is skipped.
  */
 export async function runCrossChecks(env: Env, at: Date) {
   const db = drizzle(env.DB);
   const quote = jupiterQuoter();
-  const start = (Math.floor(at.getTime() / 3_600_000) * TOKENS_PER_RUN) % SEEDS.length;
-  const batch = Array.from({ length: TOKENS_PER_RUN }, (_, i) => SEEDS[(start + i) % SEEDS.length]);
+  const all = await targets(env);
+  const start = (Math.floor(at.getTime() / 3_600_000) * TOKENS_PER_RUN) % all.length;
+  const batch = Array.from({ length: TOKENS_PER_RUN }, (_, i) => all[(start + i) % all.length]);
   const rows: (typeof poolChecks.$inferInsert)[] = [];
 
   const failed: string[] = [];

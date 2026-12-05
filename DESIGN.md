@@ -203,7 +203,7 @@ A chart palette: one dark ink, two land tones, three water tones, and one hazard
 
 ### Neutral
 - **Land Buff** (land-buff): The page margins, the facts panel ground, the knocked-out strip cell, the current button state, and the bar's search button. Land is what is not water.
-- **Pale Buff** (buff-row): Rows of knocked-out venues and flagged holdings, and the home page examples box.
+- **Pale Buff** (buff-row): Rows of knocked-out venues and flagged holdings, and the home page depth bands box.
 - **Shallow Water** (shallow-water): Exchange cells and share bars, the "spread" label, the selected totals row, and text selection.
 - **Shoal Water** (shoal-water): Solana pool cells under the soundings dot pattern, toggle hover, and the method page's worked-example box.
 - **Deep Water** (deep-water): The working sheet, inputs, buttons, and the ground under any hazard box.
@@ -228,11 +228,11 @@ A chart palette: one dark ink, two land tones, three water tones, and one hazard
 - **Headline** (600, 32px, 1.2, -0.01em; 34px on home, 24px on phones): The one-sentence answer on the token page and the home lead. The counted figure inside it is a 46px sounding (34px on phones).
 - **Title** (600, 22px, 1.25): Section headings in the sheet; 17px for subsections.
 - **Body** (400, 15px, 1.5, tabular figures): Everything else. Notes run to 75ch at 14px; the home intro to 62ch at 17px.
-- **Lead** (400, 18px; 16px on phones): The top-venue line under the answer (its soundings 22px), the "left" sentence under the strip, the brand in the top bar, the example token names on home. The quoted line under it is 15px ink soft.
+- **Lead** (400, 18px; 16px on phones): The top-venue line under the answer (its soundings 22px), the "left" sentence under the strip, the brand in the top bar, the exit plan's sentence. The quoted line under it is 15px ink soft.
 - **Emphasis** (16px): Loading and error states, disclosure summaries, the big home search input.
 - **Small** (13px): Captions, controls, the strip key, the strip hint, table captions.
 - **Label** (600, 12px, 0.06em, uppercase): Table column headers and facts panel section headings (12px, 0.08em) only.
-- **Sounding** (italic 600, tabular, size set by context): Every depth figure. The "left" figure under the strip is 28px (20px on phones), the strip cell shares 22px (17px on phones), the counted total in the panel 28px, position check shares 18px, the lost figure 18px.
+- **Sounding** (italic 600, tabular, size set by context): Every depth figure. The "left" figure under the strip is 28px (20px on phones), the strip cell shares 22px (17px on phones), the counted total in the panel 28px, exit plan shares 18px, the lost figure 18px.
 
 ### Named Rules
 **The Sounding Rule.** Every depth figure, and every share or multiple of depth, is set italic semibold tabular, as a chart prints soundings. Figures that are not depth (position value, 24h volume, spread, counts) stay roman. Units inside a sounding (the % sign on the strip) are roman. One exception: the venue table's Quoted column and the panel's quoted row stay roman, so the counted figure beside them is the one that reads as a sounding.
@@ -269,6 +269,7 @@ Square and ruled. Corners are 3px on inputs, labels, chips and row actions and 4
 - **Hover / Focus:** border goes to chart ink. Focus is a 2px chart-ink outline at 2px offset everywhere; on the ink bar the outline is buff.
 - **Current:** a preset that is on fills buff with an ink border and shows the hazard mark, since it knocks venues out.
 - **First preset:** "Largest venue: {name}" carries an ink border at rest, as the one-click way into the knock-out.
+- **Pressed:** a sale-size preset that is on fills chart ink with white text (`aria-pressed`).
 - **Link button** (`.linkish`): a button set as an underlined 600 13px ink link, for actions that open or fold text (chart help, table folds, Clear).
 - **Row action:** 26px, 3px corners, 12px 600 text; in a knocked-out row its border and text go magenta.
 
@@ -281,7 +282,7 @@ Square and ruled. Corners are 3px on inputs, labels, chips and row actions and 4
 
 ### Cards / Containers
 - **Sheet:** white, square, 1px strong-rule border, 24px 28px 32px padding. The only paper surface.
-- **Facts panel:** no fill and no border; it is the buff land beside the sheet. Its totals are the quoted-to-counted ladder: quoted, each step taken off, then Counted on shallow water at 28px, with its parts (measured pools, estimated pools, active exchanges) in 13px under it. Below 1040px the panel drops to the foot of the page, so the ladder repeats in the sheet after the position check.
+- **Facts panel:** no fill and no border; it is the buff land beside the sheet. Its totals are the quoted-to-counted ladder: quoted, each step taken off, then Counted on shallow water at 28px, with its parts (measured pools, estimated pools, active exchanges) in 13px under it. Below 1040px the panel drops to the foot of the page, so the ladder repeats in the sheet after the exit plan.
 - **Hazard box:** white with a 1px magenta border, a magenta heading with the hazard mark.
 - **Worked example and examples box:** shoal water and pale buff grounds with a strong-rule border.
 
@@ -295,7 +296,8 @@ Square and ruled. Corners are 3px on inputs, labels, chips and row actions and 4
 ### Tables
 - 14px, collapsed, 12px uppercase muted headers over a 1.5px ink rule, hairline row rules, numbers right-aligned. Depth cells are soundings at 15px. A knocked-out row is pale buff, its name struck through with a 2px magenta line, its share bar buff with a magenta border. The row action comes first in each row.
 - The venue table shows venues of 0.5% or more of the view's total; smaller venues and idle exchanges fold into a row each ("Show N venues under 0.5%"), with their total beside the link.
-- A position check column for knocked-out venues is pale buff, its header magenta with the hazard mark. Header sub-lines (the venue name) are sentence case.
+- The exit plan table has a row for each route out, its name over a 13px ink-soft sub-line. The row for knocked-out venues is pale buff with the hazard mark. A sale larger than a route's depth shows the multiple in magenta with the hazard mark.
+- **Depth bands** (home): one row per band of counted depth, a 14px ink-bordered water bar scaled to the largest band, the count in 600, and up to three linked symbols under it in 13px ink soft.
 
 ### Cartouche
 - The page title block: Display serif inside a 3px double chart-ink border, 6px 18px 7px padding, with a 13px muted sans `small` (symbol or count) on the same baseline.
@@ -304,8 +306,8 @@ Square and ruled. Corners are 3px on inputs, labels, chips and row actions and 4
 - An 84px ink-bordered strip of proportional cells, one per venue, grown by share (`flex-grow`). Exchanges are shallow water; Solana pools are shoal water under the soundings dot grid. A knocked-out venue becomes land: buff with an inset 2px magenta outline and magenta text, and the first water cell after land gets a 1px ink shore line. Cells show the venue name (12px 600) and share as a 22px sounding when they are wide enough.
 - Each venue cell is a link that knocks the venue out or restores it; hover and focus draw a 2px inset ink outline. Grouped cells ("N more") are not links.
 - The caption names the view and venue count, with a "How to read this chart" link button that opens the four explainer steps, in the token's own numbers, under the caption. Home keeps the same steps behind a plain disclosure.
-- Under it: with nothing knocked out, a 13px hint to click a venue. Otherwise a bracket and the "left" sentence (18px, its figure a 28px sounding) starting at `--land`, and the "knocked out" tally in magenta on the left. Then one draft for the sale size (`?sell=`, else $100,000): a dotted channel with a 2px dashed ink keel ending in a short tick; a sale larger than the depth draws a solid magenta line to the end with the hazard mark as a break. The position check table under it gives the same sale against three depths.
-- A 40px mini strip (no tally or drafts) is used on the home page examples.
+- Under it: with nothing knocked out, a 13px hint to click a venue. Otherwise a bracket and the "left" sentence (18px, its figure a 28px sounding) starting at `--land`, and the "knocked out" tally in magenta on the left. Then one draft for the sale size (`?sell=`, else $100,000): a dotted channel with a 2px dashed ink keel ending in a short tick; a sale larger than the depth draws a solid magenta line to the end with the hazard mark as a break. The exit plan under it gives the same sale by three routes.
+- A 40px mini strip (no tally or drafts) is used in the leaderboard rows.
 - **Motion:** this is the one motion moment. Cell `flex-grow` and the bracket, label and keel `left`/`width` transition over 0.6s on an exponential ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`); cell colour over 0.3s. All transitions are off under `prefers-reduced-motion`.
 
 ### Hazard Mark

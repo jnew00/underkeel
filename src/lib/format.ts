@@ -24,3 +24,6 @@ const usdCompact = new Intl.NumberFormat("en-US", {
 
 /** $395K, $3.52M: for sentences. "<$1" for a positive amount under a dollar. */
 export const usdShort = (n: number) => (n > 0 && n < 1 ? "<$1" : usdCompact.format(n));
+
+/** Days to sell, rounded up: "under a day", "3 days", "over a year". */
+export const days = (d: number) => (d < 1 ? "under a day" : d > 365 ? "over a year" : `${Math.ceil(d).toLocaleString("en-US")} day${Math.ceil(d) === 1 ? "" : "s"}`);

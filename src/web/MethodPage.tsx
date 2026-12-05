@@ -30,7 +30,8 @@ const GLOSSARY: [string, string][] = [
   ["Dependence", "The largest venue's share of counted depth, as a score from 0 to 100."],
   ["Knock out, stress test", "Remove a venue to see what is left without it."],
   ["Land and water", "In the charts, blue is depth you can sell into; buff is depth removed by the stress test."],
-  ["Position check", "A sale compared with counted depth, with Solana pools alone, and with what is left without the largest venue."],
+  ["Exit plan", "A sale set against counted depth, Solana pools alone, and what is left without the largest venue: the share of depth it uses and the days it takes."],
+  ["Days at 10% of trading", "Sale ÷ (10% × the route's last 24 hours of trading): how long the sale takes if it is a tenth of each day's trading."],
   ["Thinnest hour", "The lowest counted depth in any hour of the depth history."],
   ["Gone", "In the depth history, a venue holding 1% or more of quoted depth that is missing from two hourly snapshots in a row."],
 ];
@@ -126,12 +127,17 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
             <var>n</var> for <var>n</var> equal venues.
           </p>
 
-          <h2>5. Position check</h2>
+          <h2>5. Exit plan</h2>
           <p>
-            A sale <var>X</var> is divided by three depths: all counted depth, Solana pools alone, and <var>S</var>, what is
-            left without the knocked-out venues (or the largest, when none is knocked out). Up to 1, it is the share of that
-            depth the sale would use. Above 1, the sale is larger than the depth and we give no price: beyond 2% the order
-            books are not known.
+            A sale <var>X</var> is set against three routes out: every counted venue, Solana pools alone (what a wallet
+            reaches with no exchange account), and what is left without the knocked-out venues (or the largest, when none is
+            knocked out). <var>X</var> ÷ the route&apos;s depth is the share of that depth the sale would use. Above 1, the
+            sale is larger than the depth and we give no price: beyond 2% the order books are not known.
+          </p>
+          <p>
+            Days to sell is <var>X</var> ÷ (10% × <var>V</var>), where <var>V</var> is the route&apos;s last 24 hours of
+            trading. A tenth of a day&apos;s trading is a common limit for selling without becoming the market. It rests on
+            one day of trading as the venues report it, so it is a guide to the order of size: a day, a week, a year.
           </p>
 
           <h2>6. Wallet ranking</h2>

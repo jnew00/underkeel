@@ -1,9 +1,10 @@
-// Wallet ranking (R5, PRD method step 7): each holding's position value against the
-// depth that survives losing its top venue. Ratios above 1 are flagged.
+// Wallet ranking (R5, PRD method step 7): each holding's position value against its depth, a day's
+// trading, and the depth that survives losing its top venue. Ratios above 1 are flagged.
 import type { WalletHolding, WalletReport } from "../api.ts";
 import type { WalletBalance } from "../coingecko/types.ts";
+import { daysToExit } from "./exit.ts";
 import { headline, type Headline } from "./headline.ts";
-import type { DepthView } from "./venues.ts";
+import { venuesInView, type DepthView } from "./venues.ts";
 
 type Unranked = (WalletReport & { ok: true })["unranked"][number];
 
@@ -26,6 +27,10 @@ export interface HoldingRow {
   holding: WalletHolding;
   /** Null when the venue map could not be read. */
   h: Headline | null;
+  /** Position value ÷ depth in the view; null when depth or value is unknown. */
+  nowRatio: number | null;
+  /** Days to sell the position at a tenth of the view's 24h trading; null when value is unknown or nothing traded. */
+  exitDays: number | null;
   /** Position value ÷ surviving depth; Infinity when nothing survives; null when depth or value is unknown. */
   exitRatio: number | null;
   flagged: boolean;
@@ -34,11 +39,15 @@ export interface HoldingRow {
 export function rankHoldings(holdings: WalletHolding[], view: DepthView, sort: WalletSort): HoldingRow[] {
   const rows = holdings.map((holding): HoldingRow => {
     const h = holding.map ? headline(holding.map, view) : null;
+    let nowRatio: number | null = null;
+    let exitDays: number | null = null;
     let exitRatio: number | null = null;
-    if (h?.dependence && holding.valueUsd !== null) {
+    if (h?.dependence && holding.map && holding.valueUsd !== null) {
+      nowRatio = holding.valueUsd / h.totalUsd;
+      exitDays = daysToExit(holding.valueUsd, venuesInView(holding.map, view).reduce((n, v) => n + v.volumeUsd, 0));
       exitRatio = h.survivingUsd > 0 ? holding.valueUsd / h.survivingUsd : Infinity;
     }
-    return { holding, h, exitRatio, flagged: exitRatio !== null && exitRatio > 1 };
+    return { holding, h, nowRatio, exitDays, exitRatio, flagged: exitRatio !== null && exitRatio > 1 };
   });
   // Rows without a figure for the sort key go last, largest position first.
   const key = (r: HoldingRow) => (sort === "exit" ? r.exitRatio : (r.h?.dependence?.score ?? null));
