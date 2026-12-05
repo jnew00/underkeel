@@ -1,9 +1,12 @@
+import { useState } from "react";
 import type { LeaderboardEntry } from "../lib/api.ts";
-import { pct } from "../lib/format.ts";
+import { pct, usdShort } from "../lib/format.ts";
+import { rankByExit } from "../lib/method/leaderboard.ts";
 import { Attribution } from "./Attribution.tsx";
+import { useWidth } from "./DepthStrip.tsx";
 import { Explainer } from "./Explainer.tsx";
 import { useLeaderboard } from "./LeaderboardPage.tsx";
-import { Link } from "./router.tsx";
+import { Link, navigate } from "./router.tsx";
 import { SearchBox } from "./SearchBox.tsx";
 import { WalletInput } from "./WalletPage.tsx";
 
@@ -20,8 +23,8 @@ export function Home() {
           </h1>
           <p className="lead">How much of what you hold can you actually sell?</p>
           <p className="intro">
-            A token&apos;s market cap and its quoted liquidity both overstate what a holder can sell. We count the depth that
-            is there within 2% of the price, and how long a position takes to sell.
+            A token&apos;s market cap and its quoted liquidity both overstate what a holder can sell. We count the depth that is there within 2% of
+            the price, and how long a position takes to sell.
           </p>
           <h2 id="wallet-h">Check a wallet</h2>
           <WalletInput initial="" />
@@ -38,15 +41,13 @@ export function Home() {
   );
 }
 
-const BANDS = [
-  { below: 10_000, label: "Under $10K" },
-  { below: 100_000, label: "$10K to $100K" },
-  { below: 1_000_000, label: "$100K to $1M" },
-  { below: Infinity, label: "$1M or more" },
-];
-const EXAMPLES = 3;
+const THIN_USD = 10_000;
+const depthOf = (e: LeaderboardEntry) => e.views.counted?.totalUsd ?? null;
 
-/** The latest leaderboard run (R9) by counted sell depth: how many of the 100 fall in each band. */
+/**
+ * The latest leaderboard run (R9): the token with the least counted depth for its market cap, then
+ * all of them on market cap against counted depth.
+ */
 function Market() {
   const load = useLeaderboard();
   const report = load.state === "done" && load.report.ok ? load.report : null;
@@ -58,56 +59,152 @@ function Market() {
       </section>
     );
   }
-  const depth = (e: LeaderboardEntry) => e.views.counted?.totalUsd ?? null;
-  const byCap = [...report.entries].sort((a, b) => (b.marketCapUsd ?? 0) - (a.marketCapUsd ?? 0));
-  const bands = BANDS.map((b, i) => ({
-    label: b.label,
-    entries: byCap.filter((e) => {
-      const d = depth(e);
-      return d !== null && d >= (i ? BANDS[i - 1].below : 0) && d < b.below;
-    }),
-  }));
-  bands.push({ label: "No counted depth", entries: byCap.filter((e) => depth(e) === null) });
-  const most = Math.max(...bands.map((b) => b.entries.length));
-  const shares = byCap.flatMap((e) => (depth(e) !== null && e.marketCapUsd ? [depth(e)! / e.marketCapUsd] : [])).sort((a, b) => a - b);
+  const n = report.entries.length;
+  const worst = rankByExit(report.entries, "counted").find((e) => depthOf(e) !== null && e.marketCapUsd);
+  const under = report.entries.filter((e) => (depthOf(e) ?? Infinity) < THIN_USD).length;
+  const shares = report.entries.flatMap((e) => (depthOf(e) !== null && e.marketCapUsd ? [depthOf(e)! / e.marketCapUsd] : [])).sort((a, b) => a - b);
   const median = shares.length ? (shares[Math.floor((shares.length - 1) / 2)] + shares[Math.ceil((shares.length - 1) / 2)]) / 2 : null;
   return (
     <section className="examples market" aria-labelledby="market-h">
-      <h2 id="market-h">The {report.entries.length} largest Solana tokens</h2>
-      <p className="market-lead">
-        <span className="d big">{bands[0].entries.length}</span> have under $10,000 of sell depth within 2% of the price.
+      <h2 id="market-h">The {n} largest Solana tokens</h2>
+      {worst && (
+        <p className="market-lead">
+          <Link to={`/token/${encodeURIComponent(worst.coinId)}`}>{worst.name}</Link> has a {usdShort(worst.marketCapUsd!)} market cap and{" "}
+          <span className="d big">{usdShort(depthOf(worst)!)}</span> of sell depth within 2% of the price.
+        </p>
+      )}
+      <p className="market-sub">
+        <b>{under}</b> of the {n} have under {usdShort(THIN_USD)}.
       </p>
-      <ol className="bands">
-        {bands
-          .filter((b) => b.entries.length > 0)
-          .map((b) => (
-            <li key={b.label}>
-              <span className="band-label">{b.label}</span>
-              <span className="band-bar" aria-hidden="true">
-                <i style={{ width: `${(100 * b.entries.length) / most}%` }} />
-              </span>
-              <span className="band-n">{b.entries.length}</span>
-              <span className="band-ex">
-                {b.entries.slice(0, EXAMPLES).map((e, i) => (
-                  <span key={e.coinId}>
-                    {i > 0 && ", "}
-                    <Link to={`/token/${encodeURIComponent(e.coinId)}`}>{e.symbol.toUpperCase()}</Link>
-                  </span>
-                ))}
-                {b.entries.length > EXAMPLES && " and others"}
-              </span>
-            </li>
-          ))}
-      </ol>
+      <DepthScatter entries={report.entries} worst={worst ?? null} />
       <p className="note">
-        Counted sell depth, from the run of {report.takenAt.slice(0, 10)}; the largest by market cap in each band are named.
-        {median !== null && <> The median token&apos;s counted depth is {pct(median, 2)} of its market cap.</>} Stablecoins,
-        staked and wrapped tokens are left out.
+        Counted sell depth, from the run of {report.takenAt.slice(0, 10)}.
+        {median !== null && <> The median token&apos;s counted depth is {pct(median, 2)} of its market cap.</>} Stablecoins, staked and wrapped tokens
+        are left out.
       </p>
       <p>
-        <Link to="/leaderboard">All {report.entries.length}, ranked</Link>
+        <Link to="/leaderboard">All {n}, ranked</Link>
       </p>
       <Attribution />
     </section>
+  );
+}
+
+/** Market cap against counted depth, both on log scales: water above $10K of depth, land below. */
+function DepthScatter({ entries, worst }: { entries: LeaderboardEntry[]; worst: LeaderboardEntry | null }) {
+  const [ref, width] = useWidth();
+  const [hover, setHover] = useState<LeaderboardEntry | null>(null);
+  const pts = entries.flatMap((e) => {
+    const d = depthOf(e);
+    return d !== null && d > 0 && e.marketCapUsd ? [{ e, cap: e.marketCapUsd, d }] : [];
+  });
+  if (pts.length < 2) return null;
+  const W = width;
+  const H = Math.round(Math.min(340, Math.max(240, W * 0.6)));
+  const m = { l: 46, r: 12, t: 10, b: 36 };
+  const lg = Math.log10;
+  const x0 = Math.floor(lg(Math.min(...pts.map((p) => p.cap))));
+  const x1 = Math.ceil(lg(Math.max(...pts.map((p) => p.cap))));
+  const y0 = Math.min(Math.floor(lg(Math.min(...pts.map((p) => p.d)))), lg(THIN_USD) - 1);
+  const y1 = Math.ceil(lg(Math.max(...pts.map((p) => p.d))));
+  const sx = (v: number) => m.l + ((lg(v) - x0) / (x1 - x0)) * (W - m.l - m.r);
+  const sy = (v: number) => m.t + (1 - (lg(v) - y0) / (y1 - y0)) * (H - m.t - m.b);
+  const decades = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => 10 ** (a + i));
+  const yTicks = decades(y0, y1).filter((_, i, all) => all.length <= 6 || i % 2 === (y1 - y0) % 2);
+  const shore = sy(THIN_USD);
+  // Depth as a share of market cap is a diagonal on log-log axes.
+  const diagonal = (share: number) => {
+    const a = Math.max(10 ** x0, 10 ** y0 / share);
+    const b = Math.min(10 ** x1, 10 ** y1 / share);
+    return a < b ? { x1: sx(a), y1: sy(a * share), x2: sx(b), y2: sy(b * share) } : null;
+  };
+  const read = hover ?? worst;
+  return (
+    <div className="scatter" ref={ref}>
+      {W > 0 && (
+        <svg
+          width={W}
+          height={H}
+          role="img"
+          aria-label={`Market cap against counted sell depth for ${pts.length} tokens, log scales; ${pts.filter((p) => p.d < THIN_USD).length} under ${usdShort(THIN_USD)}.`}
+        >
+          <rect className="water" x={m.l} y={m.t} width={W - m.l - m.r} height={shore - m.t} />
+          <rect className="land" x={m.l} y={shore} width={W - m.l - m.r} height={H - m.b - shore} />
+          <g className="grid">
+            {yTicks.map((v) => (
+              <g key={v}>
+                <line x1={m.l} x2={W - m.r} y1={sy(v)} y2={sy(v)} />
+                <text x={m.l - 6} y={sy(v)} dy="0.32em" textAnchor="end">
+                  {usdShort(v)}
+                </text>
+              </g>
+            ))}
+            {decades(x0, x1).map((v) => (
+              <g key={v}>
+                <line x1={sx(v)} x2={sx(v)} y1={m.t} y2={H - m.b} />
+                <text x={sx(v)} y={H - m.b + 16} textAnchor="middle">
+                  {usdShort(v)}
+                </text>
+              </g>
+            ))}
+          </g>
+          {[0.01, 0.0001].map((share) => {
+            const l = diagonal(share);
+            return (
+              l && (
+                <g key={share} className="ratio">
+                  <line {...l} />
+                  {W >= 420 && (
+                    <text x={l.x2 - 4} y={l.y2 + 12} textAnchor="end">
+                      {pct(share, share < 0.01 ? 2 : 0)} of market cap
+                    </text>
+                  )}
+                </g>
+              )
+            );
+          })}
+          <line className="shore" x1={m.l} x2={W - m.r} y1={shore} y2={shore} />
+          <text className="shore-label" x={W - m.r - 4} y={shore + 14} textAnchor="end">
+            under {usdShort(THIN_USD)}
+          </text>
+          <text className="axis-title" x={W - m.r} y={H - 2} textAnchor="end">
+            Market cap
+          </text>
+          <text className="axis-title" x={m.l + 4} y={m.t + 12}>
+            Counted sell depth within 2%
+          </text>
+          {pts.map((p) => (
+            <circle
+              key={p.e.coinId}
+              className={`dot${p.e === worst ? " worst" : ""}${p.e === hover ? " on" : ""}`}
+              cx={sx(p.cap)}
+              cy={sy(p.d)}
+              r={p.e === worst || p.e === hover ? 6 : 4}
+            />
+          ))}
+          {pts.map((p) => (
+            <circle
+              key={p.e.coinId}
+              className="hit"
+              cx={sx(p.cap)}
+              cy={sy(p.d)}
+              r={10}
+              onPointerEnter={() => setHover(p.e)}
+              onPointerLeave={() => setHover((h) => (h === p.e ? null : h))}
+              onClick={() => navigate(`/token/${encodeURIComponent(p.e.coinId)}`)}
+            />
+          ))}
+        </svg>
+      )}
+      <p className="scatter-read" aria-live="polite">
+        {read ? (
+          <>
+            <b>{read.symbol.toUpperCase()}</b> {read.name}: {usdShort(read.marketCapUsd ?? 0)} market cap,{" "}
+            <span className="d">{usdShort(depthOf(read) ?? 0)}</span> counted depth.{" "}
+          </>
+        ) : null}
+        <span className="src">Point at a dot to read it; click to open the token.</span>
+      </p>
+    </div>
   );
 }

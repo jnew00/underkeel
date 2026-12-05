@@ -128,7 +128,7 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
 2. [x] **Wallet: paper value against the Jupiter total as a running figure** that updates as each quote lands. Today the total appears only after the last quote.
 3. [x] **Wallet table from nine columns to five:** token, value, sells for, fits (as a bar), days to sell. "Position ÷ left" and "Days at 10%" get plain names here and on the token page.
 4. [x] **Wallet: fold holdings under $10 into a closed disclosure, and fix the `242,755,865×` cell** on bullwifhat (a near-zero depth left). Ten rows of $2 to $8 tokens marked "nothing left" crowd the second table.
-5. [ ] **Home: lead with the worst row of the leaderboard** ("$52M market cap, $46 of sell depth" on 5 Dec, read live) and a log-log scatter of market cap against counted depth for the 100.
+5. [x] **Home: lead with the worst row of the leaderboard** ("$52M market cap, $46 of sell depth" on 5 Dec, read live) and a log-log scatter of market cap against counted depth for the 100.
 6. [ ] **Example wallet that matches the contributor persona,** in place of the exchange hot wallet with $150K to $430K positions. Run the R5 check on it (10 tokens, under 10 s).
 7. [ ] **Verify the 20 seed tokens by hand** against CoinGecko's markets tab and Jupiter, and fix what disagrees.
 8. [ ] **Share card: lead with depth against market cap,** not "Without Binance, $602K of $732K left".
@@ -151,7 +151,7 @@ Four screens and one tool. Information layout comes first; visual styling is a l
 
 - The question ("How much of what you hold can you actually sell?"), then the wallet box (paste or connect) and an example wallet.
 - Token search by name, ticker or mint address second, and the first-visit explainer closed.
-- The finding, from the latest leaderboard run: how many of the 100 largest Solana tokens have under $10,000 of counted sell depth, the 100 in bands of depth with the largest tokens of each band linked, and the median depth ÷ market cap.
+- The finding, from the latest leaderboard run: the token with the least counted depth for its market cap, how many of the 100 largest Solana tokens have under $10,000 of counted sell depth, a log-log scatter of market cap against counted depth for the 100 (each dot opens its token), and the median depth ÷ market cap.
 
 ### Token page
 
