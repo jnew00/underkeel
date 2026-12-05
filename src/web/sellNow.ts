@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { JupiterRateLimit, KEYLESS_GAP_MS, quoteOut, sellQuote, USDC_MINT, USDC_UNIT } from "../lib/jupiter.ts";
 
 /**
@@ -27,11 +27,14 @@ const keyOf = (h: { mint: string; balanceRaw: string }) => `${h.mint}:${h.balanc
  */
 export function useSellNow(holdings: { mint: string; balanceRaw: string }[]): Map<string, SellNow> {
   const [, tick] = useState(0);
-  // Once per mount, before the first render reads them: old quotes would be set against a fresh value.
-  useState(() => {
-    for (const [k, q] of done) if (Date.now() - q.at > SELL_NOW_TTL_MS) done.delete(k);
-  });
   const keys = holdings.map(keyOf).join(",");
+  // Each time the balances change (fresh values arrive), before this render reads the quotes: an
+  // old quote would be set against a fresh value, so it is dropped and quoted again.
+  const purgedFor = useRef<string | null>(null);
+  if (purgedFor.current !== keys) {
+    purgedFor.current = keys;
+    for (const [k, q] of done) if (Date.now() - q.at > SELL_NOW_TTL_MS) done.delete(k);
+  }
   useEffect(() => {
     const ctrl = new AbortController();
     const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));

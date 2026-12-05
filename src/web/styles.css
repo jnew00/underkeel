@@ -533,7 +533,7 @@ summary::marker { color: var(--ink-mute); }
 .scatter .dot { fill: var(--ink); stroke: #fff; stroke-width: 1.5; pointer-events: none; }
 .scatter .dot.worst { fill: var(--hazard); }
 .scatter .dot.on { fill: var(--ink-soft); }
-.scatter .hit { fill: transparent; cursor: pointer; }
+.scatter svg.pointing { cursor: pointer; }
 .scatter-read { min-height: 2.8em; margin: 6px 0 0; font-size: 14px; }
 .market-lead .big { font-size: 46px; line-height: 1; }
 .home h2 { font-size: 18px; }

@@ -67,7 +67,7 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
         Depth over time
         {drops.length > 0 && (
           <span className="drop-sum">
-            : {view} depth fell {pct(drops[0].fall, 0)} {span(drops[0].hours)} from {when(drops[0].at)}
+            : {view} depth fell {pct(drops[0].fall, 0)} {span(drops[0].hours, drops[0].atLeast)} from {when(drops[0].at)}
           </span>
         )}
       </summary>
@@ -77,7 +77,8 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
 }
 
 /** "for an hour", "for 3 hours", or "and has not recovered". */
-const span = (hours: number | null) => (hours === null ? "and has not recovered" : hours === 1 ? "for an hour" : `for ${hours} hours`);
+const span = (hours: number | null, atLeast = false) =>
+  hours === null ? "and has not recovered" : `for ${atLeast ? "at least " : ""}${hours === 1 ? "an hour" : `${hours} hours`}`;
 
 /** R12: the falls of total depth to under half the day before, largest first, each with the venue that lost most. */
 function Drops({ drops, view }: { drops: DepthDrop[]; view: DepthView }) {
@@ -85,16 +86,18 @@ function Drops({ drops, view }: { drops: DepthDrop[]; view: DepthView }) {
     <ul className="drops">
       {drops.map((d) => (
         <li key={d.at}>
-          <Hazard /> {view === "counted" ? "Counted" : "Quoted"} depth fell <span className="d">{pct(d.fall, 0)}</span> {span(d.hours)} from{" "}
+          <Hazard /> {view === "counted" ? "Counted" : "Quoted"} depth fell <span className="d">{pct(d.fall, 0)}</span> {span(d.hours, d.atLeast)} from{" "}
           {when(d.at)}
           {d.venue && (
             <>
               :{" "}
               {d.venue.how === "missing"
                 ? `${d.venue.name} was missing from CoinGecko's data`
-                : d.venue.how === "idle"
-                  ? `${d.venue.name}'s book was more than a day of its trading, so it was not counted`
-                  : `${d.venue.name} fell from ${usdShort(d.venue.fromUsd)} to ${usdShort(d.venue.toUsd)}`}
+                : d.venue.how === "rekeyed"
+                  ? `${d.venue.name} was not matched to its pool address that hour, so its depth was ${view === "counted" ? "counted at the estimate" : "listed under another key"}`
+                  : d.venue.how === "idle"
+                    ? `${d.venue.name}'s book was more than a day of its trading, so it was not counted`
+                    : `${d.venue.name} fell from ${usdShort(d.venue.fromUsd)} to ${usdShort(d.venue.toUsd)}`}
             </>
           )}
           .

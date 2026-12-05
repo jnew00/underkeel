@@ -90,4 +90,21 @@ describe("depth drops and the thinnest hour", () => {
     const gap = buildHistory("kamino", runs, rows.filter((r) => !(r.takenAt === at && r.venueId === binance)), checks);
     expect(depthDrops(gap, "counted")[0].venue).toMatchObject({ name: "Binance", how: "missing", toUsd: 0 });
   });
+
+  it("says the drop lasted at least as long when the hour after it was not read", () => {
+    const after = Date.parse("2026-12-04T19:05:15.000Z");
+    const unread = buildHistory("kamino", runs, rows.filter((r) => r.takenAt !== after), checks);
+    expect(depthDrops(unread, "counted")[0]).toMatchObject({ at: "2026-12-04T18:05:15.000Z", hours: 1, atLeast: true });
+    expect(depthDrops(h, "counted")[0].atLeast).toBe(false);
+  });
+
+  it("names a pool that a failed pools lookup re-keyed, not as missing", () => {
+    // Pools alone, so the pools' own fall is the drop; their measured figures do not follow a new key.
+    const at = h.times.length - 3;
+    const t = Date.parse(h.times[at]);
+    const rekeyed = buildHistory("kamino", runs, rows.map((r) => (r.takenAt === t && r.type === "solana_pool" ? { ...r, venueId: `orca:${r.venueId}` } : r)), checks);
+    const pools = (v: "counted" | "quoted") => rekeyed.views[v].filter((s) => s.type === "solana_pool");
+    const drop = depthDrops({ ...rekeyed, views: { counted: pools("counted"), quoted: pools("quoted") } }, "counted").find((d) => d.at === h.times[at]);
+    expect(drop?.venue).toMatchObject({ type: "solana_pool", how: "rekeyed" });
+  });
 });

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type MouseEvent, type PointerEvent } from "react";
 import type { LeaderboardEntry } from "../lib/api.ts";
 import { pct, usdShort } from "../lib/format.ts";
 import { rankByExit } from "../lib/method/leaderboard.ts";
@@ -43,6 +43,8 @@ export function Home() {
 
 const THIN_USD = 10_000;
 const depthOf = (e: LeaderboardEntry) => e.views.counted?.totalUsd ?? null;
+/** Read, with quoted depth, but none of it counted: $0, not missing. */
+const noneCounted = (e: LeaderboardEntry) => !e.views.counted && !!e.views.quoted;
 
 /**
  * The latest leaderboard run (R9): the token with the least counted depth for its market cap, then
@@ -61,7 +63,8 @@ function Market() {
   }
   const n = report.entries.length;
   const worst = rankByExit(report.entries, "counted").find((e) => depthOf(e) !== null && e.marketCapUsd);
-  const under = report.entries.filter((e) => (depthOf(e) ?? Infinity) < THIN_USD).length;
+  const under = report.entries.filter((e) => noneCounted(e) || (depthOf(e) ?? Infinity) < THIN_USD).length;
+  const zero = report.entries.filter(noneCounted).length;
   const shares = report.entries.flatMap((e) => (depthOf(e) !== null && e.marketCapUsd ? [depthOf(e)! / e.marketCapUsd] : [])).sort((a, b) => a - b);
   const median = shares.length ? (shares[Math.floor((shares.length - 1) / 2)] + shares[Math.ceil((shares.length - 1) / 2)]) / 2 : null;
   return (
@@ -79,8 +82,11 @@ function Market() {
       <DepthScatter entries={report.entries} worst={worst ?? null} />
       <p className="note">
         Counted sell depth, from the run of {report.takenAt.slice(0, 10)}.
-        {median !== null && <> The median token&apos;s counted depth is {pct(median, 2)} of its market cap.</>} Stablecoins, staked and wrapped tokens
-        are left out.
+        {median !== null && <> The median token&apos;s counted depth is {pct(median, 2)} of its market cap.</>}
+        {zero > 0 && (
+          <> {zero === 1 ? "One has no counted depth at all and is not drawn." : `${zero} have no counted depth at all and are not drawn.`}</>
+        )}{" "}
+        Stablecoins, staked and wrapped tokens are left out.
       </p>
       <p>
         <Link to="/leaderboard">All {n}, ranked</Link>
@@ -89,6 +95,8 @@ function Market() {
     </section>
   );
 }
+
+const HIT_PX = 12;
 
 /** Market cap against counted depth, both on log scales: water above $10K of depth, land below. */
 function DepthScatter({ entries, worst }: { entries: LeaderboardEntry[]; worst: LeaderboardEntry | null }) {
@@ -104,9 +112,10 @@ function DepthScatter({ entries, worst }: { entries: LeaderboardEntry[]; worst: 
   const m = { l: 46, r: 12, t: 10, b: 36 };
   const lg = Math.log10;
   const x0 = Math.floor(lg(Math.min(...pts.map((p) => p.cap))));
-  const x1 = Math.ceil(lg(Math.max(...pts.map((p) => p.cap))));
+  const x1 = Math.max(x0 + 1, Math.ceil(lg(Math.max(...pts.map((p) => p.cap)))));
   const y0 = Math.min(Math.floor(lg(Math.min(...pts.map((p) => p.d)))), lg(THIN_USD) - 1);
-  const y1 = Math.ceil(lg(Math.max(...pts.map((p) => p.d))));
+  // The shore ($10K) always lies inside the plot.
+  const y1 = Math.max(lg(THIN_USD) + 1, Math.ceil(lg(Math.max(...pts.map((p) => p.d)))));
   const sx = (v: number) => m.l + ((lg(v) - x0) / (x1 - x0)) * (W - m.l - m.r);
   const sy = (v: number) => m.t + (1 - (lg(v) - y0) / (y1 - y0)) * (H - m.t - m.b);
   const decades = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => 10 ** (a + i));
@@ -119,12 +128,31 @@ function DepthScatter({ entries, worst }: { entries: LeaderboardEntry[]; worst: 
     return a < b ? { x1: sx(a), y1: sy(a * share), x2: sx(b), y2: sy(b * share) } : null;
   };
   const read = hover ?? worst;
+  // One hit test for the plot: the nearest dot within reach, so close dots each open their own token.
+  const nearest = (ev: PointerEvent | MouseEvent) => {
+    const box = ev.currentTarget.getBoundingClientRect();
+    const [x, y] = [ev.clientX - box.left, ev.clientY - box.top];
+    let best: LeaderboardEntry | null = null;
+    let dist = HIT_PX ** 2;
+    for (const p of pts) {
+      const d = (sx(p.cap) - x) ** 2 + (sy(p.d) - y) ** 2;
+      if (d <= dist) [best, dist] = [p.e, d];
+    }
+    return best;
+  };
   return (
     <div className="scatter" ref={ref}>
       {W > 0 && (
         <svg
           width={W}
           height={H}
+          className={hover ? "pointing" : undefined}
+          onPointerMove={(ev) => setHover(nearest(ev))}
+          onPointerLeave={() => setHover(null)}
+          onClick={(ev) => {
+            const e = nearest(ev);
+            if (e) navigate(`/token/${encodeURIComponent(e.coinId)}`);
+          }}
           role="img"
           aria-label={`Market cap against counted sell depth for ${pts.length} tokens, log scales; ${pts.filter((p) => p.d < THIN_USD).length} under ${usdShort(THIN_USD)}.`}
         >
@@ -180,18 +208,6 @@ function DepthScatter({ entries, worst }: { entries: LeaderboardEntry[]; worst: 
               cx={sx(p.cap)}
               cy={sy(p.d)}
               r={p.e === worst || p.e === hover ? 6 : 4}
-            />
-          ))}
-          {pts.map((p) => (
-            <circle
-              key={p.e.coinId}
-              className="hit"
-              cx={sx(p.cap)}
-              cy={sy(p.d)}
-              r={10}
-              onPointerEnter={() => setHover(p.e)}
-              onPointerLeave={() => setHover((h) => (h === p.e ? null : h))}
-              onClick={() => navigate(`/token/${encodeURIComponent(p.e.coinId)}`)}
             />
           ))}
         </svg>

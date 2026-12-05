@@ -181,6 +181,16 @@ export function stepTotals(series: HistorySeries[]): (number | null)[] {
 }
 
 /**
+ * A view's total in each step, null where the coin was not read. A read step with no venue in the
+ * view (every exchange idle, no pool) is 0, not a gap.
+ */
+export function viewTotals(report: HistoryReport & { ok: true }, view: DepthView): (number | null)[] {
+  const read = stepTotals(report.views.quoted);
+  const totals = stepTotals(report.views[view]);
+  return read.map((q, i) => (q === null ? null : (totals[i] ?? 0)));
+}
+
+/**
  * The lowest total from `since` on (the latest among equals) against the latest step read, as the
  * token page's depth history gives it. Null when no step from `since` was read.
  */
@@ -206,21 +216,23 @@ export interface DepthDrop {
   at: string;
   /** Hours the total stayed under DROP_TO of the baseline; null while it still is. */
   hours: number | null;
+  /** The hours after the last low step were not read, so the drop may have lasted longer. */
+  atLeast: boolean;
   /** The deepest fall against the baseline (median of the day before), 0-1. */
   fall: number;
   /** The venue that lost the most depth at the deepest step, and how. */
-  venue: { name: string; type: VenueType; how: "missing" | "idle" | "fell"; fromUsd: number; toUsd: number } | null;
+  venue: { name: string; type: VenueType; how: "missing" | "rekeyed" | "idle" | "fell"; fromUsd: number; toUsd: number } | null;
 }
 
 /**
  * Stretches where a view's total depth fell to under DROP_TO of the median of the day before,
  * largest falls first, at most `max`. At the deepest step, the venue that lost the most against the
- * step before the drop is named: missing (not in CoinGecko's snapshot that hour), idle (its book was
- * more than a day of its trading, so not counted) or fell.
+ * step before the drop is named: missing (not in CoinGecko's snapshot that hour), rekeyed (a pool
+ * read that hour under a key new to it, as when the pools lookup fails), idle (its book was more
+ * than a day of its trading, so not counted) or fell.
  */
 export function depthDrops(report: HistoryReport & { ok: true }, view: DepthView, max = 3): DepthDrop[] {
-  const series = report.views[view];
-  const totals = stepTotals(series);
+  const totals = viewTotals(report, view);
   const dayOf = Math.max(1, Math.round(24 / report.stepHours));
   const drops: (DepthDrop & { step: number })[] = [];
   for (let i = 0; i < totals.length; i++) {
@@ -243,10 +255,12 @@ export function depthDrops(report: HistoryReport & { ok: true }, view: DepthView
       step: i,
       at: report.times[i],
       hours: j >= totals.length ? null : (end - i + 1) * report.stepHours,
+      atLeast: j < totals.length && j > end + 1,
       fall: 1 - totals[deepest]! / base,
       venue: prev === null ? null : culprit(report, view, prev, deepest),
     });
-    i = j;
+    // The step that ended this drop is tested again as the start of the next.
+    i = j - 1;
   }
   return drops
     .sort((a, b) => b.fall - a.fall)
@@ -264,8 +278,15 @@ function culprit(report: HistoryReport & { ok: true }, view: DepthView, prev: nu
   if (!worst) return null;
   const toUsd = worst.depth[at] ?? 0;
   const quoted = report.views.quoted.find((s) => s.id === worst.id)?.depth[at] ?? 0;
-  const how = toUsd > 0 ? "fell" : quoted > 0 ? "idle" : "missing";
+  const how = toUsd > 0 ? "fell" : quoted > 0 ? "idle" : worst.type === "solana_pool" && rekeyedAt(report, worst, prev, at) ? "rekeyed" : "missing";
   return { name: worst.name, type: worst.type, how, fromUsd: worst.depth[prev] ?? 0, toUsd };
+}
+
+/** As `rekeyed` for venue events: a pool key not read at `prev` holds half the pool's quoted depth or more at `at`. */
+function rekeyedAt(report: HistoryReport & { ok: true }, pool: HistorySeries, prev: number, at: number) {
+  const q = report.views.quoted;
+  const was = q.find((s) => s.id === pool.id)?.depth[prev] ?? 0;
+  return q.some((s) => s.type === "solana_pool" && s.id !== pool.id && !s.depth[prev] && (s.depth[at] ?? 0) >= was / 2);
 }
 
 function lastReadBefore(xs: (number | null)[], i: number) {

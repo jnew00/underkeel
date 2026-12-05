@@ -519,8 +519,10 @@ function summary(ranked: number, assessed: number, over: number, flagged: number
   const stress = more > 0 ? ` ${more} more would be if ${them(more, "its", "their")} largest pool lost its liquidity.` : "";
   if (over === 0 && quoted === 0)
     return `All ${assessed} assessed holdings fit within the ${view} depth of their Solana pools, 2% from the price.${stress}`;
+  if (over === 0 && quoted === assessed)
+    return `All ${assessed} assessed holdings are larger than the ${view} depth we count in their Solana pools within 2% of the price, but Jupiter quotes each within ${FITS_PCT} of its value.${stress}`;
   if (over === 0)
-    return `All ${assessed} assessed holdings sell within 2% of the price: ${quoted} of them by a Jupiter quote within ${FITS_PCT} of ${them(quoted, "its", "their")} value, though ${them(quoted, "it is", "they are")} larger than the ${view} depth we count in ${them(quoted, "its", "their")} Solana pools.${stress}`;
+    return `${assessed - quoted} of ${assessed} assessed holdings fit within the ${view} depth of their Solana pools, 2% from the price. The other ${quoted} ${them(quoted, "is", "are")} larger than that depth, but Jupiter quotes ${them(quoted, "it", "them")} within ${FITS_PCT} of ${them(quoted, "its", "their")} value.${stress}`;
   const sold =
     quoted > 0
       ? ` ${quoted} more ${them(quoted, "is", "are")} by that figure, but Jupiter quotes ${them(quoted, "it", "them")} within ${FITS_PCT} of ${them(quoted, "its", "their")} value.`
