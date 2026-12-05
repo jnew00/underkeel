@@ -112,7 +112,7 @@ Checked against the live deploy, the test suite (135 tests pass) and the product
 - [x] R7 Jupiter cross-check. All 20 seeds have checks in `pool_checks` (27 coins so far).
 - [x] R8 Snapshots. 29 hourly runs from 3 Dec 23:05 UTC, largest gap 1 h.
 - [x] R9 Leaderboard, computed daily.
-- [ ] R10 MCP tool. Not built (item 14 below).
+- [x] R10 MCP tool (5 Dec): `POST /mcp`, tool `stress_token(token, failed_venue, sell_usd)`, called from Claude Code against the page's figures.
 - [x] R11 Share card. Renders; still leads with the knock-out (see the review list).
 - [x] R12 Depth history. Built. The hourly job fills the chart; nothing left to build.
 - [x] R16 Explainer and help.
@@ -137,7 +137,7 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
 11. [x] **Leaderboard: the last column is cut off at 1440px.** Wallet: a skeleton in place of "Reading holdings and venue depth…".
 12. [x] **Leaderboard: a "thinnest hour this week" column** for watchlist coins. Shown as a "7-day low" line under the sell depth, since the 50 watchlist coins are mostly the larger ones lower in the table; a column would be blank for most of the first rows.
 13. [x] **Token page: name depth drops as events** ("depth fell 71% for an hour on 4 Dec").
-14. [ ] **R10 MCP tool** (P1). The entry is complete without it; skip it and go to 15.
+14. [x] **R10 MCP tool** (P1). Built 5 Dec: `POST /mcp` on the Worker, one tool, `stress_token(token, failed_venue, sell_usd)`, the token page's counted figures for a failed venue (a venue, a DEX, the largest, all exchanges or all pools) and a sale. Checked from Claude Code; the figures match the page for Kamino with Binance out.
 15. [x] **README:** setup steps a judge can follow, "How Coingecko API is used", "How Solana is used", and the statement that all work is from 1 Dec.
 16. [ ] **Public GitHub repo,** after the leak check over the whole history. Search GitHub for similar hackathon entries.
 17. [ ] **Screenshots (2 to 4) and the demo video** (3 minutes or less), from the demo script. Screenshots done 5 Dec (`docs/screenshots/`); recording notes are under the demo script. The video is left.

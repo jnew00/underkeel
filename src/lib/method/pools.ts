@@ -22,7 +22,7 @@ const gap = (a: number, b: number) => Math.abs(a - b) / Math.max(a, b);
  * DEX never matches, even with the same pair and a similar reserve.
  */
 const POOL_DEX: Record<string, string> = { raydium2: "raydium" };
-const poolDexOf = (identifier: string) => POOL_DEX[identifier] ?? identifier;
+export const poolDexOf = (identifier: string) => POOL_DEX[identifier] ?? identifier;
 
 /** Each ticker gets at most one pool of its own DEX and each pool at most one ticker, deepest tickers first. */
 export function matchPools(tickers: ClassifiedTicker[], pools: PoolInfo[]): Map<ClassifiedTicker, PoolInfo> {

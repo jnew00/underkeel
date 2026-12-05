@@ -17,12 +17,33 @@ Data by Coingecko API.
 - **Wallet** (`/wallet/<address>`, or connect a wallet): SPL holdings worth $1 or more, each against the depth of its Solana pools, the days it takes to sell, and a Jupiter quote for the whole balance.
 - **Leaderboard** (`/leaderboard`): the 100 largest Solana tokens with depth, ranked by depth against market cap.
 - **Method** (`/method`): the method in plain words, worked through on live data for any token.
+- **For agents** (`/mcp`): an MCP server with one tool, `stress_token`. See [Use it from an agent](#use-it-from-an-agent).
 
 | Home | Token |
 | --- | --- |
 | ![Home: the 100 largest Solana tokens, market cap against sell depth](docs/screenshots/home.png) | ![Token page for Kamino: depth, a $10K sale, the venue strip and depth over time](docs/screenshots/token.png) |
 | **Wallet** | **Leaderboard** |
 | ![Wallet: each holding against its pool depth, with a Jupiter quote](docs/screenshots/wallet.png) | ![Leaderboard: least sell depth for the market cap first](docs/screenshots/leaderboard.png) |
+
+## Use it from an agent
+
+The live app is also an MCP server, at `https://last-venue-standing.jnew008538.workers.dev/mcp` (Streamable HTTP, no login, no key). In Claude Code:
+
+```bash
+claude mcp add --transport http underkeel https://last-venue-standing.jnew008538.workers.dev/mcp
+```
+
+Any other MCP client that takes a remote server URL works the same way. Then ask, for example: "Stress JUP: what is left without Binance, and can I sell $50K?"
+
+It has one tool, `stress_token`:
+
+| Argument | What it takes |
+| --- | --- |
+| `token` | A CoinGecko coin ID, a ticker, a name or a Solana mint (`kamino`, `JUP`, `Bonk`) |
+| `failed_venue` | The venue that goes away: an exchange or a pool from the venue list, a DEX (`orca` takes out all its pools), or `largest` (default), `all_exchanges`, `all_pools` |
+| `sell_usd` | Optional: a sale in dollars to set against the depth left |
+
+It returns the token page's figures on counted depth: the total and its split between pools and exchanges, the venues holding it, the dependence score, the depth left without the failed venue, and the sale against it in share of depth and days at 10% of a day's trading, with a link to the same state on the page. It makes no Jupiter quote; the page does that for a sale. Calls count against the same per-address limit as the pages (30 a minute). Locally, with `npm run dev` up, the server is at `http://localhost:5173/mcp`.
 
 ## Run it locally
 
@@ -85,6 +106,11 @@ The details, with the evidence for each rule, are on `/method` and in `docs/PRD.
 - **Jupiter quotes the sale.** The token page quotes the sale you set, and the wallet quotes every holding's whole balance to USDC, from the browser. That is the only price figure shown, and it is a quote.
 - **Wallets.** Paste any Solana address, or connect a wallet through the Wallet Standard (`src/web/wallets.ts`). Connecting reads the address only and asks for no signature. Each holding links to a Jupiter swap for that token.
 - **Any mint.** A token with no CoinGecko coin page (most memecoins) is read from its Solana pools against SOL, USDC or USDT.
+
+## Choices we checked
+
+- **Pools against other tokens.** For a token with a CoinGecko coin page, depth counts every Solana pool CoinGecko lists, including pools against tokens other than SOL, USDC or USDT, where a sale pays out that token instead of cash. On 5 Dec we checked all 100 leaderboard tokens: 95.1% of their counted pool depth is in pools against SOL, USDC or USDT (97.0% counting SOL liquid staking tokens such as jitoSOL), and 84 of the 92 tokens with pools have under 10% elsewhere. One token, hastra-auto, has all its pool depth in a pool against another token. Leaving those pools out would change that one row, so the rule stays. A token with no coin page is read from its pools against SOL, USDC or USDT only, since nothing else gives it a price.
+- **Venue figures, not only router quotes.** Depth could be measured entirely through Jupiter: quote sales of growing size through every route and find where the price falls 2%. That gives one figure for all Solana pools together, but it cannot say which venue a token depends on, and it cannot see exchanges, which hold 98% of counted depth on the leaderboard. Underkeel keeps CoinGecko's ±2% depth per venue, which the knock-out and the dependence score need, and uses Jupiter where a quote answers better. A cron measures each token's top three pools through Jupiter about twice a day (on 5 Dec, 81% of leaderboard pool depth by dollars was measured this way). The sale you set, and each wallet holding, is quoted live on Jupiter, and a quote that returns what a 2% move would overrides a pool figure that says the sale does not fit.
 
 ## Development
 

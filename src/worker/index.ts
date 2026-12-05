@@ -2,13 +2,14 @@ import { Hono, type MiddlewareHandler } from "hono";
 import { COIN_ID } from "../lib/api.ts";
 import { withChecks } from "../lib/method/pools.ts";
 import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
-import { coinLabel, coinOfMint, mintOf, refreshCoinMintsIfStale, search } from "./search.ts";
+import { coinLabel, refreshCoinMintsIfStale, search } from "./search.ts";
 import { recentChecks } from "./checks.ts";
 import { runCrossChecks } from "./crosscheck.ts";
 import { historyReport, thinnestReport } from "./history.ts";
 import { buildLeaderboard, latestLeaderboard } from "./leaderboard.ts";
 import { takeSnapshot } from "./snapshot.ts";
-import { tokenReport, unlistedReport } from "./token.ts";
+import { mcp } from "./mcp.ts";
+import { pageReport } from "./page.ts";
 import { walletReport } from "./wallet.ts";
 
 const app = new Hono<{ Bindings: Env }>();
@@ -34,35 +35,10 @@ app.use("/api/card/*", perIp((env) => env.LOOKUP_LIMIT));
 app.use("/api/wallet/*", perIp((env) => env.WALLET_LIMIT));
 
 app.get("/api/token/:id", async (c) => {
-  let id = c.req.param("id");
-  let mint: string | null = null;
-  if (SOLANA_ADDRESS.test(id)) {
-    // A mint: its coin when CoinGecko lists one, else its Solana pools alone.
-    mint = id;
-    let coinId = await coinOfMint(c.env, mint).catch(() => null);
-    if (!coinId) {
-      const r = await unlistedReport(c.env.CG_API_KEY, mint);
-      if (r.ok) {
-        c.header("cache-control", "public, max-age=60");
-        return c.json(r);
-      }
-      if (!("coinId" in r)) return c.json(r, r.status === 404 ? 404 : 502);
-      coinId = r.coinId;
-    }
-    id = coinId;
-  } else if (!COIN_ID.test(id)) return c.json({ ok: false, status: 400 }, 400);
-  else {
-    try {
-      mint = await mintOf(c.env, id);
-    } catch {
-      // No mint means no pool addresses; the venue map still works.
-    }
-  }
-  const report = await tokenReport(c.env.CG_API_KEY, id, mint);
-  if (!report.ok) return c.json(report, report.status === 404 ? 404 : 502);
-  const [checks, label] = await Promise.all([recentChecks(c.env, [id]).then((m) => m.get(id) ?? []), coinLabel(c.env, id).catch(() => null)]);
-  c.header("cache-control", report.poolsFailed === undefined ? "public, max-age=60" : "no-store");
-  return c.json({ ...report, map: withChecks(report.map, checks), checks, ...(label ? { symbol: label.symbol } : {}) });
+  const r = await pageReport(c.env, c.req.param("id"));
+  if (!r.ok) return c.json(r, r.status === 400 || r.status === 404 ? r.status : 502);
+  c.header("cache-control", r.cacheable ? "public, max-age=60" : "no-store");
+  return c.json(r.report);
 });
 
 app.get("/api/search", async (c) => {
@@ -153,6 +129,10 @@ app.get("/token/:id", async (c) => {
 });
 
 const attr = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+// R10: the MCP server for agents (POST only: no server-sent stream is offered).
+app.post("/mcp", mcp);
+app.on(["GET", "DELETE"], "/mcp", (c) => c.text("Method Not Allowed", 405, { allow: "POST" }));
 
 app.get("/api/leaderboard", async (c) => {
   const report = await latestLeaderboard(c.env);
