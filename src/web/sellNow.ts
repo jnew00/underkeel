@@ -15,8 +15,9 @@ export type SellNow =
 const FRACTIONS = [10n, 100n];
 
 const RATE_LIMIT_WAIT_MS = 10_000;
-// Kept for the page's life, so a change of view or sort does not quote again.
-const done = new Map<string, SellNow>();
+// Kept so a change of view or sort does not quote again; a wallet opened again after this long is quoted afresh.
+const SELL_NOW_TTL_MS = 5 * 60_000;
+const done = new Map<string, SellNow & { at: number }>();
 const keyOf = (h: { mint: string; balanceRaw: string }) => `${h.mint}:${h.balanceRaw}`;
 
 /**
@@ -26,6 +27,10 @@ const keyOf = (h: { mint: string; balanceRaw: string }) => `${h.mint}:${h.balanc
  */
 export function useSellNow(holdings: { mint: string; balanceRaw: string }[]): Map<string, SellNow> {
   const [, tick] = useState(0);
+  // Once per mount, before the first render reads them: old quotes would be set against a fresh value.
+  useState(() => {
+    for (const [k, q] of done) if (Date.now() - q.at > SELL_NOW_TTL_MS) done.delete(k);
+  });
   const keys = holdings.map(keyOf).join(",");
   useEffect(() => {
     const ctrl = new AbortController();
@@ -60,7 +65,7 @@ export function useSellNow(holdings: { mint: string; balanceRaw: string }[]): Ma
           result = { state: "failed" };
         }
         if (ctrl.signal.aborted) return;
-        done.set(keyOf(h), result);
+        done.set(keyOf(h), { ...result, at: Date.now() });
         tick((n) => n + 1);
       }
     })();

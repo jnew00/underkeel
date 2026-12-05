@@ -25,6 +25,9 @@ describe("exitRoutes", () => {
     const lessPool = exitRoutes(venues, new Set([pools[0].id, exchange.id]))[1];
     expect(lessPool.venueCount).toBe(pools.length - 1);
     expect(lessPool.depthUsd).toBeCloseTo(p.depthUsd - pools[0].sellDepthUsd, 6);
+
+    // An id not in the view (an old shared link) removes nothing, so the deepest goes as with none.
+    expect(exitRoutes(venues, new Set(["no-such-venue"]))[2]).toEqual(w);
   });
 });
 

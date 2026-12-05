@@ -29,10 +29,11 @@ describe("pickHoldings", () => {
 });
 
 describe("quoteFits", () => {
-  it("is true when the quote returns within 2% of the value", () => {
-    expect(quoteFits(100_000, 98_000)).toBe(true);
-    expect(quoteFits(100_000, 101_500)).toBe(true);
-    expect(quoteFits(100_000, 97_999)).toBe(false);
+  it("is true when the quote is within 1 - √0.98 of the value, on either side", () => {
+    expect(quoteFits(100_000, 99_000)).toBe(true);
+    expect(quoteFits(100_000, 101_000)).toBe(true);
+    expect(quoteFits(100_000, 98_900)).toBe(false);
+    expect(quoteFits(100_000, 101_100)).toBe(false);
     expect(quoteFits(null, 50)).toBe(false);
     expect(quoteFits(0, 0)).toBe(false);
   });

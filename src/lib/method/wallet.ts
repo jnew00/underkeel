@@ -3,6 +3,7 @@
 // are flagged.
 import type { WalletHolding, WalletReport } from "../api.ts";
 import type { WalletBalance } from "../coingecko/types.ts";
+import { TARGET_SHORTFALL } from "./crosscheck.ts";
 import { dependence, type Dependence } from "./dependence.ts";
 import { daysToExit } from "./exit.ts";
 import { knockOut } from "./knockout.ts";
@@ -30,15 +31,17 @@ export function pickHoldings(balances: WalletBalance[], max: number) {
 }
 
 /**
- * A quote for selling a whole position that returns this close to its value shows the position
- * sells within 2% of the price now. It is a measurement, so it overrides a pool-depth figure that
- * says the position does not fit: most pool depths are estimates, and Jupiter routes through pools
- * CoinGecko's tickers do not list.
+ * A quote for selling a whole position that returns this close to its value shows the sale moves
+ * the price no more than 2%: a sale that moves a pool 2% returns about 1% under the price
+ * (`TARGET_SHORTFALL`), the same definition as the depth. It is a measurement, so it overrides a
+ * pool-depth figure that says the position does not fit: most pool depths are estimates, and
+ * Jupiter routes through pools CoinGecko's tickers do not list. A quote well above the value says
+ * the value's price is off, so it proves nothing either way.
  */
-export const QUOTE_FITS_WITHIN = 0.02;
+export const QUOTE_FITS_WITHIN = TARGET_SHORTFALL;
 
 export function quoteFits(valueUsd: number | null, quoteUsd: number): boolean {
-  return valueUsd !== null && valueUsd > 0 && quoteUsd >= (1 - QUOTE_FITS_WITHIN) * valueUsd;
+  return valueUsd !== null && valueUsd > 0 && Math.abs(quoteUsd / valueUsd - 1) <= QUOTE_FITS_WITHIN;
 }
 
 export type WalletSort = "exit" | "dependence";

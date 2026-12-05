@@ -1,8 +1,9 @@
-import { useEffect, useState, type ReactNode, type SubmitEvent } from "react";
+import { useEffect, useState, type CSSProperties, type ReactNode, type SubmitEvent } from "react";
 import type { WalletReport } from "../lib/api.ts";
-import { days, pct, usd, usdShort, utc } from "../lib/format.ts";
+import { days, pct, times, usd, usdShort, utc } from "../lib/format.ts";
+import { USDC_MINT } from "../lib/jupiter.ts";
 import { PARTICIPATION } from "../lib/method/exit.ts";
-import type { DepthView } from "../lib/method/venues.ts";
+import type { DepthView, Venue } from "../lib/method/venues.ts";
 import { QUOTE_FITS_WITHIN, quoteFits, rankHoldings, type HoldingRow, type WalletSort } from "../lib/method/wallet.ts";
 import { SOLANA_ADDRESS } from "../lib/search.ts";
 import { Attribution } from "./Attribution.tsx";
@@ -16,8 +17,14 @@ const SELL_NOW_GAP = 0.25;
 /** A holding is a write-off when Jupiter returns under this share of its value, or has no route for any part of it. */
 const WRITE_OFF_BELOW = 0.1;
 const isWriteOff = (valueUsd: number, q: SellNow) => q.state === "none" || (q.state === "ok" && q.usd < WRITE_OFF_BELOW * valueUsd);
-/** The holding's quote shows it sells whole within 2% of its value, whatever its pool-depth ratios say. */
-const sellsNow = (r: HoldingRow, q: SellNow | undefined) => q?.state === "ok" && quoteFits(r.holding.valueUsd, q.usd);
+/**
+ * The quote shows a holding larger than its pool depth sells whole within 2% of the price anyway, so
+ * the pool figure is low. For a holding that fits, it says nothing about losing the largest pool.
+ */
+const sellsNow = (r: HoldingRow, q: SellNow | undefined) =>
+  r.nowRatio !== null && r.nowRatio > 1 && q?.state === "ok" && quoteFits(r.holding.valueUsd, q.usd);
+/** "1%": the shortfall a sale that moves the price 2% gets. */
+const FITS_PCT = `${Math.round(QUOTE_FITS_WITHIN * 100)}%`;
 
 type Load = { state: "loading" } | { state: "done"; report: WalletReport } | { state: "failed" };
 
@@ -108,7 +115,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
   const state = (children: ReactNode) => <p className="state whatif">{children}</p>;
   // Largest first, coins before unlisted tokens; holdings with no value have nothing to compare a quote with.
   const quotes = useSellNow(load.state === "done" && load.report.ok ? load.report.holdings.filter((h) => h.valueUsd !== null) : []);
-  if (load.state === "loading") return state("Reading holdings and venue depth…");
+  if (load.state === "loading") return <Skeleton />;
   if (load.state === "failed") return state(<>Could not reach the server. {retry}</>);
   const res = load.report;
   if (!res.ok) {
@@ -147,14 +154,14 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
         )}
         <SellNowLine rows={rows} quotes={quotes} />
         <p className="note">
-          Sell now is a live Jupiter quote for the whole holding, in USDC, beside its value at CoinGecko&apos;s price. A
-          write-off returns under {WRITE_OFF_BELOW * 100}% of its value, or has no route even for 1% of it.
-          Pool depth is what the token&apos;s Solana pools take within 2% of the price: a wallet sells there, and so does
-          the quote. Depth on exchanges needs an account on each and is shown under it, not counted. Position ÷ depth
-          above 1× means the whole position does not fit. Days are at {PARTICIPATION * 100}% of the pools&apos; last 24
-          hours of trading. Position ÷ left repeats the ratio without the largest pool. Most pool depths are estimates,
-          so a quote that returns within {QUOTE_FITS_WITHIN * 100}% of the value overrides them: that row is not marked.
-          Fetched {utc(res.fetchedAt)}.
+          Sells for is a live Jupiter quote for the whole holding, in USDC, set against its value at CoinGecko&apos;s
+          price. A write-off returns under {WRITE_OFF_BELOW * 100}% of its value, or has no route even for 1% of it. The
+          bar is the depth of the token&apos;s Solana pools within 2% of the price, where a wallet sells and the quote is
+          routed: the dark part is the holding, the dashed line what is left without the largest pool. Depth on exchanges
+          needs an account on each and is not counted. Days to sell are at {PARTICIPATION * 100}% of the pools&apos; last
+          24 hours of trading. Most pool depths are estimates, so for a holding larger than its pool depth, a quote within {FITS_PCT} of
+          the value (what a sale that moves the price 2% returns) overrides them: that row is not marked. Fetched{" "}
+          {utc(res.fetchedAt)}.
         </p>
       </section>
 
@@ -171,7 +178,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
         <span className="k">Rank by:</span>
         <span className="toggle" role="group" aria-label="Rank holdings by">
           <Link to={href({ sort: "exit" })} aria-current={sort === "exit" ? "true" : undefined}>
-            Position ÷ depth left
+            Size without the largest pool
           </Link>
           <Link to={href({ sort: "dependence" })} aria-current={sort === "dependence" ? "true" : undefined}>
             Dependence on one pool
@@ -179,7 +186,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
         </span>
       </div>
 
-      {rows.length > 0 && <HoldingsTable rows={rows} view={view} quotes={quotes} />}
+      {rows.length > 0 && <HoldingsTables rows={rows} view={view} quotes={quotes} />}
       <Attribution />
 
       {unlisted.length > 0 && (
@@ -191,7 +198,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
             Quoted is 2% of each reserve. Tokens sent to a wallet unasked often show a value they cannot be sold for: the
             Jupiter quote is the check.
           </p>
-          <HoldingsTable rows={unlisted} view={view} quotes={quotes} />
+          <HoldingsTables rows={unlisted} view={view} quotes={quotes} />
           <Attribution />
         </section>
       )}
@@ -235,6 +242,28 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
   );
 }
 
+/** Holdings worth less than this fold into a closed list under the table: rows of $2 tokens crowd out the positions. */
+const DUST_BELOW = 10;
+
+function HoldingsTables({ rows, view, quotes }: { rows: HoldingRow[]; view: DepthView; quotes: Map<string, SellNow> }) {
+  const dust = rows.filter((r) => r.holding.valueUsd !== null && r.holding.valueUsd < DUST_BELOW);
+  const main = rows.filter((r) => !dust.includes(r));
+  const dustUsd = dust.reduce((a, r) => a + r.holding.valueUsd!, 0);
+  return (
+    <>
+      {main.length > 0 && <HoldingsTable rows={main} view={view} quotes={quotes} />}
+      {dust.length > 0 && (
+        <details className="dust">
+          <summary>
+            {dust.length === 1 ? "1 holding" : `${dust.length} holdings`} under ${DUST_BELOW}, {usd(dustUsd)} in all
+          </summary>
+          <HoldingsTable rows={dust} view={view} quotes={quotes} />
+        </details>
+      )}
+    </>
+  );
+}
+
 function HoldingsTable({ rows, view, quotes }: { rows: HoldingRow[]; view: DepthView; quotes: Map<string, SellNow> }) {
   return (
     <div className="table-wrap">
@@ -243,13 +272,13 @@ function HoldingsTable({ rows, view, quotes }: { rows: HoldingRow[]; view: Depth
           <tr>
             <th>Token</th>
             <th className="num">Value</th>
-            <th className="num">Sell now</th>
-            <th className="num">Against value</th>
-            <th className="num">Pool depth</th>
-            <th className="num">Position ÷ depth</th>
-            <th className="num">Days at {PARTICIPATION * 100}%</th>
-            <th>Largest pool</th>
-            <th className="num">Position ÷ left</th>
+            <th className="num" title="A live Jupiter quote for the whole holding, in USDC">
+              Sells for
+            </th>
+            <th title="The holding against the depth of the token's Solana pools within 2% of the price">Against pool depth</th>
+            <th className="num" title={`At ${PARTICIPATION * 100}% of each day's trading in the token's Solana pools`}>
+              Days to sell
+            </th>
           </tr>
         </thead>
         <tbody>
@@ -262,32 +291,36 @@ function HoldingsTable({ rows, view, quotes }: { rows: HoldingRow[]; view: Depth
   );
 }
 
-/** The holdings' value at CoinGecko's prices beside what Jupiter quotes for selling each one whole, once every quote is in. */
+/**
+ * The holdings' value at CoinGecko's prices beside what Jupiter quotes for selling each one whole.
+ * The totals run as the quotes come in, largest holding first, so the figure that matters is there early.
+ */
 function SellNowLine({ rows, quotes }: { rows: HoldingRow[]; quotes: Map<string, SellNow> }) {
   const valued = rows.filter((r) => r.holding.valueUsd !== null);
   if (valued.length === 0) return null;
   const settled = valued.filter((r) => quotes.has(r.holding.mint));
-  if (settled.length < valued.length) {
-    return (
-      <p className="sub sell-now" aria-live="polite">
-        Quoting each holding on Jupiter: {settled.length} of {valued.length}…
-      </p>
-    );
-  }
+  const quoting = settled.length < valued.length;
+  const progress = quoting && (
+    <span className="src">
+      {" "}
+      Quoting on Jupiter: {settled.length} of {valued.length}…
+    </span>
+  );
   let paper = 0;
   let now = 0;
   let n = 0;
-  for (const r of valued) {
+  for (const r of settled) {
     const q = quotes.get(r.holding.mint)!;
     if (q.state !== "ok") continue;
     paper += r.holding.valueUsd!;
     now += q.usd;
     n++;
   }
-  const state = (s: SellNow["state"]) => valued.filter((r) => quotes.get(r.holding.mint)!.state === s).length;
+  const state = (s: SellNow["state"]) => settled.filter((r) => quotes.get(r.holding.mint)!.state === s).length;
   const whole = state("part") + state("none");
-  const noRoute = whole > 0 ? ` Jupiter has no route for ${whole === valued.length ? "any of them" : `${whole} more`} sold whole.` : "";
-  const dead = valued.filter((r) => isWriteOff(r.holding.valueUsd!, quotes.get(r.holding.mint)!));
+  const noRoute =
+    whole > 0 ? ` Jupiter has no route for ${!quoting && whole === valued.length ? "any of them" : `${whole} more`} sold whole.` : "";
+  const dead = settled.filter((r) => isWriteOff(r.holding.valueUsd!, quotes.get(r.holding.mint)!));
   const deadPaper = dead.reduce((a, r) => a + r.holding.valueUsd!, 0);
   const deadNow = dead.reduce((a, r) => {
     const q = quotes.get(r.holding.mint)!;
@@ -296,14 +329,22 @@ function SellNowLine({ rows, quotes }: { rows: HoldingRow[]; quotes: Map<string,
   const diff = now / paper - 1;
   return (
     <>
-      <p className="sub sell-now">
+      <p className="sub sell-now" aria-live="polite">
         {n === 0 ? (
-          noRoute.trim() || "The Jupiter quotes could not be read."
+          quoting ? (
+            <>
+              {noRoute.trim()}
+              {progress}
+            </>
+          ) : (
+            noRoute.trim() || "The Jupiter quotes could not be read."
+          )
         ) : (
           <>
             At CoinGecko&apos;s prices {n === 1 ? "1 holding is" : `${n} holdings are`} worth <b>{usdShort(paper)}</b>. Sold now
             through Jupiter {n === 1 ? "it returns" : "they return"} about <b>{usdShort(now)}</b>,{" "}
             {pct(Math.abs(diff), diff > -0.1 && diff < 0.1 ? 1 : 0)} {diff < 0 ? "less" : "more"}.{noRoute}
+            {progress}
           </>
         )}
       </p>
@@ -340,25 +381,35 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
       <span className="note">
         {hd.name}
         {hd.partial && " (ticker limit reached, depth may be incomplete)"}
-      </span>
+      </span>{" "}
+      <a className="jup" href={jupiterSell(hd.mint)} target="_blank" rel="noopener noreferrer">
+        Sell on Jupiter
+      </a>
     </td>
   );
   const diff = quote?.state === "ok" && hd.valueUsd ? quote.usd / hd.valueUsd - 1 : null;
   const fits = sellsNow(r, quote);
   const marked = r.flagged && !fits;
-  const over = r.nowRatio !== null && r.nowRatio > 1;
   const value = (
     <>
       <td className="num" data-label="Value">
         {hd.valueUsd !== null ? usdShort(hd.valueUsd) : "–"}
       </td>
-      <td className="num" data-label="Sell now">
+      <td className="num" data-label="Sells for">
         {hd.valueUsd === null ? (
           "–"
         ) : !quote ? (
           <span className="note">quoting…</span>
         ) : quote.state === "ok" ? (
-          usdShort(quote.usd)
+          <>
+            {usdShort(quote.usd)}
+            {diff !== null && (
+              <span className={`more${diff < -SELL_NOW_GAP ? " over" : ""}`}>
+                {diff < -SELL_NOW_GAP && <Hazard label={`More than ${SELL_NOW_GAP * 100}% under its value`} />} {diff < 0 ? "−" : "+"}
+                {pct(Math.abs(diff), Math.abs(diff) < 0.1 ? 1 : 0)} against value
+              </span>
+            )}
+          </>
         ) : quote.state === "part" ? (
           <span className="over" title="Jupiter has no route for the whole holding">
             <Hazard /> {pct(quote.fraction, 0)} of it returns {usdShort(quote.usd)}
@@ -371,16 +422,6 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
           <span className="note">no quote</span>
         )}
       </td>
-      <td className="num" data-label="Against value">
-        {diff === null ? (
-          "–"
-        ) : (
-          <span className={diff < -SELL_NOW_GAP ? "over" : undefined}>
-            {diff < -SELL_NOW_GAP && <Hazard label={`More than ${SELL_NOW_GAP * 100}% under its value`} />} {diff < 0 ? "−" : "+"}
-            {pct(Math.abs(diff), Math.abs(diff) < 0.1 ? 1 : 0)}
-          </span>
-        )}
-      </td>
     </>
   );
   if (!top || !dependence) {
@@ -388,7 +429,7 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
       <tr className={marked ? "flagged" : undefined}>
         {token}
         {value}
-        <td colSpan={5} className="note wide-cell">
+        <td colSpan={2} className="note wide-cell">
           {!r.read
             ? "venue data unavailable"
             : r.exchangesUsd > 0
@@ -402,47 +443,110 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
     <tr className={marked ? "flagged" : undefined}>
       {token}
       {value}
-      <td className="num dep" data-label="Pool depth">
-        {usdShort(r.poolsUsd)}
-        {r.exchangesUsd > 0 && (
-          <span className="more" title="Needs an account on each exchange; not counted in the ratios">
-            +{usdShort(r.exchangesUsd)} on exchanges
-          </span>
-        )}
-      </td>
-      <td className="num" data-label="Position ÷ depth">
-        <span className={over && !fits ? "over" : undefined}>
-          {over && !fits && <Hazard label="Larger than the pool depth" />} {r.nowRatio !== null ? `${ratio(r.nowRatio)}×` : "–"}
-        </span>
-        {over && fits && (
-          <span className="more" title="The Jupiter quote returns within 2% of the value, so the pool depth figure is low for this token">
-            the quote fits
-          </span>
-        )}
-      </td>
-      <td className="num" data-label={`Days at ${PARTICIPATION * 100}%`}>
+      <FitCell r={r} top={top} topShare={dependence.topShare} fits={fits} marked={marked} />
+      <td className="num end" data-label="Days to sell" title={`At ${PARTICIPATION * 100}% of each day's trading in its Solana pools`}>
         {r.exitDays !== null ? days(r.exitDays) : hd.valueUsd === null ? "–" : "no trading"}
-      </td>
-      <td data-label="Largest pool">
-        {top.name}, {pct(dependence.topShare, 0)}
-      </td>
-      <td className="num ratio end" data-label="Position ÷ left">
-        {marked && <Hazard label="Larger than the pool depth left" />}{" "}
-        {r.exitRatio === Infinity ? "nothing left" : r.exitRatio !== null ? `${ratio(r.exitRatio)}×` : "–"}
       </td>
     </tr>
   );
 }
 
+/**
+ * The holding against its token's Solana pools: a bar of their depth within 2% (soundings), the
+ * holding as the dark part, and a dashed line where the depth left without the largest pool ends.
+ */
+function FitCell({ r, top, topShare, fits, marked }: { r: HoldingRow; top: Venue; topShare: number; fits: boolean; marked: boolean }) {
+  const now = r.nowRatio;
+  const exchanges = r.exchangesUsd > 0 && (
+    <span title="Needs an account on each exchange; not counted">, +{usdShort(r.exchangesUsd)} on exchanges</span>
+  );
+  if (now === null) {
+    return (
+      <td data-label="Against pool depth">
+        <span className="d">{usdShort(r.poolsUsd)}</span> in Solana pools{exchanges}
+      </td>
+    );
+  }
+  const over = now > 1 && !fits;
+  const leftWithout = `without the ${top.name} pool (${pct(topShare, 0)} of it)`;
+  const leftLine =
+    r.exitRatio === Infinity ? `nothing left ${leftWithout}` : r.exitRatio !== null ? `${multiple(r.exitRatio)} ${leftWithout}` : null;
+  return (
+    <td className="fit-cell" data-label="Against pool depth" title={leftLine ? `The holding is ${leftLine}` : undefined}>
+      <span className="fit">
+        <span
+          className={`fit-bar${over ? " over" : ""}`}
+          style={{ "--use": Math.min(now, 1), "--left": 1 - topShare } as CSSProperties}
+          aria-hidden="true"
+        />
+        <span className={`d${over ? " over" : ""}`}>
+          {over && <Hazard label="Larger than the pool depth" />} {now <= 1 ? pct(now, now < 0.1 ? 1 : 0) : multiple(now)}
+        </span>
+      </span>
+      <span className="more">
+        {now <= 1 ? "of" : "the"} <span className="d">{usdShort(r.poolsUsd)}</span> in Solana pools{exchanges}
+      </span>
+      {now > 1 && fits ? (
+        <span className="more" title={`The Jupiter quote returns within ${FITS_PCT} of the value, what a sale that moves the price 2% returns, so the pool depth figure is low for this token`}>
+          the quote fits
+        </span>
+      ) : (
+        marked &&
+        now <= 1 &&
+        leftLine && (
+          <span className="more over">
+            <Hazard label="Larger than the pool depth left" /> {leftLine}
+          </span>
+        )
+      )}
+    </td>
+  );
+}
+
+/** Jupiter's swap page, set to sell the token for USDC. */
+const jupiterSell = (mint: string) => `https://jup.ag/swap?sell=${mint}&buy=${USDC_MINT}`;
+
+/**
+ * The headline. `over`: larger than their pool depth, with no quote to say otherwise. `quoted`:
+ * larger by that figure, but quoted within FITS_PCT of their value. `flagged`: over, or larger
+ * than the depth left without their largest pool.
+ */
 function summary(ranked: number, assessed: number, over: number, flagged: number, quoted: number, view: DepthView) {
   if (ranked === 0) return "No holding worth $1 or more in this wallet has a CoinGecko coin page.";
   if (assessed === 0) return `None of the ${ranked} ranked holdings has ${view} sell depth to assess.`;
   const more = flagged - over;
+  const them = (n: number, one: string, many: string) => (n === 1 ? one : many);
+  const stress = more > 0 ? ` ${more} more would be if ${them(more, "its", "their")} largest pool lost its liquidity.` : "";
+  if (over === 0 && quoted === 0)
+    return `All ${assessed} assessed holdings fit within the ${view} depth of their Solana pools, 2% from the price.${stress}`;
+  if (over === 0)
+    return `All ${assessed} assessed holdings sell within 2% of the price: ${quoted} of them by a Jupiter quote within ${FITS_PCT} of ${them(quoted, "its", "their")} value, though ${them(quoted, "it is", "they are")} larger than the ${view} depth we count in ${them(quoted, "its", "their")} Solana pools.${stress}`;
   const sold =
-    quoted > 0 ? ` ${quoted} more ${quoted === 1 ? "is" : "are"} by that figure, but Jupiter quotes ${quoted === 1 ? "it" : "them"} within ${QUOTE_FITS_WITHIN * 100}% of ${quoted === 1 ? "its" : "their"} value.` : "";
-  const stress = (more > 0 ? ` ${more} more would be if ${more === 1 ? "its" : "their"} largest pool lost its liquidity.` : "") + sold;
-  if (over === 0) return `All ${assessed} assessed holdings fit within the ${view} depth of their Solana pools, 2% from the price.${stress}`;
-  return `${over} of ${assessed} assessed holdings are larger than the ${view} depth of their Solana pools within 2% of the price.${stress}`;
+    quoted > 0
+      ? ` ${quoted} more ${them(quoted, "is", "are")} by that figure, but Jupiter quotes ${them(quoted, "it", "them")} within ${FITS_PCT} of ${them(quoted, "its", "their")} value.`
+      : "";
+  return `${over} of ${assessed} assessed holdings are larger than the ${view} depth of their Solana pools within 2% of the price.${sold}${stress}`;
 }
 
-const ratio = (x: number) => (x >= 10 ? Math.round(x).toLocaleString("en-US") : x >= 0.01 ? x.toFixed(2) : "<0.01");
+/** 4.4×, 183×; past 1,000× the figure says only that the depth is next to nothing. */
+const multiple = (x: number) => (x >= 1000 ? "over 1,000×" : times(x));
+
+/** Grey rows in the table's shape while the holdings and their venue maps are read. */
+function Skeleton() {
+  return (
+    <div className="skeleton" aria-busy="true">
+      <p className="state" aria-live="polite">
+        Reading holdings and the depth of each token&apos;s venues…
+      </p>
+      {Array.from({ length: 6 }, (_, i) => (
+        <div className="sk-row" key={i}>
+          <span style={{ width: "22%" }} />
+          <span style={{ width: "10%" }} />
+          <span style={{ width: "12%" }} />
+          <span style={{ width: "30%" }} />
+          <span style={{ width: "10%" }} />
+        </div>
+      ))}
+    </div>
+  );
+}

@@ -19,11 +19,13 @@ export interface ExitRoute {
 
 /**
  * The venues of a view as three routes: all of them, the Solana pools not in `removed` (where a
- * wallet sells, with no exchange account), and all but `removed` (or, with none removed, all but
- * the deepest).
+ * wallet sells, with no exchange account), and all but `removed` (or, with none of them in the
+ * view, all but the deepest).
  */
 export function exitRoutes(venues: Venue[], removed: Set<string>): ExitRoute[] {
-  const gone = removed.size > 0 ? removed : new Set(venues.slice(0, 1).map((v) => v.id));
+  // Ids not in the view (a shared link from before a pool was re-keyed) remove nothing.
+  const known = venues.filter((v) => removed.has(v.id));
+  const gone = new Set((known.length > 0 ? known : venues.slice(0, 1)).map((v) => v.id));
   const route = (key: ExitRoute["key"], vs: Venue[]): ExitRoute => ({
     key,
     venueCount: vs.length,

@@ -3,7 +3,7 @@ import { days, pct, times, usd, usdShort } from "../lib/format.ts";
 import { daysToExit, exitRoutes, PARTICIPATION, type ExitRoute } from "../lib/method/exit.ts";
 import { saleRatio } from "../lib/method/knockout.ts";
 import type { DepthView, Venue } from "../lib/method/venues.ts";
-import { quoteFits } from "../lib/method/wallet.ts";
+import { QUOTE_FITS_WITHIN, quoteFits } from "../lib/method/wallet.ts";
 import { Hazard } from "./Hazard.tsx";
 import { venueLabel } from "./Headline.tsx";
 import { REFERENCE_SALE_USD, useSaleQuote, type SaleQuote } from "./sellNow.ts";
@@ -55,15 +55,21 @@ export function ExitPlan({
   ];
   // Every venue left, exchanges included: what a holder with exchange accounts can sell into.
   const wide = knocked ? without : all;
-  // The quote for this sale returns within 2% of it: it sells now, whatever the pool depth figure says.
-  const quoteFit = size === settled && quote?.state === "ok" && quoteFits(size, quote.usd);
+  // The quote is for the pools as they are, so it says nothing once a pool is knocked out.
+  const live = !poolGone && size === settled ? quote : null;
+  // The quote returns what a sale that moves the price 2% returns, or better: it fits, whatever the pool figure says.
+  const quoteFit = live?.state === "ok" && quoteFits(size, live.usd);
+  // The quote returns less than that, or has no route: the pool figure is too high for this sale.
+  const quoteMiss =
+    live !== null &&
+    (live.state === "none" || live.state === "unsellable" || (live.state === "ok" && live.usd < (1 - QUOTE_FITS_WITHIN) * size));
   return (
     <section className="position" aria-labelledby="exit-h">
       <h2 id="exit-h" className="kicker">
         Your sale
       </h2>
       <SaleControl size={size} held={held} depth={pools.depthUsd} onDraft={onDraft} onSell={onSell} />
-      <Verdict size={size} view={view} pools={pools} wide={wide} poolGone={poolGone} knocked={knocked} quoteFit={quoteFit} />
+      <Verdict size={size} view={view} pools={pools} wide={wide} poolGone={poolGone} knocked={knocked} quoteFit={quoteFit} quoteMiss={quoteMiss} />
       {quote && <QuoteLine size={settled} quote={size === settled ? quote : { state: "quoting" }} />}
       <div className="table-wrap">
         <table className="venues stack routes" aria-label={`Selling ${usd(size)} of ${name}, three ways out`}>
@@ -120,6 +126,7 @@ function Verdict({
   poolGone,
   knocked,
   quoteFit,
+  quoteMiss,
 }: {
   size: number;
   view: DepthView;
@@ -128,6 +135,7 @@ function Verdict({
   poolGone: boolean;
   knocked: boolean;
   quoteFit: boolean;
+  quoteMiss: boolean;
 }) {
   const poolDepth = `${view} depth${poolGone ? " left" : ""}`;
   const r = saleRatio(size, pools.depthUsd);
@@ -137,8 +145,17 @@ function Verdict({
       <p className="exit-verdict">
         {quoteFit && (r === null || r > 1) ? (
           <>
-            <b>Sells within 2% of the price</b> on Jupiter now, by the quote below. Our {view} figure for its Solana pools
-            {poolGone ? " left" : ""}, <span className="d">{usdShort(pools.depthUsd)}</span>, is low for this token.
+            <b>Sells within 2% of the price</b> on Jupiter now: the quote below returns what a sale that moves the price
+            2% does, or better. Our {view} figure for its Solana pools, <span className="d">{usdShort(pools.depthUsd)}</span>,
+            is low for this token.
+          </>
+        ) : quoteMiss && r !== null && r <= 1 ? (
+          <>
+            <span className="over">
+              <Hazard /> Fits by our figure, not by the quote.
+            </span>{" "}
+            It uses <span className="d">{pct(r, r < 0.1 ? 1 : 0)}</span> of the {view} depth of the Solana pools, but Jupiter
+            returns less than a sale that moves the price 2% would.
           </>
         ) : r === null ? (
           <>
@@ -239,7 +256,7 @@ function SaleControl({
   };
   const marks = [
     ...(held ? [{ key: "held", side: "above", usd: held, label: "Your holding" }] : []),
-    ...(depth >= 1 ? [{ key: "depth", side: "below", usd: Math.round(depth), label: "Pool depth within 2%" }] : []),
+    ...(depth >= 1 ? [{ key: "depth", side: "below", usd: Math.floor(depth), label: "Pool depth within 2%" }] : []),
   ];
   return (
     <div className="sale">
