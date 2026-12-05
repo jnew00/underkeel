@@ -557,9 +557,15 @@ summary::marker { color: var(--ink-mute); }
 .leaders .chip { font-style: normal; font-weight: 400; }
 .leaders td.rank { color: var(--ink-mute); }
 .leaders td.bar { width: 24%; min-width: 180px; }
+.leaders td .more { display: block; color: var(--ink-soft); font-size: 12px; font-style: normal; font-weight: 400; }
+.leaders td.lead-cell { white-space: normal; }
 .leaders .strip.mini { height: 26px; }
 .top-venue .sw { margin-right: 2px; vertical-align: -1px; }
 .over-time { margin: 12px 0 0; }
+.drop-sum { font-weight: 400; color: var(--ink-soft); }
+.drops { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+.drops li + li { margin-top: 4px; }
+.drops .hz { margin-right: 4px; }
 .over-time .plot { position: relative; }
 .over-time svg { display: block; overflow: visible; }
 .over-time .grid line { stroke: var(--rule); }

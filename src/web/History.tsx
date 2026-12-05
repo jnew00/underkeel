@@ -1,6 +1,7 @@
 import { useEffect, useState, type PointerEvent } from "react";
 import type { HistoryReport, HistorySeries, VenueEvent } from "../lib/api.ts";
 import { pct, usd, usdShort } from "../lib/format.ts";
+import { depthDrops, type DepthDrop } from "../lib/method/history.ts";
 import type { DepthView } from "../lib/method/venues.ts";
 import { useWidth } from "./DepthStrip.tsx";
 import { Hazard } from "./Hazard.tsx";
@@ -28,6 +29,7 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
   }, [id]);
 
   let body;
+  const drops = load.state === "done" && load.report.ok && load.report.times.length >= 2 ? depthDrops(load.report, view) : [];
   if (load.state === "loading") body = <p className="note">Reading the hourly snapshots…</p>;
   else if (load.state === "failed") body = <p className="note">Could not reach the server.</p>;
   else if (!load.report.ok) {
@@ -49,6 +51,7 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
     body = (
       <>
         <DepthOverTime report={r} view={view} removed={removed} knocked={knocked} />
+        {drops.length > 0 && <Drops drops={drops} view={view} />}
         <VenueLines report={r} view={view} removed={knocked ? ko : new Set()} />
         <p className="note">
           {r.snapshots} hours of data since {when(r.times[0])}
@@ -60,9 +63,44 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
   }
   return (
     <details className="history">
-      <summary>Depth over time</summary>
+      <summary>
+        Depth over time
+        {drops.length > 0 && (
+          <span className="drop-sum">
+            : {view} depth fell {pct(drops[0].fall, 0)} {span(drops[0].hours)} from {when(drops[0].at)}
+          </span>
+        )}
+      </summary>
       {body}
     </details>
+  );
+}
+
+/** "for an hour", "for 3 hours", or "and has not recovered". */
+const span = (hours: number | null) => (hours === null ? "and has not recovered" : hours === 1 ? "for an hour" : `for ${hours} hours`);
+
+/** R12: the falls of total depth to under half the day before, largest first, each with the venue that lost most. */
+function Drops({ drops, view }: { drops: DepthDrop[]; view: DepthView }) {
+  return (
+    <ul className="drops">
+      {drops.map((d) => (
+        <li key={d.at}>
+          <Hazard /> {view === "counted" ? "Counted" : "Quoted"} depth fell <span className="d">{pct(d.fall, 0)}</span> {span(d.hours)} from{" "}
+          {when(d.at)}
+          {d.venue && (
+            <>
+              :{" "}
+              {d.venue.how === "missing"
+                ? `${d.venue.name} was missing from CoinGecko's data`
+                : d.venue.how === "idle"
+                  ? `${d.venue.name}'s book was more than a day of its trading, so it was not counted`
+                  : `${d.venue.name} fell from ${usdShort(d.venue.fromUsd)} to ${usdShort(d.venue.toUsd)}`}
+            </>
+          )}
+          .
+        </li>
+      ))}
+    </ul>
   );
 }
 

@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
-import type { LeaderboardEntry, LeaderboardReport } from "../lib/api.ts";
+import type { LeaderboardEntry, LeaderboardReport, ThinnestReport } from "../lib/api.ts";
 import { pct, usdShort, utc } from "../lib/format.ts";
 import { depthToCap, rankByExit, rankEntries } from "../lib/method/leaderboard.ts";
 import type { DepthView } from "../lib/method/venues.ts";
@@ -34,6 +34,20 @@ export function entryHref(e: LeaderboardEntry, view: DepthView) {
   return `/token/${encodeURIComponent(e.coinId)}${s ? `?${s}` : ""}`;
 }
 
+/** Each watchlist coin's thinnest hour this week, read after the table: it is computed from every snapshot. */
+function useThinnest() {
+  const [coins, setCoins] = useState<(ThinnestReport & { ok: true })["coins"]>({});
+  useEffect(() => {
+    const ctrl = new AbortController();
+    fetch("/api/thinnest", { signal: ctrl.signal })
+      .then((r) => r.json() as Promise<ThinnestReport>)
+      .then((r) => r.ok && setCoins(r.coins))
+      .catch(() => {});
+    return () => ctrl.abort();
+  }, []);
+  return coins;
+}
+
 type Sort = "exit" | "dependence";
 const THIN_USD = 10_000;
 /** A row is marked "estimated" when more than this share of its counted depth is pool estimates. */
@@ -42,6 +56,7 @@ const MOSTLY = 0.5;
 /** R9: the largest Solana tokens, hardest to exit first (sell depth ÷ market cap), or most venue-dependent first. */
 export function LeaderboardPage({ search }: { search: URLSearchParams }) {
   const load = useLeaderboard();
+  const thinnest = useThinnest();
   const view: DepthView = search.get("view") === "quoted" ? "quoted" : "counted";
   const state = (children: ReactNode) => (
     <div className="sheet solo">
@@ -86,8 +101,9 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
         <p className="note">
           Computed {utc(res.takenAt)} from CoinGecko. {res.rule}; the first {ranked.length} with sell depth within 2% of the
           price on at least one venue. Depth marked &quot;est.&quot; comes mostly from pool reserves and is not yet measured
-          through Jupiter; it understates concentrated-liquidity pools. Each row opens the token with its largest venue
-          knocked out.
+          through Jupiter; it understates concentrated-liquidity pools. For the 50 watchlist tokens, the thinnest hour
+          of counted depth in the last 7 days of hourly snapshots is under the depth. Each row opens the token with its
+          largest venue knocked out.
         </p>
         {unread > 0 && (
           <p className="note">
@@ -138,7 +154,7 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
           </thead>
           <tbody>
             {ranked.map((e, i) => (
-              <LeaderLine key={e.coinId} e={e} n={i + 1} view={view} />
+              <LeaderLine key={e.coinId} e={e} n={i + 1} view={view} thin={view === "counted" ? thinnest[e.coinId] : undefined} />
             ))}
           </tbody>
         </table>
@@ -173,7 +189,17 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
   );
 }
 
-function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: DepthView }) {
+function LeaderLine({
+  e,
+  n,
+  view,
+  thin,
+}: {
+  e: LeaderboardEntry;
+  n: number;
+  view: DepthView;
+  thin: { usd: number; at: string; latestUsd: number } | undefined;
+}) {
   const l = e.views[view];
   const share = depthToCap(e, view);
   const token = (
@@ -216,6 +242,11 @@ function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: Dept
           </span>
         )}{" "}
         {usdShort(l.totalUsd)}
+        {thin && (
+          <span className="more" title={`Lowest hourly total of counted depth in the last 7 days, at ${utc(thin.at)}; the latest hour read was ${usdShort(thin.latestUsd)}`}>
+            7-day low {usdShort(thin.usd)}
+          </span>
+        )}
       </td>
       <td className="num dep" data-label="Depth ÷ market cap">
         {share !== null ? pct(share, share < 0.001 ? 3 : 2) : "–"}

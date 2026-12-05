@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import type { PoolCheckView } from "../api.ts";
-import { buildHistory, type SnapshotRow } from "./history.ts";
+import { buildHistory, depthDrops, DROP_TO, stepTotals, thinnestSince, type SnapshotRow } from "./history.ts";
 import { CP_DEPTH_SHARE_OF_RESERVE, DEX_DEPTH_SHARE_OF_RESERVE } from "./pools.ts";
 import { isIdle } from "./turnover.ts";
 
@@ -53,5 +53,41 @@ describe("buildHistory", () => {
     const rekeyed = rows.map((r) => (later(r) ? { ...r, venueId: `raydium-clmm:${r.venueId}` } : r));
     expect(buildHistory("bc-token", runs, rekeyed, checks).events).toEqual([]);
     expect(t2).toBeGreaterThan(t1);
+  });
+});
+
+describe("depth drops and the thinnest hour", () => {
+  const { runs, rows, checks } = load("kamino");
+  const h = buildHistory("kamino", runs, rows, checks);
+  const totals = stepTotals(h.views.counted);
+
+  it("thinnestSince: the lowest total read from a time on, against the latest", () => {
+    const read = totals.filter((x): x is number => x !== null);
+    const t = thinnestSince(totals, h.times, 0)!;
+    expect(t.usd).toBe(Math.min(...read));
+    expect(t.latestUsd).toBe(read.at(-1));
+    expect(thinnestSince(totals, h.times, Date.parse(h.times.at(-1)!) + 1)).toBeNull();
+  });
+
+  it("names each fall under half the day before, with the venue that lost most", () => {
+    const drops = depthDrops(h, "counted");
+    expect(drops.length).toBeGreaterThan(0);
+    for (const d of drops) {
+      const i = h.times.indexOf(d.at);
+      const before = totals.slice(Math.max(0, i - 24), i).filter((x): x is number => x !== null).sort((a, b) => a - b);
+      const base = before.length % 2 ? before[before.length >> 1] : (before[before.length / 2 - 1] + before[before.length / 2]) / 2;
+      expect(totals[i]!).toBeLessThan(DROP_TO * base);
+      expect(d.fall).toBeGreaterThan(1 - DROP_TO);
+      expect(d.venue).not.toBeNull();
+    }
+    // 4 Dec 18:05 UTC: Binance's book thinned for an hour.
+    expect(drops[0]).toMatchObject({ at: "2026-12-04T18:05:15.000Z", hours: 1, venue: { name: "Binance", how: "fell" } });
+  });
+
+  it("says when the venue was missing from CoinGecko's snapshot that hour", () => {
+    const at = Date.parse("2026-12-04T18:05:15.000Z");
+    const binance = rows.find((r) => r.name === "Binance")!.venueId;
+    const gap = buildHistory("kamino", runs, rows.filter((r) => !(r.takenAt === at && r.venueId === binance)), checks);
+    expect(depthDrops(gap, "counted")[0].venue).toMatchObject({ name: "Binance", how: "missing", toUsd: 0 });
   });
 });

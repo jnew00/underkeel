@@ -5,7 +5,7 @@ import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
 import { coinLabel, coinOfMint, mintOf, refreshCoinMintsIfStale, search } from "./search.ts";
 import { recentChecks } from "./checks.ts";
 import { runCrossChecks } from "./crosscheck.ts";
-import { historyReport } from "./history.ts";
+import { historyReport, thinnestReport } from "./history.ts";
 import { buildLeaderboard, latestLeaderboard } from "./leaderboard.ts";
 import { takeSnapshot } from "./snapshot.ts";
 import { tokenReport, unlistedReport } from "./token.ts";
@@ -73,6 +73,12 @@ app.get("/api/history/:id", async (c) => {
   const report = await historyReport(c.env, id);
   if (!report.ok) return c.json(report, 404);
   c.header("cache-control", "public, max-age=300");
+  return c.json(report);
+});
+
+app.get("/api/thinnest", async (c) => {
+  const report = await thinnestReport(c.env);
+  c.header("cache-control", "public, max-age=1800");
   return c.json(report);
 });
 

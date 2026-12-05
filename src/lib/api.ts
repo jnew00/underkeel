@@ -120,6 +120,11 @@ export type LeaderboardReport =
     }
   | { ok: false; status: number };
 
+/** GET /api/thinnest: each watchlist coin's thinnest hour of counted depth in the last THINNEST_DAYS, against its latest hour. */
+export type ThinnestReport =
+  | { ok: true; days: number; coins: Record<string, { usd: number; at: string; latestUsd: number }> }
+  | { ok: false; status: number };
+
 /** One venue's depth over time in one view: the mean of the hourly snapshots in each step; null where no snapshot was read. */
 export interface HistorySeries {
   id: string;

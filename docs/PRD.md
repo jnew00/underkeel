@@ -134,9 +134,9 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
 8. [ ] **Share card: lead with depth against market cap,** not "Without Binance, $602K of $732K left".
 9. [x] **Wallet: a "Sell on Jupiter" link on each row** (a link, not the R15 Blink).
 10. [x] **Token page: one line in place of the routes table** when all three routes say "under a day", and drop the right rail's repeat of the headline figure.
-11. [ ] **Leaderboard: the last column is cut off at 1440px.** Wallet: a skeleton in place of "Reading holdings and venue depth…".
-12. [ ] **Leaderboard: a "thinnest hour this week" column** for watchlist coins.
-13. [ ] **Token page: name depth drops as events** ("depth fell 71% for an hour on 4 Dec").
+11. [x] **Leaderboard: the last column is cut off at 1440px.** Wallet: a skeleton in place of "Reading holdings and venue depth…".
+12. [x] **Leaderboard: a "thinnest hour this week" column** for watchlist coins. Shown as a "7-day low" line under the sell depth, since the 50 watchlist coins are mostly the larger ones lower in the table; a column would be blank for most of the first rows.
+13. [x] **Token page: name depth drops as events** ("depth fell 71% for an hour on 4 Dec").
 14. [ ] **R10 MCP tool** (P1). The entry is complete without it; skip it and go to 15.
 15. [ ] **README:** setup steps a judge can follow, "How Coingecko API is used", "How Solana is used", and the statement that all work is from 1 Dec.
 16. [ ] **Public GitHub repo,** after the leak check over the whole history. Search GitHub for similar hackathon entries.

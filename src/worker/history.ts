@@ -1,8 +1,8 @@
 import { and, desc, eq, gte } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/d1";
 import { depthSnapshots, poolChecks, snapshotRuns, venues } from "../db/schema.ts";
-import type { HistoryReport } from "../lib/api.ts";
-import { buildHistory, HISTORY_DAYS } from "../lib/method/history.ts";
+import type { HistoryReport, ThinnestReport } from "../lib/api.ts";
+import { buildHistory, HISTORY_DAYS, stepTotals, thinnestSince } from "../lib/method/history.ts";
 import watchlist from "./watchlist.json";
 
 const ON_WATCHLIST = new Set(watchlist.tokens.map((t) => t.coinId));
@@ -16,7 +16,14 @@ export async function historyReport(env: Env, coinId: string): Promise<HistoryRe
   if (!ON_WATCHLIST.has(coinId)) return { ok: false, status: 404 };
   const hit = memo.get(coinId);
   if (hit && Date.now() - hit.at < TTL_MS) return hit.report;
+  const report = await loadHistory(env, coinId);
+  memo.delete(coinId);
+  memo.set(coinId, { at: Date.now(), report });
+  if (memo.size > MAX_ENTRIES) memo.delete(memo.keys().next().value!);
+  return report;
+}
 
+async function loadHistory(env: Env, coinId: string): Promise<HistoryReport & { ok: true }> {
   const db = drizzle(env.DB);
   const since = new Date(Date.now() - HISTORY_DAYS * 86_400_000);
   const [runs, rows, checks] = await Promise.all([
@@ -41,7 +48,7 @@ export async function historyReport(env: Env, coinId: string): Promise<HistoryRe
       .orderBy(desc(poolChecks.checkedAt)),
   ]);
 
-  const report = buildHistory(
+  return buildHistory(
     coinId,
     runs.map((r) => r.takenAt.getTime()),
     rows.map((r) => ({ ...r, takenAt: r.takenAt.getTime() })),
@@ -53,8 +60,32 @@ export async function historyReport(env: Env, coinId: string): Promise<HistoryRe
       status: c.status,
     })),
   );
-  memo.delete(coinId);
-  memo.set(coinId, { at: Date.now(), report });
-  if (memo.size > MAX_ENTRIES) memo.delete(memo.keys().next().value!);
+}
+
+/** The leaderboard's thinnest-hour figure covers this many days. */
+export const THINNEST_DAYS = 7;
+const THINNEST_TTL_MS = 30 * 60_000;
+const BATCH = 5;
+let thinMemo: { at: number; report: ThinnestReport & { ok: true } } | null = null;
+
+/**
+ * Each watchlist coin's thinnest hour of counted depth over THINNEST_DAYS, against its latest hour,
+ * as the token page's depth history gives it. Reads D1 only; kept 30 minutes per isolate.
+ */
+export async function thinnestReport(env: Env): Promise<ThinnestReport> {
+  if (thinMemo && Date.now() - thinMemo.at < THINNEST_TTL_MS) return thinMemo.report;
+  const since = Date.now() - THINNEST_DAYS * 86_400_000;
+  const coins: (ThinnestReport & { ok: true })["coins"] = {};
+  const ids = [...ON_WATCHLIST];
+  for (let i = 0; i < ids.length; i += BATCH) {
+    // Not through the memo: fifty full histories held at once would crowd the isolate's memory.
+    const reports = await Promise.all(ids.slice(i, i + BATCH).map((id) => memo.get(id)?.report ?? loadHistory(env, id)));
+    for (const r of reports) {
+      const t = thinnestSince(stepTotals(r.views.counted), r.times, since);
+      if (t) coins[r.coinId] = { usd: Math.round(t.usd), at: t.at, latestUsd: Math.round(t.latestUsd) };
+    }
+  }
+  const report = { ok: true as const, days: THINNEST_DAYS, coins };
+  thinMemo = { at: Date.now(), report };
   return report;
 }
