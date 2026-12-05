@@ -337,7 +337,7 @@ a.cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
 .position .over, .position .over .d { color: var(--hazard); font-weight: 600; }
 .position .note { margin: 8px 0 0; }
 .field-error { color: var(--ink); font-size: 13px; font-weight: 600; }
-.exit-quote { margin: 4px 0 0; font-size: 16px; }
+.exit-quote, .exit-more { margin: 4px 0 0; font-size: 16px; }
 .exit-quote .src { color: var(--ink-soft); font-size: 13px; white-space: nowrap; }
 /* Sale size: a figure to type and a log slider, water up to the depth within 2% and land past it. */
 .sale { max-width: 44rem; }
@@ -437,6 +437,7 @@ tr.out .act { border-color: var(--hazard); color: var(--hazard); }
 .checks tr.flagged .ratio, .holdings tr.flagged .ratio { color: var(--hazard); font-weight: 700; }
 .holdings tr.flagged { background: var(--buff-row); }
 .holdings .over { color: var(--hazard); font-weight: 600; }
+.holdings td .more { display: block; color: var(--ink-soft); font-size: 12px; font-style: normal; font-weight: 400; }
 .headline .sub { max-width: 62ch; margin: 10px 0 0; font-size: 18px; }
 
 .sheet details { margin-top: 32px; padding-top: 12px; border-top: 1.5px solid var(--ink); }
@@ -619,6 +620,7 @@ summary::marker { color: var(--ink-mute); }
   .stack td.lead-cell { flex: 1 1 100%; font-weight: 600; }
   .stack td.end { margin-left: auto; }
   .stack td.wide-cell { flex-basis: 100%; }
+  .stack td .more { display: inline; margin-left: 6px; }
   .stack tfoot tr { border-bottom: 0; border-top: 1.5px solid var(--ink); }
   .venue-table td.lead-cell { order: 1; flex: 1 1 0; min-width: 0; }
   .venue-table td.act-cell { order: 2; flex: none; width: auto; }

@@ -1,9 +1,8 @@
 import { describe, expect, it } from "vitest";
 import type { WalletHolding } from "../api.ts";
 import { FIXTURE_COINS, loadFixture, walletBalances } from "../../test/fixtures.ts";
-import { headline } from "./headline.ts";
-import { buildVenueMap } from "./venues.ts";
-import { pickHoldings, rankHoldings } from "./wallet.ts";
+import { buildVenueMap, totalDepth, venuesInView } from "./venues.ts";
+import { pickHoldings, quoteFits, rankHoldings } from "./wallet.ts";
 
 // An exchange hot wallet; the largest labelled holder of KMNO, JTO, ORCA and MET.
 const balances = walletBalances("9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM").data.attributes.balances;
@@ -29,40 +28,62 @@ describe("pickHoldings", () => {
   });
 });
 
+describe("quoteFits", () => {
+  it("is true when the quote returns within 2% of the value", () => {
+    expect(quoteFits(100_000, 98_000)).toBe(true);
+    expect(quoteFits(100_000, 101_500)).toBe(true);
+    expect(quoteFits(100_000, 97_999)).toBe(false);
+    expect(quoteFits(null, 50)).toBe(false);
+    expect(quoteFits(0, 0)).toBe(false);
+  });
+});
+
 describe("rankHoldings", () => {
   it("covers at least 8 holdings from the recorded fixtures", () => {
     expect(holdings.length).toBeGreaterThanOrEqual(8);
   });
 
-  it("divides position value by the counted depth left after losing the top venue", () => {
+  it("divides position value by the counted pool depth, and by what is left without the largest pool", () => {
     for (const r of rankHoldings(holdings, "counted", "exit")) {
-      const h = headline(r.holding.map!, "counted");
-      const expected = h.survivingUsd > 0 ? r.holding.valueUsd! / h.survivingUsd : Infinity;
+      const venues = venuesInView(r.holding.map!, "counted");
+      const pools = venues.filter((v) => v.type === "solana_pool");
+      const depth = totalDepth(pools);
+      const left = depth - Math.max(0, ...pools.map((v) => v.sellDepthUsd));
+      expect(r.poolsUsd).toBeCloseTo(depth, 6);
+      expect(r.poolsUsd + r.exchangesUsd).toBeCloseTo(totalDepth(venues), 6);
+      if (depth > 0) expect(r.nowRatio).toBeCloseTo(r.holding.valueUsd! / depth, 9);
+      const expected = left > 0 ? r.holding.valueUsd! / left : Infinity;
       expect(r.exitRatio).toBeCloseTo(expected, 9);
       expect(r.flagged).toBe(expected > 1);
     }
   });
 
-  it("puts the worst exit first and flags positions larger than surviving depth", () => {
+  it("puts the worst exit first and flags positions larger than the pool depth left", () => {
     const rows = rankHoldings(holdings, "counted", "exit");
     const ratios = rows.map((r) => r.exitRatio!);
     expect(ratios).toEqual([...ratios].sort((a, b) => b - a));
     expect(rows.some((r) => r.flagged)).toBe(true);
   });
 
-  it("treats a single-venue token as having nothing left", () => {
+  it("treats depth that is all on exchanges as nothing a wallet can sell into", () => {
     const bnsol = rankHoldings(holdings, "quoted", "exit").find((r) => r.holding.coinId === "binance-staked-sol")!;
-    expect(bnsol.h!.venueCount).toBe(1);
+    expect(bnsol.poolsUsd).toBe(0);
+    expect(bnsol.exchangesUsd).toBeGreaterThan(0);
+    expect(bnsol.top).toBeNull();
+    expect(bnsol.nowRatio).toBe(Infinity);
     expect(bnsol.exitRatio).toBe(Infinity);
     expect(bnsol.flagged).toBe(true);
   });
 
-  it("sorts by dependence score when asked, unknowns last", () => {
+  it("sorts by dependence on one pool when asked, unknowns last", () => {
     const withMissing = [...holdings, { ...holdings[0], coinId: "unread", map: null }];
     const rows = rankHoldings(withMissing, "counted", "dependence");
-    expect(rows.at(-1)!.holding.coinId).toBe("unread");
-    expect(rows.at(-1)!.exitRatio).toBeNull();
-    const scores = rows.slice(0, -1).map((r) => r.h!.dependence!.score);
-    expect(scores).toEqual([...scores].sort((a, b) => b - a));
+    const unread = rows.find((r) => r.holding.coinId === "unread")!;
+    expect(unread.read).toBe(false);
+    expect(unread.exitRatio).toBeNull();
+    const scores = rows.map((r) => r.dependence?.score ?? null);
+    const known = scores.filter((x) => x !== null);
+    expect(known.length).toBeGreaterThan(0);
+    expect(scores.slice(0, known.length)).toEqual([...known].sort((a, b) => b - a));
   });
 });

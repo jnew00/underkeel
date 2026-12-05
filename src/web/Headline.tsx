@@ -56,6 +56,12 @@ export function HeadlineAnswer({
         <span className="d big">{usdShort(p.countedUsd)}</span> of {name} can be sold before the price falls{" "}
         <abbr title={WHY_2}>2%</abbr>.
       </p>
+      {!unlisted && p.activeUsd > 0 && (
+        <p className="cap-line">
+          {p.poolsUsd > 0 ? <>{d(p.poolsUsd)} of it is in Solana pools, where a wallet sells. The rest</> : <>None of it is in Solana pools, where a wallet sells: it</>}{" "}
+          is on exchanges, which need an account.
+        </p>
+      )}
       <p className="top-line">
         {h.venueCount === 1 ? (
           <>

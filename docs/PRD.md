@@ -1,6 +1,6 @@
 # PRD: Soundings (first named Last Venue Standing)
 
-Updated 4 Dec 2026 · Jason. Reframed on 4 Dec; see "Why the framing changed".
+Updated 5 Dec 2026 · Jason. Reframed on 4 Dec; see "Why the framing changed".
 
 ## Summary
 
@@ -99,6 +99,50 @@ P0 is what gets submitted. P1 items are picked up only once every P0 check passe
 - A pass/fail verdict on any venue. Venues are labelled by what we checked, not judged.
 - A mobile app.
 
+## Status (5 Dec)
+
+Checked against the live deploy, the test suite (135 tests pass) and the production D1 on 5 Dec, 04:00 UTC.
+
+- [x] R1 Search. The seed test resolves all 20 from name, ticker and mint.
+- [x] R2 Venue map, quoted and counted totals with the difference itemised.
+- [x] R3 Knock-out and exit plan. Hand check pinned in `handcheck.test.ts`; the URL carries `?ko=` and `?sell=`.
+- [x] R4 Dependence score.
+- [ ] R5 Wallet view. Built and live. The acceptance check (a 10-token wallet in under 10 s) has not been run (item 6 below); the 70-token example wallet took about 18 s cold.
+- [x] R6 Method page and attribution on home, token, wallet, leaderboard, search and method.
+- [x] R7 Jupiter cross-check. All 20 seeds have checks in `pool_checks` (27 coins so far).
+- [x] R8 Snapshots. 29 hourly runs from 3 Dec 23:05 UTC, largest gap 1 h.
+- [x] R9 Leaderboard, computed daily.
+- [ ] R10 MCP tool. Not built (item 14 below).
+- [x] R11 Share card. Renders; still leads with the knock-out (see the review list).
+- [x] R12 Depth history. Built. The hourly job fills the chart; nothing left to build.
+- [x] R16 Explainer and help.
+
+### What is left, in order
+
+One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pass over the live app, for reference: concept 8, wow 6, novelty 7.5, UI/UX 6.5.
+
+1. [x] **Solana pools as the default basis** for the wallet rows and the sale panel, with exchange depth shown as extra for a holder with an account there (5 Dec). The headline depth was mostly exchange books and the Jupiter quote is pools only, so the two disagreed on the first screen:
+   - `/token/kamino` at the default $100K said "Fits within 2% of the price" above "Jupiter: no route for a $100K sale". It now says the sale is 4.4× the pools' depth, and 15% of the depth counting exchanges.
+   - The wallet showed RENDER at position ÷ depth 0.03× beside a sell-now quote 44% under value. It is now 105× the pool depth, with $6.6M on exchanges under it.
+   - 1a. [x] **A quote within 2% overrides the pool figure** (5 Dec). Counted pool depth is too low on the largest tokens: on the pools basis PUMP was 2.6× and RAY 2.5× their pool depth while Jupiter returned each within 2% of value. Only 2 or 3 of their 40 pools are measured; the rest carry the 0.51% estimate, and Jupiter also routes through pools CoinGecko's tickers do not list. A wallet row whose sell-now quote is within 2% of its value is now unmarked ("the quote fits") and left out of the headline count, and the sale panel says "Sells within 2% of the price on Jupiter now". The depth figures themselves are unchanged; measuring more pools for each coin would raise them.
+2. [ ] **Wallet: paper value against the Jupiter total as a running figure** that updates as each quote lands. Today the total appears only after the last quote.
+3. [ ] **Wallet table from nine columns to five:** token, value, sells for, fits (as a bar), days to sell. "Position ÷ left" and "Days at 10%" get plain names here and on the token page.
+4. [ ] **Wallet: fold holdings under $10 into a closed disclosure, and fix the `242,755,865×` cell** on bullwifhat (a near-zero depth left). Ten rows of $2 to $8 tokens marked "nothing left" crowd the second table.
+5. [ ] **Home: lead with the worst row of the leaderboard** ("$52M market cap, $46 of sell depth" on 5 Dec, read live) and a log-log scatter of market cap against counted depth for the 100.
+6. [ ] **Example wallet that matches the contributor persona,** in place of the exchange hot wallet with $150K to $430K positions. Run the R5 check on it (10 tokens, under 10 s).
+7. [ ] **Verify the 20 seed tokens by hand** against CoinGecko's markets tab and Jupiter, and fix what disagrees.
+8. [ ] **Share card: lead with depth against market cap,** not "Without Binance, $602K of $732K left".
+9. [ ] **Wallet: a "Sell on Jupiter" link on each row** (a link, not the R15 Blink).
+10. [ ] **Token page: one line in place of the routes table** when all three routes say "under a day", and drop the right rail's repeat of the headline figure.
+11. [ ] **Leaderboard: the last column is cut off at 1440px.** Wallet: a skeleton in place of "Reading holdings and venue depth…".
+12. [ ] **Leaderboard: a "thinnest hour this week" column** for watchlist coins.
+13. [ ] **Token page: name depth drops as events** ("depth fell 71% for an hour on 4 Dec").
+14. [ ] **R10 MCP tool** (P1). The entry is complete without it; skip it and go to 15.
+15. [ ] **README:** setup steps a judge can follow, "How Coingecko API is used", "How Solana is used", and the statement that all work is from 1 Dec.
+16. [ ] **Public GitHub repo,** after the leak check over the whole history. Search GitHub for similar hackathon entries.
+17. [ ] **Screenshots (2 to 4) and the demo video** (3 minutes or less), from the demo script.
+18. [ ] **Submit on Superteam Earn,** in the Trading & Financial Markets track only.
+
 ## Screens and flows
 
 Four screens and one tool. Information layout comes first; visual styling is a later pass.
@@ -164,8 +208,8 @@ One CoinGecko endpoint carries most of the product: coin tickers with depth, whi
 3. **Total and shares.** Total depth is the sum over venues. A venue's share is its depth divided by the total.
 4. **Knock-out.** Surviving depth is the total minus the removed venues. Percent lost is one minus surviving over total.
 5. **Dependence score.** 100 times the largest venue's share. Labels: under 35 is spread, 35 to 65 is concentrated, over 65 is single-venue. Also report the sum of squared shares for readers who want a concentration index.
-6. **Exit plan.** For a sale of size X against a route's depth D, show X ÷ D: "uses N% of the depth within 2%" when X is at most D, "N× the depth within 2%" when it is larger. No price-impact estimate (changed 4 Dec; the linear 2% × X ÷ D figure implied a precision the ±2% point does not have). Beside it, days to sell: X ÷ (10% × V), with V the route's last 24 hours of trading (added 5 Dec). The routes are all venues in the view, Solana pools alone, and the venues left after the knock-out (or without the largest).
-7. **Wallet ranking.** For each holding, position value ÷ depth and days to sell as in step 6, and position value divided by the depth that survives losing its top venue. Flag ratios above 1.
+6. **Exit plan.** For a sale of size X against a route's depth D, show X ÷ D: "uses N% of the depth within 2%" when X is at most D, "N× the depth within 2%" when it is larger. No price-impact estimate (changed 4 Dec; the linear 2% × X ÷ D figure implied a precision the ±2% point does not have). Beside it, days to sell: X ÷ (10% × V), with V the route's last 24 hours of trading (added 5 Dec). The routes are Solana pools alone, all venues in the view, and the venues left after the knock-out (or without the largest). Whether the sale fits is judged on the Solana pools (5 Dec): a wallet sells there and the Jupiter quote is routed there. The sale against every venue, exchanges included, is given in a second line for a holder with exchange accounts. A knocked-out pool leaves the pools route.
+7. **Wallet ranking.** For each holding, position value ÷ the depth of its Solana pools and days to sell at 10% of the pools' trading, and position value divided by the pool depth left without the largest pool (on pools from 5 Dec; before, on every venue). Flag ratios above 1. Depth on exchanges is shown under the pool depth and is not in the ratios. A sell-now quote within 2% of the holding's value clears the row's flag (`quoteFits`): the quote is a measurement and the pool depth mostly an estimate.
 
 **Counted depth (4 Dec, replaces trusted depth).** Steps 3 to 7 run twice, once on quoted depth (as CoinGecko reports it) and once on counted depth. trust_score is null on every ticker, so it plays no part. Counted depth is the sum of:
 
@@ -227,29 +271,19 @@ Default stack: TypeScript throughout, Next.js on Vercel, Postgres on Neon with D
 
 ## Milestones and submission checklist
 
-Target submission is 14 Dec 2026. The hard deadline is 15 Dec 2026 at 23:59 UTC, which is 6:59 PM ET. Dates assume this runs alongside The Long Tail Times, with agents doing most of the build.
-
-1. **Thu 3 Dec.** The first probe ran and passed. Still to do: run the second probe, create the repo, pick the 20 seed tokens, and start the snapshot job so history begins.
-2. **Fri 4 to Sat 5 Dec.** Data layer: resolver, ticker ingestion with paging and flags, pool fallback, Jupiter cross-check, unit tests on every formula.
-3. **Sun 6 to Mon 7 Dec.** Token page with knock-out, and the method page.
-4. **Tue 8 to Wed 9 Dec.** Wallet view. Leaderboard if time allows.
-5. **Thu 10 Dec.** Accuracy day. Hand-check all 20 seed tokens against CoinGecko's markets tab and Jupiter, and fix what disagrees.
-6. **Fri 11 Dec.** One P1 item, either the MCP tool or the share card. Empty states and polish.
-7. **Sat 12 Dec.** README, screenshots, deploy, then freeze features.
-8. **Sun 13 Dec.** Record the demo video.
-9. **Mon 14 Dec.** Submit on Superteam Earn.
+The hard deadline is 15 Dec 2026 at 23:59 UTC, which is 6:59 PM ET. The order of work is "What is left, in order" under Status; it has no dates.
 
 **Submission checklist:**
 
-- [ ] Live app link that works without login
+- [x] Live app link that works without login
 - [ ] Public GitHub repo, with no key in the history
 - [ ] Demo video of 3 minutes or less
 - [ ] README with setup steps a judge can follow
-- [ ] `.env.example`
+- [x] `.env.example`
 - [ ] README section "How Coingecko API is used"
 - [ ] README section "How Solana is used"
 - [ ] 2 to 4 screenshots
-- [ ] "Data by Coingecko API" visible wherever data appears
+- [x] "Data by Coingecko API" visible wherever data appears
 - [ ] Statement that all work was built from 1 Dec
 - [ ] Entered in the Trading & Financial Markets track only
 
@@ -298,7 +332,7 @@ The depth data exists, but reported depth cannot be taken at face value. These f
 | No history to replay a real delisting | Snapshots from day 1; the demo uses live data |
 | Reads as one more dashboard | One interaction, one number, one sentence of conclusion per page |
 | Shared call budget runs out | Hourly snapshots for 50 tokens only; 60-second cache on lookups |
-| An existing tool surfaces late | Two searches found none. Search GitHub for hackathon entries again on 10 Dec |
+| An existing tool surfaces late | Two searches found none. Search GitHub for hackathon entries again before making the repo public (item 16) |
 
 ### Decisions for you
 

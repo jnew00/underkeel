@@ -3,7 +3,7 @@ import type { WalletReport } from "../lib/api.ts";
 import { days, pct, usd, usdShort, utc } from "../lib/format.ts";
 import { PARTICIPATION } from "../lib/method/exit.ts";
 import type { DepthView } from "../lib/method/venues.ts";
-import { rankHoldings, type HoldingRow, type WalletSort } from "../lib/method/wallet.ts";
+import { QUOTE_FITS_WITHIN, quoteFits, rankHoldings, type HoldingRow, type WalletSort } from "../lib/method/wallet.ts";
 import { SOLANA_ADDRESS } from "../lib/search.ts";
 import { Attribution } from "./Attribution.tsx";
 import { Hazard } from "./Hazard.tsx";
@@ -16,10 +16,12 @@ const SELL_NOW_GAP = 0.25;
 /** A holding is a write-off when Jupiter returns under this share of its value, or has no route for any part of it. */
 const WRITE_OFF_BELOW = 0.1;
 const isWriteOff = (valueUsd: number, q: SellNow) => q.state === "none" || (q.state === "ok" && q.usd < WRITE_OFF_BELOW * valueUsd);
+/** The holding's quote shows it sells whole within 2% of its value, whatever its pool-depth ratios say. */
+const sellsNow = (r: HoldingRow, q: SellNow | undefined) => q?.state === "ok" && quoteFits(r.holding.valueUsd, q.usd);
 
 type Load = { state: "loading" } | { state: "done"; report: WalletReport } | { state: "failed" };
 
-/** R5: holdings against their sell depth and a day's trading, ranked by position ÷ the depth left after losing each token's top venue. */
+/** R5: holdings against the depth of their Solana pools and a day's trading there, ranked by position ÷ the depth left without each token's largest pool. */
 export function WalletPage({ address, search }: { address: string; search: URLSearchParams }) {
   return (
     <div className="sheet solo">
@@ -130,14 +132,16 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
   const all = rankHoldings(res.holdings, view, sort);
   const rows = all.filter((r) => !r.holding.unlisted);
   const unlisted = all.filter((r) => r.holding.unlisted);
-  const flagged = rows.filter((r) => r.flagged).length;
-  const over = rows.filter((r) => r.nowRatio !== null && r.nowRatio > 1).length;
+  const fits = (r: HoldingRow) => sellsNow(r, quotes.get(r.holding.mint));
+  const flagged = rows.filter((r) => r.flagged && !fits(r)).length;
+  const larger = rows.filter((r) => r.nowRatio !== null && r.nowRatio > 1);
+  const over = larger.filter((r) => !fits(r)).length;
   const assessed = rows.filter((r) => r.exitRatio !== null).length;
 
   return (
     <>
       <section className="headline">
-        <p className="lead">{summary(rows.length, assessed, over, flagged, view)}</p>
+        <p className="lead">{summary(rows.length, assessed, over, flagged, larger.length - over, view)}</p>
         {assessed > 0 && assessed < rows.length && (
           <p className="sub">{rows.length - assessed} more could not be assessed: no venue depth for them in this view.</p>
         )}
@@ -145,9 +149,12 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
         <p className="note">
           Sell now is a live Jupiter quote for the whole holding, in USDC, beside its value at CoinGecko&apos;s price. A
           write-off returns under {WRITE_OFF_BELOW * 100}% of its value, or has no route even for 1% of it.
-          Position ÷ depth is the value over the sell depth within 2% of the price; above 1× the whole position does not
-          fit. Days are at {PARTICIPATION * 100}% of the last 24 hours of trading. Position ÷ left repeats the ratio
-          without the token&apos;s largest venue. Fetched {utc(res.fetchedAt)}.
+          Pool depth is what the token&apos;s Solana pools take within 2% of the price: a wallet sells there, and so does
+          the quote. Depth on exchanges needs an account on each and is shown under it, not counted. Position ÷ depth
+          above 1× means the whole position does not fit. Days are at {PARTICIPATION * 100}% of the pools&apos; last 24
+          hours of trading. Position ÷ left repeats the ratio without the largest pool. Most pool depths are estimates,
+          so a quote that returns within {QUOTE_FITS_WITHIN * 100}% of the value overrides them: that row is not marked.
+          Fetched {utc(res.fetchedAt)}.
         </p>
       </section>
 
@@ -167,7 +174,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
             Position ÷ depth left
           </Link>
           <Link to={href({ sort: "dependence" })} aria-current={sort === "dependence" ? "true" : undefined}>
-            Dependence on one venue
+            Dependence on one pool
           </Link>
         </span>
       </div>
@@ -238,10 +245,10 @@ function HoldingsTable({ rows, view, quotes }: { rows: HoldingRow[]; view: Depth
             <th className="num">Value</th>
             <th className="num">Sell now</th>
             <th className="num">Against value</th>
-            <th className="num">Sell depth</th>
+            <th className="num">Pool depth</th>
             <th className="num">Position ÷ depth</th>
             <th className="num">Days at {PARTICIPATION * 100}%</th>
-            <th>Top venue</th>
+            <th>Largest pool</th>
             <th className="num">Position ÷ left</th>
           </tr>
         </thead>
@@ -316,7 +323,7 @@ function SellNowLine({ rows, quotes }: { rows: HoldingRow[]; quotes: Map<string,
 }
 
 function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote: SellNow | undefined }) {
-  const { holding: hd, h } = r;
+  const { holding: hd, top, dependence } = r;
   const q = new URLSearchParams();
   if (view === "quoted") q.set("view", "quoted");
   // The token page opens on the exit plan for this position.
@@ -337,6 +344,9 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
     </td>
   );
   const diff = quote?.state === "ok" && hd.valueUsd ? quote.usd / hd.valueUsd - 1 : null;
+  const fits = sellsNow(r, quote);
+  const marked = r.flagged && !fits;
+  const over = r.nowRatio !== null && r.nowRatio > 1;
   const value = (
     <>
       <td className="num" data-label="Value">
@@ -373,51 +383,66 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
       </td>
     </>
   );
-  if (!h || !h.top || !h.dependence) {
+  if (!top || !dependence) {
     return (
-      <tr>
+      <tr className={marked ? "flagged" : undefined}>
         {token}
         {value}
         <td colSpan={5} className="note wide-cell">
-          {h ? `no ${view} sell depth within 2%` : "venue data unavailable"}
+          {!r.read
+            ? "venue data unavailable"
+            : r.exchangesUsd > 0
+              ? `no ${view} depth in Solana pools; ${usdShort(r.exchangesUsd)} on exchanges, which need an account`
+              : `no ${view} sell depth within 2%`}
         </td>
       </tr>
     );
   }
   return (
-    <tr className={r.flagged ? "flagged" : undefined}>
+    <tr className={marked ? "flagged" : undefined}>
       {token}
       {value}
-      <td className="num dep" data-label="Sell depth">
-        {usdShort(h.totalUsd)}
+      <td className="num dep" data-label="Pool depth">
+        {usdShort(r.poolsUsd)}
+        {r.exchangesUsd > 0 && (
+          <span className="more" title="Needs an account on each exchange; not counted in the ratios">
+            +{usdShort(r.exchangesUsd)} on exchanges
+          </span>
+        )}
       </td>
       <td className="num" data-label="Position ÷ depth">
-        <span className={r.nowRatio !== null && r.nowRatio > 1 ? "over" : undefined}>
-          {r.nowRatio !== null && r.nowRatio > 1 && <Hazard label="Larger than the depth" />}{" "}
-          {r.nowRatio !== null ? `${ratio(r.nowRatio)}×` : "–"}
+        <span className={over && !fits ? "over" : undefined}>
+          {over && !fits && <Hazard label="Larger than the pool depth" />} {r.nowRatio !== null ? `${ratio(r.nowRatio)}×` : "–"}
         </span>
+        {over && fits && (
+          <span className="more" title="The Jupiter quote returns within 2% of the value, so the pool depth figure is low for this token">
+            the quote fits
+          </span>
+        )}
       </td>
       <td className="num" data-label={`Days at ${PARTICIPATION * 100}%`}>
         {r.exitDays !== null ? days(r.exitDays) : hd.valueUsd === null ? "–" : "no trading"}
       </td>
-      <td data-label="Top venue">
-        {h.top.name}, {pct(h.dependence.topShare, 0)}
+      <td data-label="Largest pool">
+        {top.name}, {pct(dependence.topShare, 0)}
       </td>
       <td className="num ratio end" data-label="Position ÷ left">
-        {r.flagged && <Hazard label="Larger than the depth left" />}{" "}
+        {marked && <Hazard label="Larger than the pool depth left" />}{" "}
         {r.exitRatio === Infinity ? "nothing left" : r.exitRatio !== null ? `${ratio(r.exitRatio)}×` : "–"}
       </td>
     </tr>
   );
 }
 
-function summary(ranked: number, assessed: number, over: number, flagged: number, view: DepthView) {
+function summary(ranked: number, assessed: number, over: number, flagged: number, quoted: number, view: DepthView) {
   if (ranked === 0) return "No holding worth $1 or more in this wallet has a CoinGecko coin page.";
   if (assessed === 0) return `None of the ${ranked} ranked holdings has ${view} sell depth to assess.`;
   const more = flagged - over;
-  const stress = more > 0 ? ` ${more} more would be if ${more === 1 ? "its" : "their"} top venue stopped trading.` : "";
-  if (over === 0) return `All ${assessed} assessed holdings fit within the ${view} sell depth, 2% from the price.${stress}`;
-  return `${over} of ${assessed} assessed holdings are larger than the ${view} sell depth within 2% of the price.${stress}`;
+  const sold =
+    quoted > 0 ? ` ${quoted} more ${quoted === 1 ? "is" : "are"} by that figure, but Jupiter quotes ${quoted === 1 ? "it" : "them"} within ${QUOTE_FITS_WITHIN * 100}% of ${quoted === 1 ? "its" : "their"} value.` : "";
+  const stress = (more > 0 ? ` ${more} more would be if ${more === 1 ? "its" : "their"} largest pool lost its liquidity.` : "") + sold;
+  if (over === 0) return `All ${assessed} assessed holdings fit within the ${view} depth of their Solana pools, 2% from the price.${stress}`;
+  return `${over} of ${assessed} assessed holdings are larger than the ${view} depth of their Solana pools within 2% of the price.${stress}`;
 }
 
 const ratio = (x: number) => (x >= 10 ? Math.round(x).toLocaleString("en-US") : x >= 0.01 ? x.toFixed(2) : "<0.01");

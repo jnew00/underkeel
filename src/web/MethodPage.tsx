@@ -31,7 +31,7 @@ const GLOSSARY: [string, string][] = [
   ["Dependence", "The largest venue's share of counted depth, as a score from 0 to 100."],
   ["Knock out, stress test", "Remove a venue to see what is left without it."],
   ["Land and water", "In the charts, blue is depth you can sell into; buff is depth removed by the stress test."],
-  ["Exit plan", "A sale set against counted depth, Solana pools alone, and what is left without the largest venue: the share of depth it uses and the days it takes."],
+  ["Exit plan", "A sale set against Solana pools, where a wallet sells, then every counted venue, and what is left without the largest venue: the share of depth it uses and the days it takes."],
   ["Days at 10% of trading", "Sale ÷ (10% × the route's last 24 hours of trading): how long the sale takes if it is a tenth of each day's trading."],
   ["Sell now", "On the wallet page, a live Jupiter quote for selling a whole holding, in USDC, beside its value at CoinGecko's price."],
   ["Write-off", "A holding whose Jupiter quote is under 10% of its value, or that has no route even for 1% of it."],
@@ -134,14 +134,25 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
 
           <h2>5. Exit plan</h2>
           <p>
-            A sale <var>X</var> is set against three routes out: every counted venue, Solana pools alone (what a wallet
-            reaches with no exchange account), and what is left without the knocked-out venues (or the largest, when none is
-            knocked out). <var>X</var> ÷ the route&apos;s depth is the share of that depth the sale would use. Above 1, the
-            sale is larger than the depth and the table gives no price: beyond 2% the order books are not known.
+            A sale <var>X</var> is set against three routes out: Solana pools alone (what a wallet reaches with no
+            exchange account), every counted venue, and what is left without the knocked-out venues (or the largest, when
+            none is knocked out). <var>X</var> ÷ the route&apos;s depth is the share of that depth the sale would use. Above
+            1, the sale is larger than the depth and the table gives no price: beyond 2% the order books are not known.
           </p>
           <p>
-            The sale is set with a slider from $1 to $10M on a log scale. Its track is water up to the depth within 2% and
-            land past it; the depth, and the holding you came from on the wallet page, are marked on it.
+            Whether the sale fits is judged on the Solana pools. A wallet sells there, and the Jupiter quote under the plan
+            is routed there, so the two agree. Depth on exchanges is real for a holder with an account on each one, and the
+            plan gives the sale against it in a second line. A knocked-out pool is taken out of the pools route as well.
+          </p>
+          <p>
+            Most pool depths are estimates, and Jupiter routes through pools CoinGecko&apos;s markets do not list. So when
+            the quote for a sale returns within 2% of it, the quote decides: the page says the sale sells within 2% of the
+            price and that our pool figure is low for the token. The wallet does the same for each holding: a row whose
+            quote is within 2% of its value is not marked, whatever its ratios say.
+          </p>
+          <p>
+            The sale is set with a slider from $1 to $10M on a log scale. Its track is water up to the pools&apos; depth
+            within 2% and land past it; that depth, and the holding you came from on the wallet page, are marked on it.
           </p>
           <p>
             Under the plan is one live Jupiter quote for the sale, asked from your browser. We first quote buying $20 of the
@@ -158,9 +169,11 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
 
           <h2>6. Wallet</h2>
           <p>
-            Each holding gets the exit plan&apos;s two figures for its own size: value ÷ depth, and days at 10% of trading.
-            Its value is then divided by the depth left after losing its largest venue. Above 1×, the position is bigger than
-            what could be sold within 2% of the price if that venue went away, and the row is flagged.
+            Each holding is set against the Solana pools of its token, as the exit plan&apos;s first route is: value ÷ pool
+            depth, and days at 10% of the pools&apos; trading. Its value is then divided by the depth left without the
+            largest pool. Above 1×, the position is bigger than what could be sold within 2% of the price if that pool lost
+            its liquidity, and the row is flagged. Depth on exchanges is shown under the pool depth and is not in the
+            ratios: selling there needs an account on each exchange.
           </p>
           <p>
             Sell now is one live Jupiter quote for the whole holding, routed any way Jupiter chooses, in USDC. It is the one

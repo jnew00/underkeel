@@ -1,10 +1,12 @@
-// Wallet ranking (R5, PRD method step 7): each holding's position value against its depth, a day's
-// trading, and the depth that survives losing its top venue. Ratios above 1 are flagged.
+// Wallet ranking (R5, PRD method step 7): each holding's position value against the depth of its
+// Solana pools, a day's trading there, and the depth left without the largest pool. Ratios above 1
+// are flagged.
 import type { WalletHolding, WalletReport } from "../api.ts";
 import type { WalletBalance } from "../coingecko/types.ts";
+import { dependence, type Dependence } from "./dependence.ts";
 import { daysToExit } from "./exit.ts";
-import { headline, type Headline } from "./headline.ts";
-import { venuesInView, type DepthView } from "./venues.ts";
+import { knockOut } from "./knockout.ts";
+import { totalDepth, venuesInView, type DepthView, type Venue } from "./venues.ts";
 
 type Unranked = (WalletReport & { ok: true })["unranked"][number];
 
@@ -27,36 +29,76 @@ export function pickHoldings(balances: WalletBalance[], max: number) {
   return { picked, unranked };
 }
 
+/**
+ * A quote for selling a whole position that returns this close to its value shows the position
+ * sells within 2% of the price now. It is a measurement, so it overrides a pool-depth figure that
+ * says the position does not fit: most pool depths are estimates, and Jupiter routes through pools
+ * CoinGecko's tickers do not list.
+ */
+export const QUOTE_FITS_WITHIN = 0.02;
+
+export function quoteFits(valueUsd: number | null, quoteUsd: number): boolean {
+  return valueUsd !== null && valueUsd > 0 && quoteUsd >= (1 - QUOTE_FITS_WITHIN) * valueUsd;
+}
+
 export type WalletSort = "exit" | "dependence";
 
 export interface HoldingRow {
   holding: WalletHolding;
-  /** Null when the venue map could not be read. */
-  h: Headline | null;
-  /** Position value ÷ depth in the view; null when depth or value is unknown. */
+  /** False when the venue map could not be read. */
+  read: boolean;
+  /** Depth in the view in Solana pools, where a wallet sells. */
+  poolsUsd: number;
+  /** Depth in the view on exchanges, which need an account there. */
+  exchangesUsd: number;
+  /** Largest Solana pool in the view; null when no pool has depth. */
+  top: Venue | null;
+  /** Dependence on one pool, over the Solana pools alone; null when no pool has depth. */
+  dependence: Dependence | null;
+  /** Position value ÷ pool depth; Infinity when the depth is all on exchanges; null when there is no depth or value. */
   nowRatio: number | null;
-  /** Days to sell the position at a tenth of the view's 24h trading; null when value is unknown or nothing traded. */
+  /** Days to sell the position at a tenth of the pools' 24h trading; null when value is unknown or nothing traded. */
   exitDays: number | null;
-  /** Position value ÷ surviving depth; Infinity when nothing survives; null when depth or value is unknown. */
+  /** Position value ÷ pool depth without the largest pool; Infinity when nothing is left; null when there is no depth or value. */
   exitRatio: number | null;
   flagged: boolean;
 }
 
+/**
+ * Each holding against the Solana pools of its token: a wallet sells there, and the sell-now quote
+ * is routed there. Exchange depth is carried beside it, not counted in the ratios.
+ */
 export function rankHoldings(holdings: WalletHolding[], view: DepthView, sort: WalletSort): HoldingRow[] {
   const rows = holdings.map((holding): HoldingRow => {
-    const h = holding.map ? headline(holding.map, view) : null;
+    const venues = holding.map ? venuesInView(holding.map, view) : [];
+    const pools = venues.filter((v) => v.type === "solana_pool");
+    const dep = dependence(pools);
+    const top = dep ? pools.find((v) => v.id === dep.topVenueId)! : null;
+    const ko = knockOut(pools, top ? [top.id] : []);
+    const exchangesUsd = totalDepth(venues.filter((v) => v.type === "exchange"));
     let nowRatio: number | null = null;
     let exitDays: number | null = null;
     let exitRatio: number | null = null;
-    if (h?.dependence && holding.map && holding.valueUsd !== null) {
-      nowRatio = holding.valueUsd / h.totalUsd;
-      exitDays = daysToExit(holding.valueUsd, venuesInView(holding.map, view).reduce((n, v) => n + v.volumeUsd, 0));
-      exitRatio = h.survivingUsd > 0 ? holding.valueUsd / h.survivingUsd : Infinity;
+    if (holding.valueUsd !== null && (ko.totalUsd > 0 || exchangesUsd > 0)) {
+      nowRatio = ko.totalUsd > 0 ? holding.valueUsd / ko.totalUsd : Infinity;
+      exitDays = daysToExit(holding.valueUsd, pools.reduce((n, v) => n + v.volumeUsd, 0));
+      exitRatio = ko.survivingUsd > 0 ? holding.valueUsd / ko.survivingUsd : Infinity;
     }
-    return { holding, h, nowRatio, exitDays, exitRatio, flagged: exitRatio !== null && exitRatio > 1 };
+    return {
+      holding,
+      read: holding.map !== null,
+      poolsUsd: ko.totalUsd,
+      exchangesUsd,
+      top,
+      dependence: dep,
+      nowRatio,
+      exitDays,
+      exitRatio,
+      flagged: exitRatio !== null && exitRatio > 1,
+    };
   });
   // Rows without a figure for the sort key go last, largest position first.
-  const key = (r: HoldingRow) => (sort === "exit" ? r.exitRatio : (r.h?.dependence?.score ?? null));
+  const key = (r: HoldingRow) => (sort === "exit" ? r.exitRatio : (r.dependence?.score ?? null));
   return rows.sort((a, b) => {
     const ka = key(a);
     const kb = key(b);

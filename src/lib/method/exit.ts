@@ -18,8 +18,9 @@ export interface ExitRoute {
 }
 
 /**
- * The venues of a view as three routes: all of them, Solana pools alone (reachable from a wallet
- * with no exchange account), and all but `removed` (or, with none removed, all but the deepest).
+ * The venues of a view as three routes: all of them, the Solana pools not in `removed` (where a
+ * wallet sells, with no exchange account), and all but `removed` (or, with none removed, all but
+ * the deepest).
  */
 export function exitRoutes(venues: Venue[], removed: Set<string>): ExitRoute[] {
   const gone = removed.size > 0 ? removed : new Set(venues.slice(0, 1).map((v) => v.id));
@@ -31,7 +32,7 @@ export function exitRoutes(venues: Venue[], removed: Set<string>): ExitRoute[] {
   });
   return [
     route("all", venues),
-    route("pools", venues.filter((v) => v.type === "solana_pool")),
+    route("pools", venues.filter((v) => v.type === "solana_pool" && !removed.has(v.id))),
     route("without", venues.filter((v) => !gone.has(v.id))),
   ];
 }

@@ -19,6 +19,12 @@ describe("exitRoutes", () => {
     const knocked = exitRoutes(venues, ko)[2];
     expect(knocked.venueCount).toBe(venues.length - 2);
     expect(knocked.depthUsd).toBeCloseTo(a.depthUsd - venues[1].sellDepthUsd - venues[2].sellDepthUsd, 6);
+
+    // A knocked-out pool leaves the pools route; a knocked-out exchange does not change it.
+    const exchange = venues.find((v) => v.type === "exchange")!;
+    const lessPool = exitRoutes(venues, new Set([pools[0].id, exchange.id]))[1];
+    expect(lessPool.venueCount).toBe(pools.length - 1);
+    expect(lessPool.depthUsd).toBeCloseTo(p.depthUsd - pools[0].sellDepthUsd, 6);
   });
 });
 
