@@ -18,6 +18,12 @@ Data by Coingecko API.
 - **Leaderboard** (`/leaderboard`): the 100 largest Solana tokens with depth, ranked by depth against market cap.
 - **Method** (`/method`): the method in plain words, worked through on live data for any token.
 
+| Home | Token |
+| --- | --- |
+| ![Home: the 100 largest Solana tokens, market cap against sell depth](docs/screenshots/home.png) | ![Token page for Kamino: depth, a $10K sale, the venue strip and depth over time](docs/screenshots/token.png) |
+| **Wallet** | **Leaderboard** |
+| ![Wallet: each holding against its pool depth, with a Jupiter quote](docs/screenshots/wallet.png) | ![Leaderboard: least sell depth for the market cap first](docs/screenshots/leaderboard.png) |
+
 ## Run it locally
 
 You need Node 22.18 or later and a CoinGecko API key on a paid plan (the wallet balances endpoint needs Analyst or above).

@@ -140,7 +140,7 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
 14. [ ] **R10 MCP tool** (P1). The entry is complete without it; skip it and go to 15.
 15. [x] **README:** setup steps a judge can follow, "How Coingecko API is used", "How Solana is used", and the statement that all work is from 1 Dec.
 16. [ ] **Public GitHub repo,** after the leak check over the whole history. Search GitHub for similar hackathon entries.
-17. [ ] **Screenshots (2 to 4) and the demo video** (3 minutes or less), from the demo script.
+17. [ ] **Screenshots (2 to 4) and the demo video** (3 minutes or less), from the demo script. Screenshots done 5 Dec (`docs/screenshots/`); recording notes are under the demo script. The video is left.
 18. [ ] **Submit on Superteam Earn,** in the Trading & Financial Markets track only.
 
 ## Screens and flows
@@ -282,7 +282,7 @@ The hard deadline is 15 Dec 2026 at 23:59 UTC, which is 6:59 PM ET. The order of
 - [x] `.env.example`
 - [x] README section "How Coingecko API is used"
 - [x] README section "How Solana is used"
-- [ ] 2 to 4 screenshots
+- [x] 2 to 4 screenshots (`docs/screenshots/`, in the README)
 - [x] "Data by Coingecko API" visible wherever data appears
 - [x] Statement that all work was built from 1 Dec
 - [ ] Entered in the Trading & Financial Markets track only
@@ -351,3 +351,10 @@ Every figure is read live on the day and timestamped on screen.
 5. **1:55 to 2:20.** The stress test: knock out the venue the holder relies on most and read what is left. Depth over time: the thinnest hour.
 6. **2:20 to 2:45.** Method and help: the Jupiter cross-check, what counts and why. The CoinGecko endpoints and the Solana pieces.
 7. **2:45 to 3:00.** Close on the leaderboard: the largest Solana tokens that are hardest to exit today.
+
+Recording notes (5 Dec):
+
+- Screens, in order: `/`; `/wallet/<persona wallet>` (item 6; until then the exchange hot wallet linked from Home); the worst holding's link from the wallet, which carries `?sell=` and `?held=`; on that page "Largest venue" in the knock-out row, then "Depth over time" opened; `/method?token=<same coin>`; `/leaderboard`.
+- Open the wallet before recording and let it finish: about 20 holdings take about 100 s of Jupiter quotes at one call every 2.1 s. Quotes are kept 5 minutes in the tab, so record within that.
+- Token reports are kept 60 s, so figures can change between takes; read them off the screen in each take.
+- Pick a holding that does not fit and has a depth drop in its history, so beats 3 to 5 use one token.
