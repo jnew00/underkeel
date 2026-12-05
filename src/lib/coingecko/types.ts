@@ -102,6 +102,13 @@ export interface OnchainPool {
     dex: { data: { id: string } };
   };
 }
+/** With `include=base_token,quote_token,dex`: tokens carry address, symbol and decimals; a DEX carries its name. */
+export interface PoolsIncluded {
+  id: string;
+  type: string;
+  attributes: { name: string; address?: string; symbol?: string; decimals?: number; coingecko_coin_id?: string | null };
+}
 export interface PoolsResponse {
   data: OnchainPool[];
+  included?: PoolsIncluded[];
 }

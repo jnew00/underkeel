@@ -1,0 +1,7 @@
+{
+  "recorded_at": "2026-12-05T02:13:27.407Z",
+  "endpoint": "/onchain/networks/solana/tokens/ANjRuevRdLus8uMfNxgjFDs1jTwxi2LS7Hcj7n3jpump/pools",
+  "params": {
+    "include": "base_token,quote_token,dex"
+  }
+}

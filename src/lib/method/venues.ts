@@ -1,4 +1,3 @@
-import type { PoolInfo } from "../coingecko/pools.ts";
 import type { Ticker } from "../coingecko/types.ts";
 import {
   classifyTicker,
@@ -7,7 +6,8 @@ import {
   type ExcludeReason,
   type VenueType,
 } from "./classify.ts";
-import { countedDepth, matchPools } from "./pools.ts";
+import type { PoolInfo } from "../coingecko/pools.ts";
+import { countedDepth, DEX_DEPTH_SHARE_OF_RESERVE, matchPools } from "./pools.ts";
 import { isIdle } from "./turnover.ts";
 
 export interface Venue {
@@ -52,6 +52,8 @@ export interface VenueMap {
   marketCapUsd: number | null;
   /** Latest last_fetch_at across tickers: when CoinGecko last read the venues. */
   dataAsOf: string | null;
+  /** Set when the token has no CoinGecko coin page: the map is its Solana pools alone (poolsVenueMap). */
+  unlisted?: { poolsSkipped: number };
 }
 
 /** Quoted: depth as CoinGecko lists it. Counted: what we count after checking each venue. */
@@ -145,6 +147,51 @@ export function buildVenueMap(coinId: string, name: string, tickers: Ticker[], p
   venues.sort(byDepth);
 
   return { coinId, name, venues, excluded, tickerCount: tickers.length, marketCapUsd, dataAsOf };
+}
+
+/** Wrapped SOL, USDC and USDT: the assets a pool's reserve can be valued in. */
+export const QUOTE_MINTS = new Set([
+  "So11111111111111111111111111111111111111112",
+  "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+]);
+
+/**
+ * The venue map of a token with no CoinGecko coin page, from its Solana pools alone (no tickers,
+ * so no exchanges). Each pool's quoted depth is 2% of its reserve, the figure CoinGecko's DEX
+ * tickers carry; counted depth then estimates it as for any unmeasured pool. Only pools against
+ * SOL, USDC or USDT with a reserve are kept: a reserve priced in another thin token says nothing
+ * about what a sale returns.
+ */
+export function poolsVenueMap(mint: string, name: string, pools: PoolInfo[]): VenueMap {
+  const kept = pools.filter((p) => (p.reserveUsd ?? 0) > 0 && p.mints.some((m) => m !== mint && QUOTE_MINTS.has(m)));
+  const venues = kept.map((p): Venue => {
+    const sellDepthUsd = DEX_DEPTH_SHARE_OF_RESERVE * p.reserveUsd!;
+    const volumeUsd = p.volumeUsd ?? 0;
+    return {
+      id: p.address,
+      name: `${p.dexName ?? p.dexId} ${p.name} · ${p.address.slice(0, 4)}`,
+      type: "solana_pool",
+      pairs: [p.name],
+      sellDepthUsd,
+      volumeUsd,
+      spreadPct: null,
+      depthToVolume: volumeUsd > 0 ? sellDepthUsd / volumeUsd : null,
+      idle: false,
+      pool: { address: p.address, dexId: p.dexId, reserveUsd: p.reserveUsd },
+    };
+  });
+  venues.sort(byDepth);
+  return {
+    coinId: mint,
+    name,
+    venues,
+    excluded: [],
+    tickerCount: 0,
+    marketCapUsd: null,
+    dataAsOf: null,
+    unlisted: { poolsSkipped: pools.length - kept.length },
+  };
 }
 
 const byDepth = (a: Venue, b: Venue) => b.sellDepthUsd - a.sellDepthUsd || a.id.localeCompare(b.id);

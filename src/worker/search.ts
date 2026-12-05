@@ -33,13 +33,19 @@ export async function search(env: Env, query: string): Promise<SearchResult> {
 async function byMint(env: Env, db: DrizzleD1Database, mint: string): Promise<SearchHit | null> {
   const row = await db.select().from(coinMints).where(eq(coinMints.mint, mint)).get();
   if (row) return { id: row.coinId, name: row.name, symbol: row.symbol, marketCapRank: null, mint };
-  // Listed since the last refresh, or not a CoinGecko coin at all.
+  // Listed since the last refresh, or not a CoinGecko coin at all (then it opens by its mint, from its pools).
   try {
     return hitFromTokenInfo(await cgGet<TokenInfo>(env.CG_API_KEY, `/onchain/networks/solana/tokens/${mint}/info`));
   } catch (e) {
     if (e instanceof CoinGeckoError && e.status === 404) return null;
     throw e;
   }
+}
+
+/** The coin behind a mint, from coin_mints alone; null when it is not a listed coin (or listed since the last refresh). */
+export async function coinOfMint(env: Env, mint: string): Promise<string | null> {
+  const row = await drizzle(env.DB).select({ id: coinMints.coinId }).from(coinMints).where(eq(coinMints.mint, mint)).get();
+  return row?.id ?? null;
 }
 
 /** The coin's Solana mint from coin_mints (filled on first use), or null. */

@@ -19,6 +19,7 @@ export function leaderView(map: VenueMap, view: DepthView): LeaderView | null {
     topShare: h.dependence.topShare,
     survivingUsd: h.survivingUsd,
     strip: stripVenues(venuesInView(map, view), h.totalUsd, h.top.id),
+    ...(view === "counted" && h.totalUsd > 0 ? { estimatedShare: h.parts.estimatedUsd / h.totalUsd } : {}),
   };
 }
 
@@ -46,6 +47,27 @@ export function stripVenues(venues: Venue[], totalUsd: number, topId: string): S
     }
   }
   return out;
+}
+
+/** Counted (or quoted) sell depth as a share of market cap; null without either. */
+export function depthToCap(e: LeaderboardEntry, view: DepthView): number | null {
+  const l = e.views[view];
+  return l && e.marketCapUsd ? l.totalUsd / e.marketCapUsd : null;
+}
+
+/**
+ * Hardest to exit first: the least sell depth for its market cap, then the larger market cap.
+ * Coins with no depth in the view, or no market cap, go last, in market cap order.
+ */
+export function rankByExit(entries: LeaderboardEntry[], view: DepthView): LeaderboardEntry[] {
+  const rank = (e: LeaderboardEntry) => e.marketCapRank ?? Infinity;
+  return [...entries].sort((a, b) => {
+    const x = depthToCap(a, view);
+    const y = depthToCap(b, view);
+    if (x !== null && y !== null) return x - y || rank(a) - rank(b);
+    if (x !== null || y !== null) return x !== null ? -1 : 1;
+    return rank(a) - rank(b);
+  });
 }
 
 /**

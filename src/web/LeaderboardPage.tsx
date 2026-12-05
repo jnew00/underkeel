@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import type { LeaderboardEntry, LeaderboardReport } from "../lib/api.ts";
-import { usdShort, utc } from "../lib/format.ts";
-import { rankEntries } from "../lib/method/leaderboard.ts";
+import { pct, usdShort, utc } from "../lib/format.ts";
+import { depthToCap, rankByExit, rankEntries } from "../lib/method/leaderboard.ts";
 import type { DepthView } from "../lib/method/venues.ts";
 import { Attribution } from "./Attribution.tsx";
 import { MiniStrip } from "./DepthStrip.tsx";
@@ -34,7 +34,12 @@ export function entryHref(e: LeaderboardEntry, view: DepthView) {
   return `/token/${encodeURIComponent(e.coinId)}${s ? `?${s}` : ""}`;
 }
 
-/** R9: the largest Solana tokens, most venue-dependent first. */
+type Sort = "exit" | "dependence";
+const THIN_USD = 10_000;
+/** A row is marked "estimated" when more than this share of its counted depth is pool estimates. */
+const MOSTLY = 0.5;
+
+/** R9: the largest Solana tokens, hardest to exit first (sell depth ÷ market cap), or most venue-dependent first. */
 export function LeaderboardPage({ search }: { search: URLSearchParams }) {
   const load = useLeaderboard();
   const view: DepthView = search.get("view") === "quoted" ? "quoted" : "counted";
@@ -51,19 +56,38 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
     return state(res.status === 404 ? "The first leaderboard is computed at 03:50 UTC." : `The server returned an error (${res.status}).`);
   }
 
-  const ranked = rankEntries(res.entries, view);
+  const sort: Sort = search.get("sort") === "dependence" ? "dependence" : "exit";
+  const href = (next: { view?: DepthView; sort?: Sort }) => {
+    const q = new URLSearchParams();
+    if ((next.view ?? view) !== "counted") q.set("view", next.view ?? view);
+    if ((next.sort ?? sort) !== "exit") q.set("sort", next.sort ?? sort);
+    return `/leaderboard${q.size ? `?${q}` : ""}`;
+  };
+  const ranked = sort === "exit" ? rankByExit(res.entries, view) : rankEntries(res.entries, view);
   const single = ranked.filter((e) => e.views[view]?.label === "single-venue").length;
+  const thin = ranked.filter((e) => e.views[view] && e.views[view].totalUsd < THIN_USD).length;
   const unread = res.skipped.filter((s) => s.reason.startsWith("CoinGecko error")).length;
   return (
     <div className="sheet solo">
       <h1 className="cartouche">Leaderboard</h1>
       <section className="headline">
         <p className="lead">
-          {single} of the {ranked.length} largest Solana tokens have more than 65% of their {view} sell depth on one venue.
+          {sort === "exit" ? (
+            <>
+              {thin} of the {ranked.length} largest Solana tokens have under {usdShort(THIN_USD)} of {view} sell depth within 2% of
+              the price.
+            </>
+          ) : (
+            <>
+              {single} of the {ranked.length} largest Solana tokens have more than 65% of their {view} sell depth on one venue.
+            </>
+          )}
         </p>
         <p className="note">
           Computed {utc(res.takenAt)} from CoinGecko. {res.rule}; the first {ranked.length} with sell depth within 2% of the
-          price on at least one venue. Each row opens the token with its largest venue knocked out.
+          price on at least one venue. Depth marked estimated comes mostly from pool reserves and is not yet measured
+          through Jupiter; it understates concentrated-liquidity pools. Each row opens the token with its largest venue
+          knocked out.
         </p>
         {unread > 0 && (
           <p className="note">
@@ -78,11 +102,21 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
 
       <div className="controls">
         <span className="toggle" role="group" aria-label="Depth shown">
-          <Link to="/leaderboard" aria-current={view === "counted" ? "true" : undefined}>
+          <Link to={href({ view: "counted" })} aria-current={view === "counted" ? "true" : undefined}>
             Counted
           </Link>
-          <Link to="/leaderboard?view=quoted" aria-current={view === "quoted" ? "true" : undefined}>
+          <Link to={href({ view: "quoted" })} aria-current={view === "quoted" ? "true" : undefined}>
             Quoted
+          </Link>
+        </span>
+        <span className="sep" aria-hidden="true" />
+        <span className="k">Rank by:</span>
+        <span className="toggle" role="group" aria-label="Rank tokens by">
+          <Link to={href({ sort: "exit" })} aria-current={sort === "exit" ? "true" : undefined}>
+            Depth ÷ market cap
+          </Link>
+          <Link to={href({ sort: "dependence" })} aria-current={sort === "dependence" ? "true" : undefined}>
+            Dependence on one venue
           </Link>
         </span>
       </div>
@@ -94,9 +128,10 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
               <th className="num">#</th>
               <th>Token</th>
               <th className="num">Market cap</th>
+              <th className="num">Sell depth</th>
+              <th className="num">Depth ÷ market cap</th>
               <th className="num">Dependence</th>
               <th>Largest venue</th>
-              <th className="num">Sell depth</th>
               <th className="num">Left without it</th>
               <th>Venues, largest knocked out</th>
             </tr>
@@ -140,6 +175,7 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
 
 function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: DepthView }) {
   const l = e.views[view];
+  const share = depthToCap(e, view);
   const token = (
     <td className="lead-cell">
       <Link to={entryHref(e, view)}>
@@ -162,7 +198,7 @@ function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: Dept
         <td className="num rank">{n}</td>
         {token}
         {cap}
-        <td colSpan={5} className="note wide-cell">
+        <td colSpan={6} className="note wide-cell">
           no {view} sell depth within 2%
         </td>
       </tr>
@@ -173,6 +209,17 @@ function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: Dept
       <td className="num rank">{n}</td>
       {token}
       {cap}
+      <td className="num dep" data-label="Depth">
+        {(l.estimatedShare ?? 0) > MOSTLY && (
+          <span className="chip" title="Most of this depth is estimated from pool reserves, not yet measured through Jupiter">
+            estimated
+          </span>
+        )}{" "}
+        {usdShort(l.totalUsd)}
+      </td>
+      <td className="num dep" data-label="Depth ÷ market cap">
+        {share !== null ? pct(share, share < 0.001 ? 3 : 2) : "–"}
+      </td>
       <td className="num" data-label="Dependence">
         <span className={`label ${l.label}`} title={l.label}>
           {Math.round(l.score)}
@@ -180,9 +227,6 @@ function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: Dept
       </td>
       <td className="top-venue" data-label="Largest">
         <i className={`sw ${l.top.type}`} aria-hidden="true" /> {l.top.name}
-      </td>
-      <td className="num dep" data-label="Depth">
-        {usdShort(l.totalUsd)}
       </td>
       <td className="num dep" data-label="Left">
         {usdShort(l.survivingUsd)}

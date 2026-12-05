@@ -34,9 +34,8 @@ export function rankSearch(query: string, coins: SearchCoin[], mintOf: Map<strin
   return { hits, best };
 }
 
-/** The coin behind a mint, from the onchain token info; null when it has no CoinGecko coin page. */
-export function hitFromTokenInfo(info: TokenInfo): SearchHit | null {
+/** The coin behind a mint, from the onchain token info. A token with no CoinGecko coin page opens by its mint. */
+export function hitFromTokenInfo(info: TokenInfo): SearchHit {
   const a = info.data.attributes;
-  if (!a.coingecko_coin_id) return null;
-  return { id: a.coingecko_coin_id, name: a.name, symbol: a.symbol, marketCapRank: null, mint: a.address };
+  return { id: a.coingecko_coin_id ?? a.address, name: a.name, symbol: a.symbol, marketCapRank: null, mint: a.address };
 }

@@ -297,6 +297,7 @@ Square and ruled. Corners are 3px on inputs, labels, chips and row actions and 4
 - 14px, collapsed, 12px uppercase muted headers over a 1.5px ink rule, hairline row rules, numbers right-aligned. Depth cells are soundings at 15px. A knocked-out row is pale buff, its name struck through with a 2px magenta line, its share bar buff with a magenta border. The row action comes first in each row.
 - The venue table shows venues of 0.5% or more of the view's total; smaller venues and idle exchanges fold into a row each ("Show N venues under 0.5%"), with their total beside the link.
 - The exit plan table has a row for each route out, its name over a 13px ink-soft sub-line. The row for knocked-out venues is pale buff with the hazard mark. A sale larger than a route's depth shows the multiple in magenta with the hazard mark.
+- **Sell now** (wallet): the Jupiter quote and its difference from value are roman, as values. A difference more than 25% under, and "no route at this size", are magenta with the hazard mark.
 - **Depth bands** (home): one row per band of counted depth, a 14px ink-bordered water bar scaled to the largest band, the count in 600, and up to three linked symbols under it in 13px ink soft.
 
 ### Cartouche

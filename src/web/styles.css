@@ -420,6 +420,8 @@ table.venues { width: 100%; border-collapse: collapse; font-size: 14px; }
 tr.out .act { border-color: var(--hazard); color: var(--hazard); }
 .checks tr.flagged .ratio, .holdings tr.flagged .ratio { color: var(--hazard); font-weight: 700; }
 .holdings tr.flagged { background: var(--buff-row); }
+.holdings .over { color: var(--hazard); font-weight: 600; }
+.headline .sub { max-width: 62ch; margin: 10px 0 0; font-size: 18px; }
 
 .sheet details { margin-top: 32px; padding-top: 12px; border-top: 1.5px solid var(--ink); }
 .sheet details .table-wrap { margin-top: 12px; }
@@ -512,6 +514,7 @@ summary::marker { color: var(--ink-mute); }
 .wallet-input .btn { height: 36px; }
 .wallet-input .note { flex-basis: 100%; margin: 0; }
 .holdings .sym, .leaders .sym { font-weight: 600; }
+.leaders .chip { font-style: normal; font-weight: 400; }
 .leaders td.rank { color: var(--ink-mute); }
 .leaders td.bar { width: 24%; min-width: 180px; }
 .leaders .strip.mini { height: 26px; }

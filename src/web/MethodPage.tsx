@@ -32,6 +32,8 @@ const GLOSSARY: [string, string][] = [
   ["Land and water", "In the charts, blue is depth you can sell into; buff is depth removed by the stress test."],
   ["Exit plan", "A sale set against counted depth, Solana pools alone, and what is left without the largest venue: the share of depth it uses and the days it takes."],
   ["Days at 10% of trading", "Sale ÷ (10% × the route's last 24 hours of trading): how long the sale takes if it is a tenth of each day's trading."],
+  ["Sell now", "On the wallet page, a live Jupiter quote for selling a whole holding, in USDC, beside its value at CoinGecko's price."],
+  ["No coin page", "A token CoinGecko does not list as a coin. It has no exchange data, so its depth is estimated from its Solana pools alone."],
   ["Thinnest hour", "The lowest counted depth in any hour of the depth history."],
   ["Gone", "In the depth history, a venue holding 1% or more of quoted depth that is missing from two hourly snapshots in a row."],
 ];
@@ -140,10 +142,34 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
             one day of trading as the venues report it, so it is a guide to the order of size: a day, a week, a year.
           </p>
 
-          <h2>6. Wallet ranking</h2>
+          <h2>6. Wallet</h2>
           <p>
-            Each holding&apos;s value is divided by the depth left after losing its largest venue. Above 1×, the position is
-            bigger than what could be sold within 2% of the price if that venue went away, and the row is flagged.
+            Each holding gets the exit plan&apos;s two figures for its own size: value ÷ depth, and days at 10% of trading.
+            Its value is then divided by the depth left after losing its largest venue. Above 1×, the position is bigger than
+            what could be sold within 2% of the price if that venue went away, and the row is flagged.
+          </p>
+          <p>
+            Sell now is one live Jupiter quote for the whole holding, routed any way Jupiter chooses, in USDC. It is the one
+            price figure on the site, and it is a quote, not an estimate: what the sale would return at that moment, before
+            network fees. It is asked from your browser, one holding about every two seconds. A quote more than 25%
+            under the holding&apos;s value is marked, and so is a holding Jupiter has no route for at that size. Value is
+            the balance at CoinGecko&apos;s price, so small differences either way are the two price sources disagreeing.
+          </p>
+
+          <h2>7. Tokens with no coin page</h2>
+          <p>
+            Most small Solana tokens are not coins on CoinGecko, so they have no exchange tickers. For these we read the
+            token&apos;s Solana pools from CoinGecko&apos;s onchain data and keep those against SOL, USDC or USDT that hold a
+            reserve: a reserve priced in another thin token says nothing about what a sale returns. Each pool&apos;s quoted
+            depth is 2% of its reserve, the figure CoinGecko&apos;s tickers carry for pools, and its counted depth is the
+            estimate, 0.51% of reserve. None is measured through Jupiter. On the wallet page the sell-now quote is the check.
+          </p>
+
+          <h2>8. Leaderboard</h2>
+          <p>
+            The 100 largest Solana tokens by market cap, ranked by counted depth ÷ market cap, least first: the tokens whose
+            market cap is furthest from what can be sold. Rows marked estimated take most of their depth from pool reserves
+            that Jupiter has not yet measured. The second ranking is dependence on one venue.
           </p>
 
           <h2>What the numbers do not capture</h2>
@@ -158,8 +184,8 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
               larger than the exchange&apos;s trading; it does not prove the orders are real.
             </li>
             <li>
-              Pool estimates understate concentrated-liquidity pools, and Jupiter checks cover only the three largest pools of
-              the 20 seed tokens.
+              Pool estimates understate concentrated-liquidity pools. Jupiter checks cover the three largest pools of the 20
+              seed tokens and the leaderboard&apos;s 100, each about every 13 hours; other tokens are estimated.
             </li>
             <li>CoinGecko refreshes markets about every 60 seconds, and this site keeps an answer for 60 seconds.</li>
           </ul>
@@ -173,7 +199,8 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
               <code>/coins/list</code> and <code>/onchain/networks/solana/tokens/{"{mint}"}/info</code> to find a token.
             </li>
             <li>
-              Jupiter: <code>/swap/v1/quote</code>, direct routes on the pool&apos;s DEX only, for the pool check.
+              Jupiter: <code>/swap/v1/quote</code>, direct routes on the pool&apos;s DEX only, for the pool check; any
+              route, to USDC, for the wallet&apos;s sell-now quotes.
             </li>
           </ul>
         </div>

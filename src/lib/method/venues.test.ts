@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { FIXTURE_COINS, loadFixture } from "../../test/fixtures.ts";
+import { FIXTURE_COINS, fixturePools, loadFixture, unlistedPools } from "../../test/fixtures.ts";
+import { toPools } from "../coingecko/pools.ts";
 import { classifyTicker } from "./classify.ts";
-import { buildVenueMap, totalDepth, venuesInView, type VenueMap } from "./venues.ts";
+import { CP_DEPTH_SHARE_OF_RESERVE, DEX_DEPTH_SHARE_OF_RESERVE } from "./pools.ts";
+import { buildVenueMap, poolsVenueMap, QUOTE_MINTS, totalDepth, venuesInView, type VenueMap } from "./venues.ts";
 
 async function mapFor(coin: string): Promise<VenueMap> {
   const all = await loadFixture(coin);
@@ -94,5 +96,37 @@ describe("classifyTicker", () => {
     const map = buildVenueMap("jupiter-exchange-solana", all.name, noDepth);
     expect(map.venues).toHaveLength(0);
     expect(map.excluded.every((e) => e.reasons.includes("no_depth"))).toBe(true);
+  });
+});
+
+describe("poolsVenueMap", () => {
+  const CHILLDOG = "ANjRuevRdLus8uMfNxgjFDs1jTwxi2LS7Hcj7n3jpump";
+
+  it("a token with no coin page: one pool venue per pool against SOL, USDC or USDT, estimated from its reserve", () => {
+    const res = unlistedPools(CHILLDOG);
+    const pools = toPools(res);
+    const map = poolsVenueMap(CHILLDOG, "CHILLDOG", pools);
+    expect(map.unlisted).toEqual({ poolsSkipped: 0 });
+    expect(map.venues.map((v) => v.id)).toEqual(pools.map((p) => p.address));
+    const [v] = map.venues;
+    expect(v.type).toBe("solana_pool");
+    expect(v.name).toBe(`Raydium CHILLDOG / SOL · ${pools[0].address.slice(0, 4)}`);
+    expect(v.sellDepthUsd).toBeCloseTo(DEX_DEPTH_SHARE_OF_RESERVE * Number(res.data[0].attributes.reserve_in_usd), 9);
+    expect(v.idle).toBe(false);
+    const [counted] = venuesInView(map, "counted");
+    expect(counted.depthSource).toBe("estimated");
+    expect(counted.sellDepthUsd).toBeCloseTo(CP_DEPTH_SHARE_OF_RESERVE * Number(res.data[0].attributes.reserve_in_usd), 9);
+  });
+
+  it("leaves out pools with no reserve and pools against another token (kamino's recorded pools)", () => {
+    const mint = "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS";
+    const pools = toPools(fixturePools("kamino"));
+    const map = poolsVenueMap(mint, "Kamino", pools);
+    const kept = pools.filter((p) => (p.reserveUsd ?? 0) > 0 && p.mints.some((m) => m !== mint && QUOTE_MINTS.has(m)));
+    expect(kept.length).toBeGreaterThan(0);
+    expect(kept.length).toBeLessThan(pools.length);
+    expect(map.venues).toHaveLength(kept.length);
+    expect(map.unlisted!.poolsSkipped).toBe(pools.length - kept.length);
+    expect(totalDepth(map.venues)).toBeCloseTo(kept.reduce((n, p) => n + DEX_DEPTH_SHARE_OF_RESERVE * p.reserveUsd!, 0), 6);
   });
 });

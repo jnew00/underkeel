@@ -1,6 +1,6 @@
 import { pct, usdShort } from "../lib/format.ts";
 import type { Headline } from "../lib/method/headline.ts";
-import type { Venue } from "../lib/method/venues.ts";
+import type { Venue, VenueMap } from "../lib/method/venues.ts";
 import { Hazard } from "./Hazard.tsx";
 
 const d = (n: number) => <span className="d">{usdShort(n)}</span>;
@@ -9,7 +9,17 @@ const d = (n: number) => <span className="d">{usdShort(n)}</span>;
  * The token page's answer, always on counted depth, in three lines: what can be sold, the venue it
  * leans on and what is left without it, and how much of CoinGecko's quote counts.
  */
-export function HeadlineAnswer({ name, h, knocked }: { name: string; h: Headline; knocked: boolean }) {
+export function HeadlineAnswer({
+  name,
+  h,
+  knocked,
+  unlisted,
+}: {
+  name: string;
+  h: Headline;
+  knocked: boolean;
+  unlisted?: VenueMap["unlisted"];
+}) {
   const p = h.parts;
   if (!h.top || !h.dependence) {
     return (
@@ -50,10 +60,17 @@ export function HeadlineAnswer({ name, h, knocked }: { name: string; h: Headline
           {h.dependence.label}
         </span>
       </p>
-      {h.quotedUsd > 0 && (
+      {unlisted ? (
         <p className="quoted-line">
-          CoinGecko quotes {d(h.quotedUsd)}; {pct(p.countedUsd / h.quotedUsd, 0)} of it counts.
+          CoinGecko has no coin page for {name}, so no exchange is read. The figure is an estimate from the reserves of its
+          Solana pools against SOL, USDC or USDT; no pool here is measured through Jupiter.
         </p>
+      ) : (
+        h.quotedUsd > 0 && (
+          <p className="quoted-line">
+            CoinGecko quotes {d(h.quotedUsd)}; {pct(p.countedUsd / h.quotedUsd, 0)} of it counts.
+          </p>
+        )
       )}
     </section>
   );

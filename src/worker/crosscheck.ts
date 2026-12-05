@@ -17,7 +17,6 @@ const POOLS_PER_TOKEN = 3;
 
 interface PoolsWithTokens extends PoolsResponse {
   data: (PoolsResponse["data"][number] & { attributes: { token_price_usd?: string } })[];
-  included?: { id: string; type: string; attributes: { address: string; decimals: number } }[];
 }
 
 /** The seeds, then the coins of the latest leaderboard run (R9), so its depth figures are measured too. */

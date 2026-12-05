@@ -21,12 +21,12 @@ const live = jupiterQuoter();
 
 for (const coin of coins) {
   const mint = mints.get(coin)!;
-  const res = await cgGet<PoolsResponse & { data: { attributes: { token_price_usd?: string } }[]; included?: { attributes: { address: string; decimals: number } }[] }>(
+  const res = await cgGet<PoolsResponse & { data: { attributes: { token_price_usd?: string } }[] }>(
     process.env.CG_API_KEY ?? "",
     poolsPath(mint),
     new URLSearchParams({ include: "base_token,quote_token" }),
   );
-  const decimals = res.included!.find((t) => t.attributes.address === mint)!.attributes.decimals;
+  const decimals = res.included!.find((t) => t.attributes.address === mint)!.attributes.decimals!;
   const pools = toPools(res)
     .map((p, i) => ({ p, price: Number(res.data[i].attributes.token_price_usd) }))
     .filter(({ p }) => JUPITER_LABELS[p.dexId] && p.reserveUsd)

@@ -5,6 +5,7 @@ import { headline, type Headline } from "../lib/method/headline.ts";
 import { disagrees } from "../lib/method/crosscheck.ts";
 import { knockOut, presetIds, type Preset } from "../lib/method/knockout.ts";
 import { CP_DEPTH_SHARE_OF_RESERVE } from "../lib/method/pools.ts";
+import { SOLANA_ADDRESS } from "../lib/search.ts";
 import { totalDepth, venuesInView, type DepthView, type Venue } from "../lib/method/venues.ts";
 import { Attribution } from "./Attribution.tsx";
 import { DepthStrip } from "./DepthStrip.tsx";
@@ -12,7 +13,7 @@ import { History } from "./History.tsx";
 import { Hazard } from "./Hazard.tsx";
 import { ExplainerSteps } from "./Explainer.tsx";
 import { HeadlineAnswer } from "./Headline.tsx";
-import { DEFAULT_SALE, ExitPlan } from "./ExitPlan.tsx";
+import { ExitPlan } from "./ExitPlan.tsx";
 import { Link, navigate } from "./router.tsx";
 
 type Load = { state: "loading" } | { state: "done"; report: TokenReport } | { state: "failed" };
@@ -21,17 +22,23 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   const [load, setLoad] = useState<Load>({ state: "loading" });
   const [attempt, setAttempt] = useState(0);
 
+  // A coin ID, or a Solana mint: a token with no CoinGecko coin page is read from its pools.
+  const valid = COIN_ID.test(id) || SOLANA_ADDRESS.test(id);
   useEffect(() => {
-    if (!COIN_ID.test(id)) return;
+    if (!valid) return;
     const ctrl = new AbortController();
     fetch(`/api/token/${encodeURIComponent(id)}`, { signal: ctrl.signal })
       .then((r) => r.json() as Promise<TokenReport>)
-      .then((report) => setLoad({ state: "done", report }))
+      .then((report) => {
+        // A listed coin opened by its mint moves to its coin ID, where history and the share card live.
+        if (report.ok && report.map.coinId !== id) navigate(`/token/${encodeURIComponent(report.map.coinId)}${location.search}`, { replace: true });
+        else setLoad({ state: "done", report });
+      })
       .catch(() => {
         if (!ctrl.signal.aborted) setLoad({ state: "failed" });
       });
     return () => ctrl.abort();
-  }, [id, attempt]);
+  }, [id, valid, attempt]);
 
   const retry = (
     <button
@@ -49,12 +56,20 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
       <p className="state">{children}</p>
     </div>
   );
-  if (!COIN_ID.test(id)) return state(<>Not a CoinGecko coin ID: {id}</>);
+  if (!valid) return state(<>Not a CoinGecko coin ID or a Solana mint: {id}</>);
   if (load.state === "loading") return state("Loading venue data…");
   if (load.state === "failed") return state(<>Could not reach the server. {retry}</>);
   const res = load.report;
   if (!res.ok) {
-    if (res.status === 404) return state(<>No CoinGecko coin with ID “{id}”.</>);
+    if (res.status === 404) {
+      return state(
+        SOLANA_ADDRESS.test(id) ? (
+          <>CoinGecko has no coin page for {id}, and no Solana pool of it against SOL, USDC or USDT.</>
+        ) : (
+          <>No CoinGecko coin with ID “{id}”.</>
+        ),
+      );
+    }
     return state(
       <>
         CoinGecko returned an error ({res.status || "network"}). {retry}
@@ -111,7 +126,9 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
     return ids.length > 0 && ids.length === ko.size && ids.every((x) => ko.has(x));
   };
   const presetLabel = (p: Preset, label: string) => (p === "largest" && venues[0] ? `${label}: ${venues[0].name}` : label);
-  const audit = h.quotedUsd > 0 ? <Audit h={h} /> : <p>No market quotes a depth figure.</p>;
+  // Tokens with no coin page are small: the exit plan opens on a sale a holder of one might make.
+  const defaultSale = map.unlisted ? 1_000 : 100_000;
+  const audit = h.quotedUsd > 0 ? <Audit h={h} unlisted={!!map.unlisted} /> : <p>No market quotes a depth figure.</p>;
   const row = (v: Venue) => (
     <VenueRow key={v.id} v={v} c={counted.get(v.id)} shown={inView.has(v.id)} out={ko.has(v.id)} depth={depthIn(v)} total={result.totalUsd} maxDepth={maxDepth} volumeTotal={volumeTotal} check={checks.get(v.id)} toggle={toggle(v.id)} view={view} />
   );
@@ -124,12 +141,12 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
             {map.name} {symbol && <small>{symbol}</small>}
           </h1>
           <span className="share">
-            <Share id={id} view={view} ko={ko} />
+            <Share id={id} view={view} ko={ko} card={!map.unlisted} />
           </span>
         </div>
 
         <DocTitle text={`${map.name}${symbol ? ` (${symbol})` : ""}: how much can be sold · Last Venue Standing`} />
-        <HeadlineAnswer name={map.name} h={h} knocked={knocked} />
+        <HeadlineAnswer name={map.name} h={h} knocked={knocked} unlisted={map.unlisted} />
 
         <div className="controls">
           <span className="toggle" role="group" aria-label="Depth shown">
@@ -167,11 +184,12 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               result={result}
               view={view}
               toggle={toggle}
-              sale={sell ?? DEFAULT_SALE}
+              sale={sell ?? defaultSale}
               help={<ExplainerSteps name={map.name} h={h} />}
             />
             <ExitPlan
               name={map.name}
+              defaultSale={defaultSale}
               venues={venues}
               ko={ko}
               view={view}
@@ -304,20 +322,26 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               </dd>
             </>
           )}
-          <dt>Market cap</dt>
-          <dd>
-            {map.marketCapUsd !== null ? usd(map.marketCapUsd) : "not reported"}
-            {map.marketCapUsd !== null && map.marketCapUsd > 0 && h.parts.countedUsd > 0 && (
-              <>, {pct(h.parts.countedUsd / map.marketCapUsd, 2)} of it counted</>
-            )}
-          </dd>
-          <dt>Read by CoinGecko</dt>
-          <dd>{map.dataAsOf ? utc(map.dataAsOf) : "unknown"}</dd>
+          {!map.unlisted && (
+            <>
+              <dt>Market cap</dt>
+              <dd>
+                {map.marketCapUsd !== null ? usd(map.marketCapUsd) : "not reported"}
+                {map.marketCapUsd !== null && map.marketCapUsd > 0 && h.parts.countedUsd > 0 && (
+                  <>, {pct(h.parts.countedUsd / map.marketCapUsd, 2)} of it counted</>
+                )}
+              </dd>
+              <dt>Read by CoinGecko</dt>
+              <dd>{map.dataAsOf ? utc(map.dataAsOf) : "unknown"}</dd>
+            </>
+          )}
           <dt>Fetched</dt>
           <dd>{utc(res.fetchedAt)}</dd>
-          <dt>Markets</dt>
+          <dt>{map.unlisted ? "Pools" : "Markets"}</dt>
           <dd>
-            {map.tickerCount}
+            {map.unlisted
+              ? `${map.venues.length}${map.unlisted.poolsSkipped > 0 ? `, and ${map.unlisted.poolsSkipped} left out (no reserve, or not against SOL, USDC or USDT)` : ""}`
+              : map.tickerCount}
             {res.hitPageCap && (
               <>
                 {" "}
@@ -428,12 +452,12 @@ const PRESETS: [Preset, string][] = [
 ];
 
 /** Quoted depth less idle exchanges and the pool recheck leaves counted depth, then what counted depth is made of. */
-function Audit({ h }: { h: Headline }) {
+function Audit({ h, unlisted }: { h: Headline; unlisted: boolean }) {
   const p = h.parts;
   return (
     <dl className="totals audit">
       <div className="quoted">
-        <dt>Quoted by CoinGecko</dt>
+        <dt>{unlisted ? "2% of pool reserves" : "Quoted by CoinGecko"}</dt>
         <dd className="d">{usd(h.quotedUsd)}</dd>
       </div>
       {p.idleCount > 0 && (
@@ -467,10 +491,12 @@ function Audit({ h }: { h: Headline }) {
           <dd className="d">{usd(p.estimatedUsd)}</dd>
         </div>
       )}
-      <div className="part">
-        <dt>Active exchanges ({p.activeCount})</dt>
-        <dd className="d">{usd(p.activeUsd)}</dd>
-      </div>
+      {!unlisted && (
+        <div className="part">
+          <dt>Active exchanges ({p.activeCount})</dt>
+          <dd className="d">{usd(p.activeUsd)}</dd>
+        </div>
+      )}
     </dl>
   );
 }
@@ -609,7 +635,7 @@ function reserveEstimate(v?: Venue) {
 }
 
 /** R11: copy this page's link, which previews as the share card for this view and knock-out. */
-function Share({ id, view, ko }: { id: string; view: DepthView; ko: Set<string> }) {
+function Share({ id, view, ko, card: hasCard }: { id: string; view: DepthView; ko: Set<string>; card: boolean }) {
   const [copied, setCopied] = useState(false);
   const q = new URLSearchParams();
   if (view === "quoted") q.set("view", view);
@@ -625,9 +651,11 @@ function Share({ id, view, ko }: { id: string; view: DepthView; ko: Set<string> 
       <button type="button" className="btn" onClick={copy}>
         {copied ? "Link copied" : "Copy link"}
       </button>
-      <a className="reset" href={card} target="_blank" rel="noreferrer">
-        Share card
-      </a>
+      {hasCard && (
+        <a className="reset" href={card} target="_blank" rel="noreferrer">
+          Share card
+        </a>
+      )}
     </>
   );
 }

@@ -33,11 +33,16 @@ export type SearchResult =
   | { ok: false; status: number };
 
 export interface WalletHolding {
+  /** The CoinGecko coin ID, or the mint when `unlisted`. Either opens /token/:id. */
   coinId: string;
   mint: string;
   name: string;
   symbol: string;
   valueUsd: number | null;
+  /** The balance in the token's smallest unit, for a Jupiter quote of the whole holding. */
+  balanceRaw: string;
+  /** No CoinGecko coin page: the map is the token's Solana pools alone. */
+  unlisted?: boolean;
   /** Venue map without its excluded tickers; null when CoinGecko returned an error for the coin. */
   map: VenueMap | null;
   /** The ticker page cap was reached, so depth totals may be incomplete. */
@@ -51,8 +56,8 @@ export type WalletReport =
       address: string;
       fetchedAt: string;
       holdings: WalletHolding[];
-      /** Holdings worth $1 or more that are not ranked: no CoinGecko coin, or past the limit. */
-      unranked: { mint: string; name: string; symbol: string; valueUsd: number | null; reason: "no_coin" | "limit" }[];
+      /** Holdings worth $1 or more that are not assessed: no coin and no pool against SOL, USDC or USDT, or past a limit. */
+      unranked: { mint: string; name: string; symbol: string; valueUsd: number | null; balanceRaw: string; reason: "no_coin" | "limit" }[];
       /** Smaller holdings worth $1 or more that were not read (past the pages fetched). */
       unread: number;
     }
@@ -76,6 +81,8 @@ export interface LeaderView {
   topShare: number;
   survivingUsd: number;
   strip: StripVenue[];
+  /** Counted view: the share of the depth that is pool estimates (not measured through Jupiter, not an exchange's book). Absent on runs before 5 Dec. */
+  estimatedShare?: number;
 }
 
 export interface LeaderboardEntry {

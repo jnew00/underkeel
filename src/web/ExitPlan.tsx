@@ -6,8 +6,7 @@ import type { DepthView, Venue } from "../lib/method/venues.ts";
 import { Hazard } from "./Hazard.tsx";
 import { venueLabel } from "./Headline.tsx";
 
-const PRESETS = [10_000, 100_000, 1_000_000];
-export const DEFAULT_SALE = 100_000;
+const PRESETS = [1_000, 10_000, 100_000, 1_000_000];
 
 /**
  * R3: one sale against three routes out (every venue in the view, Solana pools alone, and what is
@@ -16,6 +15,7 @@ export const DEFAULT_SALE = 100_000;
  */
 export function ExitPlan({
   name,
+  defaultSale,
   venues,
   ko,
   view,
@@ -23,13 +23,15 @@ export function ExitPlan({
   onSell,
 }: {
   name: string;
+  /** The sale shown when the URL carries none. */
+  defaultSale: number;
   venues: Venue[];
   ko: Set<string>;
   view: DepthView;
   sell: number | null;
   onSell: (usd: number | null) => void;
 }) {
-  const size = sell ?? DEFAULT_SALE;
+  const size = sell ?? defaultSale;
   const gone = venues.filter((v) => ko.has(v.id));
   const knocked = gone.length > 0;
   const [all, pools, without] = exitRoutes(venues, ko);
@@ -43,7 +45,7 @@ export function ExitPlan({
     <section className="position" aria-labelledby="exit-h">
       <div className="position-head">
         <h2 id="exit-h">Exit plan</h2>
-        <SellInput key={size} size={size} custom={sell !== null && !PRESETS.includes(sell)} onSell={onSell} />
+        <SellInput key={size} size={size} custom={!PRESETS.includes(size)} onSell={(n) => onSell(n === defaultSale ? null : n)} />
       </div>
       <Verdict name={name} size={size} view={view} main={knocked ? without : all} pools={pools} knocked={knocked} hasExchanges={pools.venueCount < all.venueCount} />
       <div className="table-wrap">
@@ -172,7 +174,7 @@ function Ratio({ r }: { r: number | null }) {
   );
 }
 
-function SellInput({ size, custom, onSell }: { size: number; custom: boolean; onSell: (usd: number | null) => void }) {
+function SellInput({ size, custom, onSell }: { size: number; custom: boolean; onSell: (usd: number) => void }) {
   const [text, setText] = useState(custom ? size.toLocaleString("en-US") : "");
   const [bad, setBad] = useState(false);
   const submit = (e: SubmitEvent) => {
@@ -189,7 +191,7 @@ function SellInput({ size, custom, onSell }: { size: number; custom: boolean; on
       </span>
       <span className="presets" role="group" aria-labelledby="sell-k">
         {PRESETS.map((n) => (
-          <button type="button" className="btn" key={n} aria-pressed={!custom && n === size} onClick={() => onSell(n === DEFAULT_SALE ? null : n)}>
+          <button type="button" className="btn" key={n} aria-pressed={!custom && n === size} onClick={() => onSell(n)}>
             {usdShort(n)}
           </button>
         ))}

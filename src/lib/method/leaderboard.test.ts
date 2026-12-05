@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { LeaderboardEntry } from "../api.ts";
 import { FIXTURE_COINS, loadFixture } from "../../test/fixtures.ts";
 import { headline } from "./headline.ts";
-import { leaderView, rankEntries } from "./leaderboard.ts";
+import { depthToCap, leaderView, rankByExit, rankEntries } from "./leaderboard.ts";
 import { buildVenueMap } from "./venues.ts";
 
 const maps = await Promise.all(
@@ -21,6 +21,7 @@ describe("leaderView", () => {
         expect(l.score).toBe(h.dependence!.score);
         expect(l.top.id).toBe(h.top!.id);
         expect(l.survivingUsd).toBe(h.survivingUsd);
+        expect(l.estimatedShare).toBe(view === "counted" ? h.parts.estimatedUsd / h.totalUsd : undefined);
         expect(l.strip.reduce((a, v) => a + v.sellDepthUsd, 0)).toBeCloseTo(h.totalUsd, 6);
         expect(l.strip.some((v) => v.id === l.top.id)).toBe(true);
         expect(l.strip.filter((v) => v.id.startsWith("more-")).length).toBeLessThanOrEqual(2);
@@ -50,5 +51,15 @@ describe("rankEntries", () => {
     const scores = ranked.slice(0, -1).map((e) => e.views.counted!.score);
     expect(scores).toEqual([...scores].sort((a, b) => b - a));
     expect(ranked.at(-1)!.coinId).toBe("empty");
+
+    // rankByExit: least depth for its market cap first; no depth, or no market cap, last.
+    const byExit = rankByExit([empty, ...entries], "counted");
+    const shares = byExit.map((e) => depthToCap(e, "counted"));
+    const known = shares.filter((s) => s !== null);
+    expect(known.length).toBeGreaterThan(1);
+    expect(known).toEqual([...known].sort((a, b) => a - b));
+    expect(shares.slice(known.length).every((s) => s === null)).toBe(true);
+    const first = byExit[0];
+    expect(depthToCap(first, "counted")).toBeCloseTo(first.views.counted!.totalUsd / first.marketCapUsd!, 12);
   });
 });

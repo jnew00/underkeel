@@ -13,7 +13,13 @@ export function pickHoldings(balances: WalletBalance[], max: number) {
   const picked: Omit<WalletHolding, "map" | "partial">[] = [];
   const unranked: Unranked[] = [];
   for (const b of balances) {
-    const row = { mint: b.address, name: b.name, symbol: b.symbol, valueUsd: b.value_usd === null ? null : Number(b.value_usd) };
+    const row = {
+      mint: b.address,
+      name: b.name,
+      symbol: b.symbol,
+      valueUsd: b.value_usd === null ? null : Number(b.value_usd),
+      balanceRaw: b.balance_raw,
+    };
     if (!b.coingecko_coin_id) unranked.push({ ...row, reason: "no_coin" });
     else if (picked.length >= max) unranked.push({ ...row, reason: "limit" });
     else picked.push({ ...row, coinId: b.coingecko_coin_id });

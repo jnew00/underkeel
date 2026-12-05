@@ -54,3 +54,7 @@ export const jupiterFixtures = (): JupiterFixture[] =>
     .filter((f) => f.endsWith(".json"))
     .sort()
     .map((f) => JSON.parse(readFileSync(join(JUPITER, f), "utf8")));
+
+// Pools of a token with no CoinGecko coin page, with tokens and DEX names (scripts/record-pools-fixture.ts).
+export const unlistedPools = (mint: string): PoolsResponse =>
+  JSON.parse(readFileSync(join(import.meta.dirname, "..", "..", "fixtures", "coingecko", "pools", `${mint}.json`), "utf8"));
