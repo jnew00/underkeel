@@ -18,6 +18,11 @@
       "migrations_dir": "drizzle"
     }
   ],
+  // Per-IP limits on the routes that spend CoinGecko calls, whose key's quota is shared (index.ts).
+  "ratelimits": [
+    { "name": "LOOKUP_LIMIT", "namespace_id": "7301", "simple": { "limit": 30, "period": 60 } },
+    { "name": "WALLET_LIMIT", "namespace_id": "7302", "simple": { "limit": 3, "period": 60 } }
+  ],
   // Hourly snapshot job (R8) at :05; Jupiter pool cross-check (R7) at :35; leaderboard (R9) daily at 03:50 UTC.
   "triggers": { "crons": ["5 * * * *", "35 * * * *", "50 3 * * *"] },
   // Local dev reads these from the process environment (opr); production uses `wrangler secret put`.

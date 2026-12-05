@@ -1,10 +1,10 @@
-# PRD: Soundings (first named Last Venue Standing)
+# PRD: Underkeel (first named Last Venue Standing, then Soundings)
 
 Updated 5 Dec 2026 · Jason. Reframed on 4 Dec; see "Why the framing changed".
 
 ## Summary
 
-Soundings (public name from 5 Dec; line: "exit liquidity for what you hold") answers one question for someone holding a Solana token: can I sell this, and how long would it take? It counts the sell depth that is really there within 2% of the price, in Solana pools and on exchanges, sets a position against it and against a day's trading, and shows what is left if the venue the holder relies on most goes away. It is the entry for the Trading & Financial Markets track of the Long Tail hackathon, due 15 Dec 2026 at 23:59 UTC, with a target submission of 14 Dec. The repo and working directory are named last-venue-standing.
+Underkeel (public name from 5 Dec; line: "exit liquidity for what you hold") answers one question for someone holding a Solana token: can I sell this, and how long would it take? It counts the sell depth that is really there within 2% of the price, in Solana pools and on exchanges, sets a position against it and against a day's trading, and shows what is left if the venue the holder relies on most goes away. It is the entry for the Trading & Financial Markets track of the Long Tail hackathon, due 15 Dec 2026 at 23:59 UTC, with a target submission of 14 Dec. The repo and working directory are named last-venue-standing.
 
 **The problem.** A token's liquidity is usually quoted as one number, and for smaller tokens that number is mostly not where the trading happens. CoinGecko's ±2% depth for Kamino adds up order books on exchanges that trade a fraction of their book in a day, and reports every Solana pool at 2% of its reserve, about 4× what a constant-product pool holds within 2%. Meanwhile the pools that carry most of the volume hold a sliver of the quoted depth. A holder sizing an exit cannot tell from the quoted number how much they could sell, or on which venue it depends. When that venue delists the token, pauses withdrawals or loses its liquidity providers, they find out how little was anywhere else.
 
@@ -129,7 +129,7 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
 3. [x] **Wallet table from nine columns to five:** token, value, sells for, fits (as a bar), days to sell. "Position ÷ left" and "Days at 10%" get plain names here and on the token page.
 4. [x] **Wallet: fold holdings under $10 into a closed disclosure, and fix the `242,755,865×` cell** on bullwifhat (a near-zero depth left). Ten rows of $2 to $8 tokens marked "nothing left" crowd the second table.
 5. [x] **Home: lead with the worst row of the leaderboard** ("$52M market cap, $46 of sell depth" on 5 Dec, read live) and a log-log scatter of market cap against counted depth for the 100.
-6. [ ] **Example wallet that matches the contributor persona,** in place of the exchange hot wallet with $150K to $430K positions. Run the R5 check on it (10 tokens, under 10 s).
+6. [x] **Example wallet that matches the contributor persona,** in place of the exchange hot wallet with $150K to $430K positions. Run the R5 check on it (10 tokens, under 10 s). Kept the exchange hot wallet (5 Dec): no public wallet fits the persona (about 25 Realms DAO treasuries scanned; the best, Psy Finance's, is 90% USDC), and this one makes the point: 19 of 20 holdings larger than their pool depth, Jupiter returning 19% under paper value. The demo says "a wallet", not "a contributor's". R5: the table drew in 8 s on production for its 70 holdings; the quotes take about 100 s more.
 7. [x] **Verify the 20 seed tokens by hand** against CoinGecko's markets tab and Jupiter, and fix what disagrees. Done 5 Dec, against CoinGecko's public API and Jupiter: market caps within 0.4% for all 20 and the same top venue in every row (fartcoin's Coinstore is idle, so counted depth drops it anyway). Seven quoted totals were 11% to 96% off in the first pass because the two reads were minutes apart and exchange depth moves that much (Coinstore on FARTCOIN went from $1.74M to $0.27M); read seconds apart, all seven matched within 0.6%. Selling the counted pool depth on Jupiter fell short by 0.5% to 2% for 13 seeds (1% is the target). For six it fell short by less than 0.5%: the pool figure is low, because Jupiter routes through pools the CoinGecko pool list does not carry (BisonFi, Deriverse, Scorch, GoonFi). SOON's $701 fell short by 2.5%, so its one measured pool is slightly high. Nothing to fix in the method; the low side is the one the quote override covers.
 8. [x] **Share card: lead with depth against market cap,** not "Without Binance, $602K of $732K left".
 9. [x] **Wallet: a "Sell on Jupiter" link on each row** (a link, not the R15 Blink).
@@ -336,7 +336,7 @@ The depth data exists, but reported depth cannot be taken at face value. These f
 
 ### Decisions for you
 
-- [x] Keep "Last Venue Standing" as the public name. Kept (4 Dec); renamed Soundings on 5 Dec, once the knock-out became the stress test and no longer the product. The repo, Worker and database keep the first name.
+- [x] Keep "Last Venue Standing" as the public name. Kept (4 Dec); renamed Soundings on 5 Dec, once the knock-out became the stress test and no longer the product, then Underkeel the same day: another entry in this hackathon (github.com/hhddyhiid/soundings, 3 Dec) is called Soundings. Under-keel clearance is the depth of water under a ship. The repo, Worker and database keep the first name.
 - [x] Next.js default, or another stack? Cloudflare Workers with Hono, React SPA and D1 (3 Dec).
 - [x] Which P1 item: the MCP tool or the share card? Share card (R11, 4 Dec).
 
@@ -345,7 +345,7 @@ The depth data exists, but reported depth cannot be taken at face value. These f
 Every figure is read live on the day and timestamped on screen.
 
 1. **0:00 to 0:20.** The hook, on home: "N of the 100 largest Solana tokens have under $10,000 of sell depth within 2% of the price." Read N live.
-2. **0:20 to 0:50.** The persona: a contributor paid in a small Solana token pastes their wallet. Read what it is worth on paper against what Jupiter quotes for selling it now, then the holdings larger than their sell depth and the days each takes.
+2. **0:20 to 0:50.** A wallet: the example on Home, which holds about 70 Solana tokens. Read what it is worth on paper against what Jupiter quotes for selling it now, then the holdings larger than their sell depth and the days each takes.
 3. **0:50 to 1:25.** Open the worst holding. The answer line, then quoted depth and the itemised difference (idle exchange books, pool depth measured through Jupiter).
 4. **1:25 to 1:55.** The exit plan for the holding's size: the share of depth it uses, the days at 10% of trading, and Solana pools alone against needing an exchange account.
 5. **1:55 to 2:20.** The stress test: knock out the venue the holder relies on most and read what is left. Depth over time: the thinnest hour.
@@ -354,7 +354,7 @@ Every figure is read live on the day and timestamped on screen.
 
 Recording notes (5 Dec):
 
-- Screens, in order: `/`; `/wallet/<persona wallet>` (item 6; until then the exchange hot wallet linked from Home); the worst holding's link from the wallet, which carries `?sell=` and `?held=`; on that page "Largest venue" in the knock-out row, then "Depth over time" opened; `/method?token=<same coin>`; `/leaderboard`.
+- Screens, in order: `/`; the example wallet linked from Home; the worst holding's link from the wallet, which carries `?sell=` and `?held=`; on that page "Largest venue" in the knock-out row, then "Depth over time" opened; `/method?token=<same coin>`; `/leaderboard`.
 - Open the wallet before recording and let it finish: about 20 holdings take about 100 s of Jupiter quotes at one call every 2.1 s. Quotes are kept 5 minutes in the tab, so record within that.
 - Token reports are kept 60 s, so figures can change between takes; read them off the screen in each take.
 - Pick a holding that does not fit and has a depth drop in its history, so beats 3 to 5 use one token.

@@ -19,7 +19,7 @@ export function Home() {
       <div className="home-grid">
         <div className="home-intro">
           <h1 className="cartouche">
-            Soundings <small>exit liquidity for what you hold</small>
+            Underkeel <small>exit liquidity for what you hold</small>
           </h1>
           <p className="lead">How much of what you hold can you actually sell?</p>
           <p className="intro">

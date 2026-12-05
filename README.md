@@ -1,8 +1,8 @@
-# Soundings
+# Underkeel
 
 Exit liquidity for what you hold.
 
-Soundings shows how much of a Solana token can be sold within 2% of the price, how long a position takes to sell at 10% of a day's trading, and what is left if the venue a holder relies on most goes away. Paste a wallet and every holding is set against the depth of its Solana pools and quoted on Jupiter for what it would return now.
+Underkeel shows how much of a Solana token can be sold within 2% of the price, how long a position takes to sell at 10% of a day's trading, and what is left if the venue a holder relies on most goes away. Paste a wallet and every holding is set against the depth of its Solana pools and quoted on Jupiter for what it would return now.
 
 Live: https://last-venue-standing.jnew008538.workers.dev (no login)
 

@@ -1,6 +1,6 @@
-# Soundings
+# Underkeel
 
-The public name since 5 Dec, with the line "exit liquidity for what you hold". The repo, Worker, D1 database and package keep the first name, last-venue-standing. Shows how much of a Solana token a holder can sell within 2% of the price, how long a position takes to exit, and what is left if its biggest venue goes away. Entry for the Trading & Financial Markets track of the Long Tail hackathon (CoinGecko API × Superteam). Submit 14 Dec 2026; hard deadline 15 Dec 2026 23:59 UTC. `docs/PRD.md` is the source of truth for scope and method.
+The public name since 5 Dec, with the line "exit liquidity for what you hold" (first Soundings that day, dropped because another entry in the same hackathon, github.com/hhddyhiid/soundings, has that name). The repo, Worker, D1 database and package keep the first name, last-venue-standing. Shows how much of a Solana token a holder can sell within 2% of the price, how long a position takes to exit, and what is left if its biggest venue goes away. Entry for the Trading & Financial Markets track of the Long Tail hackathon (CoinGecko API × Superteam). Submit 14 Dec 2026; hard deadline 15 Dec 2026 23:59 UTC. `docs/PRD.md` is the source of truth for scope and method.
 
 ## Rules
 
@@ -38,7 +38,7 @@ opr python3 lvs_trust_probe.py  # venue trust probe -> lvs_trust_results.json (~
 opr sh -c 'git grep -qF "$CG_API_KEY" && echo LEAK || echo clean'  # before every commit
 ```
 
-Call budget: under 150,000 calls/month for this project (the key's 500k/month and 500/minute are shared with another entry). Hourly snapshots use about 109 calls a run (ticker pages plus one pools call per token), 78k a month. The cross-check uses about 24 a run, 18k a month. The daily leaderboard uses about 250 a run, 8k a month (more on the first run and when cached coin details expire after 30 days). Search costs 1 call per query, plus 1 a day for the coin list. A share card costs what a token page view does (the same 60 s report). A wallet view costs 1 call plus the ticker pages of up to 20 holdings (about 30 calls cold; stablecoins hit the 10-page cap) and 1 pools call for each of up to 20 holdings with no coin page, shared with the 60 s token cache. Sell-now quotes are Jupiter calls from the browser.
+Call budget: under 150,000 calls/month for this project (the key's 500k/month and 500/minute are shared with another entry). Hourly snapshots use about 109 calls a run (ticker pages plus one pools call per token), 78k a month. The cross-check uses about 24 a run, 18k a month. The daily leaderboard uses about 250 a run, 8k a month (more on the first run and when cached coin details expire after 30 days). Search costs 1 call per query, plus 1 a day for the coin list. A share card costs what a token page view does (the same 60 s report). A wallet view costs 1 call plus the ticker pages of up to 20 holdings (about 30 calls cold; stablecoins hit the 10-page cap) and 1 pools call for each of up to 20 holdings with no coin page, shared with the 60 s token cache. Sell-now quotes are Jupiter calls from the browser. The routes that call CoinGecko are limited per IP by Workers Rate Limiting bindings (`wrangler.jsonc`, `perIp` in `src/worker/index.ts`): token, search and card 30 a minute together, wallet 3 a minute; over the limit they return 429.
 
 ## Method notes not in the PRD
 

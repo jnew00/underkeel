@@ -120,6 +120,7 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
   const res = load.report;
   if (!res.ok) {
     if (res.status === 400 || res.status === 404) return state(<>CoinGecko has no Solana holdings for {address}.</>);
+    if (res.status === 429) return state(<>Too many lookups in the last minute. Wait a minute, then {retry}</>);
     return state(
       <>
         CoinGecko returned an error ({res.status || "network"}). {retry}

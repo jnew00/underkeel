@@ -50,7 +50,7 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
       <div className="method-grid">
         <div className="method-text">
           <p>
-            Soundings shows how much of a Solana token you can actually sell before the price falls 2%, how long a position
+            Underkeel shows how much of a Solana token you can actually sell before the price falls 2%, how long a position
             takes to sell, where that depth sits, and what is left if one venue goes away. A sounding is a depth measured
             before a ship commits to a channel. Every figure comes from CoinGecko&apos;s API, except the pool
             check, which uses Jupiter quotes.

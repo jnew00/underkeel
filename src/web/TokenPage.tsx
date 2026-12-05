@@ -72,6 +72,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
         ),
       );
     }
+    if (res.status === 429) return state(<>Too many lookups in the last minute. Wait a minute, then {retry}</>);
     return state(
       <>
         CoinGecko returned an error ({res.status || "network"}). {retry}
@@ -151,7 +152,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           </span>
         </div>
 
-        <DocTitle text={`${map.name}${symbol ? ` (${symbol})` : ""}: how much can be sold · Soundings`} />
+        <DocTitle text={`${map.name}${symbol ? ` (${symbol})` : ""}: how much can be sold · Underkeel`} />
         <div className="cockpit-wrap">
           <div className={`cockpit${venues.length === 0 ? " one" : ""}${held ? " sale-first" : ""}`}>
             <HeadlineAnswer name={map.name} h={h} knocked={knocked} unlisted={map.unlisted} marketCapUsd={map.unlisted ? null : map.marketCapUsd} />
@@ -671,7 +672,7 @@ function Share({ id, view, ko, card: hasCard }: { id: string; view: DepthView; k
 function DocTitle({ text }: { text: string }) {
   useEffect(() => {
     document.title = text;
-    return () => void (document.title = "Soundings: exit liquidity for what you hold");
+    return () => void (document.title = "Underkeel: exit liquidity for what you hold");
   }, [text]);
   return null;
 }

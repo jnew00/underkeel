@@ -1,4 +1,4 @@
-import { Hono } from "hono";
+import { Hono, type MiddlewareHandler } from "hono";
 import { COIN_ID } from "../lib/api.ts";
 import { withChecks } from "../lib/method/pools.ts";
 import { MAX_QUERY, SOLANA_ADDRESS } from "../lib/search.ts";
@@ -14,6 +14,24 @@ import { walletReport } from "./wallet.ts";
 const app = new Hono<{ Bindings: Env }>();
 const CROSS_CHECK_CRON = "35 * * * *";
 const LEADERBOARD_CRON = "50 3 * * *";
+
+/**
+ * Per-IP limits on the routes that call CoinGecko: the key's monthly quota and per-minute limit are
+ * shared, and nothing else stops one client from spending them. Cached answers count too. A token
+ * page, a search or a share card is one lookup (30 a minute); a wallet is several hundred calls at
+ * worst (3 a minute). The D1-only routes (history, leaderboard, thinnest) are not limited.
+ */
+const perIp =
+  (limit: (env: Env) => RateLimit): MiddlewareHandler<{ Bindings: Env }> =>
+  async (c, next) => {
+    const { success } = await limit(c.env).limit({ key: c.req.header("cf-connecting-ip") ?? "local" });
+    if (!success) return c.json({ ok: false, status: 429 }, 429, { "retry-after": "60" });
+    await next();
+  };
+app.use("/api/token/*", perIp((env) => env.LOOKUP_LIMIT));
+app.use("/api/search", perIp((env) => env.LOOKUP_LIMIT));
+app.use("/api/card/*", perIp((env) => env.LOOKUP_LIMIT));
+app.use("/api/wallet/*", perIp((env) => env.WALLET_LIMIT));
 
 app.get("/api/token/:id", async (c) => {
   let id = c.req.param("id");
@@ -116,7 +134,7 @@ app.get("/token/:id", async (c) => {
   const description = `How much of ${name} can be sold before the price falls 2%, venue by venue, and what is left if one goes away. Data by Coingecko API.`;
   const tags = [
     ["og:type", "website"],
-    ["og:site_name", "Soundings"],
+    ["og:site_name", "Underkeel"],
     ["og:title", title],
     ["og:description", description],
     ["og:url", url.href],
@@ -129,7 +147,7 @@ app.get("/token/:id", async (c) => {
     .concat(`<meta name="twitter:card" content="summary_large_image" />`)
     .join("");
   return new HTMLRewriter()
-    .on("title", { element: (e) => void e.setInnerContent(`${title} · Soundings`) })
+    .on("title", { element: (e) => void e.setInnerContent(`${title} · Underkeel`) })
     .on("head", { element: (e) => void e.append(tags, { html: true }) })
     .transform(page);
 });
