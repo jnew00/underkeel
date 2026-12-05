@@ -32,7 +32,8 @@ const GLOSSARY: [string, string][] = [
   ["Knock out, stress test", "Remove a venue to see what is left without it."],
   ["Land and water", "In the charts, blue is depth you can sell into; buff is depth removed by the stress test."],
   ["Exit plan", "A sale set against Solana pools, where a wallet sells, then every counted venue, and what is left without the largest venue: the share of depth it uses and the days it takes."],
-  ["Days at 10% of trading", "Sale ÷ (10% × the route's last 24 hours of trading): how long the sale takes if it is a tenth of each day's trading."],
+  ["Days to sell", "Sale ÷ (10% × the route's last 24 hours of trading): how long the sale takes if it is a tenth of each day's trading."],
+  ["Against depth", "The sale as a share of a route's depth within 2%, or, past 100%, a multiple of it."],
   ["Sell now", "On the wallet page, a live Jupiter quote for selling a whole holding, in USDC, beside its value at CoinGecko's price."],
   ["Write-off", "A holding whose Jupiter quote is under 10% of its value, or that has no route even for 1% of it."],
   ["No coin page", "A token CoinGecko does not list as a coin. It has no exchange data, so its depth is estimated from its Solana pools alone."],
@@ -141,14 +142,18 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
           </p>
           <p>
             Whether the sale fits is judged on the Solana pools. A wallet sells there, and the Jupiter quote under the plan
-            is routed there, so the two agree. Depth on exchanges is real for a holder with an account on each one, and the
+            is routed there, so the two measure the same thing. Depth on exchanges is real for a holder with an account on each one, and the
             plan gives the sale against it in a second line. A knocked-out pool is taken out of the pools route as well.
           </p>
           <p>
-            Most pool depths are estimates, and Jupiter routes through pools CoinGecko&apos;s markets do not list. So when
-            the quote for a sale returns within 2% of it, the quote decides: the page says the sale sells within 2% of the
-            price and that our pool figure is low for the token. The wallet does the same for each holding: a row whose
-            quote is within 2% of its value is not marked, whatever its ratios say.
+            Most pool depths are estimates, and Jupiter routes through pools CoinGecko&apos;s markets do not list. So the
+            quote decides. A sale that moves a pool&apos;s price 2% returns about {(TARGET_SHORTFALL * 100).toFixed(1)}% less
+            than the price (the same target as the pool check). When the pool figure says the sale does not fit but the
+            quote returns at least that much, the page says the sale sells within 2% of the price and that our pool figure
+            is low for the token. When the pool figure says it fits but the quote returns less, the page says that too. The
+            wallet does the same for a holding larger than its pool depth: if its quote is that close to its value, the row
+            is not marked. The quote is for the pools as they are, so it overrides nothing once a pool is knocked out, and
+            it says nothing about losing the largest pool.
           </p>
           <p>
             The sale is set with a slider from $1 to $10M on a log scale. Its track is water up to the pools&apos; depth

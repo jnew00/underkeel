@@ -336,6 +336,10 @@ a.cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
 .btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .position .over, .position .over .d { color: var(--hazard); font-weight: 600; }
 .position .note { margin: 8px 0 0; }
+.sheet .position details.routes-fold { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--rule-strong); }
+.routes-fold summary { font-size: 15px; font-weight: 400; list-style: none; }
+.routes-fold summary::-webkit-details-marker { display: none; }
+.routes-fold[open] summary .linkish { display: none; }
 .field-error { color: var(--ink); font-size: 13px; font-weight: 600; }
 .exit-quote, .exit-more { margin: 4px 0 0; font-size: 16px; }
 .exit-quote .src { color: var(--ink-soft); font-size: 13px; white-space: nowrap; }

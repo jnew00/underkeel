@@ -49,9 +49,21 @@ export function ExitPlan({
   const lost = knocked ? (gone.length === 1 ? venueLabel(gone[0]) : `${gone.length} venues`) : venueLabel(venues[0]);
   const poolGone = gone.some((v) => v.type === "solana_pool");
   const rows: { route: ExitRoute; label: string; title: string }[] = [
-    { route: pools, label: poolGone ? "Solana pools left" : "Solana pools only", title: "Where a wallet sells, with no exchange account" },
-    { route: all, label: `All ${view} venues`, title: `${all.venueCount} venue${all.venueCount === 1 ? "" : "s"}; each exchange needs an account` },
-    { route: without, label: `Without ${lost}`, title: knocked ? "Knocked out in the chart" : "If it stopped trading" },
+    {
+      route: pools,
+      label: poolGone ? "Solana pools left" : "Solana pools only",
+      title: "Where a wallet sells, with no exchange account",
+    },
+    {
+      route: all,
+      label: `All ${view} venues`,
+      title: `${all.venueCount} venue${all.venueCount === 1 ? "" : "s"}; each exchange needs an account`,
+    },
+    {
+      route: without,
+      label: `Without ${lost}`,
+      title: knocked ? "Knocked out in the chart" : "If it stopped trading",
+    },
   ];
   // Every venue left, exchanges included: what a holder with exchange accounts can sell into.
   const wide = knocked ? without : all;
@@ -61,8 +73,14 @@ export function ExitPlan({
   const quoteFit = live?.state === "ok" && quoteFits(size, live.usd);
   // The quote returns less than that, or has no route: the pool figure is too high for this sale.
   const quoteMiss =
-    live !== null &&
-    (live.state === "none" || live.state === "unsellable" || (live.state === "ok" && live.usd < (1 - QUOTE_FITS_WITHIN) * size));
+    live !== null && (live.state === "none" || live.state === "unsellable" || (live.state === "ok" && live.usd < (1 - QUOTE_FITS_WITHIN) * size));
+  // Every route takes the sale within its depth and in under a day: the table says nothing the verdict does not.
+  const easy = rows.every(({ route: r }) => {
+    const d = daysToExit(size, r.volumeUsd);
+    const x = saleRatio(size, r.depthUsd);
+    return d !== null && d < 1 && x !== null && x <= 1;
+  });
+  const table = <RoutesTable name={name} size={size} view={view} rows={rows} knocked={knocked} quoteFit={quoteFit} />;
   return (
     <section className="position" aria-labelledby="exit-h">
       <h2 id="exit-h" className="kicker">
@@ -71,46 +89,78 @@ export function ExitPlan({
       <SaleControl size={size} held={held} depth={pools.depthUsd} onDraft={onDraft} onSell={onSell} />
       <Verdict size={size} view={view} pools={pools} wide={wide} poolGone={poolGone} knocked={knocked} quoteFit={quoteFit} quoteMiss={quoteMiss} />
       {quote && <QuoteLine size={settled} quote={size === settled ? quote : { state: "quoting" }} />}
-      <div className="table-wrap">
-        <table className="venues stack routes" aria-label={`Selling ${usd(size)} of ${name}, three ways out`}>
-          <thead>
-            <tr>
-              <th>Route</th>
-              <th className="num">Depth within 2%</th>
-              <th className="num">Sale ÷ depth</th>
-              <th className="num" title={`Selling ${PARTICIPATION * 100}% of each day's trading`}>
-                Days at {PARTICIPATION * 100}%
-              </th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map(({ route: r, label, title }) => {
-              const d = daysToExit(size, r.volumeUsd);
-              return (
-                <tr key={r.key} className={knocked && r.key === "without" ? "ko" : undefined}>
-                  <td className="lead-cell" title={title}>
-                    {knocked && r.key === "without" && <Hazard />} {label}
-                  </td>
-                  <td className="num dep" data-label="Depth within 2%">
-                    {usdShort(r.depthUsd)}
-                  </td>
-                  <td className="num ratio-cell" data-label="Sale ÷ depth">
-                    <Ratio r={saleRatio(size, r.depthUsd)} plain={quoteFit && r.key === "pools"} />
-                  </td>
-                  <td className="num end" data-label={`Days at ${PARTICIPATION * 100}% of trading`} title={`24h trading: ${usdShort(r.volumeUsd)}`}>
-                    {d === null ? "no trading" : days(d)}
-                  </td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
+      {easy ? (
+        <details className="routes-fold">
+          <summary>
+            Under a day to sell by every route, at {PARTICIPATION * 100}% of each day&apos;s trading.{" "}
+            <span className="linkish">The three routes</span>
+          </summary>
+          {table}
+        </details>
+      ) : (
+        table
+      )}
       <p className="note">
-        Past 2% the order books are not known, so the table gives no price. Days assume selling {PARTICIPATION * 100}% of
-        each day&apos;s trading, on the last 24 hours.
+        Past 2% the order books are not known, so the table gives no price. Days to sell assume selling {PARTICIPATION * 100}% of each day&apos;s
+        trading, on the last 24 hours.
       </p>
     </section>
+  );
+}
+
+function RoutesTable({
+  name,
+  size,
+  view,
+  rows,
+  knocked,
+  quoteFit,
+}: {
+  name: string;
+  size: number;
+  view: DepthView;
+  rows: { route: ExitRoute; label: string; title: string }[];
+  knocked: boolean;
+  quoteFit: boolean;
+}) {
+  return (
+    <div className="table-wrap">
+      <table className="venues stack routes" aria-label={`Selling ${usd(size)} of ${name}, three ways out`}>
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th className="num">Depth within 2%</th>
+            <th className="num" title="The sale as a share of the route's depth within 2%, or a multiple of it">
+              Against depth
+            </th>
+            <th className="num" title={`Selling ${PARTICIPATION * 100}% of each day's trading`}>
+              Days to sell
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(({ route: r, label, title }) => {
+            const d = daysToExit(size, r.volumeUsd);
+            return (
+              <tr key={r.key} className={knocked && r.key === "without" ? "ko" : undefined}>
+                <td className="lead-cell" title={title}>
+                  {knocked && r.key === "without" && <Hazard />} {label}
+                </td>
+                <td className="num dep" data-label="Depth within 2%">
+                  {usdShort(r.depthUsd)}
+                </td>
+                <td className="num ratio-cell" data-label="Against depth">
+                  <Ratio r={saleRatio(size, r.depthUsd)} plain={quoteFit && r.key === "pools"} />
+                </td>
+                <td className="num end" data-label="Days to sell" title={`At ${PARTICIPATION * 100}% of 24h trading: ${usdShort(r.volumeUsd)}`}>
+                  {d === null ? "no trading" : days(d)}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
   );
 }
 
@@ -145,17 +195,16 @@ function Verdict({
       <p className="exit-verdict">
         {quoteFit && (r === null || r > 1) ? (
           <>
-            <b>Sells within 2% of the price</b> on Jupiter now: the quote below returns what a sale that moves the price
-            2% does, or better. Our {view} figure for its Solana pools, <span className="d">{usdShort(pools.depthUsd)}</span>,
-            is low for this token.
+            <b>Sells within 2% of the price</b> on Jupiter now: the quote below returns what a sale that moves the price 2% does, or better. Our{" "}
+            {view} figure for its Solana pools, <span className="d">{usdShort(pools.depthUsd)}</span>, is low for this token.
           </>
         ) : quoteMiss && r !== null && r <= 1 ? (
           <>
             <span className="over">
               <Hazard /> Fits by our figure, not by the quote.
             </span>{" "}
-            It uses <span className="d">{pct(r, r < 0.1 ? 1 : 0)}</span> of the {view} depth of the Solana pools, but Jupiter
-            returns less than a sale that moves the price 2% would.
+            It uses <span className="d">{pct(r, r < 0.1 ? 1 : 0)}</span> of the {view} depth of the Solana pools, but Jupiter returns less than a sale
+            that moves the price 2% would.
           </>
         ) : r === null ? (
           <>
@@ -166,8 +215,8 @@ function Verdict({
           </>
         ) : r <= 1 ? (
           <>
-            <b>Fits within 2% of the price</b> in Solana pools, where a wallet sells. It uses{" "}
-            <span className="d">{pct(r, r < 0.1 ? 1 : 0)}</span> of their {poolDepth}.
+            <b>Fits within 2% of the price</b> in Solana pools, where a wallet sells. It uses <span className="d">{pct(r, r < 0.1 ? 1 : 0)}</span> of
+            their {poolDepth}.
           </>
         ) : (
           <>
@@ -256,7 +305,16 @@ function SaleControl({
   };
   const marks = [
     ...(held ? [{ key: "held", side: "above", usd: held, label: "Your holding" }] : []),
-    ...(depth >= 1 ? [{ key: "depth", side: "below", usd: Math.floor(depth), label: "Pool depth within 2%" }] : []),
+    ...(depth >= 1
+      ? [
+          {
+            key: "depth",
+            side: "below",
+            usd: Math.floor(depth),
+            label: "Pool depth within 2%",
+          },
+        ]
+      : []),
   ];
   return (
     <div className="sale">
@@ -287,7 +345,14 @@ function SaleControl({
       </div>
       <div className="sale-scale">
         <span>$1</span>
-        <div className="sale-track" style={{ "--fit": depth >= 1 ? toPos(depth) / MAX_POS : 0 } as CSSProperties}>
+        <div
+          className="sale-track"
+          style={
+            {
+              "--fit": depth >= 1 ? toPos(depth) / MAX_POS : 0,
+            } as CSSProperties
+          }
+        >
           <input
             ref={range}
             type="range"

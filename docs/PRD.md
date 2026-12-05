@@ -126,14 +126,14 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
    - The wallet showed RENDER at position ÷ depth 0.03× beside a sell-now quote 44% under value. It is now 105× the pool depth, with $6.6M on exchanges under it.
    - 1a. [x] **A quote within 2% overrides the pool figure** (5 Dec). Counted pool depth is too low on the largest tokens: on the pools basis PUMP was 2.6× and RAY 2.5× their pool depth while Jupiter returned each within 2% of value. Only 2 or 3 of their 40 pools are measured; the rest carry the 0.51% estimate, and Jupiter also routes through pools CoinGecko's tickers do not list. A wallet row whose sell-now quote is within 2% of its value is now unmarked ("the quote fits") and left out of the headline count, and the sale panel says "Sells within 2% of the price on Jupiter now". The depth figures themselves are unchanged; measuring more pools for each coin would raise them. After review the threshold is 1 − √0.98 (about 1%), the shortfall of a sale that moves the price 2%, so the override matches the depth's definition (RAY, 1.3% under, is marked again); it applies only to rows over their pool depth, and the sale panel says when the pools figure fits but the quote does not.
 2. [x] **Wallet: paper value against the Jupiter total as a running figure** that updates as each quote lands. Today the total appears only after the last quote.
-3. [ ] **Wallet table from nine columns to five:** token, value, sells for, fits (as a bar), days to sell. "Position ÷ left" and "Days at 10%" get plain names here and on the token page.
+3. [x] **Wallet table from nine columns to five:** token, value, sells for, fits (as a bar), days to sell. "Position ÷ left" and "Days at 10%" get plain names here and on the token page.
 4. [x] **Wallet: fold holdings under $10 into a closed disclosure, and fix the `242,755,865×` cell** on bullwifhat (a near-zero depth left). Ten rows of $2 to $8 tokens marked "nothing left" crowd the second table.
 5. [ ] **Home: lead with the worst row of the leaderboard** ("$52M market cap, $46 of sell depth" on 5 Dec, read live) and a log-log scatter of market cap against counted depth for the 100.
 6. [ ] **Example wallet that matches the contributor persona,** in place of the exchange hot wallet with $150K to $430K positions. Run the R5 check on it (10 tokens, under 10 s).
 7. [ ] **Verify the 20 seed tokens by hand** against CoinGecko's markets tab and Jupiter, and fix what disagrees.
 8. [ ] **Share card: lead with depth against market cap,** not "Without Binance, $602K of $732K left".
 9. [x] **Wallet: a "Sell on Jupiter" link on each row** (a link, not the R15 Blink).
-10. [ ] **Token page: one line in place of the routes table** when all three routes say "under a day", and drop the right rail's repeat of the headline figure.
+10. [x] **Token page: one line in place of the routes table** when all three routes say "under a day", and drop the right rail's repeat of the headline figure.
 11. [ ] **Leaderboard: the last column is cut off at 1440px.** Wallet: a skeleton in place of "Reading holdings and venue depth…".
 12. [ ] **Leaderboard: a "thinnest hour this week" column** for watchlist coins.
 13. [ ] **Token page: name depth drops as events** ("depth fell 71% for an hour on 4 Dec").

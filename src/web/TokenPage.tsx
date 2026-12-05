@@ -337,9 +337,6 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               <dt>Market cap</dt>
               <dd>
                 {map.marketCapUsd !== null ? usd(map.marketCapUsd) : "not reported"}
-                {map.marketCapUsd !== null && map.marketCapUsd > 0 && h.parts.countedUsd > 0 && (
-                  <>, {pct(h.parts.countedUsd / map.marketCapUsd, 2)} of it counted</>
-                )}
               </dd>
               <dt>Read by CoinGecko</dt>
               <dd>{map.dataAsOf ? utc(map.dataAsOf) : "unknown"}</dd>
