@@ -63,15 +63,17 @@ Neither tool makes a Jupiter quote; the pages do, for a sale and for each holdin
 
 ## Run it locally
 
-You need Node 22.18 or later and a CoinGecko API key on a paid plan (the wallet balances endpoint needs Analyst or above).
+To review it, nothing needs installing: the live app and the MCP server above run on the same code. To run your own copy you need Node 22.18 or later and a CoinGecko API key on a paid plan. The client calls `pro-api.coingecko.com`, so a free Demo key is refused; the wallet balances endpoint needs Analyst or above.
 
 ```bash
+git clone https://github.com/jnew00/underkeel.git
+cd underkeel
 npm install
 npm run db:migrate:local                 # creates the local D1 database under .wrangler/state
-CG_API_KEY=<your key> npm run dev        # http://localhost:5173/token/kamino
+CG_API_KEY=<your key> npm run dev        # then open http://localhost:5173/token/kamino
 ```
 
-The key is read from the process environment and stays in the Worker; the browser never sees it. Do not put it in a file in the repo.
+The key is read from the process environment and stays in the Worker; the browser never sees it. If you would rather not pass it on each run, put `CG_API_KEY=<your key>` in a `.dev.vars` file at the root (gitignored; see `.env.example`).
 
 Tests need no key and make no network calls; they run on recorded API responses in `fixtures/`:
 
@@ -88,7 +90,7 @@ curl "http://localhost:5173/cdn-cgi/handler/scheduled?cron=35+*+*+*+*"          
 curl "http://localhost:5173/cdn-cgi/handler/scheduled?cron=50+3+*+*+*"          # one leaderboard run
 ```
 
-Until the leaderboard has run once, Home shows no scatter and the leaderboard page says when the first run is due. Depth history needs a few hourly snapshots.
+A fresh copy has an empty database. Token pages, search, the wallet and `/mcp` work at once. Home's scatter and the leaderboard appear after one leaderboard run (about 600 CoinGecko calls the first time, a few minutes); until then the leaderboard page says when the first run is due. Depth history needs a few hourly snapshots, and the pool checks (measured depth) need the Jupiter run.
 
 To deploy your own copy: create a D1 database, put its ID in `wrangler.jsonc`, then `npm run db:migrate:remote`, `npx wrangler secret put CG_API_KEY` and `npm run deploy`. Cron Triggers need the Workers Paid plan.
 

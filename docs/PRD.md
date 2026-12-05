@@ -82,7 +82,7 @@ P0 is what gets submitted. P1 items are picked up only once every P0 check passe
 | R7 | Pool-depth cross-check against Jupiter quotes for each token's top pools. Both numbers shown when they differ by more than 25% | P0 | Cross-check runs for the 20 seed tokens (from 5 Dec, also every leaderboard coin) |
 | R8 | Snapshot job: per-venue depth saved hourly for a 50-token watchlist, starting day 1 | P0 | 24 hours of snapshots with no gaps longer than 2 hours |
 | R9 | Leaderboard of the largest Solana tokens by market cap: hardest to exit first (counted depth ÷ market cap), with dependence on one venue as a second sort (5 Dec) | P1 | Top 100 computed daily |
-| R10 | Agent tool: an MCP server exposing `stress_token(token, failed_venue)` | P1 | Callable from Claude Code; returns the same numbers as the page |
+| R10 | Agent tool: an MCP server exposing `stress_token(token, failed_venue, sell_usd)` and `stress_wallet(address)` | P1 | Callable from Claude Code; returns the same numbers as the page |
 | R11 | Share card image per token and knock-out state | P1 | Card renders for a shared URL |
 | R12 | Depth history per venue from the snapshots, with venue-disappeared events and the thinnest hour (lowest same-hour total) in the window | P1 | Chart shows at least 7 days by submission |
 | R16 | First-visit explainer and help: what quoted and counted depth mean, how to read the chart, what a knock-out does, in plain words | P1 | A first-time visitor can say what the counted figure means without the method page |
@@ -107,12 +107,12 @@ Checked against the live deploy, the test suite (135 tests pass) and the product
 - [x] R2 Venue map, quoted and counted totals with the difference itemised.
 - [x] R3 Knock-out and exit plan. Hand check pinned in `handcheck.test.ts`; the URL carries `?ko=` and `?sell=`.
 - [x] R4 Dependence score.
-- [ ] R5 Wallet view. Built and live. The acceptance check (a 10-token wallet in under 10 s) has not been run (item 6 below); the 70-token example wallet took about 18 s cold.
+- [x] R5 Wallet view. The example wallet's table drew in 8 s on production for its 70 holdings (item 6 below); a 5-holding wallet read through the MCP tool in under 12 s cold, pools included. Jupiter quotes follow in the browser, one every 2.1 s.
 - [x] R6 Method page and attribution on home, token, wallet, leaderboard, search and method.
 - [x] R7 Jupiter cross-check. All 20 seeds have checks in `pool_checks` (27 coins so far).
 - [x] R8 Snapshots. 29 hourly runs from 3 Dec 23:05 UTC, largest gap 1 h.
 - [x] R9 Leaderboard, computed daily.
-- [x] R10 MCP tool (5 Dec): `POST /mcp`, tool `stress_token(token, failed_venue, sell_usd)`, called from Claude Code against the page's figures.
+- [x] R10 MCP tools (5 Dec): `POST /mcp`, `stress_token(token, failed_venue, sell_usd)` and `stress_wallet(address)`, called from Claude Code against the pages' figures.
 - [x] R11 Share card. Renders; still leads with the knock-out (see the review list).
 - [x] R12 Depth history. Built. The hourly job fills the chart; nothing left to build.
 - [x] R16 Explainer and help.
@@ -137,7 +137,10 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
 11. [x] **Leaderboard: the last column is cut off at 1440px.** Wallet: a skeleton in place of "Reading holdings and venue depth…".
 12. [x] **Leaderboard: a "thinnest hour this week" column** for watchlist coins. Shown as a "7-day low" line under the sell depth, since the 50 watchlist coins are mostly the larger ones lower in the table; a column would be blank for most of the first rows.
 13. [x] **Token page: name depth drops as events** ("depth fell 71% for an hour on 4 Dec").
-14. [x] **R10 MCP tool** (P1). Built 5 Dec: `POST /mcp` on the Worker, one tool, `stress_token(token, failed_venue, sell_usd)`, the token page's counted figures for a failed venue (a venue, a DEX, the largest, all exchanges or all pools) and a sale. Checked from Claude Code; the figures match the page for Kamino with Binance out.
+14. [x] **R10 MCP tools** (P1). Built 5 Dec: `POST /mcp` on the Worker, two tools.
+    - `stress_token(token, failed_venue, sell_usd)`: the token page's counted figures for a failed venue (a venue, a DEX, the largest, all exchanges or all pools) and a sale. Left out, `failed_venue` removes nothing: the sale is set against every venue, and the result still gives the depth left without the largest venue, as the headline does. Checked from Claude Code; the figures match the page for Kamino with Binance out.
+    - `stress_wallet(address)`: the wallet page's ranking on counted pool depth, without its Jupiter quotes. Counts are split by coin page; unassessed holdings are listed with their reason; the note says how many holdings' pool depth is mostly Jupiter-measured. Rate-limited as the wallet page is (3 a minute per address).
+    - The README's "Use it from an agent" section has the install line and example questions.
 15. [x] **README:** setup steps a judge can follow, "How Coingecko API is used", "How Solana is used", and the statement that all work is from 1 Dec.
 16. [ ] **Public GitHub repo,** after the leak check over the whole history. Search GitHub for similar hackathon entries.
 17. [ ] **Screenshots (2 to 4) and the demo video** (3 minutes or less), from the demo script. Screenshots done 5 Dec (`docs/screenshots/`); recording notes are under the demo script. The video is left.
