@@ -20,6 +20,8 @@ type Load = { state: "loading" } | { state: "done"; report: TokenReport } | { st
 
 export function TokenPage({ id, search }: { id: string; search: URLSearchParams }) {
   const [load, setLoad] = useState<Load>({ state: "loading" });
+  // The sale while the slider is being dragged; the URL takes it on release.
+  const [draft, setDraft] = useState<number | null>(null);
   const [attempt, setAttempt] = useState(0);
 
   // A coin ID, or a Solana mint: a token with no CoinGecko coin page is read from its pools.
@@ -81,6 +83,9 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   const ko = new Set((search.get("ko") ?? "").split(",").filter(Boolean));
   const sellParam = Math.round(Number(search.get("sell")));
   const sell = Number.isFinite(sellParam) && sellParam > 0 ? sellParam : null;
+  // Set by the wallet's links: the holding the reader came from, marked on the sale slider.
+  const heldParam = Math.round(Number(search.get("held")));
+  const held = Number.isFinite(heldParam) && heldParam > 0 ? heldParam : null;
 
   const map = res.map;
   const symbol = res.symbol?.toUpperCase() ?? null;
@@ -112,6 +117,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
     if (k.length) q.set("ko", k.join(","));
     const n = next.sell === undefined ? sell : next.sell;
     if (n) q.set("sell", String(n));
+    if (held) q.set("held", String(held));
     const s = q.toString();
     return `/token/${id}${s ? `?${s}` : ""}`;
   };
@@ -184,17 +190,23 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               result={result}
               view={view}
               toggle={toggle}
-              sale={sell ?? defaultSale}
+              sale={draft ?? sell ?? defaultSale}
               help={<ExplainerSteps name={map.name} h={h} />}
             />
             <ExitPlan
               name={map.name}
-              defaultSale={defaultSale}
+              mint={res.mint ?? null}
+              size={draft ?? sell ?? defaultSale}
+              settled={sell ?? defaultSale}
+              held={held}
               venues={venues}
               ko={ko}
               view={view}
-              sell={sell}
-              onSell={(n) => navigate(href({ sell: n }), { replace: true })}
+              onDraft={setDraft}
+              onSell={(n) => {
+                setDraft(null);
+                navigate(href({ sell: n === defaultSale ? null : n }), { replace: true });
+              }}
             />
           </>
         )}

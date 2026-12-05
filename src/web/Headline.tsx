@@ -72,6 +72,7 @@ export function HeadlineAnswer({
           </p>
         )
       )}
+      <p className="quoted-line">Why 2%: it is the one depth CoinGecko reports for every venue.</p>
     </section>
   );
 }

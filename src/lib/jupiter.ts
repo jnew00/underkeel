@@ -51,20 +51,27 @@ export const JUPITER_LABELS: Record<string, string[]> = {
 };
 
 export const USDC_MINT = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
-const USDC_UNIT = 1e6;
+export const USDC_UNIT = 1e6;
 export class JupiterRateLimit extends Error {}
 
 /**
- * What selling `amountRaw` of `inputMint` returns in USDC now, by Jupiter's best route across every
- * DEX. Null when there is no route. Called from the browser as well: Jupiter's quote API is public
- * and needs no key. Keyless callers must stay under 0.5 requests a second (KEYLESS_GAP_MS).
+ * What swapping `amountRaw` of `inputMint` returns in raw units of `outputMint` now, by Jupiter's
+ * best route across every DEX. Null when there is no route. Called from the browser as well:
+ * Jupiter's quote API is public and needs no key. Keyless callers must stay under 0.5 requests a
+ * second (KEYLESS_GAP_MS).
  */
-export async function sellQuote(inputMint: string, amountRaw: string, signal?: AbortSignal): Promise<number | null> {
-  if (inputMint === USDC_MINT) return Number(amountRaw) / USDC_UNIT;
-  const q = new URLSearchParams({ inputMint, outputMint: USDC_MINT, amount: amountRaw, slippageBps: "50" });
+export async function quoteOut(inputMint: string, outputMint: string, amountRaw: string, signal?: AbortSignal): Promise<bigint | null> {
+  const q = new URLSearchParams({ inputMint, outputMint, amount: amountRaw, slippageBps: "50" });
   const res = await fetch(`${JUPITER_QUOTE_URL}?${q}`, { signal });
   if (res.status === 400 || res.status === 404) return null;
   if (res.status === 429) throw new JupiterRateLimit();
   if (!res.ok) throw new Error(`Jupiter ${res.status}`);
-  return Number(((await res.json()) as JupiterQuote).outAmount) / USDC_UNIT;
+  return BigInt(((await res.json()) as JupiterQuote).outAmount);
+}
+
+/** What selling `amountRaw` of `inputMint` returns in USDC now (quoteOut). Null when there is no route. */
+export async function sellQuote(inputMint: string, amountRaw: string, signal?: AbortSignal): Promise<number | null> {
+  if (inputMint === USDC_MINT) return Number(amountRaw) / USDC_UNIT;
+  const out = await quoteOut(inputMint, USDC_MINT, amountRaw, signal);
+  return out === null ? null : Number(out) / USDC_UNIT;
 }

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { JupiterRateLimit, KEYLESS_GAP_MS, sellQuote } from "../lib/jupiter.ts";
+import { JupiterRateLimit, KEYLESS_GAP_MS, quoteOut, sellQuote, USDC_MINT, USDC_UNIT } from "../lib/jupiter.ts";
 
 /**
  * A holding quoted on Jupiter. ok: what the whole balance returns in USDC. part: no route for the
@@ -68,4 +68,74 @@ export function useSellNow(holdings: { mint: string; balanceRaw: string }[]): Ma
     // `keys` stands for `holdings`: the same balances give the same quotes.
   }, [keys]);
   return new Map(holdings.flatMap((h) => (done.has(keyOf(h)) ? [[h.mint, done.get(keyOf(h))!] as const] : [])));
+}
+
+/** The exit plan's sale quoted on Jupiter. unsellable: no route even for the reference sale. none: no route at this size. */
+export type SaleQuote = { state: "quoting" } | { state: "ok"; usd: number } | { state: "none" } | { state: "unsellable" } | { state: "failed" };
+
+/** The small sale whose rate is the price a larger sale is set against, as in the pool check (R7). */
+export const REFERENCE_SALE_USD = 20;
+const REFERENCE_TTL_MS = 5 * 60_000;
+/** Per mint: the raw token units that sell for one USDC at the reference sale's rate; null with no route. */
+const references = new Map<string, { at: number; perUsd: number | null }>();
+let nextCall = 0;
+
+/** One Jupiter quote, after the keyless gap since the last one from this page. One retry after a 429. */
+async function spaced(inputMint: string, outputMint: string, amountRaw: string, signal: AbortSignal): Promise<bigint | null> {
+  for (let tries = 0; ; tries++) {
+    while (Date.now() < nextCall) await new Promise((r) => setTimeout(r, nextCall - Date.now()));
+    signal.throwIfAborted();
+    nextCall = Date.now() + KEYLESS_GAP_MS;
+    try {
+      return await quoteOut(inputMint, outputMint, amountRaw, signal);
+    } catch (e) {
+      if (!(e instanceof JupiterRateLimit) || tries > 0) throw e;
+      nextCall = Date.now() + RATE_LIMIT_WAIT_MS;
+    }
+  }
+}
+
+/**
+ * Buys $20 of the token, then quotes selling what that bought: the units per dollar at a small
+ * sale's rate, with no CoinGecko price or decimals needed. Two calls, kept five minutes.
+ */
+async function reference(mint: string, signal: AbortSignal): Promise<number | null> {
+  const hit = references.get(mint);
+  if (hit && Date.now() - hit.at < REFERENCE_TTL_MS) return hit.perUsd;
+  const bought = await spaced(USDC_MINT, mint, String(REFERENCE_SALE_USD * USDC_UNIT), signal);
+  const back = bought === null || bought === 0n ? null : await spaced(mint, USDC_MINT, bought.toString(), signal);
+  const perUsd = !bought || !back ? null : Number(bought) / (Number(back) / USDC_UNIT);
+  references.set(mint, { at: Date.now(), perUsd });
+  return perUsd;
+}
+
+/**
+ * What selling `sizeUsd` of the token returns in USDC on Jupiter now, where `sizeUsd` is valued at
+ * the rate a $20 sale gets. Asked from the browser; null when there is no mint to quote.
+ */
+export function useSaleQuote(mint: string | null, sizeUsd: number): SaleQuote | null {
+  const [got, setGot] = useState<{ key: string; quote: SaleQuote } | null>(null);
+  const quotable = mint !== null && mint !== USDC_MINT;
+  const key = `${mint}:${sizeUsd}`;
+  useEffect(() => {
+    if (!quotable) return;
+    const ctrl = new AbortController();
+    void (async () => {
+      let quote: SaleQuote;
+      try {
+        const perUsd = await reference(mint, ctrl.signal);
+        if (perUsd === null) quote = { state: "unsellable" };
+        else {
+          const out = await spaced(mint, USDC_MINT, BigInt(Math.max(1, Math.round(perUsd * sizeUsd))).toString(), ctrl.signal);
+          quote = out === null ? { state: "none" } : { state: "ok", usd: Number(out) / USDC_UNIT };
+        }
+      } catch {
+        quote = { state: "failed" };
+      }
+      if (!ctrl.signal.aborted) setGot({ key, quote });
+    })();
+    return () => ctrl.abort();
+  }, [key]);
+  if (!quotable) return null;
+  return got?.key === key ? got.quote : { state: "quoting" };
 }

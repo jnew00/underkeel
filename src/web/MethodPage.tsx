@@ -18,6 +18,7 @@ const DEX = `${DEX_DEPTH_SHARE_OF_RESERVE * 100}%`;
 /** R16: the site's terms, in the words the pages use. */
 const GLOSSARY: [string, string][] = [
   ["Sell depth, or depth", "The dollars of a token you can sell before the price falls 2%."],
+  ["Why 2%", "CoinGecko reports one depth for every venue: the dollars that move its price 2%. It publishes no other distance, so we show none."],
   ["Venue", "An exchange, or one Solana pool."],
   ["Solana pool", "Funds locked in a program on Solana that anyone can trade against."],
   ["Quoted", "Depth as CoinGecko quotes it."],
@@ -136,7 +137,18 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
             A sale <var>X</var> is set against three routes out: every counted venue, Solana pools alone (what a wallet
             reaches with no exchange account), and what is left without the knocked-out venues (or the largest, when none is
             knocked out). <var>X</var> ÷ the route&apos;s depth is the share of that depth the sale would use. Above 1, the
-            sale is larger than the depth and we give no price: beyond 2% the order books are not known.
+            sale is larger than the depth and the table gives no price: beyond 2% the order books are not known.
+          </p>
+          <p>
+            The sale is set with a slider from $1 to $10M on a log scale. Its track is water up to the depth within 2% and
+            land past it; the depth, and the holding you came from on the wallet page, are marked on it.
+          </p>
+          <p>
+            Under the plan is one live Jupiter quote for the sale, asked from your browser. We first quote buying $20 of the
+            token and selling that back, which gives the price a small sale gets; the sale is then that many tokens
+            for each dollar, and the quote is what it returns in USDC. The gap is what the size costs. It is a measurement,
+            not an estimate, and it covers Solana pools only: an exchange&apos;s book is not in it. When Jupiter has no
+            route at that size, the page says so and gives no figure.
           </p>
           <p>
             Days to sell is <var>X</var> ÷ (10% × <var>V</var>), where <var>V</var> is the route&apos;s last 24 hours of

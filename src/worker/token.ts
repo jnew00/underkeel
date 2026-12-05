@@ -31,6 +31,7 @@ export async function tokenReport(key: string, coinId: string, mint: string | nu
       fetchedAt: new Date().toISOString(),
       pagesRead: all.pagesRead,
       hitPageCap: all.hitPageCap,
+      ...(mint ? { mint } : {}),
     };
   } catch (e) {
     return { ok: false, status: e instanceof CoinGeckoError ? e.status : 0 };
@@ -60,7 +61,7 @@ export async function unlistedReport(key: string, mint: string): Promise<TokenRe
   if (token?.coingecko_coin_id) return { ok: false, status: 0, coinId: token.coingecko_coin_id };
   const map = poolsVenueMap(mint, token?.name ?? `${mint.slice(0, 4)}…${mint.slice(-4)}`, toPools(res));
   if (map.venues.length === 0) return { ok: false, status: 404 };
-  const report = { ok: true as const, map, fetchedAt: new Date().toISOString(), pagesRead: 0, hitPageCap: false, symbol: token?.symbol };
+  const report = { ok: true as const, map, fetchedAt: new Date().toISOString(), pagesRead: 0, hitPageCap: false, symbol: token?.symbol, mint };
   memo.delete(mint);
   memo.set(mint, { at: Date.now(), report });
   if (memo.size > MAX_ENTRIES) memo.delete(memo.keys().next().value!);

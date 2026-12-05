@@ -339,16 +339,40 @@ a.cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
 .position tr.ko { background: var(--buff-row); }
 .exit-verdict { max-width: 62ch; margin: 10px 0 0; font-size: 18px; }
 .exit-verdict .d { font-size: 20px; }
-.sell-input .k { color: var(--ink-soft); }
-.sell-input .presets { display: inline-flex; gap: 4px; }
 .btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .position .over, .position .over .d { color: var(--hazard); font-weight: 600; }
 .position .note { margin: 8px 0 0; }
-.sell-input { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 14px; }
-.field-error { flex-basis: 100%; color: var(--ink); font-size: 13px; font-weight: 600; text-align: right; }
-.sell-input label { color: var(--ink-soft); }
-.sell-input input { width: 11rem; height: 32px; padding: 0 10px; border: 1px solid var(--ink); border-radius: 3px; font: 400 14px var(--mono); }
-.sell-input input::placeholder { color: var(--ink-mute); }
+.field-error { color: var(--ink); font-size: 13px; font-weight: 600; }
+.exit-quote { max-width: 62ch; margin: 6px 0 0; font-size: 16px; }
+.exit-quote .src { color: var(--ink-soft); font-size: 13px; white-space: nowrap; }
+/* Sale size: a figure to type and a log slider, water up to the depth within 2% and land past it. */
+.sale { max-width: 44rem; margin-top: 10px; }
+.sale-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.sale-row .k { color: var(--ink-soft); font-size: 14px; }
+.sale-field { display: inline-flex; align-items: center; gap: 2px; height: 38px; padding: 0 10px; border: 1px solid var(--ink); border-radius: 3px; background: var(--deep); font: 600 20px var(--sans); }
+.sale-field:focus-within { outline: 2px solid var(--ink); outline-offset: 2px; }
+.sale-field input { width: 8.5rem; padding: 0; border: 0; outline: 0; background: transparent; color: inherit; font: inherit; }
+.sale-scale { display: flex; align-items: center; gap: 10px; margin-top: 2px; color: var(--ink-soft); font-size: 13px; }
+.sale-track { --thumb: 14px; position: relative; flex: 1; min-width: 0; padding: 26px 0; }
+.sale-track input { display: block; width: 100%; height: 28px; margin: 0; appearance: none; background: transparent; cursor: pointer; }
+.sale-track input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.sale-track input::-webkit-slider-runnable-track { height: 12px; border: 1px solid var(--ink); background: linear-gradient(to right, var(--water) calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--fit)), var(--buff) 0); }
+.sale-track input::-moz-range-track { height: 10px; border: 1px solid var(--ink); background: linear-gradient(to right, var(--water) calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--fit)), var(--buff) 0); }
+.sale-track input::-webkit-slider-thumb { appearance: none; width: var(--thumb); height: 28px; margin-top: -9px; border: 0; border-radius: 2px; background: var(--ink); }
+.sale-track input::-moz-range-thumb { width: var(--thumb); height: 28px; border: 0; border-radius: 2px; background: var(--ink); }
+.mark { position: absolute; left: calc(var(--thumb) / 2 + (100% - var(--thumb)) * var(--at)); transform: translateX(-50%); padding: 0; border: 0; background: none; color: var(--ink-soft); font: 400 13px/20px var(--sans); white-space: nowrap; cursor: pointer; }
+.mark.above { top: 0; }
+.mark.below { bottom: 0; }
+.mark.start { transform: none; }
+.mark.end { transform: translateX(-100%); }
+.mark::after { content: ""; position: absolute; left: 50%; height: 8px; border-left: 1px solid var(--ink); }
+.mark.start::after { left: 0; }
+.mark.end::after { left: 100%; }
+.mark.above::after { top: 100%; }
+.mark.below::after { bottom: 100%; }
+.mark .d { color: var(--ink); }
+.mark:hover, .mark[aria-pressed="true"] { color: var(--ink); }
+.mark[aria-pressed="true"] { font-weight: 600; }
 
 /* First-visit explainer (R16): a plain disclosure on home, the chart caption's toggle on a token page. */
 .explainer { margin-top: 20px; }

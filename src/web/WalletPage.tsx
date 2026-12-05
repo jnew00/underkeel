@@ -320,7 +320,10 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
   const q = new URLSearchParams();
   if (view === "quoted") q.set("view", "quoted");
   // The token page opens on the exit plan for this position.
-  if (hd.valueUsd !== null && hd.valueUsd >= 1) q.set("sell", String(Math.round(hd.valueUsd)));
+  if (hd.valueUsd !== null && hd.valueUsd >= 1) {
+    q.set("sell", String(Math.round(hd.valueUsd)));
+    q.set("held", String(Math.round(hd.valueUsd)));
+  }
   const qs = q.toString();
   const token = (
     <td className="lead-cell">

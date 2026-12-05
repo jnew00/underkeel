@@ -269,7 +269,7 @@ Square and ruled. Corners are 3px on inputs, labels, chips and row actions and 4
 - **Hover / Focus:** border goes to chart ink. Focus is a 2px chart-ink outline at 2px offset everywhere; on the ink bar the outline is buff.
 - **Current:** a preset that is on fills buff with an ink border and shows the hazard mark, since it knocks venues out.
 - **First preset:** "Largest venue: {name}" carries an ink border at rest, as the one-click way into the knock-out.
-- **Pressed:** a sale-size preset that is on fills chart ink with white text (`aria-pressed`).
+- **Sale slider:** a 12px track with an ink border, shallow water up to the depth within 2% and buff land past it, and a 14×28px ink thumb. $1 to $10M, log scale. Marks sit above ("Your holding") and below ("Depth within 2%") with an 8px tick; each is a button that sets the sale, ink and 600 when it is the sale. The typed figure is 20px 600 in a bordered field.
 - **Link button** (`.linkish`): a button set as an underlined 600 13px ink link, for actions that open or fold text (chart help, table folds, Clear).
 - **Row action:** 26px, 3px corners, 12px 600 text; in a knocked-out row its border and text go magenta.
 
@@ -297,6 +297,7 @@ Square and ruled. Corners are 3px on inputs, labels, chips and row actions and 4
 - 14px, collapsed, 12px uppercase muted headers over a 1.5px ink rule, hairline row rules, numbers right-aligned. Depth cells are soundings at 15px. A knocked-out row is pale buff, its name struck through with a 2px magenta line, its share bar buff with a magenta border. The row action comes first in each row.
 - The venue table shows venues of 0.5% or more of the view's total; smaller venues and idle exchanges fold into a row each ("Show N venues under 0.5%"), with their total beside the link.
 - The exit plan table has a row for each route out, its name over a 13px ink-soft sub-line. The row for knocked-out venues is pale buff with the hazard mark. A sale larger than a route's depth shows the multiple in magenta with the hazard mark.
+- **Sale quote** (exit plan): one 16px line under the sentence, the returned figure bold; more than 25% under the reference price, or no route, is magenta with the hazard mark. Its source note is 13px ink-soft.
 - **Sell now** (wallet): the Jupiter quote and its difference from value are roman, as values. A difference more than 25% under, and "no route at this size", are magenta with the hazard mark.
 - **Depth bands** (home): one row per band of counted depth, a 14px ink-bordered water bar scaled to the largest band, the count in 600, and up to three linked symbols under it in 13px ink soft.
 
