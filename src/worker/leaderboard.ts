@@ -151,7 +151,7 @@ export async function latestLeaderboard(env: Env): Promise<LeaderboardReport> {
     ok: true as const,
     takenAt: run.takenAt.toISOString(),
     rule: UNIVERSE_RULE,
-    entries: rows.map((r) => renamedViews(JSON.parse(r.entry))),
+    entries: rows.map((r) => JSON.parse(r.entry) as LeaderboardEntry),
     skipped: JSON.parse(run.skipped) as Skipped[],
   };
   memo = { at: Date.now(), report };
@@ -163,13 +163,4 @@ function chunks<T>(xs: T[], paramsPerRow: number): T[][] {
   const out: T[][] = [];
   for (let i = 0; i < xs.length; i += size) out.push(xs.slice(i, i + size));
   return out;
-}
-
-/**
- * Runs before 5 Dec stored the views as trusted and reported (trusted then also tested pools
- * against their volume). Read them as counted and quoted until the 5 Dec 03:50 run replaces them.
- */
-function renamedViews(e: Omit<LeaderboardEntry, "views"> & { views: Record<string, LeaderView | null> }): LeaderboardEntry {
-  const v = e.views;
-  return { ...e, views: "counted" in v ? { counted: v.counted, quoted: v.quoted } : { counted: v.trusted ?? null, quoted: v.reported ?? null } };
 }

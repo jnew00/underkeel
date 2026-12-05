@@ -85,7 +85,7 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
         </p>
         <p className="note">
           Computed {utc(res.takenAt)} from CoinGecko. {res.rule}; the first {ranked.length} with sell depth within 2% of the
-          price on at least one venue. Depth marked estimated comes mostly from pool reserves and is not yet measured
+          price on at least one venue. Depth marked &quot;est.&quot; comes mostly from pool reserves and is not yet measured
           through Jupiter; it understates concentrated-liquidity pools. Each row opens the token with its largest venue
           knocked out.
         </p>
@@ -212,7 +212,7 @@ function LeaderLine({ e, n, view }: { e: LeaderboardEntry; n: number; view: Dept
       <td className="num dep" data-label="Depth">
         {(l.estimatedShare ?? 0) > MOSTLY && (
           <span className="chip" title="Most of this depth is estimated from pool reserves, not yet measured through Jupiter">
-            estimated
+            est.
           </span>
         )}{" "}
         {usdShort(l.totalUsd)}

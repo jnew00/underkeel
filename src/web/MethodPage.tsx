@@ -184,7 +184,7 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
           <h2>8. Leaderboard</h2>
           <p>
             The 100 largest Solana tokens by market cap, ranked by counted depth ÷ market cap, least first: the tokens whose
-            market cap is furthest from what can be sold. Rows marked estimated take most of their depth from pool reserves
+            market cap is furthest from what can be sold. Rows marked &quot;est.&quot; take most of their depth from pool reserves
             that Jupiter has not yet measured. The second ranking is dependence on one venue.
           </p>
 

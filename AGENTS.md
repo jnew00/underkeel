@@ -62,7 +62,6 @@ Call budget: under 150,000 calls/month for this project (the key's 500k/month an
 - Tokens with no CoinGecko coin page (5 Dec, `poolsVenueMap` in `src/lib/method/venues.ts`, `unlistedReport` in `src/worker/token.ts`): `/api/token/{mint}` and the wallet build the venue map from the pools endpoint alone with `include=base_token,quote_token,dex` (names and symbols come from `included`). Only pools against SOL, USDC or USDT with a reserve are kept; quoted depth is 2% of reserve, counted the 0.51% estimate. `VenueMap.unlisted` marks these; they have no history, share card or Jupiter check. A mint that is a listed coin redirects to its coin ID.
 - Leaderboard ranking (5 Dec): default is `rankByExit` (counted depth ÷ market cap, least first); `?sort=dependence` is the old order. `LeaderView.estimatedShare` (runs from 5 Dec) marks rows whose depth is mostly pool estimates.
 - Home (5 Dec): wallet box first, token search second, and the latest leaderboard run in bands of counted depth (how many of the 100 have under $10K). The framing and its figures are in the PRD ("Why the framing changed again").
-- Leaderboard runs stored before 5 Dec use `trusted`/`reported` view keys; `renamedViews` in `src/worker/leaderboard.ts` maps them. Remove it after the 5 Dec 03:50 run.
 
 ## P0 requirements
 
