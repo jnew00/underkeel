@@ -111,7 +111,8 @@ p { text-wrap: pretty; }
   color: #fff;
 }
 .top :focus-visible { outline-color: var(--buff); }
-.top .brand { color: #fff; font-weight: 700; font-size: 18px; letter-spacing: 0.01em; text-decoration: none; }
+.top .brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; font-size: 18px; letter-spacing: 0.01em; text-decoration: none; }
+.top .brand img { display: block; }
 .top nav { display: flex; gap: 28px; }
 .top nav a { color: rgba(255, 255, 255, 0.78); font-weight: 600; text-decoration: none; }
 .top nav a:hover { color: #fff; }

@@ -37,6 +37,7 @@ export function App() {
     <>
       <header className="top">
         <Link to="/" className="brand">
+          <img src="/logo.svg" alt="" width="28" height="28" />
           Underkeel
         </Link>
         <nav aria-label="Main">
