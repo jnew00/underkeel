@@ -1,4 +1,5 @@
-// Share card (R11): a 1200×630 PNG of a token's depth strip in one knock-out state, for link previews.
+// Share card (R11): a 1200×630 PNG for link previews: the token's sell depth against its market cap,
+// then its depth strip in one knock-out state.
 import { render } from "@cf-wasm/og/workerd";
 import { pct, usdShort, utc } from "../lib/format.ts";
 import { headline } from "../lib/method/headline.ts";
@@ -93,20 +94,31 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
       : `Without ${names(gone.map((v) => v.name))}`;
   const depthLabel = `${view} sell depth within 2% of the price`;
 
+  const cap = map.marketCapUsd;
   const body =
     venues.length === 0
       ? [h("div", { marginTop: 40, fontSize: 34 }, `No ${depthLabel}.`)]
       : [
-          h("div", { marginTop: 18, fontSize: 30 }, `${who}:`),
+          // The lead is depth against market cap; the knock-out is the stress test under it.
           h(
             "div",
-            { fontSize: 66, fontWeight: 600, fontStyle: "italic", lineHeight: 1.1 },
-            `${usdShort(result.survivingUsd)} of ${usdShort(result.totalUsd)} left`,
+            { marginTop: 14, alignItems: "baseline" },
+            h("div", { fontSize: 72, fontWeight: 600, fontStyle: "italic", lineHeight: 1.1 }, usdShort(result.totalUsd)),
+            h("div", { marginLeft: 16, fontSize: 32 }, `of ${depthLabel}`),
           ),
+          cap !== null &&
+            cap > 0 &&
+            h(
+              "div",
+              { marginTop: 4, fontSize: 32, alignItems: "baseline" },
+              "That is ",
+              h("div", { margin: "0 8px", fontWeight: 600, fontStyle: "italic" }, pct(result.totalUsd / cap, 2)),
+              ` of its ${usdShort(cap)} market cap.`,
+            ),
           h(
             "div",
-            { marginTop: 8, fontSize: 26, alignItems: "center", color: INK },
-            `${pct(result.fractionLost ?? 0, 0)} of its ${depthLabel} lost`,
+            { marginTop: 14, fontSize: 24, alignItems: "center", color: INK },
+            `${who}: ${usdShort(result.survivingUsd)} left, ${pct(result.fractionLost ?? 0, 0)} lost`,
             h0.dependence &&
               h(
                 "div",
@@ -115,7 +127,7 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
                   padding: "2px 10px",
                   border: `1.5px solid ${h0.dependence.label === "spread" ? INK : HAZARD}`,
                   color: h0.dependence.label === "spread" ? INK : HAZARD,
-                  fontSize: 22,
+                  fontSize: 20,
                   fontWeight: 600,
                 },
                 `Dependence ${Math.round(h0.dependence.score)}, ${h0.dependence.label}`,
@@ -144,7 +156,7 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
         ),
         h("div", { fontSize: 20, color: INK_MUTE }, `Read ${utc(report.fetchedAt)}`),
       ),
-      h("div", { marginTop: 26, fontSize: 46, fontWeight: 600, lineHeight: 1.1 }, map.name),
+      h("div", { marginTop: 22, fontSize: 44, fontWeight: 600, lineHeight: 1.1 }, map.name),
       ...body,
       h(
         "div",
@@ -174,7 +186,7 @@ function strip(venues: Parameters<typeof layout>[0], removed: Set<string>) {
   const { total, all } = layout(venues, removed);
   return h(
     "div",
-    { marginTop: 26, height: 104, border: `2px solid ${INK}`, background: WATER, overflow: "hidden" },
+    { marginTop: 22, height: 96, border: `2px solid ${INK}`, background: WATER, overflow: "hidden" },
     ...all.map((c, i) => {
       const w = (c.usd / total) * STRIP_W;
       const label = `${c.name} ${pct(c.usd / total, 0)}`;

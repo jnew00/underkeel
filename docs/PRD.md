@@ -131,7 +131,7 @@ One list, top to bottom. Nothing here waits on a date. Ratings from the 5 Dec pa
 5. [x] **Home: lead with the worst row of the leaderboard** ("$52M market cap, $46 of sell depth" on 5 Dec, read live) and a log-log scatter of market cap against counted depth for the 100.
 6. [ ] **Example wallet that matches the contributor persona,** in place of the exchange hot wallet with $150K to $430K positions. Run the R5 check on it (10 tokens, under 10 s).
 7. [ ] **Verify the 20 seed tokens by hand** against CoinGecko's markets tab and Jupiter, and fix what disagrees.
-8. [ ] **Share card: lead with depth against market cap,** not "Without Binance, $602K of $732K left".
+8. [x] **Share card: lead with depth against market cap,** not "Without Binance, $602K of $732K left".
 9. [x] **Wallet: a "Sell on Jupiter" link on each row** (a link, not the R15 Blink).
 10. [x] **Token page: one line in place of the routes table** when all three routes say "under a day", and drop the right rail's repeat of the headline figure.
 11. [x] **Leaderboard: the last column is cut off at 1440px.** Wallet: a skeleton in place of "Reading holdings and venue depth…".
