@@ -177,7 +177,7 @@ components:
 
 **Creative North Star: "Soundings"**
 
-Liquidity is read as water depth on a nautical chart. Each venue is a sounding, a knocked-out venue becomes exposed land, and a sale is drawn as a vessel's draft that either clears the channel or runs aground. The page is a working chart: a white sheet of deep water laid on buff land, framed by a chart-ink bar, with every depth figure printed italic the way a chart prints its soundings.
+Liquidity is read as water depth on a nautical chart. Each venue is a sounding, a knocked-out venue becomes exposed land, and a sale is set on a slider whose track is water up to the depth and land past it. The page is a working chart: a white sheet of deep water laid on buff land, framed by a chart-ink bar, with every depth figure printed italic the way a chart prints its soundings.
 
 Density is that of a reference chart, not a dashboard. Figures sit in ruled tables, a facts panel and a single proportional strip; there are no KPI cards, no shadows and no decorative imagery. Colour carries meaning by material (water, land, ink, hazard) and never by decoration, so a reader can tell what a tint means anywhere in the product.
 
@@ -189,7 +189,7 @@ The world refuses the category default of KPI cards over a bar chart. The answer
 - Every depth figure italic semibold tabular.
 - Serif only inside the double-ruled cartouche.
 - Hairline rules and 1.5px ink rules instead of shadows or card fills.
-- One motion moment: the strip and its drafts re-flow when venues are knocked out.
+- One motion moment: the strip re-flows when venues are knocked out.
 
 ## Colors
 
@@ -249,7 +249,7 @@ Responsive: at 1040px every grid collapses to one column, the panel and method e
 
 **The Stacked Table Rule.** Below 640px, wide tables do not scroll sideways. Each row wraps into lines, the header row hides, and every figure carries its own label (a muted 12px roman prefix from `data-label`). The venue name takes the first line; flags take a full line at the end.
 
-**The Land Line Rule.** Everything under the depth strip aligns to the knocked-out share. The figure sets one custom property, `--land` (the knocked-out percentage), and the bracket, the "left" figure, the channel and each keel line start at `left: var(--land)`. Anything new drawn under the strip uses the same property rather than measuring.
+**The Land Line Rule.** Everything under the depth strip aligns to the knocked-out share. The figure sets one custom property, `--land` (the knocked-out percentage), and the bracket and the "left" figure start at `left: var(--land)`. Anything new drawn under the strip uses the same property rather than measuring.
 
 ## Elevation & Depth
 
@@ -296,10 +296,17 @@ Square and ruled. Corners are 3px on inputs, labels, chips and row actions and 4
 ### Tables
 - 14px, collapsed, 12px uppercase muted headers over a 1.5px ink rule, hairline row rules, numbers right-aligned. Depth cells are soundings at 15px. A knocked-out row is pale buff, its name struck through with a 2px magenta line, its share bar buff with a magenta border. The row action comes first in each row.
 - The venue table shows venues of 0.5% or more of the view's total; smaller venues and idle exchanges fold into a row each ("Show N venues under 0.5%"), with their total beside the link.
-- The exit plan table has a row for each route out, its name over a 13px ink-soft sub-line. The row for knocked-out venues is pale buff with the hazard mark. A sale larger than a route's depth shows the multiple in magenta with the hazard mark.
+- The sale panel's table has a row for each route out and four columns (route, depth, sale ÷ depth, days at 10%); the route's sub-line and its 24h trading are `title` text. The row for knocked-out venues is pale buff with the hazard mark. A sale larger than a route's depth shows the multiple in magenta with the hazard mark.
 - **Sale quote** (exit plan): one 16px line under the sentence, the returned figure bold; more than 25% under the reference price, or no route, is magenta with the hazard mark. Its source note is 13px ink-soft.
 - **Sell now** (wallet): the Jupiter quote and its difference from value are roman, as values. A difference more than 25% under, and "no route at this size", are magenta with the hazard mark.
 - **Depth bands** (home): one row per band of counted depth, a 14px ink-bordered water bar scaled to the largest band, the count in 600, and up to three linked symbols under it in 13px ink soft.
+
+### Token page first screen
+- Under the title: two panels side by side when the sheet is 860px or wider (a container query on `.cockpit-wrap`), 5fr and 6fr, split by a 1px strong rule with 36px of padding each side and no boxes. Each opens with a kicker (12px 700 uppercase ink-soft, 0.08em).
+- **The token** (left): the answer as a 28px lead with a 56px sounding, the top-venue line with its label, and counted depth as a share of market cap. "2%" is an `abbr` with a dotted underline whose title says why 2%.
+- **Your sale** (right): the sale field and slider, a one-line verdict ("Fits within 2% of the price" in 600, or the magenta "Does not fit"), the Jupiter line, the routes table and one 13px note.
+- Narrower, the panels stack with a rule between them; "Your sale" comes first when the reader arrived from a wallet (`?held=`).
+- Below the panels: the view toggle and knock-out presets, the depth strip, then the venue table, depth history, pool checks and markets left out, each a closed disclosure.
 
 ### Cartouche
 - The page title block: Display serif inside a 3px double chart-ink border, 6px 18px 7px padding, with a 13px muted sans `small` (symbol or count) on the same baseline.
@@ -308,9 +315,9 @@ Square and ruled. Corners are 3px on inputs, labels, chips and row actions and 4
 - An 84px ink-bordered strip of proportional cells, one per venue, grown by share (`flex-grow`). Exchanges are shallow water; Solana pools are shoal water under the soundings dot grid. A knocked-out venue becomes land: buff with an inset 2px magenta outline and magenta text, and the first water cell after land gets a 1px ink shore line. Cells show the venue name (12px 600) and share as a 22px sounding when they are wide enough.
 - Each venue cell is a link that knocks the venue out or restores it; hover and focus draw a 2px inset ink outline. Grouped cells ("N more") are not links.
 - The caption names the view and venue count, with a "How to read this chart" link button that opens the four explainer steps, in the token's own numbers, under the caption. Home keeps the same steps behind a plain disclosure.
-- Under it: with nothing knocked out, a 13px hint to click a venue. Otherwise a bracket and the "left" sentence (18px, its figure a 28px sounding) starting at `--land`, and the "knocked out" tally in magenta on the left. Then one draft for the sale size (`?sell=`, else $100,000): a dotted channel with a 2px dashed ink keel ending in a short tick; a sale larger than the depth draws a solid magenta line to the end with the hazard mark as a break. The exit plan under it gives the same sale by three routes.
-- A 40px mini strip (no tally or drafts) is used in the leaderboard rows.
-- **Motion:** this is the one motion moment. Cell `flex-grow` and the bracket, label and keel `left`/`width` transition over 0.6s on an exponential ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`); cell colour over 0.3s. All transitions are off under `prefers-reduced-motion`.
+- Under it: with nothing knocked out, a 13px hint to click a venue. Otherwise a bracket and the "left" sentence (18px, its figure a 28px sounding) starting at `--land`, and the "knocked out" tally in magenta on the left. The sale is not drawn under the strip: the sale panel's slider carries it.
+- A 40px mini strip (no tally) is used in the leaderboard rows.
+- **Motion:** this is the one motion moment. Cell `flex-grow` and the bracket and label `left` transition over 0.6s on an exponential ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`); cell colour over 0.3s. All transitions are off under `prefers-reduced-motion`.
 
 ### Hazard Mark
 - A 14px rock-awash symbol in SVG: a dashed circle with a cross, drawn in magenta. Used only for hazards: knocked-out venues and active presets, sales that run aground, flags, flagged holdings and the hazard box heading.

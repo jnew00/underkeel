@@ -59,10 +59,10 @@ export function History({ id, name, view, ko, topId }: { id: string; name: strin
     );
   }
   return (
-    <section className="history" aria-label="Depth over time">
-      <h2>Depth over time</h2>
+    <details className="history">
+      <summary>Depth over time</summary>
       {body}
-    </section>
+    </details>
   );
 }
 

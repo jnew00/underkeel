@@ -28,8 +28,8 @@ export function ExplainerSteps({ name, h }: { name?: string; h?: Headline }) {
         Click a block to knock that venue out. It turns to land, and the line under the chart shows what is left.
       </li>
       <li>
-        The dashed line is a sale against the depth left. The exit plan sets that sale against every venue, Solana pools
-        alone, and what is left without {top}, with the days it takes at a tenth of each day&apos;s trading.
+        Your sale sets one size against every venue, Solana pools alone, and what is left without {top}, with the days it
+        takes at a tenth of each day&apos;s trading. Its slider is blue up to the depth and buff past it.
       </li>
     </ol>
   );

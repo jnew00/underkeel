@@ -111,6 +111,8 @@ Four screens and one tool. Information layout comes first; visual styling is a l
 
 ### Token page
 
+Layout from 5 Dec: under the title, two panels. "The token" gives counted depth, the largest venue and what is left without it, and depth as a share of market cap. "Your sale" gives the sale control, whether it fits, the Jupiter quote and the three routes. Then the knock-out controls and the depth strip. The venue table, depth history, pool checks and markets left out are closed disclosures. The first screen went from about 25 separate items to about 12; the content below is unchanged.
+
 1. **Header.** Token name, market cap, counted ±2% sell depth with its parts (measured in Solana pools, estimated in pools, exchanges that turn their book over daily) beside quoted depth, dependence score with its label, and data age. Where trading happens: the Solana pools' share of depth and of 24h volume.
 2. **Venue bars.** One horizontal bar per venue, sorted by sell depth. Each row shows venue name, type (exchange or Solana pool, as a text label as well as a colour), depth in USD, share of total and spread.
 3. **Knock-out.** Clicking a bar strikes it through and removes it from the total. Preset buttons remove the largest venue, all exchanges or all pools. A reset button restores everything.

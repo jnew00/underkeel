@@ -5,25 +5,32 @@ import { Hazard } from "./Hazard.tsx";
 
 const d = (n: number) => <span className="d">{usdShort(n)}</span>;
 
+const WHY_2 = "CoinGecko reports each venue's depth at 2% from the price, and at no other distance.";
+
 /**
- * The token page's answer, always on counted depth, in three lines: what can be sold, the venue it
- * leans on and what is left without it, and how much of CoinGecko's quote counts.
+ * The token panel, always on counted depth: what can be sold, the venue it leans on and what is
+ * left without it. The quoted-to-counted ladder is in the side panel.
  */
 export function HeadlineAnswer({
   name,
   h,
   knocked,
   unlisted,
+  marketCapUsd,
 }: {
   name: string;
   h: Headline;
   knocked: boolean;
+  marketCapUsd: number | null;
   unlisted?: VenueMap["unlisted"];
 }) {
   const p = h.parts;
   if (!h.top || !h.dependence) {
     return (
-      <section className="headline">
+      <section className="headline" aria-labelledby="token-h">
+        <h2 id="token-h" className="kicker">
+          The token
+        </h2>
         <p className="lead">No venue for {name} passes our checks.</p>
         <p className="quoted-line">
           {h.quotedUsd > 0 ? <>CoinGecko quotes {d(h.quotedUsd)}, all of it on idle exchanges.</> : "CoinGecko quotes no sell depth within 2% of the price."}
@@ -40,10 +47,14 @@ export function HeadlineAnswer({
     d(h.survivingUsd)
   );
   return (
-    <section className="headline">
+    <section className="headline" aria-labelledby="token-h">
+      <h2 id="token-h" className="kicker">
+        The token
+      </h2>
       <p className="lead">
         {knocked ? "With every venue, about " : "About "}
-        <span className="d big">{usdShort(p.countedUsd)}</span> of {name} can be sold before the price falls 2%.
+        <span className="d big">{usdShort(p.countedUsd)}</span> of {name} can be sold before the price falls{" "}
+        <abbr title={WHY_2}>2%</abbr>.
       </p>
       <p className="top-line">
         {h.venueCount === 1 ? (
@@ -60,19 +71,17 @@ export function HeadlineAnswer({
           {h.dependence.label}
         </span>
       </p>
-      {unlisted ? (
-        <p className="quoted-line">
-          CoinGecko has no coin page for {name}, so no exchange is read. The figure is an estimate from the reserves of its
-          Solana pools against SOL, USDC or USDT; no pool here is measured through Jupiter.
+      {marketCapUsd !== null && marketCapUsd > 0 && (
+        <p className="cap-line">
+          That is <span className="d">{pct(p.countedUsd / marketCapUsd, 2)}</span> of its {usdShort(marketCapUsd)} market cap.
         </p>
-      ) : (
-        h.quotedUsd > 0 && (
-          <p className="quoted-line">
-            CoinGecko quotes {d(h.quotedUsd)}; {pct(p.countedUsd / h.quotedUsd, 0)} of it counts.
-          </p>
-        )
       )}
-      <p className="quoted-line">Why 2%: it is the one depth CoinGecko reports for every venue.</p>
+      {unlisted && (
+        <p className="quoted-line">
+          CoinGecko has no coin page for {name}, so no exchange is read: an estimate from the reserves of its Solana pools
+          against SOL, USDC or USDT.
+        </p>
+      )}
     </section>
   );
 }

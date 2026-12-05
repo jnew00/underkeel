@@ -152,7 +152,28 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
         </div>
 
         <DocTitle text={`${map.name}${symbol ? ` (${symbol})` : ""}: how much can be sold · Soundings`} />
-        <HeadlineAnswer name={map.name} h={h} knocked={knocked} unlisted={map.unlisted} />
+        <div className="cockpit-wrap">
+          <div className={`cockpit${venues.length === 0 ? " one" : ""}${held ? " sale-first" : ""}`}>
+            <HeadlineAnswer name={map.name} h={h} knocked={knocked} unlisted={map.unlisted} marketCapUsd={map.unlisted ? null : map.marketCapUsd} />
+            {venues.length > 0 && (
+              <ExitPlan
+                name={map.name}
+                mint={res.mint ?? null}
+                size={draft ?? sell ?? defaultSale}
+                settled={sell ?? defaultSale}
+                held={held}
+                venues={venues}
+                ko={ko}
+                view={view}
+                onDraft={setDraft}
+                onSell={(n) => {
+                  setDraft(null);
+                  navigate(href({ sell: n === defaultSale ? null : n }), { replace: true });
+                }}
+              />
+            )}
+          </div>
+        </div>
 
         <div className="controls">
           <span className="toggle" role="group" aria-label="Depth shown">
@@ -183,32 +204,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               : "No market quotes a sell depth within 2% of the price. See the markets left out below."}
           </p>
         ) : (
-          <>
-            <DepthStrip
-              venues={venues}
-              ko={ko}
-              result={result}
-              view={view}
-              toggle={toggle}
-              sale={draft ?? sell ?? defaultSale}
-              help={<ExplainerSteps name={map.name} h={h} />}
-            />
-            <ExitPlan
-              name={map.name}
-              mint={res.mint ?? null}
-              size={draft ?? sell ?? defaultSale}
-              settled={sell ?? defaultSale}
-              held={held}
-              venues={venues}
-              ko={ko}
-              view={view}
-              onDraft={setDraft}
-              onSell={(n) => {
-                setDraft(null);
-                navigate(href({ sell: n === defaultSale ? null : n }), { replace: true });
-              }}
-            />
-          </>
+          <DepthStrip venues={venues} ko={ko} result={result} view={view} toggle={toggle} help={<ExplainerSteps name={map.name} h={h} />} />
         )}
 
         {/* Below 1040px the panel drops to the foot of the page; the ladder shows here instead. */}
@@ -217,8 +213,10 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           {audit}
         </section>
 
-        <section className="venues-section" aria-labelledby="venues-h">
-          <h2 id="venues-h">Venues</h2>
+        <details className="venues-section">
+          <summary>
+            Venues: {map.venues.length}, one by one
+          </summary>
           {h.pools.quotedShare !== null && h.pools.volumeShare !== null && h.pools.quotedShare > 0 && (
             <p className="venues-cap">
               Solana pools: <span className="d">{pct(h.pools.quotedShare, h.pools.quotedShare < 0.1 ? 1 : 0)}</span> of quoted
@@ -283,9 +281,9 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           <p className="note">
             <Link to={`/help?token=${id}`}>How counted depth is worked out</Link>
           </p>
-        </section>
+        </details>
 
-        <History id={id} name={map.name} view={view} ko={ko} topId={h.top?.id ?? null} />
+        {!map.unlisted && <History id={id} name={map.name} view={view} ko={ko} topId={h.top?.id ?? null} />}
 
         {checks.size > 0 && <CrossCheck checks={[...checks.values()]} venues={map.venues} />}
 
@@ -585,7 +583,7 @@ const CHECK_STATUS = {
 function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue[] }) {
   const byId = new Map(venues.map((v) => [v.id, v]));
   return (
-    <details open>
+    <details>
       <summary>
         Pool depth checked against Jupiter: {checks.filter((c) => c.status === "ok").length} of {checks.length} pools
       </summary>
