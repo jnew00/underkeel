@@ -34,7 +34,8 @@ export async function takeSnapshot(env: Env, takenAt: Date) {
         }),
         fetchPools(env.CG_API_KEY, w.mint),
       ]);
-      map = buildVenueMap(w.coinId, all.name, all.tickers, pools);
+      // A failed pools lookup stores pools by pair; history reads those as re-keyed (history.ts).
+      map = buildVenueMap(w.coinId, all.name, all.tickers, pools.ok ? pools.pools : []);
     } catch (e) {
       failed.push({ coinId: w.coinId, status: e instanceof CoinGeckoError ? e.status : 0 });
       continue;

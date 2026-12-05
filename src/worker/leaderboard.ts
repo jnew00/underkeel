@@ -39,6 +39,8 @@ export async function buildLeaderboard(env: Env, takenAt: Date) {
   const db = drizzle(env.DB);
   const key = env.CG_API_KEY;
   let calls = 0;
+  // Coins whose tickers and pools both came back, with or without depth (for the outage guard below).
+  let readOk = 0;
   const started = Date.now();
   const known = new Map((await db.select().from(coinClass)).map((r) => [r.coinId, r]));
   const verdicts: (typeof coinClass.$inferInsert)[] = [];
@@ -82,6 +84,13 @@ export async function buildLeaderboard(env: Env, takenAt: Date) {
         continue;
       }
       calls += r.pagesRead + 1; // ticker pages and pools
+      // Ranked without its pools, a coin would lose its measured depth and pool names, so it waits for the next run.
+      if (r.poolsFailed !== undefined) {
+        if (r.poolsFailed === 429) throw new Error("leaderboard: rate limited, last run kept");
+        skip(coin, `CoinGecko error ${r.poolsFailed || "network"} on its pools`);
+        continue;
+      }
+      readOk++;
       if (!r.map.venues.some((v) => v.sellDepthUsd > 0)) {
         skip(coin, "no ±2% depth on any venue");
         continue;
@@ -110,6 +119,13 @@ export async function buildLeaderboard(env: Env, takenAt: Date) {
       views: { counted: leaderView(m, "counted"), quoted: leaderView(m, "quoted") },
     };
   });
+
+  // An outage (a pools endpoint failing for every coin, say) would otherwise replace the last board with an empty or
+  // mostly substituted one.
+  const unread = skipped.filter((s) => s.reason.startsWith("CoinGecko error")).length;
+  if (entries.length === 0 || unread > readOk) {
+    throw new Error(`leaderboard: ${unread} coins unread and ${readOk} read, last run kept`);
+  }
 
   const statements = [
     ...chunks(verdicts, 4).map((c) =>

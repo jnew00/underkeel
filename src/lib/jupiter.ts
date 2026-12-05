@@ -15,6 +15,16 @@ export interface JupiterQuote {
 /** Sells `amountRaw` of `inputMint` for `outputMint` on the given DEXs, direct routes only. Null when there is no route. */
 export type Quoter = (inputMint: string, outputMint: string, amountRaw: bigint, dexes: string[]) => Promise<JupiterQuote | null>;
 
+// Jupiter answers 400 with one of these codes when there is no route (checked 5 Dec 2026). Any other
+// error, such as a malformed request (400, no code) or a retired path (404), is a failure, not a fact
+// about the token.
+const NO_ROUTE = new Set(["NO_ROUTES_FOUND", "COULD_NOT_FIND_ANY_ROUTE", "TOKEN_NOT_TRADABLE"]);
+async function noRoute(res: Response): Promise<boolean> {
+  if (res.status !== 400) return false;
+  const body = (await res.json().catch(() => null)) as { errorCode?: unknown } | null;
+  return typeof body?.errorCode === "string" && NO_ROUTE.has(body.errorCode);
+}
+
 export function jupiterQuoter(apiKey?: string): Quoter {
   const gap = apiKey ? KEYED_GAP_MS : KEYLESS_GAP_MS;
   let next = 0;
@@ -31,7 +41,7 @@ export function jupiterQuoter(apiKey?: string): Quoter {
       dexes: dexes.join(","),
     });
     const res = await fetch(`${JUPITER_QUOTE_URL}?${q}`, { headers: apiKey ? { "x-api-key": apiKey } : {} });
-    if (res.status === 400 || res.status === 404) return null; // no route for this pair and DEX
+    if (await noRoute(res)) return null; // no route for this pair and DEX
     if (!res.ok) throw new Error(`Jupiter ${res.status}`);
     return (await res.json()) as JupiterQuote;
   };
@@ -63,8 +73,8 @@ export class JupiterRateLimit extends Error {}
 export async function quoteOut(inputMint: string, outputMint: string, amountRaw: string, signal?: AbortSignal): Promise<bigint | null> {
   const q = new URLSearchParams({ inputMint, outputMint, amount: amountRaw, slippageBps: "50" });
   const res = await fetch(`${JUPITER_QUOTE_URL}?${q}`, { signal });
-  if (res.status === 400 || res.status === 404) return null;
   if (res.status === 429) throw new JupiterRateLimit();
+  if (await noRoute(res)) return null;
   if (!res.ok) throw new Error(`Jupiter ${res.status}`);
   return BigInt(((await res.json()) as JupiterQuote).outAmount);
 }

@@ -64,10 +64,16 @@ const h = (type: string, style: Style, ...children: Child[]): Node => ({
   props: { style: { display: "flex", ...style }, children: children.filter((c): c is Node | string => !!c) },
 });
 
-export type Card = { ok: true; png: Uint8Array<ArrayBuffer> } | { ok: false; status: number };
+/** `degraded`: drawn without the pools (the lookup failed), so not to be cached. */
+export type Card = { ok: true; png: Uint8Array<ArrayBuffer>; degraded?: boolean } | { ok: false; status: number };
 
 /** The card for /token/{id}?view=&ko=; with nothing knocked out, the largest venue is. */
 export async function shareCard(env: Env, origin: string, id: string, view: DepthView, ko: string[]): Promise<Card> {
+  // Keyed by the request, so a kept card costs no CoinGecko call.
+  const key = `${id}|${view}|${[...ko].sort().join(",")}`;
+  const hit = memo.get(key);
+  if (hit && Date.now() - hit.at < TTL_MS) return { ok: true, png: hit.png };
+
   let mint: string | null = null;
   try {
     mint = await mintOf(env, id);
@@ -81,10 +87,6 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
   const h0 = headline(map, view);
   const chosen = ko.filter((k) => venues.some((v) => v.id === k)).sort();
   const removed = chosen.length > 0 ? chosen : h0.top ? [h0.top.id] : [];
-
-  const key = `${id}|${view}|${removed.join(",")}`;
-  const hit = memo.get(key);
-  if (hit && Date.now() - hit.at < TTL_MS) return { ok: true, png: hit.png };
 
   const result = knockOut(venues, removed);
   const gone = venues.filter((v) => removed.includes(v.id));
@@ -118,7 +120,9 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
           h(
             "div",
             { marginTop: 14, fontSize: 24, alignItems: "center", color: INK },
-            `${who}: ${usdShort(result.survivingUsd)} left, ${pct(result.fractionLost ?? 0, 0)} lost`,
+            result.fractionLost === null
+              ? `${who}: no ${view} depth to lose`
+              : `${who}: ${usdShort(result.survivingUsd)} left, ${pct(result.fractionLost, 0)} lost`,
             h0.dependence &&
               h(
                 "div",
@@ -168,6 +172,8 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
   );
 
   const png = (await render(tree, { width: W, height: H, fonts: await loadFonts(env, origin) }).asPng()).image;
+  // A card drawn without the pools (the lookup failed) is not kept.
+  if (report.poolsFailed !== undefined) return { ok: true, png, degraded: true };
   memo.delete(key);
   memo.set(key, { at: Date.now(), png });
   if (memo.size > MAX_ENTRIES) memo.delete(memo.keys().next().value!);

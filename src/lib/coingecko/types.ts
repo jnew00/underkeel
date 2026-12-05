@@ -94,7 +94,7 @@ export interface OnchainPool {
     address: string;
     name: string;
     reserve_in_usd: string | null;
-    volume_usd: { h24: string | null };
+    volume_usd?: { h24: string | null };
   };
   relationships: {
     base_token: { data: { id: string } };

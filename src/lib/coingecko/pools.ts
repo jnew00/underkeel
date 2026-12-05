@@ -18,7 +18,7 @@ export interface PoolInfo {
 }
 
 const mintOf = (id: string) => id.slice(id.indexOf("_") + 1); // "solana_<mint>"
-const num = (s: string | null) => (s === null || s === "" ? null : Number(s));
+const num = (s: string | null | undefined) => (s == null || s === "" ? null : Number(s));
 
 export function toPools(res: PoolsResponse): PoolInfo[] {
   return res.data.map((p) => ({
@@ -28,6 +28,6 @@ export function toPools(res: PoolsResponse): PoolInfo[] {
     dexName: res.included?.find((i) => i.type === "dex" && i.id === p.relationships.dex.data.id)?.attributes.name,
     mints: [mintOf(p.relationships.base_token.data.id), mintOf(p.relationships.quote_token.data.id)],
     reserveUsd: num(p.attributes.reserve_in_usd),
-    volumeUsd: num(p.attributes.volume_usd.h24),
+    volumeUsd: num(p.attributes.volume_usd?.h24),
   }));
 }

@@ -102,7 +102,8 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
         <p className="note">
           Computed {utc(res.takenAt)} from CoinGecko. {res.rule}; the first {ranked.length} with sell depth within 2% of the
           price on at least one venue. Depth marked &quot;est.&quot; comes mostly from pool reserves and is not yet measured
-          through Jupiter; it understates concentrated-liquidity pools. For the 50 watchlist tokens, the thinnest hour
+          through Jupiter; it understates concentrated-liquidity pools and overstates pools whose funds are mostly the
+          token itself. For the 50 watchlist tokens, the thinnest hour
           of counted depth in the last 7 days of hourly snapshots is under the depth. Each row opens the token with its
           largest venue knocked out.
         </p>

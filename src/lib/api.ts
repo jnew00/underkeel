@@ -14,6 +14,8 @@ export type TokenReport =
       symbol?: string;
       /** The token's Solana mint, when known: the browser quotes a sale of it on Jupiter. */
       mint?: string;
+      /** CoinGecko's pools lookup failed (its HTTP status, 0 for network): pools are listed by pair, without addresses or checks. */
+      poolsFailed?: number;
     }
   | { ok: false; status: number };
 

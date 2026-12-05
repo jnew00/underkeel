@@ -53,7 +53,14 @@ export async function runCrossChecks(env: Env, at: Date) {
     if (!fetched) continue;
     const [all, poolsRes] = fetched;
     const seedRows: (typeof poolChecks.$inferInsert)[] = [];
-    const map = buildVenueMap(seed.coinId, all.name, all.tickers, toPools(poolsRes));
+    // A response this code cannot read fails this token, not the run.
+    let map: ReturnType<typeof buildVenueMap>;
+    try {
+      map = buildVenueMap(seed.coinId, all.name, all.tickers, toPools(poolsRes));
+    } catch {
+      failed.push(`${seed.coinId} (pools unreadable)`);
+      continue;
+    }
     const decimals = poolsRes.included?.find((t) => t.attributes.address === seed.mint)?.attributes.decimals;
     const top = map.venues.filter((v) => v.pool).slice(0, POOLS_PER_TOKEN);
 

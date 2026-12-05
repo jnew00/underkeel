@@ -6,6 +6,8 @@ import { Hazard } from "./Hazard.tsx";
 const d = (n: number) => <span className="d">{usdShort(n)}</span>;
 
 const WHY_2 = "CoinGecko reports each venue's depth at 2% from the price, and at no other distance.";
+// As on the leaderboard: above this share of estimated pool depth, the figure is marked.
+const MOSTLY = 0.5;
 
 /**
  * The token panel, always on counted depth: what can be sold, the venue it leans on and what is
@@ -17,14 +19,23 @@ export function HeadlineAnswer({
   knocked,
   unlisted,
   marketCapUsd,
+  poolsFailed = false,
 }: {
   name: string;
   h: Headline;
   knocked: boolean;
   marketCapUsd: number | null;
   unlisted?: VenueMap["unlisted"];
+  /** CoinGecko's pool list did not load: pools are estimated from their tickers, without their Jupiter checks. */
+  poolsFailed?: boolean;
 }) {
   const p = h.parts;
+  const failedLine = poolsFailed && (
+    <p className="quoted-line">
+      CoinGecko&apos;s list of {name}&apos;s Solana pools did not load, so each pool is estimated from its ticker, without its Jupiter
+      checks. Reload to try again.
+    </p>
+  );
   if (!h.top || !h.dependence) {
     return (
       <section className="headline" aria-labelledby="token-h">
@@ -35,6 +46,7 @@ export function HeadlineAnswer({
         <p className="quoted-line">
           {h.quotedUsd > 0 ? <>CoinGecko quotes {d(h.quotedUsd)}, all of it on idle exchanges.</> : "CoinGecko quotes no sell depth within 2% of the price."}
         </p>
+        {failedLine}
       </section>
     );
   }
@@ -56,6 +68,17 @@ export function HeadlineAnswer({
         <span className="d big">{usdShort(p.countedUsd)}</span> of {name} can be sold before the price falls{" "}
         <abbr title={WHY_2}>2%</abbr>.
       </p>
+      {poolsFailed ? (
+        failedLine
+      ) : (
+        !unlisted &&
+        p.estimatedUsd > MOSTLY * p.countedUsd && (
+          <p className="quoted-line">
+            Most of this is estimated from pool reserves, not yet measured through Jupiter. The estimate can be several times off
+            in either direction.
+          </p>
+        )
+      )}
       {!unlisted && p.activeUsd > 0 && (
         <p className="cap-line">
           {p.poolsUsd > 0 ? <>{d(p.poolsUsd)} of it is in Solana pools, where a wallet sells. The rest</> : <>None of it is in Solana pools, where a wallet sells: it</>}{" "}

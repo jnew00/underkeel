@@ -118,7 +118,7 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
             A pool checked in the last 48 hours counts CoinGecko&apos;s current figure times the Jupiter ÷ CoinGecko ratio at
             the check (&quot;measured&quot;). Any other pool counts {CP} of its funds (&quot;estimated&quot;). The estimate
             understates concentrated-liquidity pools (Orca Whirlpool, Raydium CLMM, Meteora DLMM), which can hold several
-            times that near the price. The token page lists CoinGecko&apos;s figure, Jupiter&apos;s and the estimate for every
+            times that near the price, and overstates a pool whose funds are mostly the token itself. The token page lists CoinGecko&apos;s figure, Jupiter&apos;s and the estimate for every
             checked pool, and marks pools where CoinGecko and Jupiter are more than 25% apart.
           </p>
 
@@ -218,7 +218,8 @@ export function MethodPage({ search }: { search: URLSearchParams }) {
               larger than the exchange&apos;s trading; it does not prove the orders are real.
             </li>
             <li>
-              Pool estimates understate concentrated-liquidity pools. Jupiter checks cover the three largest pools of the 20
+              Pool estimates understate concentrated-liquidity pools and overstate pools whose funds are mostly the token
+              itself. Jupiter checks cover the three largest pools of the 20
               seed tokens and the leaderboard&apos;s 100, each about every 13 hours; other tokens are estimated.
             </li>
             <li>CoinGecko refreshes markets about every 60 seconds, and this site keeps an answer for 60 seconds.</li>

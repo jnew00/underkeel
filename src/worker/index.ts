@@ -61,7 +61,7 @@ app.get("/api/token/:id", async (c) => {
   const report = await tokenReport(c.env.CG_API_KEY, id, mint);
   if (!report.ok) return c.json(report, report.status === 404 ? 404 : 502);
   const [checks, label] = await Promise.all([recentChecks(c.env, [id]).then((m) => m.get(id) ?? []), coinLabel(c.env, id).catch(() => null)]);
-  c.header("cache-control", "public, max-age=60");
+  c.header("cache-control", report.poolsFailed === undefined ? "public, max-age=60" : "no-store");
   return c.json({ ...report, map: withChecks(report.map, checks), checks, ...(label ? { symbol: label.symbol } : {}) });
 });
 
@@ -110,7 +110,7 @@ app.get("/api/card/:id", async (c) => {
   const { shareCard } = await import("./card.ts");
   const card = await shareCard(c.env, new URL(c.req.url).origin, id, view, ko);
   if (!card.ok) return c.text(`CoinGecko error ${card.status || "network"}`, card.status === 404 ? 404 : 502);
-  return c.body(card.png, 200, { "content-type": "image/png", "cache-control": "public, max-age=600" });
+  return c.body(card.png, 200, { "content-type": "image/png", "cache-control": card.degraded ? "no-store" : "public, max-age=600" });
 });
 
 app.get("/token/:id", async (c) => {

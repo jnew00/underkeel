@@ -81,7 +81,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   }
 
   const view: DepthView = search.get("view") === "quoted" ? "quoted" : "counted";
-  const ko = new Set((search.get("ko") ?? "").split(",").filter(Boolean));
+  const asked = (search.get("ko") ?? "").split(",").filter(Boolean);
   const sellParam = Math.round(Number(search.get("sell")));
   const sell = Number.isFinite(sellParam) && sellParam > 0 ? sellParam : null;
   // Set by the wallet's links: the holding the reader came from, marked on the sale slider.
@@ -95,6 +95,8 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   const venues = venuesInView(map, view);
   const counted = new Map(venuesInView(map, "counted").map((v) => [v.id, v]));
   const inView = new Set(venues.map((v) => v.id));
+  // IDs not in this view (a link from an older leaderboard run, or from before a pool was re-keyed) knock out nothing, so drop them here.
+  const ko = new Set(asked.filter((x) => inView.has(x)));
   const result = knockOut(venues, ko);
   const knocked = result.removedIds.length > 0;
   const volumeTotal = map.venues.reduce((a, v) => a + v.volumeUsd, 0);
@@ -155,7 +157,14 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
         <DocTitle text={`${map.name}${symbol ? ` (${symbol})` : ""}: how much can be sold · Underkeel`} />
         <div className="cockpit-wrap">
           <div className={`cockpit${venues.length === 0 ? " one" : ""}${held ? " sale-first" : ""}`}>
-            <HeadlineAnswer name={map.name} h={h} knocked={knocked} unlisted={map.unlisted} marketCapUsd={map.unlisted ? null : map.marketCapUsd} />
+            <HeadlineAnswer
+              name={map.name}
+              h={h}
+              knocked={knocked}
+              unlisted={map.unlisted}
+              marketCapUsd={map.unlisted ? null : map.marketCapUsd}
+              poolsFailed={res.poolsFailed !== undefined}
+            />
             {venues.length > 0 && (
               <ExitPlan
                 name={map.name}
