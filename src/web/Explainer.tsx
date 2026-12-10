@@ -10,7 +10,8 @@ export function ExplainerSteps({ name, h }: { name?: string; h?: Headline }) {
     <ol className="explainer-steps">
       <li>
         Each block is one place {token} trades: an exchange, or one Solana pool. Its width is the dollars you can sell
-        there before the price falls 2%.
+        there before the price falls 2%. CoinGecko reports each venue&apos;s depth at 2% from the price, and at no
+        other distance.
       </li>
       <li>
         {h ? (

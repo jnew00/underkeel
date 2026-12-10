@@ -19,6 +19,7 @@
     "record:wallet": "node scripts/record-wallet-fixture.ts",
     "record:pools": "node scripts/record-pools-fixture.ts",
     "record:jupiter": "node scripts/record-jupiter-fixtures.ts",
+    "record:order": "node scripts/record-jupiter-order.ts",
     "record:history": "node scripts/record-history-fixtures.ts"
   },
   "dependencies": {

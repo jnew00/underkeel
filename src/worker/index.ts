@@ -10,6 +10,8 @@ import { mcp } from "./mcp.ts";
 import { pageReport, walletPageReport } from "./page.ts";
 import { recordCalls } from "./budget.ts";
 import { gate } from "./limits.ts";
+import { ipKey } from "../lib/ip.ts";
+import { isSignature, rpc, txStatus } from "../lib/solanaRpc.ts";
 
 const app = new Hono<{ Bindings: Env }>();
 const CROSS_CHECK_CRON = "35 * * * *";
@@ -74,6 +76,30 @@ app.get("/api/wallet/:address", async (c) => {
   if (!report.ok) return c.json(report, report.status === 400 || report.status === 404 ? report.status : 502);
   c.header("cache-control", "public, max-age=60");
   return c.json(report);
+});
+
+// R15: whether a sale's transaction landed, for a wallet page whose sale is pending. The Worker
+// asks a free RPC (solanaRpc.ts). No CoinGecko call, so no call budget: limits of its own, per
+// client and for all clients together at one location.
+app.get("/api/tx/:signature", async (c) => {
+  const signature = c.req.param("signature");
+  const lvbh = c.req.query("lvbh");
+  if (!isSignature(signature) || (lvbh !== undefined && !/^\d{1,12}$/.test(lvbh))) return c.json({ state: "unknown" }, 400);
+  // Only this site's pages ask: another site could spend a visitor's allowance and delay their sale's settling.
+  const site = c.req.header("sec-fetch-site");
+  if (site && site !== "same-origin" && site !== "none") return c.json({ state: "unknown" }, 403);
+  if (!(await c.env.TX_LIMIT.limit({ key: ipKey(c.req.header("cf-connecting-ip")) })).success || !(await c.env.GLOBAL_TX_LIMIT.limit({ key: "all" })).success) {
+    return c.json({ state: "unknown" }, 429, { "retry-after": "30" });
+  }
+  try {
+    const read = () => txStatus(rpc(), signature, lvbh ? Number(lvbh) : null);
+    // PublicNode rate-limits Cloudflare's shared outgoing addresses now and then: once more after a pause.
+    const status = await read().catch(() => new Promise((r) => setTimeout(r, 800)).then(read));
+    return c.json(status, 200, { "cache-control": "no-store" });
+  } catch (e) {
+    console.error("tx status", String(e).slice(0, 200));
+    return c.json({ state: "unknown" }, 502);
+  }
 });
 
 app.get("/api/history/:id", async (c) => {

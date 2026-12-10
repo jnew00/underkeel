@@ -1,4 +1,4 @@
-import { useState, type MouseEvent, type PointerEvent } from "react";
+import { useState, type CSSProperties, type MouseEvent, type PointerEvent } from "react";
 import type { LeaderboardEntry } from "../lib/api.ts";
 import { pct, usdShort } from "../lib/format.ts";
 import { rankByExit } from "../lib/method/leaderboard.ts";
@@ -208,6 +208,7 @@ function DepthScatter({ entries, worst }: { entries: LeaderboardEntry[]; worst: 
               cx={sx(p.cap)}
               cy={sy(p.d)}
               r={p.e === worst || p.e === hover ? 6 : 4}
+              style={{ "--x": (sx(p.cap) - m.l) / (W - m.l - m.r) } as CSSProperties}
             />
           ))}
         </svg>

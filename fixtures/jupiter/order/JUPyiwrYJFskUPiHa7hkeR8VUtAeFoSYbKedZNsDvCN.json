@@ -1,0 +1,62 @@
+{
+ "recorded_at": "2026-12-09T04:16:05.555Z",
+ "asked": {
+  "inputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "amountRaw": "1000000",
+  "taker": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM"
+ },
+ "response": {
+  "swapMode": "ExactIn",
+  "inputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "inAmount": "1000000",
+  "outAmount": "195860",
+  "priceImpactPct": "-0.002350062695089431",
+  "routePlan": [
+   {
+    "percent": 100,
+    "bps": 10000,
+    "usdValue": 0.19581009504876426,
+    "swapInfo": {
+     "ammKey": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+     "label": "Whirlpools",
+     "inputMint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+     "outputMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+     "inAmount": "1000000",
+     "outAmount": "196056"
+    }
+   }
+  ],
+  "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "feeBps": 10,
+  "platformFee": {
+   "feeBps": 10,
+   "feeMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+  },
+  "swapType": "aggregator",
+  "router": "dflow",
+  "guaranteedPrice": false,
+  "gasless": false,
+  "jitOptimized": false,
+  "signatureFeeLamports": 5000,
+  "signatureFeePayer": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+  "prioritizationFeeLamports": 1165,
+  "prioritizationFeePayer": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+  "rentFeeLamports": 1488440,
+  "rentFeePayer": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+  "requestId": "01a25904-0565-732e-b180-fbd3dfc7c315",
+  "taker": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+  "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQADC36MCIdgv94d3c8ywX8gm4JC7lKq8TH6zYjQ6ixtCwbyFNdbUsJPcXG2B57O5l065dzGppfWJjaaivsME2/EWsFB8EWgvZD6FMiv2Lo7EB3pzapfQ9ebdSmUrFw+klnKZwHQNTfraI69N+8J5OvwgoqwerzPsGsk2Qa395rLLWMqxFblZauwUtoArGVczHLAEgwNN2+nn5QrY3fpwNSr8PjTXtCdwpzzVYp0DHJY/kxuwYHcSc2dDtEkeC8Q23grxNPqjPWsrKjNBSB1EhdcQ871Sl3Znt4goWtVJTc485fc4iF2IlhNfbkvqPIGGddbql5WIVIAOvUkFwCrBoXw04EDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAALXjShTivHNIaQ7h9a9d7tZVOECjbaq4YLBQYHO9wDwQCvHDQyGIyjpjUTWhOhiVGs69KeasLu04+R5t0bI7PFfmSl9hl7F0QI1aUdul0WtT1lm33BL/9zEZ9ml1+k9MrQMIAAUC6cYBAAgACQMQJwAAAAAAAAkbExAOAA8JCRIUCQkKFRMACwcMBg0FBAEDFhECcfjGnpHhdYfIAwAAACW8KtWtOEYTRDQMc4/O6ZaMQjH4E/TQI82Ley8xsv8eiPElino4Sja9Nrf6ff5hIdYAB63wTrDzl6KkCogJVh8OR+aQHAAAXhGTAAAALQBAQg8AAAAAAAEBFP0CAAAAAAAyAAoAAhQEqLVKqaKMG0EC/fRiiXOMHESLUReMOskbyOv1i/r6AAgACge+AQUGEogRwLJEHmnf3XF+4VOu48DFuJavl4Z95bpFV8B1OzLdA5XLmQHJ",
+  "lastValidBlockHeight": "457266820",
+  "slippageBps": 50,
+  "otherAmountThreshold": "194880",
+  "inUsdValue": 0.19627134501479856,
+  "outUsdValue": 0.19581009504876426,
+  "swapUsdValue": 0.19581009504876426,
+  "priceImpact": -0.2350062695089431,
+  "mode": "manual",
+  "transactionVersion": 0,
+  "totalTime": 47
+ }
+}

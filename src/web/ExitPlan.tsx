@@ -101,7 +101,8 @@ export function ExitPlan({
         table
       )}
       <p className="note">
-        Past 2% the order books are not known, so the table gives no price. Days to sell assume selling {PARTICIPATION * 100}% of each day&apos;s
+        Against depth is the sale as a share of the route&apos;s depth within 2%, or a multiple of it. Past 2% the order
+        books are not known, so the table gives no price. Days to sell assume selling {PARTICIPATION * 100}% of each day&apos;s
         trading, on the last 24 hours.
       </p>
     </section>
@@ -430,7 +431,11 @@ function QuoteLine({ size, quote }: { size: number; quote: SaleQuote }) {
   };
   return (
     <p className="exit-quote" aria-live="polite">
-      Jupiter, now: {body()} <span className="src">Live quote, Solana pools only.</span>
+      Jupiter, now:{" "}
+      <span key={quote.state} className="arrive">
+        {body()}
+      </span>{" "}
+      <span className="src">Live quote, Solana pools only.</span>
     </p>
   );
 }

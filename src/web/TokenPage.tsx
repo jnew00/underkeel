@@ -14,7 +14,7 @@ import { Hazard } from "./Hazard.tsx";
 import { ExplainerSteps } from "./Explainer.tsx";
 import { HeadlineAnswer } from "./Headline.tsx";
 import { ExitPlan } from "./ExitPlan.tsx";
-import { Link, navigate } from "./router.tsx";
+import { Link, navigate, SITE_TITLE } from "./router.tsx";
 
 type Load = { state: "loading" } | { state: "done"; report: TokenReport } | { state: "failed" };
 
@@ -205,9 +205,15 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               {presetLabel(p, label)}
             </Link>
           ))}
-          <Link className="reset" to={href({ ko: [] })} aria-disabled={ko.size === 0 ? "true" : undefined}>
-            Reset
-          </Link>
+          {ko.size === 0 ? (
+            <span className="reset" aria-disabled="true">
+              Reset
+            </span>
+          ) : (
+            <Link className="reset" to={href({ ko: [] })}>
+              Reset
+            </Link>
+          )}
         </div>
 
         {venues.length === 0 ? (
@@ -237,7 +243,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
             </p>
           )}
           <div className="table-wrap">
-            <table className="venues stack venue-table">
+            <table className="venues stack venue-table" aria-label={`Venues of ${map.name}`}>
               <thead>
                 <tr>
                   <th>
@@ -291,7 +297,14 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               </tfoot>
             </table>
           </div>
-          <p className="note">
+          <p className="note chip-key">
+            {(Object.keys(LABEL_HELP) as (keyof typeof LABEL_HELP)[])
+              .filter((l) => map.venues.some((v) => checkedLabel(v, counted.get(v.id)) === l))
+              .map((l) => (
+                <span key={l}>
+                  <span className={`chip ${l}`}>{l}</span> {LABEL_HELP[l]}{" "}
+                </span>
+              ))}
             <Link to={`/help?token=${id}`}>How counted depth is worked out</Link>
           </p>
         </details>
@@ -304,7 +317,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
           <details>
             <summary>Markets left out: {map.excluded.length} (stale, anomalous, on another chain, or with no depth figure)</summary>
             <div className="table-wrap">
-              <table className="venues">
+              <table className="venues stack" aria-label={`Markets of ${map.name} left out`}>
                 <thead>
                   <tr>
                     <th>Venue</th>
@@ -317,11 +330,17 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
                 <tbody>
                   {map.excluded.map((e, i) => (
                     <tr key={i}>
-                      <td>{e.venueName}</td>
-                      <td>{e.pair}</td>
-                      <td>{e.reasons.map((r) => REASON[r]).join(", ")}</td>
-                      <td className="num dep">{e.sellDepthUsd !== null ? usd(e.sellDepthUsd) : "–"}</td>
-                      <td className="num">{usd(e.volumeUsd)}</td>
+                      <td className="lead-cell">{e.venueName}</td>
+                      <td data-label="Pair">{e.pair}</td>
+                      <td className="wide-cell" data-label="Reason">
+                        {e.reasons.map((r) => REASON[r]).join(", ")}
+                      </td>
+                      <td className="num dep" data-label="Sell depth">
+                        {e.sellDepthUsd !== null ? usd(e.sellDepthUsd) : "–"}
+                      </td>
+                      <td className="num" data-label="24h volume">
+                        {usd(e.volumeUsd)}
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -541,14 +560,7 @@ function Checked({ v, c, check }: { v: Venue; c?: Venue; check?: PoolCheckView }
   if (c?.depthSource !== "measured" && check?.jupiterUsd != null && disagrees(v.sellDepthUsd, check.jupiterUsd)) {
     notes.push({ text: `Jupiter ${usd(check.jupiterUsd)}`, hazard: true });
   }
-  const label =
-    v.type === "solana_pool"
-      ? c?.depthSource === "measured"
-        ? "measured"
-        : "estimated"
-      : v.idle
-        ? "idle"
-        : "active";
+  const label = checkedLabel(v, c);
   return (
     <span className="checked">
       <span className="type" title={v.type === "exchange" ? "Exchange" : "Solana pool"}>
@@ -571,6 +583,10 @@ function Checked({ v, c, check }: { v: Venue; c?: Venue; check?: PoolCheckView }
     </span>
   );
 }
+
+/** How a venue's counted depth was found: the chip beside its kind. */
+const checkedLabel = (v: Venue, c?: Venue) =>
+  v.type === "solana_pool" ? (c?.depthSource === "measured" ? "measured" : "estimated") : v.idle ? "idle" : "active";
 
 const daysOf = (r: number) => `${r >= 10 ? Math.round(r).toLocaleString("en-US") : r.toFixed(1)} ${r === 1 ? "day" : "days"}`;
 
@@ -599,7 +615,7 @@ function CrossCheck({ checks, venues }: { checks: PoolCheckView[]; venues: Venue
       </summary>
       <p className="note">Each pool quoted alone on Jupiter; rows more than 25% apart are marked.</p>
       <div className="table-wrap">
-        <table className="venues checks stack">
+        <table className="venues checks stack" aria-label="Pool depth: CoinGecko against Jupiter">
           <thead>
             <tr>
               <th>Pool</th>
@@ -669,7 +685,9 @@ function Share({ id, view, ko, card: hasCard }: { id: string; view: DepthView; k
   return (
     <>
       <button type="button" className="btn" onClick={copy}>
-        {copied ? "Link copied" : "Copy link"}
+        <span key={String(copied)} className="arrive">
+          {copied ? "Link copied" : "Copy link"}
+        </span>
       </button>
       {hasCard && (
         <a className="reset" href={card} target="_blank" rel="noreferrer">
@@ -684,7 +702,7 @@ function Share({ id, view, ko, card: hasCard }: { id: string; view: DepthView; k
 function DocTitle({ text }: { text: string }) {
   useEffect(() => {
     document.title = text;
-    return () => void (document.title = "Underkeel: exit liquidity for what you hold");
+    return () => void (document.title = SITE_TITLE);
   }, [text]);
   return null;
 }

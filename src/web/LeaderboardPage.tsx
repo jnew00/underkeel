@@ -141,7 +141,7 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
       </div>
 
       <div className="table-wrap">
-        <table className="venues leaders stack">
+        <table className="venues leaders stack" aria-label="Tokens ranked">
           <thead>
             <tr>
               <th className="num">#</th>
@@ -168,7 +168,7 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
         <details>
           <summary>Passed over on the way down the market cap list: {res.skipped.length} coins</summary>
           <div className="table-wrap">
-            <table className="venues">
+            <table className="venues stack" aria-label="Coins passed over">
               <thead>
                 <tr>
                   <th>Coin</th>
@@ -178,8 +178,8 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
               <tbody>
                 {res.skipped.map((s) => (
                   <tr key={s.coinId}>
-                    <td>{s.name}</td>
-                    <td>{s.reason}</td>
+                    <td className="lead-cell">{s.name}</td>
+                    <td className="wide-cell">{s.reason}</td>
                   </tr>
                 ))}
               </tbody>
@@ -257,6 +257,7 @@ function LeaderLine({
       <td className="num" data-label="Dependence">
         <span className={`label ${l.label}`} title={l.label}>
           {Math.round(l.score)}
+          <span className="sr"> {l.label}</span>
         </span>
       </td>
       <td className="top-venue" data-label="Largest">

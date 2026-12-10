@@ -6,7 +6,7 @@ Exit liquidity for what you hold.
 
 Underkeel shows how much of a Solana token can be sold within 2% of the price, how long a position takes to sell at 10% of a day's trading, and what is left if the venue a holder relies on most goes away. Paste a wallet and every holding is set against the depth of its Solana pools and quoted on Jupiter for what it would return now.
 
-Live: https://last-venue-standing.jnew008538.workers.dev (no login)
+Live: https://underkeel.inceptyon.io (no login)
 
 Entry for the Trading & Financial Markets track of the Long Tail hackathon (CoinGecko API × Superteam). All code in this repository was written for the hackathon, starting 1 Dec 2026.
 
@@ -16,7 +16,7 @@ Data by Coingecko API.
 
 - **Home:** a wallet box, token search, and the latest leaderboard run as a scatter of market cap against sell depth for the 100 largest Solana tokens with any.
 - **Token** (`/token/kamino`): sell depth within 2% of the price on every venue (exchanges grouped, Solana pools one by one), the sale you plan against it by three routes, a Jupiter quote for that sale, knock-out of any venue, 14 days of hourly depth for the 50 watchlist tokens, and the Jupiter checks of the top pools. Every state is in the URL and has a share card.
-- **Wallet** (`/wallet/<address>`, or connect a wallet): SPL holdings worth $1 or more, each against the depth of its Solana pools, the days it takes to sell, and a Jupiter quote for the whole balance.
+- **Wallet** (`/wallet/<address>`, or connect a wallet): SPL holdings worth $1 or more, each against the depth of its Solana pools, the days it takes to sell, and a Jupiter quote for the whole balance. With your own wallet connected, each row can be sold to USDC through Jupiter.
 - **Leaderboard** (`/leaderboard`): the 100 largest Solana tokens with depth, ranked by depth against market cap.
 - **Method** (`/method`): the method in plain words, worked through on live data for any token.
 - **For agents** (`/mcp`): an MCP server with two tools, `stress_token` and `stress_wallet`. See [Use it from an agent](#use-it-from-an-agent).
@@ -29,10 +29,10 @@ Data by Coingecko API.
 
 ## Use it from an agent
 
-The live app is also an MCP server, at `https://last-venue-standing.jnew008538.workers.dev/mcp` (Streamable HTTP, no login, no key). In Claude Code:
+The live app is also an MCP server, at `https://underkeel.inceptyon.io/mcp` (Streamable HTTP, no login, no key). In Claude Code:
 
 ```bash
-claude mcp add --transport http underkeel https://last-venue-standing.jnew008538.workers.dev/mcp
+claude mcp add --transport http underkeel https://underkeel.inceptyon.io/mcp
 ```
 
 Any other MCP client that takes a remote server URL works the same way. Then ask, for example:
@@ -123,6 +123,7 @@ The details, with the evidence for each rule, are on `/method` and in `docs/PRD.
 - **Jupiter quotes measure the pools.** A cron quotes the top three pools of each token through Jupiter (`/swap/v1/quote`, routed through that pool alone) and finds the sale that moves the price 2%. Where that differs from CoinGecko's figure by more than 25%, both are shown, and the measured figure is the one counted.
 - **Jupiter quotes the sale.** The token page quotes the sale you set, and the wallet quotes every holding's whole balance to USDC, from the browser. That is the only price figure shown, and it is a quote.
 - **Wallets.** Paste any Solana address, or connect a wallet through the Wallet Standard (`src/web/wallets.ts`). Connecting reads the address only and asks for no signature. Each holding links to a Jupiter swap for that token.
+- **Selling from the wallet page.** With the page's own wallet connected, Sell on a row asks Jupiter's Swap API (`/swap/v2/order`) for a transaction that sells the holding to USDC. The page checks it before the wallet sees it: the mints and amount asked, and the holder as its only signer and fee payer (`checkOrder`, `src/lib/solanaTx.ts`). It shows what the sale returns, the least it returns if it lands, and the fees; the wallet signs; Jupiter lands it (`/swap/v2/execute`) and the row shows the transaction. Underkeel holds no keys and adds no fee. The wallet's signature is checked against the holder's key before anything is sent. One sale runs at a time across tabs, the signed transaction is kept in the browser before it is sent, and a sale whose result is unclear stays pending, with no new order for that holding, until the chain says it landed, failed or can no longer land (`GET /api/tx/:signature`, from a free public RPC).
 - **Any mint.** A token with no CoinGecko coin page (most memecoins) is read from its Solana pools against SOL, USDC or USDT.
 
 ## Choices we checked

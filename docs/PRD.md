@@ -88,7 +88,7 @@ P0 is what gets submitted. P1 items are picked up only once every P0 check passe
 | R16 | First-visit explainer and help: what quoted and counted depth mean, how to read the chart, what a knock-out does, in plain words | P1 | A first-time visitor can say what the counted figure means without the method page |
 | R13 | Alerts when a watched token's dependence crosses a threshold | P2 | |
 | R14 | Sizer: the largest position whose exit survives losing the top venue | P2 | |
-| R15 | A Blink that swaps out of a position through Jupiter | P2 | |
+| R15 | Sell from the wallet page: with their own wallet connected, a holder sells a holding to USDC through Jupiter, signed in their wallet (8 Dec; a Blink after the submission) | P2 | A sale from a connected wallet on production returns Success with its transaction |
 
 **Out of scope:**
 
@@ -116,6 +116,7 @@ Checked against the live deploy, the test suite (135 tests pass) and the product
 - [x] R11 Share card. Renders; still leads with the knock-out (see the review list).
 - [x] R12 Depth history. Built. The hourly job fills the chart; nothing left to build.
 - [x] R16 Explainer and help.
+- [ ] R15 Sell from the wallet page (8 Dec). Built; waits on one real sale from a connected wallet on production.
 
 ### What is left, in order
 

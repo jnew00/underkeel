@@ -66,7 +66,7 @@ export function SearchPage({ q }: { q: string }) {
       <h1 className="cartouche">Results for “{q}”</h1>
       <p className="note">Solana tokens only, largest market cap first.</p>
       <div className="table-wrap">
-        <table className="venues hits">
+        <table className="venues hits" aria-label={`Solana tokens matching ${q}`}>
           <thead>
             <tr>
               <th>Token</th>
