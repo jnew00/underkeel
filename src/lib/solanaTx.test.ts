@@ -75,9 +75,9 @@ describe("verifySignature", () => {
   it("accepts the key's signature of the message, and nothing else", async () => {
     const message = decodeTx(fromBase64(fixture.response.transaction)).message;
     type Key = Parameters<typeof crypto.subtle.sign>[1];
-    const { publicKey, privateKey } = (await crypto.subtle.generateKey({ name: "Ed25519" }, true, ["sign", "verify"])) as { publicKey: Key; privateKey: Key };
+    const { publicKey, privateKey } = (await crypto.subtle.generateKey({ name: "Ed25519" }, true, ["sign", "verify"])) as unknown as { publicKey: Key; privateKey: Key };
     const raw = new Uint8Array(await crypto.subtle.exportKey("raw", publicKey));
-    const sig = new Uint8Array(await crypto.subtle.sign({ name: "Ed25519" }, privateKey, message));
+    const sig = new Uint8Array(await crypto.subtle.sign({ name: "Ed25519" }, privateKey, message as Uint8Array<ArrayBuffer>));
     expect(await verifySignature(raw, sig, message)).toBe(true);
     const other = message.slice();
     other[other.length - 1] ^= 1;
