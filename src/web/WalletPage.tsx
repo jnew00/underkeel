@@ -1,6 +1,6 @@
-import { useContext, useEffect, useState, type CSSProperties, type ReactNode, type SubmitEvent } from "react";
+import { useContext, useEffect, useRef, useState, type CSSProperties, type ReactNode, type SubmitEvent } from "react";
 import type { WalletReport } from "../lib/api.ts";
-import { days, pct, times, usd, usdShort, utc } from "../lib/format.ts";
+import { pct, times, timeToSell, usd, usdShort, utc } from "../lib/format.ts";
 import { USDC_MINT } from "../lib/jupiter.ts";
 import { PARTICIPATION } from "../lib/method/exit.ts";
 import type { DepthView, Venue } from "../lib/method/venues.ts";
@@ -9,7 +9,7 @@ import { SOLANA_ADDRESS } from "../lib/search.ts";
 import { Attribution } from "./Attribution.tsx";
 import { Hazard } from "./Hazard.tsx";
 import { Link, navigate } from "./router.tsx";
-import { restoreSales, SALE_HOST, SalePanel, saleKey, SaleScope, saleSize, SellButton, SELLS_HERE, UnlistedSales, useAnySale, useSale } from "./Sale.tsx";
+import { restoreSales, SALE_HOST, SalePanel, saleKey, SaleScope, saleSize, SellButton, SELLS_HERE, UnlistedSales, useAnySale, useFinals, useSale } from "./Sale.tsx";
 import { useSellNow, type SellNow } from "./sellNow.ts";
 import { canSign, connectAddress, useConnected, useSolanaWallets } from "./wallets.ts";
 
@@ -34,14 +34,18 @@ type Load = { state: "loading" } | { state: "done"; report: WalletReport } | { s
 export function WalletPage({ address, search }: { address: string; search: URLSearchParams }) {
   return (
     <div className="sheet solo">
-      <h1 className="cartouche">Wallet</h1>
-      <WalletInput initial={address} />
-      {address &&
-        (SOLANA_ADDRESS.test(address) ? (
-          <Holdings key={address} address={address} search={search} />
-        ) : (
-          <p className="state whatif">Not a Solana address: {address}</p>
-        ))}
+      {address && SOLANA_ADDRESS.test(address) ? (
+        <>
+          <WalletBar key={address} address={address} />
+          <Holdings key={`h:${address}`} address={address} search={search} />
+        </>
+      ) : (
+        <>
+          <h1 className="cartouche">Wallet</h1>
+          <WalletInput initial={address} />
+          {address && <p className="state whatif">Not a Solana address: {address}</p>}
+        </>
+      )}
     </div>
   );
 }
@@ -88,9 +92,65 @@ export function WalletInput({ initial }: { initial: string }) {
   );
 }
 
+/** The wallet shown, shortened, with its connection state; the address field opens on Change. */
+function WalletBar({ address }: { address: string }) {
+  const [editing, setEditing] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const wallets = useSolanaWallets();
+  const connected = useConnected();
+  const seller = canSign(connected, address);
+  const connect = async (i: number) => {
+    setError(null);
+    try {
+      const a = await connectAddress(wallets[i]);
+      if (a) navigate(`/wallet/${encodeURIComponent(a)}`);
+      else setError("The wallet returned no Solana account.");
+    } catch {
+      setError("The wallet did not connect.");
+    }
+  };
+  return (
+    <>
+      <div className="wallet-bar">
+        <h1 className="cartouche">Wallet</h1>
+        <code className="addr" title={address}>
+          {address.slice(0, 4)}…{address.slice(-4)}
+        </code>
+        {seller ? (
+          <span className="linked">
+            <img src={connected!.wallet.icon} alt="" width={16} height={16} /> {connected!.wallet.name} connected
+          </span>
+        ) : (
+          SELLS_HERE &&
+          wallets.map((w, i) => (
+            <button type="button" className="btn" key={w.name} onClick={() => connect(i)}>
+              <img src={w.icon} alt="" width={16} height={16} /> Connect {w.name} to sell
+            </button>
+          ))
+        )}
+        <button type="button" className="linkish" aria-expanded={editing} onClick={() => setEditing((e) => !e)}>
+          {editing ? "Cancel" : "Change wallet"}
+        </button>
+      </div>
+      {error && <p className="note">{error}</p>}
+      {editing && <WalletInput initial="" />}
+    </>
+  );
+}
+
 function Holdings({ address, search }: { address: string; search: URLSearchParams }) {
   const [load, setLoad] = useState<Load>({ state: "loading" });
   const [attempt, setAttempt] = useState(0);
+  // After a sale finalizes, the balances are read again, twice: CoinGecko's lag behind the chain.
+  const [fresh, setFresh] = useState(0);
+  const finals = useFinals();
+  const seenFinals = useRef(finals);
+  useEffect(() => {
+    if (finals === seenFinals.current) return;
+    seenFinals.current = finals;
+    const timers = [15_000, 60_000].map((ms) => setTimeout(() => setFresh((n) => n + 1), ms));
+    return () => timers.forEach(clearTimeout);
+  }, [finals]);
 
   useEffect(() => {
     // Sales signed in another tab show here too.
@@ -105,12 +165,13 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
     const ctrl = new AbortController();
     fetch(`/api/wallet/${encodeURIComponent(address)}`, { signal: ctrl.signal })
       .then((r) => r.json() as Promise<WalletReport>)
-      .then((report) => setLoad({ state: "done", report }))
+      // A refresh that fails or errors keeps the holdings shown.
+      .then((report) => setLoad((l) => (fresh > 0 && l.state === "done" && !report.ok ? l : { state: "done", report })))
       .catch(() => {
-        if (!ctrl.signal.aborted) setLoad({ state: "failed" });
+        if (!ctrl.signal.aborted) setLoad((l) => (fresh > 0 && l.state === "done" ? l : { state: "failed" }));
       });
     return () => ctrl.abort();
-  }, [address, attempt]);
+  }, [address, attempt, fresh]);
 
   const retry = (
     <button
@@ -167,63 +228,64 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
 
   return (
     <SaleScope value={{ address }}>
-      <section className="headline">
-        <p className="lead">{summary(rows.length, assessed, over, flagged, larger.length - over, view)}</p>
-        {assessed > 0 && assessed < rows.length && (
-          <p className="sub">{rows.length - assessed} more could not be assessed: no venue depth for them in this view.</p>
-        )}
+      <section className="headline wallet-head">
         <SellNowLine rows={rows} quotes={quotes} />
+        <p className="verdict">{summary(rows.length, assessed, over, flagged, larger.length - over, view)}</p>
+        {assessed > 0 && assessed < rows.length && (
+          <p className="note">{rows.length - assessed} more could not be assessed: no venue depth for them in this view.</p>
+        )}
+        {seller ? (
+          <p className="note sell-hint">Sell opens a Jupiter order to review; nothing is sent until you sign it.</p>
+        ) : (
+          wallets.length > 0 &&
+          !SELLS_HERE && (
+            <p className="note sell-hint">
+              Selling from a row runs on <a href={`https://${SALE_HOST}/wallet/${address}`}>{SALE_HOST}</a>.
+            </p>
+          )
+        )}
+        <UnlistedSales address={address} listed={new Set(all.map((r) => r.holding.mint))} />
+      </section>
+
+      <details className="view-opts" open={view !== "counted" || sort !== "exit" || undefined}>
+        <summary>View options</summary>
+        <div className="controls">
+          <span className="toggle" role="group" aria-label="Depth shown">
+            <Link to={href({ view: "counted" })} aria-current={view === "counted" ? "true" : undefined}>
+              Counted
+            </Link>
+            <Link to={href({ view: "quoted" })} aria-current={view === "quoted" ? "true" : undefined}>
+              Quoted
+            </Link>
+          </span>
+          <span className="sep" aria-hidden="true" />
+          <span className="k">Rank by:</span>
+          <span className="toggle" role="group" aria-label="Rank holdings by">
+            <Link to={href({ sort: "exit" })} aria-current={sort === "exit" ? "true" : undefined}>
+              Size without the largest pool
+            </Link>
+            <Link to={href({ sort: "dependence" })} aria-current={sort === "dependence" ? "true" : undefined}>
+              Dependence on one pool
+            </Link>
+          </span>
+        </div>
+      </details>
+
+      {rows.length > 0 && <HoldingsTables rows={rows} view={view} quotes={quotes} />}
+      <Attribution />
+      <details className="explainer">
+        <summary>How to read this</summary>
         <p className="note">
           Sells for is a live Jupiter quote for the whole holding, in USDC, set against its value at CoinGecko&apos;s
           price. A write-off returns under {WRITE_OFF_BELOW * 100}% of its value, or has no route even for 1% of it. The
           bar is the depth of the token&apos;s Solana pools within 2% of the price, where a wallet sells and the quote is
           routed: the dark part is the holding, the dashed line what is left without the largest pool. Depth on exchanges
-          needs an account on each and is not counted. Days to sell are at {PARTICIPATION * 100}% of the pools&apos; last
-          24 hours of trading. Most pool depths are estimates, so for a holding larger than its pool depth, a quote within {FITS_PCT} of
-          the value (what a sale that moves the price 2% returns) overrides them: that row is not marked. Fetched{" "}
-          {utc(res.fetchedAt)}.
+          needs an account on each and is not counted. Time to sell is how long the holding takes to sell if each day it is no more than {PARTICIPATION * 100}% of the
+          pools&apos; trading, so the sale itself barely moves the price. Most pool depths are estimates, so for a holding larger than its pool depth, a quote within {FITS_PCT} of
+          the value (what a sale that moves the price 2% returns) overrides them: that row is not marked. Holdings under $1 and SOL
+          itself are not read. Static what-if: in practice some liquidity would move to the venues left. Fetched {utc(res.fetchedAt)}.
         </p>
-        {seller ? (
-          <p className="note sell-hint">
-            This is the connected wallet: Sell on a row asks Jupiter for an order to sell that holding to USDC, which you review and
-            then sign in your wallet. Nothing is sent without your signature.
-          </p>
-        ) : (
-          wallets.length > 0 &&
-          (SELLS_HERE ? (
-            <p className="note sell-hint">To sell a holding from its row, connect the wallet that holds it above.</p>
-          ) : (
-            <p className="note sell-hint">
-              Selling from a row runs on <a href={`https://${SALE_HOST}/wallet/${address}`}>{SALE_HOST}</a>.
-            </p>
-          ))
-        )}
-        <UnlistedSales address={address} listed={new Set(all.map((r) => r.holding.mint))} />
-      </section>
-
-      <div className="controls">
-        <span className="toggle" role="group" aria-label="Depth shown">
-          <Link to={href({ view: "counted" })} aria-current={view === "counted" ? "true" : undefined}>
-            Counted
-          </Link>
-          <Link to={href({ view: "quoted" })} aria-current={view === "quoted" ? "true" : undefined}>
-            Quoted
-          </Link>
-        </span>
-        <span className="sep" aria-hidden="true" />
-        <span className="k">Rank by:</span>
-        <span className="toggle" role="group" aria-label="Rank holdings by">
-          <Link to={href({ sort: "exit" })} aria-current={sort === "exit" ? "true" : undefined}>
-            Size without the largest pool
-          </Link>
-          <Link to={href({ sort: "dependence" })} aria-current={sort === "dependence" ? "true" : undefined}>
-            Dependence on one pool
-          </Link>
-        </span>
-      </div>
-
-      {rows.length > 0 && <HoldingsTables rows={rows} view={view} quotes={quotes} />}
-      <Attribution />
+      </details>
 
       {unlisted.length > 0 && (
         <section aria-labelledby="unlisted-h">
@@ -275,7 +337,6 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
           </div>
         </details>
       )}
-      <p className="note">Holdings under $1 and SOL itself are not read. Static what-if: in practice some liquidity would move to the venues left.</p>
     </SaleScope>
   );
 }
@@ -317,8 +378,9 @@ function HoldingsTable({ rows, view, quotes }: { rows: HoldingRow[]; view: Depth
               Sells for
             </th>
             <th title="The holding against the depth of the token's Solana pools within 2% of the price">Against pool depth</th>
-            <th className="num" title={`At ${PARTICIPATION * 100}% of each day's trading in the token's Solana pools`}>
-              Days to sell
+            <th className="num" title={`Selling no more than ${PARTICIPATION * 100}% of each day's trading in the token's Solana pools`}>
+              Time to sell
+              <span className="th-sub">at {PARTICIPATION * 100}% of daily volume</span>
             </th>
           </tr>
         </thead>
@@ -370,24 +432,28 @@ function SellNowLine({ rows, quotes }: { rows: HoldingRow[]; quotes: Map<string,
   const diff = now / paper - 1;
   return (
     <>
-      <p className="sub sell-now" aria-live="polite">
-        {n === 0 ? (
-          quoting ? (
-            <>
-              {noRoute.trim()}
-              {progress}
-            </>
-          ) : (
-            noRoute.trim() || "The Jupiter quotes could not be read."
-          )
-        ) : (
-          <>
-            At CoinGecko&apos;s prices {n === 1 ? "1 holding is" : `${n} holdings are`} worth <b>{usdShort(paper)}</b>. Sold now
-            through Jupiter {n === 1 ? "it returns" : "they return"} about <b>{usdShort(now)}</b>,{" "}
-            {pct(Math.abs(diff), diff > -0.1 && diff < 0.1 ? 1 : 0)} {diff < 0 ? "less" : "more"}.{noRoute}
-            {progress}
-          </>
-        )}
+      {/* The figures keep their place from the first render, so nothing moves as the quotes come in. */}
+      <p className="sub sell-now figs" aria-live="polite">
+        <span className="fig">
+          <span className="k">{n === 1 ? "1 holding" : `${n || valued.length} holdings`} at CoinGecko prices</span>
+          <b>{n > 0 ? usdShort(paper) : quoting ? "…" : "–"}</b>
+        </span>
+        <span className="fig now">
+          <span className="k">sold now through Jupiter</span>
+          <span className="row">
+            <b>{n > 0 ? usdShort(now) : quoting ? "…" : "–"}</b>
+            {n > 0 && (
+              <span className={`diff${diff < -SELL_NOW_GAP ? " over" : ""}`}>
+                {diff < 0 ? "−" : "+"}
+                {pct(Math.abs(diff), diff > -0.1 && diff < 0.1 ? 1 : 0)}
+              </span>
+            )}
+          </span>
+        </span>
+        <span className="src">
+          {n === 0 && !quoting ? noRoute.trim() || "The Jupiter quotes could not be read." : noRoute.trim()}
+          {progress}
+        </span>
       </p>
       {dead.length > 0 && (
         <p className="sub write-offs">
@@ -434,9 +500,11 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
         {hd.name}
         {hd.partial && " (ticker limit reached, depth may be incomplete)"}
       </span>{" "}
-      <a className="jup" href={jupiterSell(hd.mint)} target="_blank" rel="noopener noreferrer">
-        Sell on Jupiter
-      </a>
+      {!(seller && size) && (
+        <a className="jup" href={jupiterSell(hd.mint)} target="_blank" rel="noopener noreferrer">
+          Sell on Jupiter
+        </a>
+      )}
     </td>
   );
   const diff = quote?.state === "ok" && hd.valueUsd ? quote.usd / hd.valueUsd - 1 : null;
@@ -454,7 +522,10 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
           ) : sale?.step === "sold" || quote?.state === "sold" ? (
             <span className="note">{soldLabel(sale?.step === "sold" ? sale.label : (quote as { label: string }).label)}</span>
           ) : !quote ? (
-            <span className="note">quoting…</span>
+            <>
+              <span className="note">quoting…</span>
+              <span className="more" aria-hidden="true">&nbsp;</span>
+            </>
           ) : quote.state === "ok" ? (
             <>
               {usdShort(quote.usd)}
@@ -477,7 +548,7 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
             <span className="note">no quote</span>
           )}
         </span>
-        {size && <SellButton h={hd} size={size} connected={seller} />}
+        {size ? <SellButton h={hd} size={size} connected={seller} /> : seller && !quote && <span className="sell-slot" aria-hidden="true" />}
       </td>
     </>
   );
@@ -505,8 +576,8 @@ function HoldingLine({ r, view, quote }: { r: HoldingRow; view: DepthView; quote
       {token}
       {value}
       <FitCell r={r} top={top} topShare={dependence.topShare} fits={fits} marked={marked} />
-      <td className="num end" data-label="Days to sell" title={`At ${PARTICIPATION * 100}% of each day's trading in its Solana pools`}>
-        {r.exitDays !== null ? days(r.exitDays) : hd.valueUsd === null ? "–" : "no trading"}
+      <td className="num end" data-label={`Time to sell at ${PARTICIPATION * 100}% of volume`} title={`Selling no more than ${PARTICIPATION * 100}% of each day's trading in its Solana pools`}>
+        {r.exitDays !== null ? timeToSell(r.exitDays) : hd.valueUsd === null ? "–" : "no trading"}
       </td>
     </tr>
     {panel}
@@ -603,6 +674,10 @@ function Skeleton() {
       <p className="state" aria-live="polite">
         Reading holdings and the depth of each token&apos;s venues…
       </p>
+      <div className="sk-figs" aria-hidden="true">
+        <span />
+        <span />
+      </div>
       {Array.from({ length: 6 }, (_, i) => (
         <div className="sk-row" key={i}>
           <span style={{ width: "22%" }} />

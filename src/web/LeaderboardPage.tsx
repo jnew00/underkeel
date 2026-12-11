@@ -83,63 +83,80 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
   const single = ranked.filter((e) => e.views[view]?.label === "single-venue").length;
   // A coin read with quoted depth but nothing in the view has $0 there, so it counts as thin.
   const thin = ranked.filter((e) => (e.views[view] ? e.views[view].totalUsd < THIN_USD : !!e.views.quoted)).length;
+  // Each token's place by market cap, shown beside the cap: the table's own order is not size.
+  const bySize = new Map(
+    [...res.entries].sort((a, b) => (b.marketCapUsd ?? 0) - (a.marketCapUsd ?? 0)).map((e, i) => [e.coinId, i + 1] as const),
+  );
   const unread = res.skipped.filter((s) => s.reason.startsWith("CoinGecko error")).length;
   return (
     <div className="sheet solo">
       <h1 className="cartouche">Leaderboard</h1>
-      <section className="headline">
-        <p className="lead">
-          {sort === "exit" ? (
-            <>
-              {thin} of the {ranked.length} largest Solana tokens have under {usdShort(THIN_USD)} of {view} sell depth within 2% of
-              the price.
-            </>
-          ) : (
-            <>
-              {single} of the {ranked.length} largest Solana tokens have more than 65% of their {view} sell depth on one venue.
-            </>
-          )}
+      <section className="headline board-head">
+        <p className="figs">
+          <span className="fig">
+            <span className="row">
+              <b>{sort === "exit" ? thin : single}</b>
+              <span className="of">/ {ranked.length}</span>
+            </span>
+            <span className="k">
+              {sort === "exit" ? (
+                <>
+                  of the {ranked.length} largest Solana tokens have under {usdShort(THIN_USD)} of {view} sell depth within 2% of the
+                  price
+                </>
+              ) : (
+                <>of the {ranked.length} largest Solana tokens have more than 65% of their {view} sell depth on one venue</>
+              )}
+            </span>
+          </span>
         </p>
-        <p className="note">
-          Computed {utc(res.takenAt)} from CoinGecko. {res.rule}; the first {ranked.length} with sell depth within 2% of the
-          price on at least one venue. Depth marked &quot;est.&quot; comes mostly from pool reserves and is not yet measured
-          through Jupiter; it understates concentrated-liquidity pools and overstates pools whose funds are mostly the
-          token itself. For the 50 watchlist tokens, the thinnest hour
-          of counted depth in the last 7 days of hourly snapshots is under the depth. Each row opens the token with its
-          largest venue knocked out.
-        </p>
+        <p className="note">Computed {utc(res.takenAt)}. Each row opens the token with its largest venue knocked out.</p>
         {unread > 0 && (
           <p className="note">
             <b>
-              {unread} {unread === 1 ? "coin" : "coins"} could not be read from CoinGecko on this run and{" "}
-              {unread === 1 ? "is" : "are"} left out
+              {unread} {unread === 1 ? "coin" : "coins"} could not be read on this run
             </b>
-            ; the next coins down the list took their places. They are listed under &ldquo;Passed over&rdquo; below.
+            ; the next coins down took their places (see &ldquo;Passed over&rdquo;).
           </p>
         )}
       </section>
 
-      <div className="controls">
-        <span className="toggle" role="group" aria-label="Depth shown">
-          <Link to={href({ view: "counted" })} aria-current={view === "counted" ? "true" : undefined}>
-            Counted
-          </Link>
-          <Link to={href({ view: "quoted" })} aria-current={view === "quoted" ? "true" : undefined}>
-            Quoted
-          </Link>
-        </span>
-        <span className="sep" aria-hidden="true" />
-        <span className="k">Rank by:</span>
-        <span className="toggle" role="group" aria-label="Rank tokens by">
-          <Link to={href({ sort: "exit" })} aria-current={sort === "exit" ? "true" : undefined}>
-            Depth ÷ market cap
-          </Link>
-          <Link to={href({ sort: "dependence" })} aria-current={sort === "dependence" ? "true" : undefined}>
-            Dependence on one venue
-          </Link>
-        </span>
-      </div>
+      <details className="view-opts" open={view !== "counted" || sort !== "exit" || undefined}>
+        <summary>View options</summary>
+        <div className="controls">
+          <span className="toggle" role="group" aria-label="Depth shown">
+            <Link to={href({ view: "counted" })} aria-current={view === "counted" ? "true" : undefined}>
+              Counted
+            </Link>
+            <Link to={href({ view: "quoted" })} aria-current={view === "quoted" ? "true" : undefined}>
+              Quoted
+            </Link>
+          </span>
+          <span className="sep" aria-hidden="true" />
+          <span className="k">Rank by:</span>
+          <span className="toggle" role="group" aria-label="Rank tokens by">
+            <Link to={href({ sort: "exit" })} aria-current={sort === "exit" ? "true" : undefined}>
+              Depth ÷ market cap
+            </Link>
+            <Link to={href({ sort: "dependence" })} aria-current={sort === "dependence" ? "true" : undefined}>
+              Dependence on one venue
+            </Link>
+          </span>
+        </div>
+      </details>
 
+      <p className="order-line">
+        {sort === "exit" ? (
+          <>
+            <b>Hardest to sell for their size first:</b> ranked by sell depth ÷ market cap, least first. The largest tokens are near
+            the bottom.
+          </>
+        ) : (
+          <>
+            <b>Most dependent on one venue first:</b> ranked by the dependence score, highest first.
+          </>
+        )}
+      </p>
       <div className="table-wrap">
         <table className="venues leaders stack" aria-label="Tokens ranked">
           <thead>
@@ -148,21 +165,30 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
               <th>Token</th>
               <th className="num">Market cap</th>
               <th className="num">Sell depth</th>
-              <th className="num">Depth ÷ market cap</th>
-              <th className="num">Dependence</th>
-              <th>Largest venue</th>
-              <th className="num">Left without it</th>
-              <th>Venues, largest knocked out</th>
+              <th className="num" title="Sell depth ÷ market cap">÷ Cap</th>
+              <th className="num" title="Dependence on one venue, 0-100">Dep.</th>
+              <th title="The venues by depth, the largest knocked out, and the depth left without it">Without the largest venue</th>
             </tr>
           </thead>
           <tbody>
             {ranked.map((e, i) => (
-              <LeaderLine key={e.coinId} e={e} n={i + 1} view={view} thin={view === "counted" ? thinnest[e.coinId] : undefined} />
+              <LeaderLine key={e.coinId} e={e} n={i + 1} size={bySize.get(e.coinId)} view={view} thin={view === "counted" ? thinnest[e.coinId] : undefined} />
             ))}
           </tbody>
         </table>
       </div>
       <Attribution />
+      <details className="explainer">
+        <summary>How to read this</summary>
+        <p className="note">
+          {res.rule}; the first {ranked.length} with sell depth within 2% of the price on at least one venue, from CoinGecko.
+          Depth marked &quot;est.&quot; comes mostly from pool reserves, not yet measured through Jupiter; it understates
+          concentrated-liquidity pools and overstates pools whose funds are mostly the token itself. For the 50 watchlist
+          tokens, the 7-day low under the depth is the thinnest hour of counted depth in the last week of hourly snapshots.
+          Dependence is 0-100, higher meaning more of the depth on one venue. Static what-if: in practice some liquidity would
+          move to the venues left.
+        </p>
+      </details>
 
       {res.skipped.length > 0 && (
         <details>
@@ -187,7 +213,6 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
           </div>
         </details>
       )}
-      <p className="note">Static what-if: in practice some liquidity would move to the venues left.</p>
     </div>
   );
 }
@@ -195,11 +220,13 @@ export function LeaderboardPage({ search }: { search: URLSearchParams }) {
 function LeaderLine({
   e,
   n,
+  size,
   view,
   thin,
 }: {
   e: LeaderboardEntry;
   n: number;
+  size: number | undefined;
   view: DepthView;
   thin: { usd: number; at: string; latestUsd: number } | undefined;
 }) {
@@ -210,15 +237,16 @@ function LeaderLine({
       <Link to={entryHref(e, view)}>
         <span className="sym">{e.symbol.toUpperCase()}</span>
       </Link>{" "}
-      <span className="note">
+      <span className="more">
         {e.name}
-        {e.partial && " (ticker limit reached, depth may be incomplete)"}
+        {e.partial && " (ticker limit reached)"}
       </span>
     </td>
   );
   const cap = (
     <td className="num" data-label="Market cap">
       {e.marketCapUsd !== null ? usdShort(e.marketCapUsd) : "–"}
+      {size !== undefined && <span className="more">#{size} by size</span>}
     </td>
   );
   if (!l) {
@@ -227,7 +255,7 @@ function LeaderLine({
         <td className="num rank">{n}</td>
         {token}
         {cap}
-        <td colSpan={6} className="note wide-cell">
+        <td colSpan={5} className="note wide-cell">
           no {view} sell depth within 2%
         </td>
       </tr>
@@ -251,7 +279,7 @@ function LeaderLine({
           </span>
         )}
       </td>
-      <td className="num dep" data-label="Depth ÷ market cap">
+      <td className="num dep" data-label="÷ Market cap">
         {share !== null ? pct(share, share < 0.001 ? 3 : 2) : "–"}
       </td>
       <td className="num" data-label="Dependence">
@@ -260,14 +288,11 @@ function LeaderLine({
           <span className="sr"> {l.label}</span>
         </span>
       </td>
-      <td className="top-venue" data-label="Largest">
-        <i className={`sw ${l.top.type}`} aria-hidden="true" /> {l.top.name}
-      </td>
-      <td className="num dep" data-label="Left">
-        {usdShort(l.survivingUsd)}
-      </td>
-      <td className="bar">
+      <td className="bar ko-cell" data-label="Without the largest">
         <MiniStrip venues={l.strip} ko={new Set([l.top.id])} />
+        <span className="more" title={`Largest venue: ${l.top.name}`}>
+          <span className="d">{usdShort(l.survivingUsd)}</span> left without it
+        </span>
       </td>
     </tr>
   );

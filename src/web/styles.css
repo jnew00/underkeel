@@ -189,8 +189,23 @@ p { text-wrap: pretty; }
 }
 .cartouche small { font: 400 13px var(--sans); color: var(--ink-mute); }
 
-/* Token page: sheet beside the buff facts panel. */
-.chart { display: grid; grid-template-columns: minmax(0, 1fr) 360px; align-items: start; }
+/* Token page: one sheet. The facts sit on one line under the title; the quoted-to-counted ladder folds. */
+.chart { display: block; }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 0; margin: 10px 0 0; color: var(--ink-soft); font-size: 14px; }
+.meta > span + span::before { content: "·"; margin: 0 10px; color: var(--ink-mute); }
+.audit-fold .totals { max-width: 30rem; margin-top: 12px; }
+.audit-fold summary .d { font-size: 15px; }
+.token-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 28px; font-size: 14px; }
+/* The two halves of the first screen each lead with one large figure: what the token takes, and the sale. */
+.hero-fig { display: flex; flex-direction: column; gap: 6px; margin: 0; }
+.hero-fig .big { font-size: clamp(52px, 6vw, 76px); line-height: 0.95; letter-spacing: -0.02em; }
+.hero-fig .k { max-width: 40ch; font-size: 19px; font-weight: 600; }
+.stats { margin: 24px 0 0; }
+.stats > div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); align-items: baseline; gap: 0 16px; padding: 14px 0; border-top: 1px solid var(--rule-strong); }
+.stats dd { margin: 0; font-size: 30px; line-height: 1.1; }
+.stats dd .d { font-size: 30px; }
+.stats dt { color: var(--ink-soft); font-size: 15px; line-height: 1.4; }
+.stats .label { margin-left: 2px; vertical-align: 1px; }
 
 .title-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
 .title-row .share { display: flex; align-items: center; gap: 4px 12px; }
@@ -204,7 +219,6 @@ p { text-wrap: pretty; }
 .headline .quoted-line .d { color: var(--ink); }
 .hazard-fig, .hazard-fig .d { color: var(--hazard); white-space: nowrap; }
 /* Below 1040px the panel drops to the foot of the page, so the quoted-to-counted ladder moves up beside the venues. */
-.audit-inline { display: none; }
 .label {
   display: inline-block;
   padding: 0 7px;
@@ -319,7 +333,7 @@ a.cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
 .headline .cap-line .d { font-size: 22px; }
 .cockpit abbr { text-decoration: underline dotted var(--ink-mute); text-underline-offset: 4px; cursor: help; }
 @container (min-width: 860px) {
-  .cockpit:not(.one) { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .cockpit:not(.one) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .cockpit:not(.one) .headline { padding-right: 36px; }
   .cockpit:not(.one) .headline .lead { font-size: 28px; }
   .cockpit:not(.one) .headline .lead .big { font-size: 56px; }
@@ -351,6 +365,10 @@ a.cell:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
 .sale-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
 .sale-row .k { color: var(--ink-soft); font-size: 14px; }
 .sale-field { display: inline-flex; align-items: center; gap: 2px; height: 38px; padding: 0 10px; border: 1px solid var(--ink); border-radius: 3px; background: var(--deep); font: 600 20px var(--sans); }
+.position .sale-row { flex-direction: column; align-items: flex-start; }
+.position .sale-row .k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.position .sale-field { height: auto; padding: 2px 12px 4px; border-width: 1.5px; font: italic 600 clamp(44px, 5vw, 64px)/1.05 var(--sans); letter-spacing: -0.02em; }
+.position .sale-field input { width: 7.5ch; }
 .sale-field:focus-within { outline: 2px solid var(--ink); outline-offset: 2px; }
 .sale-field input { width: 8.5rem; padding: 0; border: 0; outline: 0; background: transparent; color: inherit; font: inherit; }
 .sale-scale { display: flex; align-items: center; gap: 10px; margin-top: 2px; color: var(--ink-soft); font-size: 13px; }
@@ -487,10 +505,6 @@ tr.out .act { border-color: var(--hazard); color: var(--hazard); }
 summary { font-size: 16px; font-weight: 600; cursor: pointer; }
 summary::marker { color: var(--ink-mute); }
 
-/* Facts panel on buff */
-.panel { position: sticky; top: 0; display: flex; flex-direction: column; gap: 20px; padding: 44px 28px 24px; font-size: 14px; }
-.panel p { margin: 0; }
-.panel h2 { margin: 0 0 8px; color: var(--ink-soft); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
 .totals { margin: 0; border-top: 1.5px solid var(--ink); }
 .totals > div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 7px 10px; border-bottom: 1px solid var(--rule-strong); }
 .totals dt { font-weight: 600; }
@@ -515,29 +529,87 @@ summary::marker { color: var(--ink-mute); }
 .hazard-box { padding: 12px 14px; border: 1px solid var(--hazard); background: var(--deep); }
 .hazard-box h2 { display: flex; align-items: center; gap: 8px; color: var(--hazard); }
 .attribution { margin: 0; font-size: 13px; font-weight: 600; }
-.panel .attribution { margin-top: auto; }
 
-/* Home */
-.home .lead { max-width: 30ch; margin: 18px 0 0; font: 600 34px/1.15 var(--sans); letter-spacing: -0.01em; }
-.home .intro { max-width: 62ch; margin: 12px 0 0; font-size: 17px; color: var(--ink-soft); }
-.search.big { margin: 24px 0 0; }
+/* Home: the question on a night chart, one token drawn to scale across the whole page, then the market. */
+.night {
+  --night-ink: color-mix(in srgb, var(--deep) 72%, var(--ink));
+  padding: 40px 0 44px;
+  border-top: 1px solid color-mix(in srgb, var(--deep) 12%, transparent);
+  background: radial-gradient(color-mix(in srgb, var(--deep) 9%, transparent) 0.9px, transparent 1.3px) 0 0 / 9px 9px, var(--ink);
+  color: var(--deep);
+}
+.night-in { position: relative; padding: 0 calc(var(--gutter) + 28px); }
+/* A sounder's sweep: the same dot grid, lit in water, passing down the chart. */
+.night { position: relative; overflow: hidden; }
+.night::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(color-mix(in srgb, var(--water) 42%, transparent) 1px, transparent 1.5px) 0 0 / 9px 9px;
+  mask: linear-gradient(transparent, #000 45%, #000 55%, transparent) 0 -43% / 100% 30% no-repeat;
+  opacity: 0;
+  pointer-events: none;
+}
+.night .cartouche { border-color: var(--buff); color: var(--buff); }
+.night .cartouche small { color: var(--night-ink); }
+.night h1 { max-width: 13em; margin: 36px 0 0; font: 700 clamp(44px, 7.6vw, 116px)/0.98 var(--sans); letter-spacing: -0.035em; }
+.night .intro { max-width: 58ch; margin: 22px 0 0; font-size: 19px; color: var(--night-ink); }
+/* Copy and the wallet check on the left, the market as a chart on the right. */
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 64px; align-items: center; }
+.night .hero-grid h1 { font-size: clamp(40px, 4.6vw, 74px); }
+.hero-chart { margin: 0; }
+.night .scatter-read .d { color: var(--water); }
+/* One square a token: water for depth of $10K or more, land for the rest. */
+.hero-tally { margin-bottom: 14px; }
+.tally-title { margin: 0; color: var(--deep); font-size: 18px; font-weight: 600; }
+.tally-n { display: flex; align-items: baseline; gap: 10px; margin: 4px 0 0; color: var(--night-ink); font-size: 16px; font-weight: 600; }
+.tally-n b { color: var(--buff); font: 700 56px/1 var(--sans); letter-spacing: -0.03em; }
+.tally-n .d { color: var(--water); }
+/* Same plot edges as the chart under it (its 46px axis gutter on the left, 12px on the right). */
+.profile { position: relative; display: flex; align-items: flex-end; gap: clamp(0px, 0.15vw, 2px); height: 96px; margin: 12px 12px 0 46px; border-bottom: 1px solid color-mix(in srgb, var(--deep) 30%, transparent); }
+.profile i { flex: 1; height: calc(var(--h) * 100%); background: var(--water); transform-origin: bottom; }
+.profile i.low { background: var(--buff); }
+.profile-shore { position: absolute; left: 0; right: 0; bottom: calc(var(--shore) * 100%); border-top: 2px dashed var(--hazard); }
+.profile-shore span { position: absolute; right: calc(100% + 6px); top: -0.6em; color: var(--night-ink); font-size: 12px; line-height: 1; }
+.night .scatter .water { fill: color-mix(in srgb, var(--water) 9%, transparent); }
+.night .scatter .grid line { stroke: color-mix(in srgb, var(--deep) 10%, transparent); }
+.night .scatter .grid text, .night .scatter .axis-title { fill: var(--night-ink); }
+.night .scatter .ratio line { stroke: color-mix(in srgb, var(--deep) 28%, transparent); }
+.night .scatter .ratio text { display: none; }
+.night .scatter .dot { fill: var(--water); stroke: var(--ink); }
+.night .scatter .dot.low { fill: var(--ink); stroke: var(--buff); }
+.night .scatter .dot.worst { fill: var(--hazard); stroke: var(--deep); }
+.night .scatter .dot.on { fill: var(--deep); }
+.night .scatter .ping { fill: none; stroke: var(--hazard); stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.night .scatter-read { color: var(--night-ink); }
+.night .scatter-read b { color: var(--deep); }
+.night .attribution { margin-top: 6px; color: var(--night-ink); }
+/* The wallet check is the page's one action, set large on the night chart. */
+.hero-wallet { margin-top: 40px; }
+.night .hero-wallet h2 { margin: 0; color: var(--buff); font: 600 20px/1.3 var(--sans); }
+.night .wallet-input { gap: 10px; margin-top: 14px; }
+.night .wallet-input input { flex: 1 1 24rem; width: auto; height: 60px; padding: 0 18px; border: 0; border-radius: 4px; background: var(--deep); color: var(--ink); font-size: 17px; }
+.night .wallet-input .btn { height: 60px; padding: 0 22px; border-color: color-mix(in srgb, var(--deep) 45%, transparent); background: transparent; color: var(--deep); font-size: 16px; }
+.night .wallet-input .btn:hover { border-color: var(--deep); }
+.night .wallet-input .btn.primary { border-color: var(--buff); background: var(--buff); color: var(--ink); }
+.night .wallet-input .btn.primary:hover { border-color: var(--deep); background: var(--deep); }
+.night .wallet-input :focus-visible { outline-color: var(--buff); }
+.night .wallet-input .note { flex-basis: 100%; max-width: none; }
+.night .note { margin: 12px 0 0; color: var(--night-ink); font-size: 15px; }
+.night .note a { color: var(--deep); text-decoration-color: color-mix(in srgb, var(--deep) 45%, transparent); }
+.home-token { padding: 4px 0 32px; border-bottom: 1px solid var(--rule-strong); }
+.market-lead { max-width: 34ch; margin: 10px 0 0; font: 600 24px/1.3 var(--sans); letter-spacing: -0.01em; }
+.market-lead .big { font-size: 46px; line-height: 1; }
+.home h2 { margin-top: 0; font-size: 18px; }
+.home .wallet-input { margin-top: 8px; }
+.home .wallet-input input { flex: 1 1 16rem; }
+.search.big { margin: 8px 0 0; }
 .search.big input { width: min(520px, 100%); height: 44px; border: 1px solid var(--ink); font-size: 16px; }
 .search.big button { height: 44px; padding: 0 22px; background: var(--ink); color: var(--deep); font-size: 15px; }
 .search.big button:hover { background: var(--ink-soft); }
-.home-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-  grid-template-areas: "intro examples";
-  gap: 32px 56px;
-  align-items: start;
-}
-.home-intro { grid-area: intro; }
-.examples { grid-area: examples; }
-.examples { padding: 20px 24px 8px; border: 1px solid var(--rule-strong); background: var(--buff-row); }
-.examples h2 { margin-top: 0; }
-.examples ol { margin: 0; padding: 0; list-style: none; }
-.market-lead { max-width: 30ch; margin: 8px 0 6px; font: 600 24px/1.25 var(--sans); letter-spacing: -0.01em; }
-.market-sub { margin: 0 0 12px; font-size: 18px; }
+.market { margin-top: 48px; }
+.market-head { margin-bottom: 20px; }
+.market-head h2 { margin: 0; font-size: 22px; }
 .scatter { margin: 0 0 8px; }
 .scatter svg { display: block; overflow: visible; }
 .scatter .water { fill: var(--water-2); }
@@ -553,14 +625,34 @@ summary::marker { color: var(--ink-mute); }
 .scatter .dot.on { fill: var(--ink-soft); }
 .scatter svg.pointing { cursor: pointer; }
 .scatter-read { min-height: 2.8em; margin: 6px 0 0; font-size: 14px; }
-.market-lead .big { font-size: 46px; line-height: 1; }
-.home h2 { font-size: 18px; }
-.home .wallet-input { margin-top: 8px; }
-.home .wallet-input input { flex: 1 1 16rem; }
+.home .explainer { margin-top: 32px; }
 .strip.mini { height: 40px; }
 .strip.mini .cell { padding: 0 0 5px; }
 
 /* Wallet */
+/* The wallet shown, short, with its connection; the address field opens on Change. */
+.wallet-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.wallet-bar .addr { padding: 6px 10px; border: 1px solid var(--rule-strong); border-radius: 3px; background: var(--water-2); font: 600 15px var(--mono); }
+.wallet-bar .linked { display: inline-flex; align-items: center; gap: 6px; color: var(--ink-soft); font-size: 14px; font-weight: 600; }
+.wallet-bar .linkish { margin-left: auto; }
+/* What the holdings are worth against what they sell for now, as two figures, then the verdict. */
+.wallet-head { margin-top: 32px; }
+.wallet-head .sell-now { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 64px; max-width: none; margin: 0; }
+.figs .fig { display: flex; flex-direction: column; gap: 4px; }
+.figs .fig .k { color: var(--ink-soft); font-size: 14px; font-weight: 600; }
+.figs .fig b { font: 700 clamp(40px, 5vw, 64px)/1 var(--sans); letter-spacing: -0.02em; }
+.figs .fig .row { display: flex; align-items: baseline; gap: 12px; }
+.sell-now .diff { color: var(--ink-soft); font-size: 22px; font-weight: 600; }
+.sell-now .diff.over { color: var(--hazard); }
+.sell-now > .src { flex-basis: 100%; min-height: 1.4em; font-size: 14px; }
+.venues th .th-sub { display: block; margin-top: 2px; color: var(--ink-mute); font-size: 11px; font-weight: 400; letter-spacing: 0; text-transform: none; }
+.holdings .sell-slot { display: block; height: 30px; }
+.sk-figs { display: flex; gap: 64px; margin: 8px 0 28px; }
+.sk-figs span { display: block; width: 180px; height: 92px; border-radius: 3px; background: var(--rule); animation: sk 1.4s ease-in-out infinite; }
+.verdict { max-width: 62ch; margin: 6px 0 0; font: 600 19px/1.35 var(--sans); }
+.view-opts { margin-top: 28px; }
+.view-opts summary { cursor: pointer; color: var(--ink-soft); font-size: 14px; font-weight: 600; }
+.view-opts .controls { margin-top: 10px; }
 .wallet-input { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 20px 0 0; }
 .wallet-input input {
   width: min(32rem, 100%);
@@ -578,7 +670,15 @@ summary::marker { color: var(--ink-mute); }
 .holdings .sym, .leaders .sym { font-weight: 600; }
 .leaders .chip { font-style: normal; font-weight: 400; }
 .leaders td.rank { color: var(--ink-mute); }
-.leaders td.bar { width: 24%; min-width: 180px; }
+.leaders td.bar { width: 34%; min-width: 220px; }
+.leaders td.ko-cell { white-space: normal; }
+.leaders td.ko-cell .more { display: flex; gap: 4px; margin-top: 4px; white-space: nowrap; }
+.leaders td.ko-cell .d { font-size: 12px; }
+.board-head .figs { margin: 0; }
+.board-head .fig .k { max-width: 44ch; font-size: 17px; }
+.board-head .fig .of { color: var(--ink-soft); font-size: 28px; font-weight: 600; }
+.board-head > .note { margin-top: 12px; }
+.order-line { margin: 24px 0 0; font-size: 15px; }
 .leaders td .more { display: block; color: var(--ink-soft); font-size: 12px; font-style: normal; font-weight: 400; }
 .leaders td.lead-cell { white-space: normal; }
 .leaders .strip.mini { height: 26px; }
@@ -639,7 +739,7 @@ a, button, summary, .toggle a, .mark {
 .share-bar { transition: background-color 0.3s var(--ease), border-color 0.3s var(--ease); }
 .scatter .dot { transition: fill 0.15s; }
 /* Data and quotes fade in as they arrive, and a disclosure's content as it opens. */
-.sheet, .panel, .holdings, .scatter svg { animation: fade 0.24s ease-out backwards; }
+.sheet, .holdings, .scatter svg { animation: fade 0.24s ease-out backwards; }
 .arrive { animation: fade 0.3s ease-out backwards; }
 details[open] > :not(summary), .chart-help { animation: fade 0.24s ease-out backwards; }
 @keyframes fade { from { opacity: 0; } }
@@ -664,11 +764,25 @@ tbody > tr { --i: min(sibling-index() - 1, 12); }
     animation-delay: calc(var(--i) * 30ms);
   }
   .fit-bar::before { transform-origin: left; animation: draw 0.5s var(--ease) backwards; animation-delay: calc(var(--i) * 30ms); }
+  /* Home: the question and the wallet check rise in, then the sounder sweeps the chart every 9s. */
+  .hero-copy > * { animation: unfold 0.7s var(--ease) backwards; }
+  .hero-copy > h1 { animation-delay: 0.08s; }
+  .hero-copy > .intro { animation-delay: 0.18s; }
+  .hero-copy > .hero-wallet { animation-delay: 0.3s; }
+  /* Each token drops in from the surface and settles at its depth; the thinnest keeps sounding. */
+  .night .scatter .dot { animation: sink 1.2s cubic-bezier(0.3, 0.7, 0.35, 1) backwards; animation-delay: calc(0.5s + var(--i) * 14ms); }
+  .night .scatter .ping { animation: ping 2.4s var(--ease) 2.4s infinite; }
+  .profile i { animation: draw-down 0.7s var(--ease) backwards; animation-delay: calc(0.3s + var(--i) * 10ms); }
+  .night::before { opacity: 1; animation: sweep 9s cubic-bezier(0.45, 0, 0.55, 1) 0.8s infinite backwards; }
   /* The market's tokens settle onto the chart from the smallest market cap to the largest. */
   .scatter .dot { animation: fade 0.3s ease-out backwards; animation-delay: calc(0.1s + var(--x, 0) * 0.5s); }
-  /* Inside a closed disclosure, wait until it opens. */
+      /* Inside a closed disclosure, wait until it opens. */
   details:not([open]) :is(.share-bar, .over-time .plot svg), details:not([open]) .fit-bar::before { animation: none; }
 }
+@keyframes draw-down { from { scale: 1 0; } }
+@keyframes sink { from { translate: 0 calc(var(--fall) * -1px); opacity: 0; } 15% { opacity: 1; } }
+@keyframes ping { from { opacity: 0.9; scale: 1; } to { opacity: 0; scale: 4; } }
+@keyframes sweep { from { mask-position: 0 -43%; } 60%, to { mask-position: 0 143%; } }
 @keyframes unfold { from { opacity: 0; transform: translateY(-4px); } }
 @keyframes sound { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 @keyframes draw { from { scale: 0 1; } }
@@ -677,28 +791,29 @@ tbody > tr { --i: min(sibling-index() - 1, 12); }
   /* The strip jumps to its new widths; its colours still change. */
   .strip .cell { transition-property: background-color, box-shadow; }
   .tally .bracket, .tally .left { transition: none; }
-  .sk-row span { animation: none; }
+  .sk-row span, .sk-figs span { animation: none; }
 }
 
 @media (max-width: 1040px) {
-  .chart, .home-grid, .method-grid { grid-template-columns: minmax(0, 1fr); }
-  .home-grid { grid-template-areas: "intro" "examples"; }
-  .audit-inline { display: block; max-width: 28rem; margin-top: 32px; }
-  .panel .audit-panel { display: none; }
+  .chart, .method-grid, .hero-grid { grid-template-columns: minmax(0, 1fr); }
   .method-example { position: static; }
   .sheet { margin: 16px 12px 0; }
   .sheet.solo { margin: 16px 12px 0; }
-  .panel { position: static; padding: 28px 16px 8px; }
 }
 
 @media (max-width: 640px) {
+  .meta { gap: 2px 14px; }
+  .meta > span + span::before { content: none; }
   :root { --gutter: 12px; }
   .top { gap: 8px 22px; }
   .search { width: 100%; margin-left: 0; }
   .search input { flex: 1; width: auto; min-width: 0; }
   .sheet, .sheet.solo { margin: 10px 6px 0; padding: 18px 14px 24px; }
   .cartouche { font-size: 24px; }
-  .headline .lead, .home .lead { font-size: 24px; }
+    .night-in { padding: 0 20px; }
+  .night .wallet-input .btn { flex: 1 1 auto; justify-content: center; }
+  .night { padding: 28px 0 32px; }
+  .headline .lead { font-size: 24px; }
   .headline .sub { font-size: 16px; }
   .controls .sep { display: none; }
   .controls .k { flex-basis: 100%; }
@@ -720,6 +835,7 @@ tbody > tr { --i: min(sibling-index() - 1, 12); }
   .stack td.wide-cell { flex-basis: 100%; }
   .stack tr.sell-row td { flex-basis: 100%; }
   .holdings .btn.sell { height: 40px; margin: 6px 0 0; }
+  .holdings .sell-slot { height: 46px; }
   .sell-panel .btn { height: 40px; }
   .stack td .more { display: inline; margin-left: 6px; }
   .stack tfoot tr { border-bottom: 0; border-top: 1.5px solid var(--ink); }

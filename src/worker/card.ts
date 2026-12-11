@@ -97,8 +97,9 @@ export async function shareCard(env: Env, origin: string, id: string, view: Dept
   const depthLabel = `${view} sell depth within 2% of the price`;
 
   const cap = map.marketCapUsd;
+  // A view whose venues all quote $0 has no strip to draw (its widths would be 0 ÷ 0).
   const body =
-    venues.length === 0
+    venues.length === 0 || result.totalUsd <= 0
       ? [h("div", { marginTop: 40, fontSize: 34 }, `No ${depthLabel}.`)]
       : [
           // The lead is depth against market cap; the knock-out is the stress test under it.

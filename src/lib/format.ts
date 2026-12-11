@@ -26,6 +26,13 @@ const usdCompact = new Intl.NumberFormat("en-US", {
 export const usdShort = (n: number) => (n > 0 && n < 1 ? "<$1" : usdCompact.format(n));
 
 /** Days to sell, rounded up: "under a day", "3 days", "over a year". */
+/** Days at the participation rate, in hours under a day: "under a day" said nothing for most sales. */
+export const timeToSell = (d: number) => {
+  const h = d * 24;
+  if (h < 1) return "under an hour";
+  if (h < 24) return `${Math.ceil(h)} hour${Math.ceil(h) === 1 ? "" : "s"}`;
+  return days(d);
+};
 export const days = (d: number) => (d < 1 ? "under a day" : d > 365 ? "over a year" : `${Math.ceil(d).toLocaleString("en-US")} day${Math.ceil(d) === 1 ? "" : "s"}`);
 
 /**

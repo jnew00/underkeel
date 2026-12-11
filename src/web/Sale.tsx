@@ -190,7 +190,12 @@ const markSold = (key: string, signature: string, usd: number | null) =>
 async function finalized(key: string, p: Pending, usd: number | null) {
   await markSold(key, p.signature, usd);
   if (p.balanceRaw) forgetQuote({ mint: p.mint, balanceRaw: p.balanceRaw }, p.label);
+  finals++;
+  notify();
 }
+/** Sales this tab has seen finalize: the wallet page reads its balances again after each. */
+let finals = 0;
+export const useFinals = () => useSyncExternalStore(subscribe, () => finals);
 /** Sold markers this tab's visitor closed: not shown again here. */
 const dismissed = new Set<string>();
 /** Drops the record only if it is still this sale's: another tab may have kept a newer one. */

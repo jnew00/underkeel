@@ -14,28 +14,50 @@ import { WalletInput } from "./WalletPage.tsx";
 const EXAMPLE_WALLET = "2UL8hbNaoErAYNePqgQYPP9yDCDRZGWbzKW4krLqkhNL";
 
 export function Home() {
+  const load = useLeaderboard(true);
+  const report = load.state === "done" && load.report.ok ? load.report : null;
+  const worst = report ? (rankByExit(report.entries, "counted").find((e) => depthOf(e) !== null && e.marketCapUsd) ?? null) : null;
   return (
-    <div className="sheet solo home">
-      <div className="home-grid">
-        <div className="home-intro">
-          <h1 className="cartouche">
-            Underkeel <small>exit liquidity for what you hold</small>
-          </h1>
-          <p className="lead">How much of what you hold can you actually sell?</p>
-          <p className="intro">
-            A token&apos;s market cap and its quoted liquidity both overstate what a holder can sell. We count the depth that is there within 2% of
-            the price, and how long a position takes to sell.
-          </p>
-          <h2 id="wallet-h">Check a wallet</h2>
-          <WalletInput initial="" />
-          <p className="note">
-            Or open <Link to={`/wallet/${EXAMPLE_WALLET}`}>a wallet holding about 70 Solana tokens</Link>.
-          </p>
-          <h2>Or look up one token</h2>
-          <SearchBox initial="" big />
-          <Explainer />
+    <div className="home">
+      <header className="night">
+        <div className="night-in hero-grid">
+          <div className="hero-copy">
+            <p className="cartouche">
+              Underkeel <small>exit liquidity for what you hold</small>
+            </p>
+            <h1>How much of what you hold can you actually sell?</h1>
+            <p className="intro">
+              A token&apos;s market cap and its quoted liquidity both overstate what a holder can sell. We count the depth that is there within 2% of
+              the price, and how long a position takes to sell.
+            </p>
+            <section className="hero-wallet" aria-labelledby="wallet-h">
+              <h2 id="wallet-h">Check a wallet</h2>
+              <WalletInput initial="" />
+              <p className="note">
+                Or open <Link to={`/wallet/${EXAMPLE_WALLET}`}>a wallet holding about 70 Solana tokens</Link>.
+              </p>
+            </section>
+          </div>
+          <figure className="hero-chart">
+            {report ? (
+              <>
+                <Tally entries={report.entries} />
+                <DepthScatter entries={report.entries} worst={worst} tall />
+                <Attribution />
+              </>
+            ) : (
+              <p className="note">{load.state === "loading" ? "Reading the latest run…" : "No leaderboard run to show yet."}</p>
+            )}
+          </figure>
         </div>
-        <Market />
+      </header>
+      <div className="sheet solo home-sheet">
+        <section className="home-token" aria-labelledby="token-h">
+          <h2 id="token-h">Or look up one token</h2>
+          <SearchBox initial="" big />
+        </section>
+        <Market load={load} worst={worst} />
+        <Explainer />
       </div>
     </div>
   );
@@ -47,39 +69,65 @@ const depthOf = (e: LeaderboardEntry) => e.views.counted?.totalUsd ?? null;
 const noneCounted = (e: LeaderboardEntry) => !e.views.counted && !!e.views.quoted;
 
 /**
- * The latest leaderboard run (R9): the token with the least counted depth for its market cap, then
- * all of them on market cap against counted depth.
+ * The run's tokens as a profile: one line each, rising to its counted depth on the chart's log
+ * scale, deepest first, over the chart's own plot width. Those short of $10K are shallows.
  */
-function Market() {
-  const load = useLeaderboard(true);
+function Tally({ entries }: { entries: LeaderboardEntry[] }) {
+  const n = entries.length;
+  const depths = entries.map((e) => depthOf(e) ?? 0).sort((a, b) => b - a);
+  const low = entries.filter((e) => noneCounted(e) || (depthOf(e) ?? Infinity) < THIN_USD).length;
+  const y0 = 1;
+  const y1 = Math.max(5, Math.ceil(Math.log10(Math.max(...depths, 10))));
+  const reach = (d: number) => (d > 10 ** y0 ? (Math.log10(d) - y0) / (y1 - y0) : 0);
+  return (
+    <figcaption className="hero-tally" aria-label={`${low} of the ${n} largest Solana tokens have under ${usdShort(THIN_USD)} of sell depth within 2% of the price.`}>
+      <p className="tally-title" aria-hidden="true">
+        The {n} largest Solana tokens
+      </p>
+      <p className="tally-n" aria-hidden="true">
+        <b>{low}</b>
+        <span>
+          / {n} under <span className="d">{usdShort(THIN_USD)}</span>
+        </span>
+      </p>
+      <div className="profile" aria-hidden="true" style={{ "--shore": reach(THIN_USD) } as CSSProperties}>
+        {depths.map((d, i) => (
+          <i key={i} className={d < THIN_USD ? "low" : undefined} style={{ "--h": Math.max(reach(d), 0.03), "--i": i } as CSSProperties} />
+        ))}
+        <span className="profile-shore">
+          <span>{usdShort(THIN_USD)}</span>
+        </span>
+      </div>
+    </figcaption>
+  );
+}
+
+/** The latest leaderboard run (R9): how many have under $10K, then all of them on market cap against counted depth. */
+function Market({ load, worst }: { load: ReturnType<typeof useLeaderboard>; worst: LeaderboardEntry | null }) {
   const report = load.state === "done" && load.report.ok ? load.report : null;
   if (!report) {
     return (
-      <section className="examples market" aria-labelledby="market-h">
+      <section className="market" aria-labelledby="market-h">
         <h2 id="market-h">The largest Solana tokens</h2>
         <p className="note">{load.state === "loading" ? "Reading the latest run…" : "No leaderboard run to show yet."}</p>
       </section>
     );
   }
   const n = report.entries.length;
-  const worst = rankByExit(report.entries, "counted").find((e) => depthOf(e) !== null && e.marketCapUsd);
-  const under = report.entries.filter((e) => noneCounted(e) || (depthOf(e) ?? Infinity) < THIN_USD).length;
   const zero = report.entries.filter(noneCounted).length;
   const shares = report.entries.flatMap((e) => (depthOf(e) !== null && e.marketCapUsd ? [depthOf(e)! / e.marketCapUsd] : [])).sort((a, b) => a - b);
   const median = shares.length ? (shares[Math.floor((shares.length - 1) / 2)] + shares[Math.ceil((shares.length - 1) / 2)]) / 2 : null;
   return (
-    <section className="examples market" aria-labelledby="market-h">
-      <h2 id="market-h">The {n} largest Solana tokens</h2>
-      {worst && (
-        <p className="market-lead">
-          <Link to={`/token/${encodeURIComponent(worst.coinId)}`}>{worst.name}</Link> has a {usdShort(worst.marketCapUsd!)} market cap and{" "}
-          <span className="d big">{usdShort(depthOf(worst)!)}</span> of sell depth within 2% of the price.
-        </p>
-      )}
-      <p className="market-sub">
-        <b>{under}</b> of the {n} have under {usdShort(THIN_USD)}.
-      </p>
-      <DepthScatter entries={report.entries} worst={worst ?? null} />
+    <section className="market" aria-labelledby="market-h">
+      <div className="market-head">
+        <h2 id="market-h">The {n} largest Solana tokens</h2>
+        {worst && (
+          <p className="market-lead">
+            <Link to={`/token/${encodeURIComponent(worst.coinId)}`}>{worst.name}</Link> has a {usdShort(worst.marketCapUsd!)} market cap and{" "}
+            <span className="d big">{usdShort(depthOf(worst)!)}</span> of sell depth within 2% of the price.
+          </p>
+        )}
+      </div>
       <p className="note">
         Counted sell depth, from the run of {report.takenAt.slice(0, 10)}.
         {median !== null && <> The median token&apos;s counted depth is {pct(median, 2)} of its market cap.</>}
@@ -99,7 +147,7 @@ function Market() {
 const HIT_PX = 12;
 
 /** Market cap against counted depth, both on log scales: water above $10K of depth, land below. */
-function DepthScatter({ entries, worst }: { entries: LeaderboardEntry[]; worst: LeaderboardEntry | null }) {
+function DepthScatter({ entries, worst, tall = false }: { entries: LeaderboardEntry[]; worst: LeaderboardEntry | null; tall?: boolean }) {
   const [ref, width] = useWidth();
   const [hover, setHover] = useState<LeaderboardEntry | null>(null);
   const pts = entries.flatMap((e) => {
@@ -108,7 +156,7 @@ function DepthScatter({ entries, worst }: { entries: LeaderboardEntry[]; worst: 
   });
   if (pts.length < 2) return null;
   const W = width;
-  const H = Math.round(Math.min(340, Math.max(240, W * 0.6)));
+  const H = Math.round(tall ? Math.min(480, Math.max(300, W * 0.8)) : Math.min(460, Math.max(260, W * 0.42)));
   const m = { l: 46, r: 12, t: 10, b: 36 };
   const lg = Math.log10;
   const x0 = Math.floor(lg(Math.min(...pts.map((p) => p.cap))));
@@ -201,14 +249,17 @@ function DepthScatter({ entries, worst }: { entries: LeaderboardEntry[]; worst: 
           <text className="axis-title" x={m.l + 4} y={m.t + 12}>
             Counted sell depth within 2%
           </text>
-          {pts.map((p) => (
+          {worst && depthOf(worst) && worst.marketCapUsd && (
+            <circle className="ping" cx={sx(worst.marketCapUsd)} cy={sy(depthOf(worst)!)} r={6} />
+          )}
+          {pts.map((p, i) => (
             <circle
               key={p.e.coinId}
-              className={`dot${p.e === worst ? " worst" : ""}${p.e === hover ? " on" : ""}`}
+              className={`dot${p.e === worst ? " worst" : ""}${p.e === hover ? " on" : ""}${p.d < THIN_USD ? " low" : ""}`}
               cx={sx(p.cap)}
               cy={sy(p.d)}
               r={p.e === worst || p.e === hover ? 6 : 4}
-              style={{ "--x": (sx(p.cap) - m.l) / (W - m.l - m.r) } as CSSProperties}
+              style={{ "--x": (sx(p.cap) - m.l) / (W - m.l - m.r), "--fall": sy(p.d) - m.t, "--i": (i * 37) % 100 } as CSSProperties}
             />
           ))}
         </svg>

@@ -58,57 +58,56 @@ export function HeadlineAnswer({
   ) : (
     d(h.survivingUsd)
   );
+  const cap = marketCapUsd !== null && marketCapUsd > 0 ? marketCapUsd : null;
   return (
     <section className="headline" aria-labelledby="token-h">
       <h2 id="token-h" className="kicker">
         The token
       </h2>
-      <p className="lead">
-        {knocked ? "With every venue, about " : "About "}
-        <span className="d big">{usdShort(p.countedUsd)}</span> of {name} can be sold before the price falls{" "}
-        <abbr title={WHY_2}>2%</abbr>.
+      <p className="hero-fig">
+        <span className="d big">{usdShort(p.countedUsd)}</span>
+        <span className="k">
+          of {name} sells before the price falls <abbr title={WHY_2}>2%</abbr>
+          {knocked && ", with every venue"}
+        </span>
       </p>
       {poolsFailed ? (
         failedLine
       ) : (
         !unlisted &&
         p.estimatedUsd > MOSTLY * p.countedUsd && (
-          <p className="quoted-line">
-            Most of this is estimated from pool reserves, not yet measured through Jupiter. The estimate can be several times off
-            in either direction.
-          </p>
+          <p className="quoted-line">Mostly estimated from pool reserves, not yet measured through Jupiter; it can be several times off.</p>
         )
       )}
-      {!unlisted && p.activeUsd > 0 && (
-        <p className="cap-line">
-          {p.poolsUsd > 0 ? <>{d(p.poolsUsd)} of it is in Solana pools, where a wallet sells. The rest</> : <>None of it is in Solana pools, where a wallet sells: it</>}{" "}
-          is on exchanges, which need an account.
-        </p>
-      )}
-      <p className="top-line">
-        {h.venueCount === 1 ? (
-          <>
-            All of it is on {venueLabel(h.top)}. Without it, {left} is left.
-          </>
-        ) : (
-          <>
-            {venueLabel(h.top, true)} holds <span className="d">{pct(h.dependence.topShare, 0)}</span> of it. Without it,{" "}
-            {left} is left.
-          </>
-        )}{" "}
-        <span className={`label ${h.dependence.label}`} title={`Dependence ${h.dependence.score.toFixed(1)} of 100: the largest venue's share of counted depth`}>
-          {h.dependence.label}
-        </span>
-      </p>
-      {marketCapUsd !== null && marketCapUsd > 0 && (
-        <p className="cap-line">
-          That is <span className="d">{pct(p.countedUsd / marketCapUsd, 2)}</span> of its {usdShort(marketCapUsd)} market cap.
-        </p>
-      )}
+      <dl className="stats">
+        {!unlisted && p.activeUsd > 0 && (
+          <div>
+            <dd>{d(p.poolsUsd)}</dd>
+            <dt>in Solana pools, where a wallet sells; the rest needs an exchange account</dt>
+          </div>
+        )}
+        <div>
+          <dd>{left}</dd>
+          <dt>
+            left without {venueLabel(h.top)}
+            {h.venueCount > 1 && <>, which holds {pct(h.dependence.topShare, 0)}</>}{" "}
+            <span className={`label ${h.dependence.label}`} title={`Dependence ${h.dependence.score.toFixed(1)} of 100: the largest venue's share of counted depth`}>
+              {h.dependence.label}
+            </span>
+          </dt>
+        </div>
+        {cap !== null && (
+          <div>
+            <dd>
+              <span className="d">{pct(p.countedUsd / cap, 2)}</span>
+            </dd>
+            <dt>of its {usdShort(cap)} market cap</dt>
+          </div>
+        )}
+      </dl>
       {unlisted && (
         <p className="quoted-line">
-          CoinGecko has no coin page for {name}, so no exchange is read: an estimate from the reserves of its Solana pools
-          against SOL, USDC or USDT.
+          No CoinGecko coin page, so no exchange is read: estimated from the reserves of its Solana pools against SOL, USDC or USDT.
         </p>
       )}
     </section>

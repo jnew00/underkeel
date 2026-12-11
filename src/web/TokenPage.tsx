@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { COIN_ID, type PoolCheckView, type TokenReport } from "../lib/api.ts";
-import { pct, usd, utc } from "../lib/format.ts";
+import { pct, usd, usdShort, utc } from "../lib/format.ts";
 import { headline, type Headline } from "../lib/method/headline.ts";
 import { disagrees } from "../lib/method/crosscheck.ts";
 import { knockOut, presetIds, type Preset } from "../lib/method/knockout.ts";
@@ -102,6 +102,8 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
   const ko = new Set(asked.filter((x) => inView.has(x)));
   const result = knockOut(venues, ko);
   const knocked = result.removedIds.length > 0;
+  // Venues that all quote $0 leave nothing to sell into, draw or knock out.
+  const empty = venues.length === 0 || totalDepth(venues) <= 0;
   const volumeTotal = map.venues.reduce((a, v) => a + v.volumeUsd, 0);
   const depthIn = (v: Venue) => (view === "counted" ? counted.get(v.id)?.sellDepthUsd : v.sellDepthUsd) ?? 0;
   // Share bars are scaled to the deepest venue, so the column compares venues; the % beside it is the share.
@@ -147,7 +149,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
 
   return (
     <div className="chart">
-      <section className="sheet">
+      <section className="sheet solo">
         <div className="title-row">
           <h1 className="cartouche">
             {map.name} {symbol && <small>{symbol}</small>}
@@ -156,10 +158,18 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
             <Share id={id} view={view} ko={ko} card={!map.unlisted} />
           </span>
         </div>
+        <p className="meta">
+          {!map.unlisted && map.marketCapUsd !== null && <span>Market cap {usdShort(map.marketCapUsd)}</span>}
+          <span>
+            {map.unlisted ? `${map.venues.length} ${map.venues.length === 1 ? "pool" : "pools"}` : `${map.tickerCount} ${map.tickerCount === 1 ? "market" : "markets"}`}
+            {res.hitPageCap && <span className="flag hazard"> (page cap reached, totals may be incomplete)</span>}
+          </span>
+          <span>Read {utc(map.dataAsOf ?? res.fetchedAt)}</span>
+        </p>
 
         <DocTitle text={`${map.name}${symbol ? ` (${symbol})` : ""}: how much can be sold · Underkeel`} />
         <div className="cockpit-wrap">
-          <div className={`cockpit${venues.length === 0 ? " one" : ""}${held ? " sale-first" : ""}`}>
+          <div className={`cockpit${empty ? " one" : ""}${held ? " sale-first" : ""}`}>
             <HeadlineAnswer
               name={map.name}
               h={h}
@@ -168,7 +178,7 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               marketCapUsd={map.unlisted ? null : map.marketCapUsd}
               poolsFailed={res.poolsFailed !== undefined}
             />
-            {venues.length > 0 && (
+            {!empty && (
               <ExitPlan
                 name={map.name}
                 mint={res.mint ?? null}
@@ -197,6 +207,8 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               Quoted
             </Link>
           </span>
+          {!empty && (
+            <>
           <span className="sep" aria-hidden="true" />
           <span className="k">Knock out:</span>
           {PRESETS.map(([p, label]) => (
@@ -214,23 +226,28 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
               Reset
             </Link>
           )}
+            </>
+          )}
         </div>
 
-        {venues.length === 0 ? (
-          <p className="state whatif">
-            {view === "counted"
-              ? "No venue passes our checks, so there is no counted depth. Switch to Quoted to see CoinGecko's figures."
-              : "No market quotes a sell depth within 2% of the price. See the markets left out below."}
-          </p>
+        {empty ? (
+          // In the counted view the headline above already says there is nothing to count.
+          view === "quoted" && <p className="state whatif">No market quotes a sell depth within 2% of the price. See the markets left out below.</p>
         ) : (
           <DepthStrip venues={venues} ko={ko} result={result} view={view} toggle={toggle} help={<ExplainerSteps name={map.name} h={h} />} />
         )}
 
-        {/* Below 1040px the panel drops to the foot of the page; the ladder shows here instead. */}
-        <section className="audit-inline" aria-label="Quoted to counted depth">
-          <h2>Sell depth within 2%</h2>
+        {h.quotedUsd > 0 && (
+        <details className="audit-fold">
+          <summary>
+            From quoted to counted: <span className="d">{usdShort(h.quotedUsd)}</span> → <span className="d">{usdShort(h.parts.countedUsd)}</span>
+          </summary>
           {audit}
-        </section>
+          {map.unlisted && map.unlisted.poolsSkipped > 0 && (
+            <p className="note">{map.unlisted.poolsSkipped} more pools left out: no reserve, or not against SOL, USDC or USDT.</p>
+          )}
+        </details>
+        )}
 
         <details className="venues-section">
           <summary>
@@ -348,52 +365,12 @@ export function TokenPage({ id, search }: { id: string; search: URLSearchParams 
             </div>
           </details>
         )}
+        <div className="token-foot">
+          <Link to={`/help?token=${id}`}>How each figure is worked out</Link>
+          <Attribution />
+        </div>
       </section>
 
-      <aside className="panel" aria-label="Totals and data">
-        <section className="audit-panel">
-          <h2>Sell depth within 2%</h2>
-          {audit}
-        </section>
-        <dl className="facts">
-          {h.dependence && (
-            <>
-              <dt>Dependence</dt>
-              <dd>
-                {h.dependence.score.toFixed(1)} of 100, {h.dependence.label}: the top venue&apos;s share
-              </dd>
-            </>
-          )}
-          {!map.unlisted && (
-            <>
-              <dt>Market cap</dt>
-              <dd>
-                {map.marketCapUsd !== null ? usd(map.marketCapUsd) : "not reported"}
-              </dd>
-              <dt>Read by CoinGecko</dt>
-              <dd>{map.dataAsOf ? utc(map.dataAsOf) : "unknown"}</dd>
-            </>
-          )}
-          <dt>Fetched</dt>
-          <dd>{utc(res.fetchedAt)}</dd>
-          <dt>{map.unlisted ? "Pools" : "Markets"}</dt>
-          <dd>
-            {map.unlisted
-              ? `${map.venues.length}${map.unlisted.poolsSkipped > 0 ? `, and ${map.unlisted.poolsSkipped} left out (no reserve, or not against SOL, USDC or USDT)` : ""}`
-              : map.tickerCount}
-            {res.hitPageCap && (
-              <>
-                {" "}
-                <span className="flag hazard">page cap reached, totals may be incomplete</span>
-              </>
-            )}
-          </dd>
-        </dl>
-        <p>
-          <Link to={`/help?token=${id}`}>Help: how each figure is worked out</Link>
-        </p>
-        <Attribution />
-      </aside>
     </div>
   );
 }

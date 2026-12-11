@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { days, pct, times, usd, usdShort } from "../lib/format.ts";
+import { pct, times, timeToSell, usd, usdShort } from "../lib/format.ts";
 import { daysToExit, exitRoutes, PARTICIPATION, type ExitRoute } from "../lib/method/exit.ts";
 import { saleRatio } from "../lib/method/knockout.ts";
 import type { DepthView, Venue } from "../lib/method/venues.ts";
@@ -92,7 +92,7 @@ export function ExitPlan({
       {easy ? (
         <details className="routes-fold">
           <summary>
-            Under a day to sell by every route, at {PARTICIPATION * 100}% of each day&apos;s trading.{" "}
+            Fits every route, in under a day at {PARTICIPATION * 100}% of daily volume.{" "}
             <span className="linkish">The three routes</span>
           </summary>
           {table}
@@ -100,11 +100,6 @@ export function ExitPlan({
       ) : (
         table
       )}
-      <p className="note">
-        Against depth is the sale as a share of the route&apos;s depth within 2%, or a multiple of it. Past 2% the order
-        books are not known, so the table gives no price. Days to sell assume selling {PARTICIPATION * 100}% of each day&apos;s
-        trading, on the last 24 hours.
-      </p>
     </section>
   );
 }
@@ -131,11 +126,12 @@ function RoutesTable({
           <tr>
             <th>Route</th>
             <th className="num">Depth within 2%</th>
-            <th className="num" title="The sale as a share of the route's depth within 2%, or a multiple of it">
-              Against depth
+            <th className="num" title="The sale as a share of the route's depth within 2%, or a multiple of it. Past 2% the order books are not known, so no price is given.">
+              Sale ÷ depth
             </th>
-            <th className="num" title={`Selling ${PARTICIPATION * 100}% of each day's trading`}>
-              Days to sell
+            <th className="num" title={`Selling no more than ${PARTICIPATION * 100}% of each day's trading, on the last 24 hours`}>
+              Time to sell
+              <span className="th-sub">at {PARTICIPATION * 100}% of daily volume</span>
             </th>
           </tr>
         </thead>
@@ -150,11 +146,11 @@ function RoutesTable({
                 <td className="num dep" data-label="Depth within 2%">
                   {usdShort(r.depthUsd)}
                 </td>
-                <td className="num ratio-cell" data-label="Against depth">
+                <td className="num ratio-cell" data-label="Sale ÷ depth">
                   <Ratio r={saleRatio(size, r.depthUsd)} plain={quoteFit && r.key === "pools"} />
                 </td>
-                <td className="num end" data-label="Days to sell" title={`At ${PARTICIPATION * 100}% of 24h trading: ${usdShort(r.volumeUsd)}`}>
-                  {d === null ? "no trading" : days(d)}
+                <td className="num end" data-label="Time to sell" title={`At ${PARTICIPATION * 100}% of 24h trading: ${usdShort(r.volumeUsd)}`}>
+                  {d === null ? "no trading" : timeToSell(d)}
                 </td>
               </tr>
             );
