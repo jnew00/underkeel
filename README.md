@@ -8,6 +8,8 @@ Underkeel shows how much of a Solana token can be sold within 2% of the price, h
 
 Live: https://underkeel.inceptyon.io (no login)
 
+Demo video (2:30): https://youtu.be/af8SiGzvNiQ
+
 Entry for the Trading & Financial Markets track of the Long Tail hackathon (CoinGecko API × Superteam). All code in this repository was written for the hackathon, starting 1 Dec 2026.
 
 Data by Coingecko API.
