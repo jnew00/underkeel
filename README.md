@@ -23,7 +23,7 @@ Data by Coingecko API.
 
 | Home | Token |
 | --- | --- |
-| ![Home: the 100 largest Solana tokens, market cap against sell depth](docs/screenshots/home.png) | ![Token page for Kamino: depth, a $10K sale, the venue strip and depth over time](docs/screenshots/token.png) |
+| ![Home: the 100 largest Solana tokens, market cap against sell depth](docs/screenshots/home.png) | ![Token page for Kamino: depth within 2%, a $10K sale against it, and the venue strip](docs/screenshots/token.png) |
 | **Wallet** | **Leaderboard** |
 | ![Wallet: each holding against its pool depth, with a Jupiter quote](docs/screenshots/wallet.png) | ![Leaderboard: least sell depth for the market cap first](docs/screenshots/leaderboard.png) |
 
@@ -92,7 +92,7 @@ curl "http://localhost:5173/cdn-cgi/handler/scheduled?cron=50+3+*+*+*"          
 
 A fresh copy has an empty database. Token pages, search, the wallet and `/mcp` work at once. Home's scatter and the leaderboard appear after one leaderboard run (about 600 CoinGecko calls the first time, a few minutes); until then the leaderboard page says when the first run is due. Depth history needs a few hourly snapshots, and the pool checks (measured depth) need the Jupiter run.
 
-To deploy your own copy: create a D1 database, put its ID in `wrangler.jsonc`, then `npm run db:migrate:remote`, `npx wrangler secret put CG_API_KEY` and `npm run deploy`. Cron Triggers need the Workers Paid plan.
+To deploy your own copy: create a D1 database, put its ID in `wrangler.jsonc`, change or remove the `routes` entry there (a custom domain on a zone you own), then `npm run db:migrate:remote`, `npx wrangler secret put CG_API_KEY` and `npm run deploy`. Cron Triggers need the Workers Paid plan.
 
 ## How Coingecko API is used
 
@@ -123,7 +123,7 @@ The details, with the evidence for each rule, are on `/method` and in `docs/PRD.
 - **Jupiter quotes measure the pools.** A cron quotes the top three pools of each token through Jupiter (`/swap/v1/quote`, routed through that pool alone) and finds the sale that moves the price 2%. Where that differs from CoinGecko's figure by more than 25%, both are shown, and the measured figure is the one counted.
 - **Jupiter quotes the sale.** The token page quotes the sale you set, and the wallet quotes every holding's whole balance to USDC, from the browser. That is the only price figure shown, and it is a quote.
 - **Wallets.** Paste any Solana address, or connect a wallet through the Wallet Standard (`src/web/wallets.ts`). Connecting reads the address only and asks for no signature. Each holding links to a Jupiter swap for that token.
-- **Selling from the wallet page.** With the page's own wallet connected, Sell on a row asks Jupiter's Swap API (`/swap/v2/order`) for a transaction that sells the holding to USDC. The page checks it before the wallet sees it: the mints and amount asked, and the holder as its only signer and fee payer (`checkOrder`, `src/lib/solanaTx.ts`). It shows what the sale returns, the least it returns if it lands, and the fees; the wallet signs; Jupiter lands it (`/swap/v2/execute`) and the row shows the transaction. Underkeel holds no keys and adds no fee. The wallet's signature is checked against the holder's key before anything is sent. One sale runs at a time across tabs, the signed transaction is kept in the browser before it is sent, and a sale whose result is unclear stays pending, with no new order for that holding, until the chain says it landed, failed or can no longer land (`GET /api/tx/:signature`, from a free public RPC).
+- **Selling from the wallet page.** With the page's own wallet connected, Sell on a row asks Jupiter's Swap API (`/swap/v2/order`) for a transaction that sells the holding to USDC. The page checks it before the wallet sees it: the mints and amount asked, and the holder as its only signer and fee payer (`checkOrder` in `src/lib/jupiter.ts`, `decodeTx` in `src/lib/solanaTx.ts`). It shows what the sale returns, the least it returns if it lands, and the fees; the wallet signs; Jupiter lands it (`/swap/v2/execute`) and the row shows the transaction. Underkeel holds no keys and adds no fee. The wallet's signature is checked against the holder's key before anything is sent. A wallet may add its own checks before signing (Phantom adds Lighthouse assertions and compute budget instructions); the page accepts only those additions, with no higher priority fee and every reviewed instruction unchanged (`walletChange`, `src/lib/solanaTx.ts`), names anything else the wallet changed and sends nothing, and if Jupiter will not take the changed transaction, sends it to a Solana node itself. One sale runs at a time across tabs, the signed transaction is kept in the browser before it is sent, and a sale whose result is unclear stays pending, with no new order for that holding, until the chain says it landed, failed or can no longer land (`GET /api/tx/:signature`, from a free public RPC).
 - **Any mint.** A token with no CoinGecko coin page (most memecoins) is read from its Solana pools against SOL, USDC or USDT.
 
 ## Choices we checked

@@ -1,16 +1,18 @@
 // Selling a holding from its wallet row (R15). Jupiter builds the transaction (/order), the page
 // checks it (checkOrder: the mints, the amount, the holder the only signer and payer), the
-// visitor's wallet signs it, and Jupiter lands it (/execute). The transaction sent is the reviewed
-// message with the wallet's signature, checked against the holder's key. One sale at a time across
+// visitor's wallet signs it, and Jupiter lands it (/execute). The transaction sent is the message
+// the wallet signed, once it is the reviewed one or that with only Phantom's additions (walletChange),
+// with the signature checked against the holder's key; when Jupiter will not take a transaction
+// the wallet changed, a Solana node sends it (POST /api/tx). One sale at a time across
 // the site's tabs (a Web Lock); before anything is sent the signed transaction is kept in
 // localStorage, and a sale whose outcome is unclear stays pending, with no new order offered for
 // it, until the chain says it landed, failed or can no longer land (GET /api/tx/:signature).
 import { createContext, useContext, useEffect, useState, useSyncExternalStore } from "react";
 import type { WalletHolding } from "../lib/api.ts";
-import { pct } from "../lib/format.ts";
+import { cleanLabel, pct } from "../lib/format.ts";
 import { checkOrder, executeOrder, executeOutcome, fetchOrder, orderUrl, USDC_MINT, USDC_UNIT, type JupiterOrder } from "../lib/jupiter.ts";
-import type { TxStatus } from "../lib/solanaRpc.ts";
-import { base58, decodeTx, sameBytes, toBase64, verifySignature, withSignature } from "../lib/solanaTx.ts";
+import { lookupTables, rpc, sendSigned, type SendResult, type TxStatus } from "../lib/solanaRpc.ts";
+import { base58, decodeTx, lookupTableAddresses, sameBytes, toBase64, verifySignature, walletChange, withSignature, type LookupTables } from "../lib/solanaTx.ts";
 import { Hazard } from "./Hazard.tsx";
 import { forgetQuote, gated, type SellNow } from "./sellNow.ts";
 import { canSign, getConnected, getGeneration, onConnectedChange, signTransaction } from "./wallets.ts";
@@ -313,6 +315,50 @@ async function sign(key: string) {
   }
 }
 
+/** A wallet's error for a request the visitor declined (EIP-1193's 4001, which Phantom uses, or its wording). */
+const declined = (e: unknown) => {
+  const { code, message } = (e ?? {}) as { code?: unknown; message?: unknown };
+  return code === 4001 || /reject|declin|cancel|denied/i.test(String(message ?? ""));
+};
+
+// The page asks PublicNode itself first (it allows any origin), from the visitor's address: it
+// rate-limits Cloudflare's shared addresses, so the Worker's routes are the second try.
+const browserRpc = rpc();
+
+/** The addresses in these lookup tables, from a Solana node; null when there was no usable answer. */
+async function readTables(tables: string[]): Promise<LookupTables | null> {
+  if (tables.length === 0) return {};
+  try {
+    return await lookupTables(browserRpc, tables);
+  } catch {}
+  try {
+    const res = await fetch(`/api/alt?t=${tables.join(",")}`, { signal: AbortSignal.timeout(STATUS_TIMEOUT_MS) });
+    const body = (await res.json().catch(() => null)) as { ok?: boolean; tables?: LookupTables } | null;
+    return res.ok && body?.ok && body.tables && typeof body.tables === "object" ? body.tables : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Sends the signed transaction through a Solana node; null when there was no usable answer. */
+async function relay(signedTx: string, signature: string): Promise<SendResult | null> {
+  try {
+    return await sendSigned(browserRpc, signedTx, signature);
+  } catch {}
+  try {
+    const res = await fetch("/api/tx", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ tx: signedTx }),
+      signal: AbortSignal.timeout(STATUS_TIMEOUT_MS),
+    });
+    const body = (await res.json().catch(() => null)) as SendResult | null;
+    return res.ok && (body?.state === "sent" || (body?.state === "refused" && typeof body.error === "string")) ? body : null;
+  } catch {
+    return null;
+  }
+}
+
 async function signAndSend(key: string, attempt: number, snap: Snapshot, review: Review) {
   const nothingSent = (reason: string) => void step(key, attempt, { step: "failed", snap, reason: `${reason} Nothing was sent.` });
   if (unsettled(key)) return nothingSent("A sale of this holding is not settled yet.");
@@ -331,20 +377,33 @@ async function signAndSend(key: string, attempt: number, snap: Snapshot, review:
     ]);
   } catch (e) {
     if ((e as Error).message === "timeout") return nothingSent("The wallet did not answer in time.");
-    // Declined in the wallet: back to the review while the order is fresh.
+    // Declined in the wallet: back to the review while the order is fresh. Any other error is said.
+    if (!declined(e)) return nothingSent(`The wallet did not sign: ${cleanLabel(String((e as Error)?.message ?? e), 160) || "no reason given"}.`);
     return void step(key, attempt, Date.now() - review.fetchedAt < REVIEW_MS ? { step: "review", snap, review } : { step: "failed", snap, reason: "The order expired." });
   }
   if (sales.get(key)?.attempt !== attempt) return;
   if (getGeneration() !== review.generation || getConnected()?.account.address !== snap.address) return nothingSent("The wallet changed while signing.");
   if (Date.now() - review.fetchedAt > SIGNED_BY_MS) return nothingSent("The order expired while it was being signed.");
 
-  // What is sent is the reviewed message with the wallet's signature, once that signature is the holder's.
-  let tx: Uint8Array, signature: string;
+  // What is sent is the message the wallet signed, once it is the reviewed one (or that with only
+  // Phantom's additions: Lighthouse checks, compute budget) and the signature is the holder's.
+  let tx: Uint8Array, signature: string, changed: boolean;
   try {
     const d = decodeTx(signed);
-    if (d.signatures.length !== 1 || !sameBytes(d.message, review.message)) return nothingSent("The wallet changed the transaction.");
-    if (!(await verifySignature(review.payerKey, d.signatures[0], review.message))) return nothingSent("The wallet's signature does not match this wallet.");
-    tx = withSignature(d.signatures[0], review.message);
+    if (d.signatures.length !== 1) return nothingSent("The wallet changed the transaction's signers.");
+    changed = !sameBytes(d.message, review.message);
+    let change = changed ? walletChange(review.message, d.message) : null;
+    // Compiled again, the message may name the same accounts through other lookup slots: compared by address.
+    if (change) {
+      const tables = await readTables(lookupTableAddresses(review.message, d.message));
+      if (tables) change = walletChange(review.message, d.message, tables);
+    }
+    if (change) {
+      console.warn("Underkeel: the wallet changed the transaction", { reviewed: toBase64(review.message), signed: toBase64(d.message) });
+      return nothingSent(`The wallet ${change}.`);
+    }
+    if (!(await verifySignature(review.payerKey, d.signatures[0], d.message))) return nothingSent("The wallet's signature does not match this wallet.");
+    tx = withSignature(d.signatures[0], d.message);
     signature = base58(d.signatures[0]);
   } catch {
     return nothingSent("The wallet's transaction could not be checked.");
@@ -391,6 +450,14 @@ async function signAndSend(key: string, attempt: number, snap: Snapshot, review:
     outcome = executeOutcome(res.status, res.body, signature);
   } catch {
     outcome = { state: "pending", reason: "No answer from Jupiter." };
+  }
+  // Jupiter's /order transactions are not to be modified (developers.jup.ag/docs/swap), so it may
+  // refuse what the wallet changed: then a Solana node sends it. The same signature lands once at most.
+  if (changed && outcome.state !== "sold") {
+    const sent = await relay(pending.signedTx, signature);
+    if (sent?.state === "sent") outcome = { state: "pending", reason: "Jupiter did not take the transaction as the wallet changed it, so a Solana node sent it." };
+    else if (sent?.state === "refused" && outcome.state === "failed") outcome = { state: "failed", reason: `${outcome.reason} A Solana node refused it too: ${cleanLabel(sent.error, 160)}.` };
+    else if (!sent) outcome = { state: "pending", reason: "Jupiter did not take the transaction as the wallet changed it; a Solana node may have sent it." };
   }
   if (outcome.state === "sold") {
     const usd = outcome.outRaw === null ? null : Number(outcome.outRaw) / USDC_UNIT;

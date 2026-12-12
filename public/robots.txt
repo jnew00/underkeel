@@ -1,0 +1,7 @@
+# Token pages are open to crawlers. Their variants (knock-outs, sales, views), share cards, wallets and
+# the API each spend CoinGecko calls, and the variants are endless.
+User-agent: *
+Disallow: /api/
+Disallow: /mcp
+Disallow: /wallet/
+Disallow: /*?

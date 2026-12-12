@@ -10,7 +10,7 @@ const HOUR_MS = 3_600_000;
 /** Calls in the current clock hour, crons included (about 135 an hour; 750 in the leaderboard's hour). */
 export const HOURLY_CALLS = 1500;
 /** Calls in the last 24 clock hours, crons included (about 3,500 a day). */
-export const DAILY_CALLS = 8000;
+export const DAILY_CALLS = 12_000;
 /** Calls in the last 30 days, crons included (about 104,000): the project's allowance on the shared key. */
 export const MONTHLY_CALLS = 150_000;
 const MONTH_HOURS = 30 * 24;

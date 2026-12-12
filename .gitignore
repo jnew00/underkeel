@@ -51,6 +51,7 @@ worker-configuration.d.ts
 /docs/scans/
 
 # Internal docs (kept local by repo-tidy)
+/docs/plans/
 /DESIGN.md
 /PRODUCT.md
 /.impeccable/

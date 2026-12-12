@@ -205,7 +205,9 @@ export function checkOrder(body: unknown, asked: { inputMint: string; outputMint
   if (order.taker !== undefined && order.taker !== asked.taker) return no("Jupiter's order is for another wallet.");
   const payers = [order.signatureFeePayer, order.prioritizationFeePayer, order.rentFeePayer];
   if (order.gasless || payers.some((p) => p != null && p !== asked.taker)) {
-    return no("Jupiter offered a sale someone else pays the fee for, which this page does not sign.");
+    // With JupiterZ excluded and no payer set, Jupiter sponsors the fee only when the taker holds under 0.01 SOL
+    // (developers.jup.ag/docs/swap/advanced/gasless).
+    return no("Jupiter offered to pay the network fee because this wallet holds under 0.01 SOL, and this page signs only sales the wallet pays for. Add some SOL to sell here.");
   }
   let tx: Uint8Array, decoded: DecodedTx;
   try {

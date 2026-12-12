@@ -98,6 +98,9 @@ export async function gated<T>(call: () => Promise<T>, signal: AbortSignal, urge
 
 // Kept so a change of view or sort does not quote again; a wallet opened again after this long is quoted afresh.
 const SELL_NOW_TTL_MS = 5 * 60_000;
+/** A failed quote is tried again this many times, this long after the pass that failed. */
+const FAILED_RETRIES = 2;
+const FAILED_RETRY_MS = 20_000;
 const done = new Map<string, SellNow & { at: number }>();
 const keyOf = (h: { mint: string; balanceRaw: string }) => `${h.mint}:${h.balanceRaw}`;
 const doneListeners = new Set<() => void>();
@@ -130,7 +133,8 @@ export function useSellNow(holdings: { mint: string; balanceRaw: string }[]): Ma
   }, []);
   useEffect(() => {
     const ctrl = new AbortController();
-    void (async () => {
+    // One pass quotes what has no quote; a later pass quotes again what failed (a 429 that outlasted the gate's retry, a timeout).
+    const pass = async () => {
       for (const h of holdings) {
         if (done.has(keyOf(h))) continue;
         const quote = (raw: string) => gated(() => sellQuote(h.mint, raw, ctrl.signal), ctrl.signal);
@@ -152,6 +156,17 @@ export function useSellNow(holdings: { mint: string; balanceRaw: string }[]): Ma
         if (ctrl.signal.aborted) return;
         done.set(keyOf(h), { ...result, at: Date.now() });
         tick((n) => n + 1);
+      }
+    };
+    void (async () => {
+      await pass();
+      for (let retry = 0; retry < FAILED_RETRIES; retry++) {
+        const failed = holdings.filter((h) => done.get(keyOf(h))?.state === "failed");
+        if (failed.length === 0 || ctrl.signal.aborted) return;
+        await new Promise((r) => setTimeout(r, FAILED_RETRY_MS));
+        if (ctrl.signal.aborted) return;
+        for (const h of failed) if (done.get(keyOf(h))?.state === "failed") done.delete(keyOf(h));
+        await pass();
       }
     })();
     return () => ctrl.abort();

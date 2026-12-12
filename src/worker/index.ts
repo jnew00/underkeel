@@ -11,7 +11,8 @@ import { pageReport, walletPageReport } from "./page.ts";
 import { recordCalls } from "./budget.ts";
 import { gate } from "./limits.ts";
 import { ipKey } from "../lib/ip.ts";
-import { isSignature, rpc, txStatus } from "../lib/solanaRpc.ts";
+import { isSignature, lookupTables, rpc, sendSigned, txStatus } from "../lib/solanaRpc.ts";
+import { base58, decodeTx, fromBase58, fromBase64 } from "../lib/solanaTx.ts";
 
 const app = new Hono<{ Bindings: Env }>();
 const CROSS_CHECK_CRON = "35 * * * *";
@@ -22,7 +23,7 @@ const LEADERBOARD_CRON = "50 3 * * *";
 const SECURITY_HEADERS = {
   "content-security-policy":
     "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; " +
-    "connect-src 'self' https://api.jup.ag; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'",
+    "connect-src 'self' https://api.jup.ag https://solana-rpc.publicnode.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'",
   "x-content-type-options": "nosniff",
   "x-frame-options": "DENY",
   "referrer-policy": "strict-origin-when-cross-origin",
@@ -99,6 +100,52 @@ app.get("/api/tx/:signature", async (c) => {
   } catch (e) {
     console.error("tx status", String(e).slice(0, 200));
     return c.json({ state: "unknown" }, 502);
+  }
+});
+
+// R15: sends a sale's signed transaction through the same RPC, for a page whose wallet changed
+// the transaction (Phantom's Lighthouse checks) and Jupiter would not take it as signed. Only a
+// transaction with one signature, which the RPC simulates before it forwards it.
+app.post("/api/tx", async (c) => {
+  const site = c.req.header("sec-fetch-site");
+  if (site && site !== "same-origin" && site !== "none") return c.json({ state: "unknown" }, 403);
+  if (Number(c.req.header("content-length") ?? 0) > 4096) return c.json({ state: "unknown" }, 413);
+  const body = (await c.req.json().catch(() => null)) as { tx?: unknown } | null;
+  const tx = typeof body?.tx === "string" && body.tx.length <= 4096 ? body.tx : "";
+  let signature: string;
+  try {
+    const d = decodeTx(fromBase64(tx));
+    if (d.signatures.length !== 1 || d.requiredSignatures !== 1) throw new Error("signers");
+    signature = base58(d.signatures[0]);
+  } catch {
+    return c.json({ state: "unknown" }, 400);
+  }
+  if (!(await c.env.TX_LIMIT.limit({ key: ipKey(c.req.header("cf-connecting-ip")) })).success || !(await c.env.GLOBAL_TX_LIMIT.limit({ key: "all" })).success) {
+    return c.json({ state: "unknown" }, 429, { "retry-after": "30" });
+  }
+  try {
+    return c.json(await sendSigned(rpc(), tx, signature), 200, { "cache-control": "no-store" });
+  } catch (e) {
+    console.error("tx send", String(e).slice(0, 200));
+    return c.json({ state: "unknown" }, 502);
+  }
+});
+
+// R15: the addresses in a sale's lookup tables, for a page whose wallet compiled the transaction
+// again (walletChange compares accounts by address). Up to 8 tables.
+app.get("/api/alt", async (c) => {
+  const tables = [...new Set((c.req.query("t") ?? "").split(",").filter(Boolean))];
+  if (tables.length === 0 || tables.length > 8 || tables.some((t) => fromBase58(t)?.length !== 32)) return c.json({ ok: false }, 400);
+  const site = c.req.header("sec-fetch-site");
+  if (site && site !== "same-origin" && site !== "none") return c.json({ ok: false }, 403);
+  if (!(await c.env.TX_LIMIT.limit({ key: ipKey(c.req.header("cf-connecting-ip")) })).success || !(await c.env.GLOBAL_TX_LIMIT.limit({ key: "all" })).success) {
+    return c.json({ ok: false }, 429, { "retry-after": "30" });
+  }
+  try {
+    return c.json({ ok: true, tables: await lookupTables(rpc(), tables) }, 200, { "cache-control": "no-store" });
+  } catch (e) {
+    console.error("lookup tables", String(e).slice(0, 200));
+    return c.json({ ok: false }, 502);
   }
 });
 

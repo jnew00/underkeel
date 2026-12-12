@@ -163,7 +163,8 @@ function Holdings({ address, search }: { address: string; search: URLSearchParam
   const seller = SELLS_HERE && canSign(useConnected(), address);
   useEffect(() => {
     const ctrl = new AbortController();
-    fetch(`/api/wallet/${encodeURIComponent(address)}`, { signal: ctrl.signal })
+    // The reads after a sale skip the browser's cache: the route's answers are cached 60 s.
+    fetch(`/api/wallet/${encodeURIComponent(address)}`, { signal: ctrl.signal, cache: fresh > 0 ? "no-store" : "default" })
       .then((r) => r.json() as Promise<WalletReport>)
       // A refresh that fails or errors keeps the holdings shown.
       .then((report) => setLoad((l) => (fresh > 0 && l.state === "done" && !report.ok ? l : { state: "done", report })))
