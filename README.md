@@ -71,7 +71,7 @@ To review it, nothing needs installing: the live app and the MCP server above ru
 git clone https://github.com/jnew00/underkeel.git
 cd underkeel
 npm install
-npm run db:migrate:local                 # creates the local D1 database under .wrangler/state
+npm run db:migrate:local                 # creates the local D1 database under .cloudflare/state
 CG_API_KEY=<your key> npm run dev        # then open http://localhost:5173/token/kamino
 ```
 
@@ -94,7 +94,7 @@ curl "http://localhost:5173/cdn-cgi/handler/scheduled?cron=50+3+*+*+*"          
 
 A fresh copy has an empty database. Token pages, search, the wallet and `/mcp` work at once. Home's scatter and the leaderboard appear after one leaderboard run (about 600 CoinGecko calls the first time, a few minutes); until then the leaderboard page says when the first run is due. Depth history needs a few hourly snapshots, and the pool checks (measured depth) need the Jupiter run.
 
-To deploy your own copy: create a D1 database, put its ID in `wrangler.jsonc`, change or remove the `routes` entry there (a custom domain on a zone you own), then `npm run db:migrate:remote`, `npx wrangler secret put CG_API_KEY` and `npm run deploy`. Cron Triggers need the Workers Paid plan.
+To deploy your own copy: create a D1 database, put its ID in `cloudflare.config.ts` and the `db:migrate:*` scripts in `package.json`, change or remove the `domains` entry in `cloudflare.config.ts` (a custom domain on a zone you own), then `npx cf auth login`, `npm run db:migrate:remote`, `npx wrangler secret put CG_API_KEY --name last-venue-standing` and `npm run deploy`. Cron Triggers need the Workers Paid plan.
 
 ## How Coingecko API is used
 
