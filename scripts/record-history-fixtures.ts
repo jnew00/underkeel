@@ -9,7 +9,7 @@ import { COIN_ID } from "../src/lib/api.ts";
 
 const OUT = join(import.meta.dirname, "..", "fixtures", "d1", "history");
 const query = (sql: string): Record<string, unknown>[] =>
-  JSON.parse(execFileSync("npx", ["wrangler", "d1", "execute", "DB", "--remote", "--json", "--command", sql], { encoding: "utf8" }))[0]
+  JSON.parse(execFileSync("npx", ["wrangler", "d1", "execute", "last-venue-standing", "--remote", "--json", "--command", sql], { encoding: "utf8" }))[0]
     .results;
 
 mkdirSync(OUT, { recursive: true });
