@@ -6,7 +6,7 @@ Exit liquidity for what you hold.
 
 Underkeel shows how much of a Solana token can be sold within 2% of the price, how long a position takes to sell at 10% of a day's trading, and what is left if the venue a holder relies on most goes away. Paste a wallet and every holding is set against the depth of its Solana pools and quoted on Jupiter for what it would return now.
 
-Live: https://underkeel.inceptyon.io (no login)
+The hackathon is over and the live site was shut down on 23 Dec 2026. The demo video shows it running; to use it, [run your own copy](#run-it-locally).
 
 Demo video (2:30): https://youtu.be/af8SiGzvNiQ
 
@@ -31,10 +31,10 @@ Data by Coingecko API.
 
 ## Use it from an agent
 
-The live app is also an MCP server, at `https://underkeel.inceptyon.io/mcp` (Streamable HTTP, no login, no key). In Claude Code:
+The app is also an MCP server, at `/mcp` (Streamable HTTP, no login). With a local copy running, in Claude Code:
 
 ```bash
-claude mcp add --transport http underkeel https://underkeel.inceptyon.io/mcp
+claude mcp add --transport http underkeel http://localhost:5173/mcp
 ```
 
 Any other MCP client that takes a remote server URL works the same way. Then ask, for example:
@@ -65,7 +65,7 @@ Neither tool makes a Jupiter quote; the pages do, for a sale and for each holdin
 
 ## Run it locally
 
-To review it, nothing needs installing: the live app and the MCP server above run on the same code. To run your own copy you need Node 22.18 or later and a CoinGecko API key on a paid plan. The client calls `pro-api.coingecko.com`, so a free Demo key is refused; the wallet balances endpoint needs Analyst or above.
+To run your own copy you need Node 22.18 or later and a CoinGecko API key on a paid plan. The client calls `pro-api.coingecko.com`, so a free Demo key is refused; the wallet balances endpoint needs Analyst or above.
 
 ```bash
 git clone https://github.com/jnew00/underkeel.git

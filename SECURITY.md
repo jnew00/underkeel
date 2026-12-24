@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Only the live app (https://underkeel.inceptyon.io) and the `main` branch are supported.
+The live app was shut down on 23 Dec 2026. Only the `main` branch is supported.
 
 ## Reporting a vulnerability
 
